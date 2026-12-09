@@ -48,8 +48,9 @@
                             <field name="x_mandate_id" decoration-warning="not x_mandate_active"/>
                             <field name="x_status" optional="show"/>
                             <field name="activity_ids" widget="list_activity" optional="show" invisible="not id"/>
-                            <field name="x_expiration_date" optional="show" options="{'warning': 'past'}"/>
-                            <field name="x_mandated" optional="show" widget="many2one_avatar"/>
+                            <field name="x_expiration_date" optional="hide" options="{'warning': 'past'}"/>
+                            <field name="x_mandated" optional="hide" widget="many2one_avatar"/>
+                            <field name="x_type" optional="hide"/>
                             <button string="Send Request" type="action" name="%(action_server_send_mandate_request)d" invisible="x_status in ('4_refused', '5_revoked')"/>
                         </list>
                     </field>
@@ -88,7 +89,8 @@
         <field name="arch" type="xml">
             <list string="Mandates" editable="bottom" multi_edit="1">
                 <field name="x_name"/>
-                <field name="x_mail_template_id"/>
+                <field name="x_mail_template_id" readonly="x_sign_template_id" required="not x_sign_template_id" force_save="1"/>
+                <field name="x_sign_template_id" readonly="x_mail_template_id" required="not x_mail_template_id" force_save="1"/>
                 <field name="x_color" widget="color_picker"/>
             </list>
         </field>
@@ -122,6 +124,7 @@
                 <field name="activity_ids" widget="list_activity" optional="show" invisible="not id"/>
                 <field name="x_expiration_date" optional="show" options="{'warning': 'past'}"/>
                 <field name="x_mandated" optional="show" widget="many2one_avatar" context="{'active_test': True}"/>
+                <field name="x_type" optional="show"/>
             </list>
         </field>
     </record>
@@ -137,7 +140,7 @@
                 <filter string="Requested" name="filter_requested" domain="[('x_status', '=', '2_requested')]"/>
                 <separator/>
                 <filter string="Expired" name="filter_expired" domain="[('x_expiration_date', '&lt;', 'today')]"/>
-                <filter string="Expiring Soon" name="filter_expiring_soon" domain="[('x_expiration_date', '&gt;=', 'today'), ('x_expiration_date', '&lt;=', 'today + 1d')]"/>
+                <filter string="Expiring Soon" name="filter_expiring_soon" domain="[('x_expiration_date', '&gt;=', 'today'), ('x_expiration_date', '&lt;=', 'today +1d')]"/>
                 <separator/>
                 <filter string="Active" name="filter_active" domain="[('x_active', '=', True)]"/>
                 <filter string="Archived" name="filter_archived" domain="[('x_active', '=', False)]"/>
@@ -295,6 +298,46 @@
         <field name="arch" type="xml">
             <xpath expr="//field[@name='name']" position="after">
                 <field name="x_confirm_so"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_task_form_deadline_status" model="ir.ui.view">
+        <field name="name">project.task.form.deadline.status</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_form2"/>
+        <field name="active" eval="True"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='date_deadline_and_recurring_task']/field[@name='date_deadline']" position="after">
+                <field name="x_deadline_status" widget="badge" class="w-auto ms-2" decoration-danger="x_deadline_status == 'late'" invisible="x_deadline_status != 'late'"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="project_task_view_tree_deadline_status" model="ir.ui.view">
+        <field name="name">project.task.view.list.deadline.status</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.project_task_view_tree_main_base"/>
+        <field name="active" eval="True"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='date_deadline']" position="after">
+                <field name="x_deadline_status" string="Deadline Status" widget="badge" optional="show" decoration-danger="x_deadline_status == 'late'"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_task_search_deadline_status" model="ir.ui.view">
+        <field name="name">project.task.search.deadline.status</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_task_search_form"/>
+        <field name="active" eval="True"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='date_deadline']" position="after">
+                <filter name="deadline_status_late" string="Late" domain="[('x_deadline_status', '=', 'late')]"/>
+            </xpath>
+            <xpath expr="//filter[@name='user']" position="before">
+                <filter name="group_by_deadline_status" string="Deadline Status" context="{'group_by': 'x_deadline_status'}"/>
+                <filter name="group_by_customer" string="Customer" context="{'group_by': 'partner_id'}"/>
+                <filter name="group_by_project_manager" string="Project Manager" context="{'group_by': 'x_project_manager_id'}"/>
+                <filter name="group_by_project_reviewers" string="Reviewers" context="{'group_by': 'x_project_reviewer_ids'}"/>
+                <filter name="group_by_project_assistants" string="Assistants" context="{'group_by': 'x_project_assistant_ids'}"/>
             </xpath>
         </field>
     </record>
