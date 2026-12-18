@@ -1,6 +1,6 @@
 {
     'name': 'Campsite',
-    'version': '1.16',
+    'version': '1.18',
     'category': 'Hospitality',
     'author': 'Odoo S.A.',
     'depends': [

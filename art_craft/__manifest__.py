@@ -1,6 +1,6 @@
 {
     'name': 'Arts & Crafts Store',
-    'version': '1.7',
+    'version': '1.9',
     'category': 'Retail',
     'depends': [
         'appointment',

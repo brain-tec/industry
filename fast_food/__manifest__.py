@@ -1,6 +1,6 @@
 {
     'name': 'Fast Food',
-    'version': '1.1',
+    'version': '1.3',
     'category': 'Hospitality',
     'depends': [
         'account_followup',
@@ -38,7 +38,6 @@
         'demo/hr_employee.xml',
         'demo/loyalty_program.xml',
         'demo/kitchen_display.xml',
-        'demo/stock_quant.xml',
         'demo/stock_warehouse_orderpoint.xml',
         'demo/planning_role.xml',
         'demo/product_supplierinfo.xml',
