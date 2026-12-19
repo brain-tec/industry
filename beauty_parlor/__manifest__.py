@@ -1,6 +1,6 @@
 {
     'name': 'Beauty Parlor',
-    'version': '1.2',
+    'version': '1.4',
     'category': 'Retail',
     'author': 'Odoo S.A.',
     'depends': [

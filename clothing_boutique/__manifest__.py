@@ -1,6 +1,6 @@
 {
     'name': 'Clothing Stores',
-    'version': '1.4',
+    'version': '1.6',
     'category': 'Retail',
     'author': 'Odoo S.A.',
     'depends': [

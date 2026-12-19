@@ -1,6 +1,6 @@
 {
     'name': 'Theater',
-    'version': '1.6',
+    'version': '1.8',
     'category': 'Hospitality',
     'author': 'Odoo S.A.',
     'depends': [
