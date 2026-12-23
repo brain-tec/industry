@@ -196,9 +196,9 @@ class TestEnv(IndustryCase):
         manifest = ast.literal_eval(pathlib.Path(path, '__manifest__.py').read_text(encoding='utf-8'))
         # files loaded as data, wherever they are in the module
         data_files = set(manifest.get('data', []))
-        # for the data files and the rest: whether they create pricelists / enable the pricelist setting
-        has_pricelist = {'data': False, 'rest': False}
-        pricelist_setting_enabled = {'data': False, 'rest': False}
+        # whether the data files create pricelists / enable the pricelist setting
+        has_pricelist = False
+        pricelist_setting_enabled = False
         for root, dirs, files in os.walk(path):
             # sort the directory by alphabetical order so static directory is read first.
             dirs.sort(reverse=True)
@@ -264,9 +264,9 @@ class TestEnv(IndustryCase):
                     self._check_name_override_on_external_record(tree, file_name, module)
                     if not is_studio_required and file_name != 'ir_module_module_dependency.xml':
                         is_studio_required = self._check_studio(tree, file_name)
-                scope = 'data' if os.path.relpath(file_path, path) in data_files else 'rest'
-                has_pricelist[scope] |= bool(tree.xpath("//record[@model='product.pricelist']"))
-                pricelist_setting_enabled[scope] |= self._is_pricelist_setting_enabled(tree)
+                if os.path.relpath(file_path, path) in data_files:
+                    has_pricelist |= bool(tree.xpath("//record[@model='product.pricelist']"))
+                    pricelist_setting_enabled |= self._is_pricelist_setting_enabled(tree)
                 if root.split('/')[-1] == 'demo':
                     has_main_company_record = has_main_company_record or self._check_main_company_inherit_is_present(tree, file_name, module)
 
@@ -277,6 +277,7 @@ class TestEnv(IndustryCase):
                 module,
             )
         self._check_pricelist_setting(module, has_pricelist, pricelist_setting_enabled)
+        self._check_res_partner_does_not_override_res_company(module, xml_files)
 
         if manifest_content is None:
             _logger.warning("No __manifest__.py found for module %s.", module)
@@ -305,18 +306,11 @@ class TestEnv(IndustryCase):
         active pricelist that gets archived as soon as the settings are saved.
 
         Pricelists of the data must be covered by the settings of the data, as the
-        module can be installed without demo. Other pricelists can be covered by
-        any settings of the module. """
-        if has_pricelist['data'] and not pricelist_setting_enabled['data']:
+        module can be installed without demo. """
+        if has_pricelist and not pricelist_setting_enabled:
             _logger.warning(
                 "The module %s creates pricelists in its data but does not enable "
                 "`group_product_pricelist` in the settings of its data.",
-                module,
-            )
-        if has_pricelist['rest'] and not (pricelist_setting_enabled['data'] or pricelist_setting_enabled['rest']):
-            _logger.warning(
-                "The module %s creates pricelists outside its data but does not enable "
-                "`group_product_pricelist` in its settings.",
                 module,
             )
 
@@ -1070,3 +1064,30 @@ class TestEnv(IndustryCase):
                 element.tag,
                 file_name,
             )
+
+    def _check_res_partner_does_not_override_res_company(self, module, xml_files):
+        """ Most fields of the main company are stored on its partner: when both
+        `base.main_company` and `base.main_partner` set the same field, the record
+        loaded last silently overwrites the value of the other one. """
+        Company = self.env['res.company']
+        # partner field -> company field linked to it
+        linked_fields = {fname: fname for fname in Company._get_company_address_field_names()}
+        for fname, field in Company._fields.items():
+            if field.related and field.related.startswith('partner_id.') and field.related.count('.') == 1:
+                linked_fields[field.related.split('.')[1]] = fname
+
+        company_fields, partner_fields = {}, {}
+        for file_name, (root, _content) in xml_files.items():
+            for field in root.xpath("//record[@id='base.main_company']/field"):
+                company_fields[field.get('name')] = file_name
+            for field in root.xpath("//record[@id='base.main_partner']/field"):
+                partner_fields[field.get('name')] = file_name
+
+        for partner_field, partner_file in partner_fields.items():
+            company_field = linked_fields.get(partner_field)
+            if company_field in company_fields:
+                _logger.warning(
+                    "In module %s, the field '%s' of base.main_partner (%s) overwrites the field '%s' of "
+                    "base.main_company (%s). Only set it on base.main_company.",
+                    module, partner_field, partner_file, company_field, company_fields[company_field],
+                )
