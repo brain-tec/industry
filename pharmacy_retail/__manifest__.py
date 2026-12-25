@@ -1,6 +1,6 @@
 {
     'name': 'Pharmacy',
-    'version': '1.1',
+    'version': '1.3',
     'category': 'Health and Fitness',
     'depends': [
         'calendar',

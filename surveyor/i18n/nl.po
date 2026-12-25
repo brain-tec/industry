@@ -14,22 +14,43 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:44+0000\n"
-"PO-Revision-Date: 2026-01-29 17:22+0000\n"
+"POT-Creation-Date: 2026-12-10 18:47+0000\n"
+"PO-Revision-Date: 2026-12-18 16:07+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s19-1/"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/"
 "surveyor/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.3\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "(From a phone call)"
-msgstr "(Uit een telefoongesprek)"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid "\"Jim\" our latest drone technology"
+msgstr "'Jim', onze nieuwste dronetechnologie"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "\"Jim\" our latest surveying drone technology"
+msgstr "'Jim', onze nieuwste dronetechnologie voor landmeting"
+
+#. module: surveyor
+#: model:website.page,url:surveyor.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: surveyor
+#: model:website,contact_us_link_url:surveyor.website_industry
+#: model:website.page,url:surveyor.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: surveyor
+#: model:website.page,url:surveyor.page_services
+msgid "/our-services"
+msgstr "/our-services"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_template_8
@@ -43,6 +64,34 @@ msgid "3D Scan"
 msgstr "3D-scan"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"3D digital point cloud model of a city skyline with skyscrapers highlighted "
+"in green and surrounding buildings in orange."
+msgstr ""
+"Digitaal 3D-puntenwolkmodel van een stadsskyline met wolkenkrabbers "
+"gemarkeerd in het groen en omliggende gebouwen in het oranje."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"3D digital terrain model of a snow-capped mountain range isolated against a "
+"dark background."
+msgstr ""
+"Digitaal 3D-terreinmodel van een besneeuwde bergketen geïsoleerd tegen een "
+"donkere achtergrond."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "3D laser scanning"
+msgstr "3D-laserscanning"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "3D modeling"
+msgstr "3D-modellering"
+
+#. module: surveyor
 #: model:documents.document,name:surveyor.documents_folder_7
 msgid "3D scan"
 msgstr "3D-scan"
@@ -53,174 +102,892 @@ msgid "3D scanning"
 msgstr "3D scannen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid "<b>ABOUT US</b>"
-msgstr "<b>OVER ONS</b>"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "3D terrain modeling"
+msgstr "3D-terreinmodellering"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-custom text-o-color-4\" "
+"style=\"background-color: rgb(26, 26, 24); border-width: 10px; border-style: "
+"solid; border-image: none; border-left-color: var(--o-color-4); border-"
+"bottom-color: var(--o-color-4); border-right-color: var(--o-color-4); border-"
+"top-color: var(--o-color-4);\" href=\"/our-services\">View All Services</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-custom text-o-color-4\" "
+"style=\"background-color: rgb(26, 26, 24); border-width: 10px; border-style: "
+"solid; border-image: none; border-left-color: var(--o-color-4); border-"
+"bottom-color: var(--o-color-4); border-right-color: var(--o-color-4); border-"
+"top-color: var(--o-color-4);\" href=\"/our-services\">Alle diensten "
+"bekijken</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/"
+"contactus\">Contact Us</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/contactus\">"
+"Contact</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/"
+"contactus\">Discuss Your Project</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/contactus\">"
+"Project bespreken</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "<a href=\"/\" class=\"o_translate_inline\"><strong>Home</strong></a>"
+msgstr "<a href=\"/\" class=\"o_translate_inline\"><strong>Start</strong></a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid ""
+"<a href=\"/about-us\" class=\"o_translate_inline\"><strong>About Us</"
+"strong></a>"
+msgstr ""
+"<a href=\"/about-us\" class=\"o_translate_inline\"><strong>Over ons</strong>"
+"</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-lg btn-"
+"secondary\">Contact Us</a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-lg btn-secondary\">"
+"Contact</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid ""
+"<a href=\"/contactus\" class=\"o_translate_inline\"><strong>Contact Us</"
+"strong></a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline\"><strong>Contact</strong>"
+"</a>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid ""
+"<a href=\"/our-services\" class=\"o_translate_inline\"><strong>Services</"
+"strong></a>"
+msgstr ""
+"<a href=\"/our-services\" class=\"o_translate_inline\"><strong>Diensten</"
+"strong></a>"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>CRM App</b>: Track potential projects and manage relationships with "
-"developers, construction firms, and\n"
-"                private property owners."
+"<b>Accounting Integration:</b> Automatically reconcile incoming bank "
+"payments with open survey project invoices."
 msgstr ""
-"<b>CRM-app</b>: Houd potentiële projecten bij en beheer relaties met "
-"ontwikkelaars, bouwbedrijven en particuliere vastgoedeigenaren."
+"<b>Integratie met Boekhouding:</b> Koppel binnenkomende bankbetalingen "
+"automatisch aan openstaande facturen van landmeetkundige projecten."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Documents App</b>: Securely store, organize, and share heavy files such "
-"as topographic maps, CAD drawings,\n"
-"                and compliance reports."
+"<b>Automated Payment Follow-ups:</b> Set automated email reminders and SMS "
+"notifications for unpaid invoices."
 msgstr ""
-"<b>Documenten-app</b>: Sla grote bestanden zoals topografische kaarten, CAD-"
-"tekeningen en nalevingsrapporten veilig op, organiseer ze en deel ze."
+"<b>Automatische betalingsherinneringen:</b> Stel automatische e-"
+"mailherinneringen en sms-meldingen in voor onbetaalde facturen."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Invoicing App</b>: Bill clients accurately based on project milestones or "
-"time spent on site, maintaining\n"
-"                healthy cash flow."
+"<b>Automated Task Generation:</b> Setting up service lines (e.g., "
+"<i>Topographic Fieldwork</i>,\n"
+"                <i>CAD Drafting &amp; Feature Extraction</i>) automatically "
+"generates dedicated project tasks upon Sales Order\n"
+"                confirmation."
 msgstr ""
-"<b>Facturatie-app</b>: Stuur leveranciersfacturen nauwkeurig uit op basis "
-"van projectmijlpalen of tijd besteed op locatie, en behoud een gezonde "
-"kasstroom."
+"<b>Automatische taakaanmaak</b>: Wanneer je diensten toevoegt (zoals T<i>"
+"opografische terreinopmetingen of CAD-tekenwerk &amp; objectextractie</i>), "
+"worden na bevestiging van de verkooporder automatisch de bijbehorende "
+"projecttaken aangemaakt."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Knowledge App</b>: Create a central repository for internal procedures, "
-"safety guidelines, and technical\n"
-"                standards accessible to all staff."
+"<b>Avoid Field Bottlenecks</b> Always assign both the <b>Lead Surveyor</b> "
+"and the required\n"
+"                    <b>Equipment Unit</b> to the same Planning shift to "
+"ensure field teams arrive on-site fully equipped."
 msgstr ""
-"<b>Kennis-app</b>: Creëer een centrale opslagplaats voor interne procedures, "
-"veiligheidsrichtlijnen en technische normen die voor alle medewerkers "
-"toegankelijk is."
+"<b>Voorkom knelpunten op het terrein</b>\n"
+"Wijs tijdens dezelfde werkshift altijd zowel de <b>verantwoordelijke "
+"landmeter</b> als de benodigde <b>apparatuur</b> toe. Zo vertrekken de teams "
+"volledig uitgerust naar het terrein."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Planning App</b>: Optimize your field operations by visually scheduling "
-"surveyors and equipment to specific\n"
-"                locations and times."
+"<b>CRM App</b>: Manage client inquiries from web forms or phone calls, track "
+"ongoing bidding opportunities, and\n"
+"                maintain client history in a visual pipeline."
 msgstr ""
-"<b>Planning-app</b>: Optimaliseer je veldwerkzaamheden door landmeters en "
-"apparatuur visueel in te plannen op specifieke locaties en tijdstippen."
+"<b>CRM-app</b>: Beheer klantaanvragen via webformulieren of "
+"telefoongesprekken, volg lopende verkoopkansen op en bewaar de historiek van "
+"je klanten in een visuele pijplijn."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Project App</b>: Manage complex surveying sites as distinct projects, "
-"tracking tasks like initial\n"
-"                measurements, data processing, and report generation."
+"<b>Combined Invoicing:</b> Consolidate billable timesheet hours, mileage/"
+"expenses, and delivered physical goods\n"
+"                (e.g., <i>Printed Maps</i>) onto a single clear statement."
 msgstr ""
-"<b>Project-app</b>: Beheer complexe locaties als afzonderlijke projecten en "
-"volg taken zoals initiële metingen, gegevensverwerking en rapportgeneratie."
+"<b>Gecombineerde facturatie:</b> Bundel factureerbare uren uit de "
+"urenstaten, kilometervergoedingen, onkosten en geleverde fysieke producten "
+"(zoals <i>afgedrukte kaarten</i>) op één overzichtelijke factuur."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<b>Sales App</b>: Generate detailed proposals and contracts for surveying "
-"services, ensuring clear scope and\n"
-"                pricing agreements."
+"<b>Communication Logs:</b> Send emails, schedule site visits, and log call "
+"notes directly within the pipeline\n"
+"                card."
 msgstr ""
-"<b>Verkoop-app</b>: Genereer gedetailleerde offertes en contracten voor "
-"landmeetkundige diensten, zodat de omvang en prijsafspraken duidelijk zijn."
+"<b>Communicatie registreren</b>: Verstuur e-mails, plan terreinbezoeken en "
+"registreer gespreksnotities rechtstreeks op de kaart van de verkoopkans in "
+"de pijplijn."
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"<font style=\"font-size: 62px;\">\n"
-"                                        <b>— Surveying Solutions for You —</"
-"b>\n"
-"                                    </font>"
+"<b>Crew &amp; Skill Management:</b> Assign shifts based on certifications "
+"(e.g., Licensed Professional Land\n"
+"                Surveyor, FAA Part 107 Drone Operator, Bathymetric "
+"Specialist)."
 msgstr ""
-"<font style=\"font-size: 62px;\">\n"
-"                                        <b>– Landmeetkundige oplossingen "
-"voor jou –</b>\n"
-"                                    </font>"
+"<b>Teams &amp; vaardigheden beheren:</b> Wijs werkshifts toe op basis van "
+"certificeringen en specialisaties (zoals erkend landmeter-expert, "
+"dronepiloot met FAA Part 107-certificaat of specialist in bathymetrie)."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Custom Field Worksheets:</b> Create tailored digital worksheets for each "
+"intervention (e.g.,\n"
+"                <i>Site Safety Assessment</i>, <i>Control Point Log</i>, "
+"<i>Instrument Calibration Checklist</i>)."
+msgstr ""
+"<b>Aangepaste werkbladen:</b> Maak digitale werkbladen op maat voor elke "
+"opdracht (zoals <i>Veiligheidscontrole op het terrein, Registratie van "
+"meetpunten en Checklist voor instrumentkalibratie</i>)."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Demo Data Notice</b> If you want to safely explore every feature of this "
+"package, download the Demo Data.\n"
+"                    You can do this by upgrading your package in <b>Apps</"
+"b>. Demo data cannot be easily deleted once loaded;\n"
+"                    reset with a fresh database on"
+msgstr ""
+"<b>Opmerking: Demogegevens</b> \n"
+"Wil je alle functies van dit pakket veilig uitproberen? Download dan de "
+"demogegevens. Dat doe je door je pakket te upgraden via <b>Apps</b>. Houd er "
+"rekening mee dat demogegevens na het laden niet eenvoudig kunnen worden "
+"verwijderd. Indien nodig kun je een nieuwe database aanmaken via odoo.com/"
+"trial."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Direct Work Order Updates:</b> Field personnel mark interventions as "
+"<i>In Progress</i> or <i>Completed</i>,\n"
+"                immediately notifying the office CAD team."
+msgstr ""
+"<b>Werkopdrachten rechtstreeks bijwerken:</b> Medewerkers op het terrein "
+"kunnen opdrachten markeren als <i>In uitvoering</i> of <i>Voltooid</i>. Het "
+"CAD-team op kantoor wordt daarvan onmiddellijk op de hoogte gebracht."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Equipment Tracking:</b> Schedule high-value equipment assets (e.g., Leica "
+"Total Stations, Trimble RTK Units,\n"
+"                LiDAR Drones) alongside field crews to prevent resource "
+"overlap."
+msgstr ""
+"<b>Apparatuur opvolgen:</b> Plan waardevolle apparatuur (zoals Leica-total "
+"stations, Trimble RTK-eenheden en LiDAR-drones) samen met de "
+"buitendienstteams in om overlappingen in het gebruik van middelen te "
+"voorkomen."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Expense Logging:</b> Capture site-related expenses (e.g., toll fees, "
+"monumentation materials, satellite\n"
+"                imagery purchase) directly against the project card."
+msgstr ""
+"<b>Onkosten registreren:</b> Registreer projectgerelateerde uitgaven (zoals "
+"tolgeld, materiaal voor meetpunten en aangekochte satellietbeelden) "
+"rechtstreeks op de projectkaart."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Field Service &amp; Project App</b>: Dispatch field technicians, execute "
+"custom digital worksheets, and\n"
+"                capture site sign-offs directly from tablet or mobile."
+msgstr ""
+"<b>Buitendienst- en Project-app</b>: Stuur buitendienstmedewerkers op pad, "
+"laat hen aangepaste digitale werkbladen invullen en ter plaatse "
+"klantgoedkeuringen registreren via tablet of smartphone."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Gantt View Scheduling:</b> Reorganize schedules via drag-and-drop based "
+"on changing weather conditions or\n"
+"                site access delays."
+msgstr ""
+"<b>Plannen via de Gantt-weergave:</b> Pas planningen eenvoudig aan met "
+"slepen en neerzetten wanneer de weersomstandigheden veranderen of de toegang "
+"tot een terrein vertraging oploopt."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Goods &amp; Physical Deliverables:</b> Add non-service items such as "
+"<i>Physical Boundary Stakes</i>,\n"
+"                <i>Hardcopy Plats</i>, or <i>3D Printed Topo Models</i> "
+"directly as deliverable products on the same quotation."
+msgstr ""
+"<b>Goederen &amp; fysieke opleveringen</b>: Voeg niet-dienstgerelateerde "
+"producten, zoals <i>fysieke grenspalen, afgedrukte kadastrale plannen of 3D-"
+"geprinte terreinmodellen</i>, rechtstreeks als te leveren producten toe aan "
+"dezelfde offerte."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Invoicing App</b>: Bill milestone deposits, billable time, travel "
+"expenses, and tangible goods (e.g., printed\n"
+"                blueprints, USB survey data drives)."
+msgstr ""
+"<b>Facturatie-app</b>: Factureer voorschotten per projectfase, factureerbare "
+"uren, verplaatsingskosten en fysieke producten (zoals afgedrukte bouwplannen "
+"en USB-sticks met meetgegevens)."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Lead Qualification:</b> Capture crucial site metadata early (e.g., parcel "
+"numbers, site access conditions,\n"
+"                required accuracy standards)."
+msgstr ""
+"<b>Leads kwalificeren</b>: Verzamel meteen belangrijke terreingegevens "
+"(zoals perceelnummers, toegangsvoorwaarden en de vereiste "
+"nauwkeurigheidsnormen)."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Leverage incoming leads from your website</b> Configure your website's\n"
+"                    <b>\"Request a Survey Quote\"</b> form to automatically "
+"feed incoming inquiries into the CRM pipeline and\n"
+"                    auto-assign them based on region or survey type."
+msgstr ""
+"<b>Haal meer uit aanvragen via je website</b>\n"
+"Configureer het formulier <b>'Offerte voor opmeting aanvragen'</b> op je "
+"website, zodat binnenkomende aanvragen automatisch in de CRM-pijplijn "
+"terechtkomen. Je kunt ze bovendien automatisch laten toewijzen op basis van "
+"de regio of het type opmeting."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Milestone Billing Setup:</b> Define upfront deposits (e.g., 30% upon "
+"booking) and remaining balances upon\n"
+"                final CAD delivery."
+msgstr ""
+"<b>Facturatie per mijlpaal:</b> Bepaal welke voorschotten worden aangerekend "
+"(bv. 30% bij de bestelling) en wanneer het resterende bedrag wordt "
+"gefactureerd (bijvoorbeeld bij de definitieve oplevering van de CAD-"
+"bestanden)."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Mobile Timer:</b> Field crews start/stop timers directly from their "
+"mobile devices while on-site or during\n"
+"                travel."
+msgstr ""
+"<b>Mobiele timer</b>: Buitendienstteams kunnen rechtstreeks op hun mobiele "
+"apparaat een timer starten en stoppen tijdens het werk op het terrein of "
+"onderweg."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Multi-Channel Lead Capture:</b> Ingest inquiries automatically from your "
+"website’s quotation form or manually\n"
+"                enter incoming phone calls."
+msgstr ""
+"<b>Leads verzamelen via verschillende kanalen</b>: Ontvang automatisch "
+"aanvragen via het offerteformulier op je website of registreer binnenkomende "
+"telefoontjes handmatig."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Offline Access:</b> Field technicians can fill out worksheets, attach geo-"
+"tagged site photos, and collect\n"
+"                client signatures even in remote areas without cellular "
+"coverage."
+msgstr ""
+"<b>Offline toegang:</b> Buitendienstmedewerkers kunnen ook in afgelegen "
+"gebieden zonder mobiel bereik werkbladen invullen, foto's van het terrein "
+"met geolocatie toevoegen en handtekeningen van klanten verzamelen."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Pipeline Tracking:</b> Move opportunities through stages such as <i>New "
+"Inquiry</i>,\n"
+"                <i>Site Scope &amp; Feasibility</i>, <i>Proposal Sent</i>, "
+"and <i>Won</i>."
+msgstr ""
+"<b>Verkoopkansen opvolgen</b>: Verplaats verkoopkansen door verschillende "
+"fases, zoals <i>Nieuwe aanvraag, Omvang en haalbaarheid van de opdracht, "
+"Offerte verstuurd en Gewonnen</i>."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Planning App</b>: Schedule field crews, drone pilots, and high-value "
+"equipment (Total Stations, GNSS RTK\n"
+"                Receivers, Scanners) without double-booking."
+msgstr ""
+"<b>Planning-app</b>: Plan landmeetkundige teams, dronepiloten en waardevolle "
+"apparatuur (total stations, GNSS RTK-ontvangers en scanners) zonder dubbele "
+"boekingen."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Product Service Rules</b> Set your survey product line items to\n"
+"                    <b>\"Create a task in an existing project\"</b> or "
+"<b>\"Create a new project per order\"</b> to organize\n"
+"                    deliverables seamlessly between fieldwork and office "
+"drafting."
+msgstr ""
+"<b>Serviceregels voor producten</b>\n"
+"Stel je productregels voor opmetingen in op <b>\"Een taak in een bestaand "
+"project aanmaken\"</b> of <b>\"Een nieuw project per order aanmaken\"</b> om "
+"de opleveringen voor terreinwerk en tekenwerk op kantoor eenvoudig "
+"organiseren."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Sales App</b>: Generate detailed scope estimates (e.g., Topographic "
+"Surveys, Boundary Staking, UAV Mapping)\n"
+"                with automated task generation upon confirmation."
+msgstr ""
+"<b>Verkoop-app</b>: Stel gedetailleerde offertes op voor specifieke "
+"opdrachten (zoals topografische opmetingen, het uitzetten van perceelgrenzen "
+"en dronekartering). Na bevestiging worden automatisch taken aangemaakt."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Seamless Billable Hours</b> Approved timesheet hours automatically flow "
+"into the corresponding customer\n"
+"                    Sales Order for effortless billing."
+msgstr ""
+"<b>Factureerbare uren automatisch verwerken</b>\n"
+"Goedgekeurde uren uit de urenstaten worden automatisch overgezet naar de "
+"bijbehorende verkooporder. Zo kun je ze eenvoudig factureren."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Task Allocation:</b> Differentiate time spent on <i>Field Data "
+"Collection</i>, <i>Travel Time</i>,\n"
+"                <i>Raw Data Processing</i>, and <i>Final CAD Drafting</i>."
+msgstr ""
+"<b>Tijd per taak registreren:</b> Maak een onderscheid tussen de tijd voor "
+"<i>Gegevens verzamelen op het terrein, Verplaatsingen, Ruwe gegevens "
+"verwerken</i> en <i>Definitief CAD-tekenwerk</i>."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<b>Timesheet App</b>: Track field hours, travel time, and CAD processing "
+"time against specific project tasks for\n"
+"                accurate billing."
+msgstr ""
+"<b>Urenstaten-app</b>: Registreer de werkuren op het terrein, de "
+"verplaatsingstijd en de tijd voor CAD-verwerking per projecttaak, zodat je "
+"nauwkeurig kunt factureren."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<br/> By three independent surveyors, <strong>Catherine Mercer</strong>, "
+"<strong>Julien Moreau</strong> and <strong>Daniel Varga</strong>, who shared "
+"a simple belief: every successful project begins with a precise "
+"understanding of the land."
+msgstr ""
+"<br/> Door drie onafhankelijke landmeters, <strong>Catherine Mercer</strong>"
+", <strong>Julien Moreau</strong> en <strong>Daniel Varga</strong>, die een "
+"eenvoudige overtuiging deelden: elk succesvol project begint met een "
+"nauwkeurig inzicht in het terrein."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\" aria-label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\" aria-label=\"Waarschuwingsbanner\">⚠️</i>"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
 msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+"<i class=\"oi oi-1x oi-filled oi-fw me-2\" data-icon=\"mail\"/>\n"
 "                                                <span>info@yourcompany.example.com</"
 "span>"
 msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                                                <span>info@yourcompany.example.com</"
+"<i class=\"oi oi-1x oi-filled oi-fw me-2\" data-icon=\"mail\"/>\n"
+"                                                <span>"
+"info@jouwbedrijf.voorbeeld.com</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw me-2\" data-icon=\"location_on\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw me-2\" data-icon=\"location_on\"/>\n"
+"                                                <span class=\"o_force_ltr\">"
+"3575 Fake Buena Vista Avenue</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw me-2\" data-icon=\"phone\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">+1 (650) 555-0111</span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw me-2\" data-icon=\"phone\"/>\n"
+"                                                <span class=\"o_force_ltr\">"
+"+1 (650) 555-0111</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\" aria-label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\" aria-label=\"Infobanner\">💡</i>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>What drives us</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Dit is wat ons "
+"drijft</strong>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span class=\"display-4-fs\"><strong>Our Daily Missions</strong></span>"
+msgstr ""
+"<span class=\"display-4-fs\"><strong>Onze dagelijkse missies</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Experience &amp; "
+"Expertise</strong>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Ervaring &amp; "
+"expertise</strong>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Precision &amp; "
+"Accuracy</strong>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Precisie &amp; "
+"nauwkeurigheid</strong>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Trust &amp; "
+"commitment</strong>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>Vertrouwen &amp; "
+"toewijding</strong>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span class=\"h4-fs\"><strong>Boundary &amp; Land Surveying</strong></span>"
+msgstr ""
+"<span class=\"h4-fs\"><strong>Grensbepaling &amp; landmeetkunde</strong></"
 "span>"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.contactus
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span class=\"h4-fs\"><strong>Land Subdivision</strong></span>"
+msgstr "<span class=\"h4-fs\"><strong>Grondverkaveling</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
 msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                                                <span "
-"class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+"<span class=\"h4-fs\"><strong>Planning a surveying, mapping, or topographic "
+"project?</strong></span>"
 msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                                                <span "
-"class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+"<span class=\"h4-fs\"><strong>Plan je een landmeetkundig, cartografisch of "
+"topografisch project?</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span class=\"h4-fs\"><strong>Property &amp; Condominium</strong></span>"
+msgstr ""
+"<span class=\"h4-fs\"><strong>Vastgoedeigendom &amp; mede-eigendom</strong></"
+"span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span class=\"h4-fs\"><strong>Topography &amp; Mapping</strong></span>"
+msgstr ""
+"<span class=\"h4-fs\"><strong>Topografie &amp; kartering</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <span class=\"text-o-"
+"color-2\">\n"
+"                                                    <br/>\n"
+"                                                    <strong>ALTITUDE</"
+"strong>\n"
+"                                                </span>\n"
+"                                                <span class=\"text-200\">\n"
+"                                                    delivers precision and "
+"reliability in geomatics and surveying. We provide the accurate data your "
+"projects demand.\n"
+"                                                    <br/><br/>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <span class=\"text-o-color-"
+"2\">\n"
+"                                                    <br/>\n"
+"                                                    <strong>ALTITUDE</strong>"
+"\n"
+"                                                </span>\n"
+"                                                <span class=\"text-200\">\n"
+"                                                    levert precieze en "
+"betrouwbare geomatica en landmeetkunde. We bieden de nauwkeurige gegevens "
+"die je projecten vereisen.\n"
+"                                                    <br/><br/>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid "<span class=\"h5-fs\">What happens next?<br/><br/></span>"
+msgstr "<span class=\"h5-fs\">Wat gebeurt er hierna?<br/><br/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid "<span class=\"h5-fs\">Why work with us?</span>"
+msgstr "<span class=\"h5-fs\">Waarom met ons samenwerken?</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span class=\"h6-fs\">Capture accurate information about the land, from "
+"elevations and contours to detailed 3D terrain data. Our mapping services "
+"provide reliable site information for planning, design, engineering, and "
+"construction projects.</span><br/>"
+msgstr ""
+"<span class=\"h6-fs\">Breng het terrein nauwkeurig in kaart, van hoogtes en "
+"hoogtelijnen tot gedetailleerde 3D-terreingegevens. Onze karteringsdiensten "
+"leveren betrouwbare terreininformatie voor plannings-, ontwerp-, "
+"engineering- en bouwprojecten.</span><br/>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span class=\"h6-fs\">Establish clear and accurate property boundaries with "
+"professional land surveys. We provide reliable measurements and "
+"documentation to help property owners, developers, and professionals protect "
+"land rights and make informed decisions.</span>"
+msgstr ""
+"<span class=\"h6-fs\">Laat de perceelgrenzen nauwkeurig en professioneel "
+"vastleggen. We voeren betrouwbare opmetingen uit en stellen de nodige "
+"documentatie op, zodat eigenaars, projectontwikkelaars en andere "
+"professionals hun grondrechten kunnen beschermen en goed onderbouwde "
+"beslissingen kunnen nemen.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"h6-fs\">Fill out the form below with a few details about your "
+"needs.</span><span style=\"font-size: 16px;\"><br/></span><span class=\"h6-"
+"fs\">This will help us better understand your project and provide you with "
+"the most suitable solution.</span>"
+msgstr ""
+"<span class=\"h6-fs\">Vul het onderstaande formulier in met enkele details "
+"over wat je nodig hebt.</span><span style=\"font-size: 16px;\"><br/></span>"
+"<span class=\"h6-fs\">Dit helpt ons om je project beter te begrijpen en je "
+"de meest geschikte oplossing te bieden.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"h6-fs\">Request received</span><br/>\n"
+"                                            &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-"
+"fs\"><strong>We review your project details.</strong></span>"
+msgstr ""
+"<span class=\"h6-fs\">Aanvraag ontvangen</span><br/>\n"
+"                                            "
+"&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-fs\">"
+"<strong>We bekijken je projectdetails.</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span class=\"h6-fs\">Transform physical spaces and environments into "
+"precise digital data. Our advanced scanning and mapping solutions provide "
+"high-resolution information for documentation, analysis, design, and digital "
+"modeling.</span><br/>"
+msgstr ""
+"<span class=\"h6-fs\">Zet fysieke ruimten en omgevingen om in nauwkeurige "
+"digitale gegevens. Met onze geavanceerde scan- en karteringsoplossingen "
+"verzamelen we uiterst gedetailleerde informatie voor documentatie, analyse, "
+"ontwerp en digitale modellering.</span><br/>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"animation-duration: 0.6s;\">\n"
+"                                                <span class=\"o_rfs\">\n"
+"                                                    <strong>\n"
+"                                                        <span style=\"font-"
+"size: clamp(8px, 1em + 3.3701vw, 400px);\">25</span>\n"
+"                                                    </strong>\n"
+"                                                </span>\n"
+"                                                <span style=\"font-size: "
+"30px; --text-highlight-color: #CDFF20; --text-highlight-width: 5px;\" "
+"class=\"o_text_highlight o_text_highlight_underline\">YEARS OF EXPERIENCE</"
+"span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"animation-duration: 0.6s;\">\n"
+"                                                <span class=\"o_rfs\">\n"
+"                                                    <strong>\n"
+"                                                        <span style=\"font-"
+"size: clamp(8px, 1em + 3.3701vw, 400px);\">25</span>\n"
+"                                                    </strong>\n"
+"                                                </span>\n"
+"                                                <span style=\"font-size: "
+"30px; --text-highlight-color: #CDFF20; --text-highlight-width: 5px;\" "
+"class=\"o_text_highlight o_text_highlight_underline\">JAAR ERVARING</span>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Alice "
+"Dupont</strong>\n"
+"                                                        <br/>\n"
+"                                                        <span>Surveyor - "
+"Altitude</span>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Alice "
+"Dupont</strong>\n"
+"                                                        <br/>\n"
+"                                                        <span>Landmeter - "
+"Altitude</span>\n"
+"                                                    </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span class=\"o_small-fs\"> <strong>Catherine Mercer</strong>, "
+"<strong>Julien Moreau</strong> and <strong>Daniel Varga</strong>, <span "
+"class=\"text-o-color-1\"> founders of ALTITUDE</span> </span>"
+msgstr ""
+"<span class=\"o_small-fs\"> <strong>Catherine Mercer</strong>, <strong>"
+"Julien Moreau</strong> en <strong>Daniel Varga</strong>, <span class=\"text-"
+"o-color-1\"> oprichters van ALTITUDE</span> </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_badge badge o_animable text-bg-secondary\" data-"
+"name=\"Badge\" data-vxml=\"001\" data-snippet=\"s_badge\" style=\"font-size: "
+"16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Accurate Data</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Reliable Results</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Tailored Solutions</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Field Expertise</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Safety First</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Quality Assured</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Trusted Partner</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Advanced Technology</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">Fast Delivery</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_badge badge o_animable text-bg-secondary\" data-"
+"name=\"Badge\" data-vxml=\"001\" data-snippet=\"s_badge\" style=\"font-size: "
+"16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Nauwkeurige gegevens</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Betrouwbare resultaten</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Oplossingen op maat</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Expertise</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Veiligheid voorop</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Kwaliteit gegarandeerd</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Betrouwbare partner</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Geavanceerde technologie</span>\n"
+"                                            </span>\n"
+"                                            <span class=\"s_badge badge "
+"o_animable text-bg-secondary\" data-name=\"Badge\" data-vxml=\"001\" data-"
+"snippet=\"s_badge\" style=\"font-size: 16px;\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">Snelle levering</span>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span class=\"s_progress_bar_text small\">95%</span>"
+msgstr "<span class=\"s_progress_bar_text small\">95%</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span class=\"s_progress_bar_text small\">99.9%</span>"
+msgstr "<span class=\"s_progress_bar_text small\">99.9%</span>"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                                                <span "
-"class=\"o_force_ltr\">+1 (650) 555-0111</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                                                <span "
-"class=\"o_force_ltr\">+1 (650) 555-0111</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid ""
-"<span class=\"carousel-control-next-icon\"/>\n"
-"                                        <span class=\"visually-"
-"hidden\">Next</span>"
-msgstr ""
-"<span class=\"carousel-control-next-icon\"/>\n"
-"                                        <span class=\"visually-"
-"hidden\">Volgende</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid ""
-"<span class=\"carousel-control-prev-icon\"/>\n"
-"                                        <span class=\"visually-"
-"hidden\">Previous</span>"
-msgstr ""
-"<span class=\"carousel-control-prev-icon\"/>\n"
-"                                        <span class=\"visually-"
-"hidden\">Vorige</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid ""
-"<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid ""
-"<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid ""
-"<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</span>"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.contactus
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Cadastral parcel(s)</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Kadastraal perceel (percelen)</"
@@ -238,6 +1005,15 @@ msgstr ""
 "class=\"s_website_form_mark\"> *</span>"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Phone Number</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Telefoonnummer</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Subject</span>\n"
@@ -249,7 +1025,17 @@ msgstr ""
 "class=\"s_website_form_mark\"> *</span>"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Onderwerp</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Your Company</span>"
 msgstr "<span class=\"s_website_form_label_content\">Je bedrijf</span>"
 
@@ -265,6 +1051,15 @@ msgstr ""
 "class=\"s_website_form_mark\"> *</span>"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">E-mail</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Name</span>\n"
@@ -274,6 +1069,15 @@ msgstr ""
 "<span class=\"s_website_form_label_content\">Je naam</span>\n"
 "                                                                    <span "
 "class=\"s_website_form_mark\"> *</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Naam</span><span "
+"class=\"s_website_form_mark\">  *</span>"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
@@ -287,37 +1091,469 @@ msgstr ""
 "class=\"s_website_form_mark\"> *</span>"
 
 #. module: surveyor
-#: model:website.menu,name:surveyor.website_menu_9
-#: model:website.page,name:surveyor.website_page_5
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Question</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Vraag</span><span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid ""
+"<span class=\"text-o-color-2\"><span class=\"o_animated_text o_animate "
+"o_anim_fade_in\">Your Surveying &amp; Mapping Partner</span></span>"
+msgstr ""
+"<span class=\"text-o-color-2\"><span class=\"o_animated_text o_animate "
+"o_anim_fade_in\">Jouw partner in landmeetkunde &amp; kartering</span></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <i class=\"oi oi-fw me-2 "
+"text-o-color-2\" data-icon=\"location_on\" style=\"padding-bottom: 5px; "
+"padding-right: 5px; padding-top: 5px;\"/> <span class=\"o_force_ltr\">Rue du "
+"Laid Burniat 5, 1348 Ottignies-Louvain-la-Neuve<br/></span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <i class=\"oi oi-fw me-2 "
+"text-o-color-2\" data-icon=\"location_on\" style=\"padding-bottom: 5px; "
+"padding-right: 5px; padding-top: 5px;\"/> <span class=\"o_force_ltr\">Rue du "
+"Laid Burniat 5, 1348 Ottignies-Louvain-la-Neuve<br/></span>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    <i class=\"oi oi-fw oi-"
+"filled me-2 text-o-color-2\" data-icon=\"phone\" style=\"padding-bottom: "
+"5px; padding-right: 5px; padding-top: 5px;\"/> <a href=\"tel:+15555555556\" "
+"class=\"o_translate_inline\">+1&amp;nbsp;555-555-5556</a>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <span class=\"o_force_ltr\">"
+"\n"
+"                                                    <i class=\"oi oi-fw oi-"
+"filled me-2 text-o-color-2\" data-icon=\"phone\" style=\"padding-bottom: "
+"5px; padding-right: 5px; padding-top: 5px;\"/> <a href=\"tel:+15555555556\" "
+"class=\"o_translate_inline\">+1&amp;nbsp;555-555-5556</a>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    <span class=\"oi oi-"
+"filled text-o-color-2\" data-icon=\"mail\" style=\"padding-bottom: 5px; "
+"padding-right: 5px; padding-top: 5px;\"/> info@altitude.example.com\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-o-color-4\">\n"
+"                                                <span class=\"o_force_ltr\">"
+"\n"
+"                                                    <span class=\"oi oi-"
+"filled text-o-color-2\" data-icon=\"mail\" style=\"padding-bottom: 5px; "
+"padding-right: 5px; padding-top: 5px;\"/> info@altitude.voorbeeld.com\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid ""
+"<span class=\"text-o-color-4\"> <span class=\"o_force_ltr\">+1 555-555-5556</"
+"span> </span>"
+msgstr ""
+"<span class=\"text-o-color-4\"> <span class=\"o_force_ltr\">+1 555-555-5556</"
+"span> </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "<span class=\"text-o-color-4\">info@altitude.example.com</span>"
+msgstr "<span class=\"text-o-color-4\">info@altitude.voorbeeld.com</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 15px;\">Accurate floor plans, legal square footage "
+"calculations, and property division mapping for multi-unit buildings.</span>"
+msgstr ""
+"<span style=\"font-size: 15px;\">Nauwkeurige plattegronden, wettelijke "
+"oppervlakteberekeningen en kartering van eigendomsverdeling voor gebouwen "
+"met meerdere eenheden.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 15px;\">Define your legal property limits and "
+"secure your land rights with official boundary surveys.</span>"
+msgstr ""
+"<span style=\"font-size: 15px;\">Bepaal je wettelijke eigendomsgrenzen en "
+"stel de rechten op je grond veilig met officiële grensmetingen.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 15px;\">Get precise 3D land data, elevations, and "
+"detailed site plans for your architectural or construction projects.</span>"
+msgstr ""
+"<span style=\"font-size: 15px;\">Krijg nauwkeurige 3D-terreingegevens, "
+"hoogtemetingen en gedetailleerde siteplannen voor je architectuur- of "
+"bouwprojecten.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 15px;\">Maximize your land's potential by dividing "
+"your property into multiple certified lots for sale or development.</span>"
+msgstr ""
+"<span style=\"font-size: 15px;\">Benut het potentieel van je grond optimaal "
+"door je eigendom op te delen in meerdere gecertificeerde kavels voor verkoop "
+"of ontwikkeling.</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    <span "
+"class=\"text-100\">We deliver precise, reliable surveying data you can "
+"confidently build and make decisions on.\n"
+"                                                        <br/><br/>\n"
+"                                                    </span>\n"
+"                                                </span>"
+msgstr ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    <span class=\"text-100\">"
+"We leveren nauwkeurige, betrouwbare landmeetkundige gegevens waarop je vol "
+"vertrouwen kunt bouwen en beslissingen kunt nemen.\n"
+"                                                        <br/><br/>\n"
+"                                                    </span>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    We build lasting "
+"relationships through transparent communication, dependable service and "
+"consistent results.\n"
+"                                                    <br/><br/>\n"
+"                                                </span>"
+msgstr ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    We bouwen duurzame "
+"relaties op door transparante communicatie, betrouwbare service en "
+"consistente resultaten.\n"
+"                                                    <br/><br/>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    Years of surveying "
+"experience allow us to approach every project with confidence, efficiency "
+"and technical expertise<br/><br/>\n"
+"                                                </span>"
+msgstr ""
+"<span style=\"font-size: 16px;\">\n"
+"                                                    Dankzij jarenlange "
+"ervaring in landmeetkunde kunnen we elk project met vertrouwen, efficiëntie "
+"en technische expertise aanpakken<br/><br/>\n"
+"                                                </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 16px;\"><a class=\"o_translate_inline\" href=\"/our-"
+"services#boundary\">See details</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+msgstr ""
+"<span style=\"font-size: 16px;\"><a class=\"o_translate_inline\" href=\"/our-"
+"services#boundary\">Details bekijken</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#landsubdivision\" "
+"class=\"o_translate_inline\">See details</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+msgstr ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#landsubdivision\" "
+"class=\"o_translate_inline\">Details bekijken</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#mapping\" "
+"class=\"o_translate_inline\">See details</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+msgstr ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#mapping\" "
+"class=\"o_translate_inline\">Details bekijken</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#property\" "
+"class=\"o_translate_inline\">See details</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+msgstr ""
+"<span style=\"font-size: 16px;\"><a href=\"/our-services#property\" "
+"class=\"o_translate_inline\">Details bekijken</a> <span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 16px;\"><strong>Data Reliability</strong></span>"
+msgstr ""
+"<span style=\"font-size: 16px;\"><strong>Gegevensbetrouwbaarheid</strong></"
+"span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<span style=\"font-size: 16px;\">On-Time Project Delivery</span>"
+msgstr "<span style=\"font-size: 16px;\">Tijdige oplevering</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 17px;\">“Every project is unique, but the need for "
+"precision is universal. Our goal is to bring the right expertise, technology "
+"and attention to every project.”</span>\n"
+"                                                <br/>"
+msgstr ""
+"<span style=\"font-size: 17px;\">“Elk project is uniek, maar de behoefte aan "
+"precisie is universeel. Ons doel is om voor elk project de juiste expertise, "
+"technologie en aandacht te bieden.”</span>\n"
+"                                                <br/>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                We deliver world-class "
+"geomatics and surveying solutions for major international projects.<br/><br/"
+">\n"
+"                                            </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                We leveren geomatica- en "
+"landmeetkundige oplossingen van wereldklasse voor grote internationale "
+"projecten.<br/><br/>\n"
+"                                            </span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 23px; --text-highlight-color: var(--o-color-2); --"
+"text-highlight-width: 23px;\" class=\"o_text_highlight "
+"o_text_highlight_bold_1\"><strong>Meet Jim</strong></span><span style=\"font-"
+"size: 23px;\"><strong>, </strong>our latest aerial surveying drone "
+"technology.<br/><br/></span>"
+msgstr ""
+"<span style=\"font-size: 23px; --text-highlight-color: var(--o-color-2); --"
+"text-highlight-width: 23px;\" class=\"o_text_highlight "
+"o_text_highlight_bold_1\"><strong>Dit is Jim</strong></span><span "
+"style=\"font-size: 23px;\"><strong>, </strong>onze nieuwste dronetechnologie "
+"voor luchtkartering.<br/><br/></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "<span style=\"font-size: 23px;\">Founded 25 years ago</span>"
+msgstr "<span style=\"font-size: 23px;\">25 jaar geleden opgericht</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"<span style=\"font-size: 23px;\">Three core pillars guiding the projects "
+"entrusted to us</span>"
+msgstr ""
+"<span style=\"font-size: 23px;\">Drie kernpijlers die richting geven aan de "
+"projecten die ons worden toevertrouwd</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>3D Scanning &amp; Geospatial "
+"Mapping</strong></span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>3D-scanning &amp; geospatiale "
+"kartering</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>Boundary &amp; Land Surveying</"
+"strong></span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>Grensbepaling &amp; landmeetkunde</"
+"strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>Construction &amp; Engineering "
+"Surveying</strong></span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>Landmeetkunde voor bouw &amp; "
+"engineering</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>Land Subdivision</strong></span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>Grondverkaveling</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>Property &amp; Condominium</"
+"strong></span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>Vastgoedeigendom &amp; mede-"
+"eigendom</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"<span style=\"font-size: 30px;\"><strong>Topography &amp; Mapping</strong></"
+"span>"
+msgstr ""
+"<span style=\"font-size: 30px;\"><strong>Topografie &amp; kartering</strong>"
+"</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<strong><span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"animation-delay: 0.3s; animation-duration: "
+"0.6s; font-size: 45px;\">98%</span></strong>"
+msgstr ""
+"<strong><span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"animation-delay: 0.3s; animation-duration: "
+"0.6s; font-size: 45px;\">98%</span></strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"<strong><span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"animation-duration: 0.6s; font-size: 45px;"
+"\">500+</span></strong>"
+msgstr ""
+"<strong><span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"animation-duration: 0.6s; font-size: 45px;\">"
+"500+</span></strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "<strong>About us</strong>"
+msgstr "<strong>Over ons</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid "<strong>Contact us</strong>"
+msgstr "<strong>Contact</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<strong>Let's discuss your project</strong>"
+msgstr "<strong>Bespreek je project met ons</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<strong>Measure the land. Defining the future.</strong>"
+msgstr "<strong>Land opmeten. Toekomst vormgeven.</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<strong>Precision &amp; Efficiency</strong>"
+msgstr "<strong>Precisie &amp; efficiëntie</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<strong>Satisfied Partners</strong>"
+msgstr "<strong>Tevreden partners</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "<strong>Services</strong>"
+msgstr "<strong>Diensten</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "<strong>Successful Projects</strong>"
+msgstr "<strong>Succesvolle projecten</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "<strong>The Story Behind Altitude</strong>"
+msgstr "<strong>Het verhaal achter Altitude</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"A surveying total station mounted on a yellow tripod in the foreground, "
+"overlooking a green valley with a large lake and mountains in the background"
+msgstr ""
+"Een landmeetkundig total station op een geel statief op de voorgrond, met "
+"uitzicht op een groene vallei met een groot meer en bergen op de achtergrond"
+
+#. module: surveyor
+#: model:website.page,name:surveyor.page_about_us
 msgid "About Us"
 msgstr "Over ons"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "About us"
-msgstr "Over ons"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Accurate Measurements"
-msgstr "Nauwkeurige metingen"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Aline Turner, CTO"
-msgstr "Aline Turner, CTO"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
 msgid ""
-"Aline is one of the iconic people in life who can say they love what they "
-"do. She mentors 100+ in-house developers and looks after the community of "
-"thousands of developers."
+"Accurately document buildings, units, and shared spaces with detailed "
+"property surveys. We provide precise floor plans, area calculations, and "
+"division plans for residential, commercial, and multi-unit properties."
 msgstr ""
-"Aline is een van de iconische mensen in het leven die kunnen zeggen dat ze "
-"houden van wat ze doen. Ze begeleidt meer dan 100 interne ontwikkelaars en "
-"zorgt voor de community van duizenden ontwikkelaars."
+"Breng gebouwen, wooneenheden en gemeenschappelijke ruimten nauwkeurig in "
+"kaart met gedetailleerde vastgoedopmetingen. We stellen precieze "
+"grondplannen en oppervlaktemetingen op en maken verdelingsplannen voor "
+"residentieel, commercieel en meergezinsvastgoed."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"Aerial view of a green landscape with a digital overlay showing property lot "
+"lines and a planned subdivision layout."
+msgstr ""
+"Aanzicht vanuit de lucht van een groen landschap met een digitale overlay "
+"die perceelgrenzen en een geplande verkaveling weergeeft."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"Always working with<br/>\n"
+"                                            <strong>cutting-edge "
+"technologies</strong>"
+msgstr ""
+"We werken altijd met<br/>\n"
+"                                            <strong>baanbrekende "
+"technologieën</strong>"
 
 #. module: surveyor
 #: model:crm.stage,name:surveyor.crm_stage_5
@@ -325,15 +1561,19 @@ msgid "Archive"
 msgstr "Archiveren"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid ""
-"At our company, we believe in putting our clients first and delivering "
-"services that meet their specific needs and requirements."
-msgstr ""
-"Bij ons bedrijf geloven we dat we onze klanten op de eerste plaats moeten "
-"zetten en dat we diensten moeten leveren die voldoen aan hun specifieke "
-"behoeften en eisen."
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "As-built documentation"
+msgstr "Opmetingen van de bestaande toestand"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "As-built surveys"
+msgstr "Opmetingen van de bestaande toestand"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "BIM-ready data"
+msgstr "BIM-klare gegevens"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
@@ -342,14 +1582,14 @@ msgstr "Basis"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_product_5_product_template
+#: model:sale.order.template,name:surveyor.sale_order_template_2
 msgid "Boundaries marking"
 msgstr "Grenzen markeren"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Boundary Surveying"
-msgstr "Grensmeting"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Boundary and property line surveys"
+msgstr "Opmetingen van perceelgrenzen en eigendomsgrenzen"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_product_1_product_template
@@ -357,25 +1597,53 @@ msgid "Boundary markers"
 msgstr "Grensmarkeringen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "Business flows"
-msgstr "Bedrijfsstromen"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Boundary reconfiguration"
+msgstr "Herziening van perceelgrenzen"
 
 #. module: surveyor
-#: model:base.automation,name:surveyor.automation_on_new_lead
-#: model:ir.actions.server,name:surveyor.action_add_call_next_activity_on_new_lead
-msgid "Call new lead"
-msgstr "Nieuwe lead bellen"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Building and floor plan surveys"
+msgstr "Opmetingen van gebouwen en grondplannen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Changing the world is possible.<br/> We’ve done it before."
-msgstr "De wereld veranderen is mogelijk.<br/> We hebben het al eerder gedaan."
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Cadastral surveys"
+msgstr "Kadastrale opmetingen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"Catherine Mercer, Julien Moreau and Daniel Varga, founders of Altitude, "
+"discussing a project on a work site"
+msgstr ""
+"Catherine Mercer, Julien Moreau en Daniel Varga, oprichters van Altitude, in "
+"gesprek over een project op een werkterrein"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Condominium division plans"
+msgstr "Verdelingsplannen voor mede-eigendommen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Construction progress monitoring"
+msgstr "Opvolging van de voortgang van bouwwerken"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Construction staking and setout"
+msgstr "Uitzetten van constructies en bouwlijnen"
+
+#. module: surveyor
+#: model:website.page,name:surveyor.page_contactus
 msgid "Contact Us"
 msgstr "Contact"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid "Contact details"
+msgstr "Contactgegevens"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
@@ -395,6 +1663,11 @@ msgstr ""
 "doen ons best om zo snel mogelijk contact met je op te nemen."
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.footer_copyright_company_name
+msgid "Copyright ©"
+msgstr "Copyright ©"
+
+#. module: surveyor
 #: model:product.template,name:surveyor.product_template_12
 msgid "Custom services"
 msgstr "Aangepaste diensten"
@@ -405,9 +1678,19 @@ msgid "Default"
 msgstr "Standaard"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Discover more"
-msgstr "Ontdek meer"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Development surveys"
+msgstr "Opmetingen voor projectontwikkeling"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Digital twin creation"
+msgstr "Creatie van digitale tweelingen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Do You Want to Go Further?"
+msgstr "Wil je nog verder gaan?"
 
 #. module: surveyor
 #: model:planning.role,name:surveyor.planning_role_2
@@ -415,51 +1698,81 @@ msgid "Drawer"
 msgstr "Lade"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Efficient Project Management"
-msgstr "Efficiënt projectbeheer"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Drone and aerial mapping"
+msgstr "Drone- en luchtkarterin"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "Flow 1: Request a Quote"
-msgstr "Stroom 1: Vraag een offerte aan"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "Flow 2: Buy  &amp; deliver services"
-msgstr "Stroom 2: Koop &amp; lever diensten"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
 msgid ""
-"Founder and chief visionary, Tony is the driving force behind the company. "
-"He loves\n"
-"                                                                to keep his "
-"hands full by participating in the development of the software,\n"
-"                                                                marketing, "
-"and customer experience strategies."
+"Each founder brought a different area of expertise, from boundary and "
+"topographic surveying to mapping and land development. By joining forces, "
+"they created a practice that could bring these disciplines together under "
+"one roof."
 msgstr ""
-"Als oprichter en visionair leider is Tony de drijvende kracht achter het "
-"bedrijf. Hij houdt ervan\n"
-"                                                                zijn handen "
-"uit de mouwen bij de ontwikkeling van onze software,\n"
-"                                                                marketing, "
-"en klantbeleving."
+"Elke oprichter bracht een ander expertisegebied mee, van kadastrale en "
+"topografische metingen tot cartografie en gebiedsontwikkeling. Door de "
+"krachten te bundelen, creëerden ze een praktijk die deze disciplines onder "
+"één dak kon samenbrengen."
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Earthwork and volume calculations"
+msgstr "Grondverzet- en volumeberekeningen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Easement and right-of-way surveys"
+msgstr "Opmetingen van erfdienstbaarheden en recht van overpad"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Elevation and contour mapping"
+msgstr "Hoogte- en hoogtelijnenkaarten"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
 msgid ""
-"From the CRM, schedule a call or a meeting. Based on the client’s need, you "
-"can create a quotation using the quotation templates."
+"Female land surveyor wearing a yellow hard hat and high-visibility gear, "
+"looking through an optical level on a tripod against a snowy mountain "
+"background."
 msgstr ""
-"Plan vanuit de CRM een gesprek of vergadering. Op basis van de behoefte van "
-"de klant kun je een offerte maken met behulp van de offertesjablonen."
+"Vrouwelijke landmeter met een gele veiligheidshelm en reflecterende kleding "
+"die door een optisch waterpasinstrument op een statief kijkt, met besneeuwde "
+"bergen op de achtergrond."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "From the website"
-msgstr "Van de website"
+msgid "Field Worksheets &amp; On-Site Execution 📋"
+msgstr "Werkbladen &amp; uitvoering op het terrein 📋"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "Follow us"
+msgstr "Volg ons"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"From initial measurements to final deliverables,<span class=\"text-o-"
+"color-2\"> we combine technical expertise with rigorous quality control</"
+"span>. Every project is approached with the same focus on precision, "
+"efficiency and reliable results.<br/><br/>"
+msgstr ""
+"Van de eerste metingen tot de uiteindelijke oplevering<span class=\"text-o-"
+"color-2\"> combineren we technische expertise met een strenge "
+"kwaliteitscontrole</span>. Elk project wordt benaderd met dezelfde focus op "
+"precisie, efficiëntie en betrouwbare resultaten.<br/><br/>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "Get In Touch"
+msgstr "Contact opnemen"
 
 #. module: surveyor
 #. odoo-javascript
@@ -469,30 +1782,26 @@ msgstr ""
 "Kom goed op weg en bekijk hier onze aanbevelingen voor je Odoo-gebruik!"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
 msgid ""
-"In Planning, the surveyor can allocate the task to each employee (himself, "
-"topographer or drawer)."
+"High-angle view of two surveyors wearing Altitude-branded hard hats and "
+"reflective safety vests, standing together while examining a digital "
+"building model displayed on a tablet screen."
 msgstr ""
-"In Planning kan de landmeter de taak toewijzen aan elke medewerker "
-"(zichzelf, topograaf of tekenaar)."
+"Beeld vanuit een hoog standpunt van twee landmeters met veiligheidshelmen "
+"van Altitude en reflecterende veiligheidshesjes, die samen een digitaal "
+"gebouwmodel bekijken dat op een tabletscherm wordt weergegeven."
+
+#. module: surveyor
+#: model:website.page,name:surveyor.page_home
+msgid "Home"
+msgstr "Start"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid ""
-"In all cases, a surveyor will deliver documents. Therefore an integration "
-"with Documents is enabled to easily share the created documents and gather "
-"them if needed. To this intent a share link (share  &amp; upload) can be "
-"generated for\n"
-"            each project sub-workspace so that the customer has direct "
-"access to it."
+msgid "Install <b>Maintenance</b> for the follow up of your equipment"
 msgstr ""
-"In alle gevallen zal een landmeter documenten aanleveren. Daarom is een "
-"integratie met Documenten mogelijk om de gemaakte documenten eenvoudig te "
-"delen en indien nodig te verzamelen. Hiertoe kan een link voor delen (share "
-"&amp; upload) worden gegenereerd voor\n"
-"            elke subwerkruimte van een project worden gegenereerd, zodat de "
-"klant er direct toegang toe heeft."
+"Installeer <b>Onderhoud</b> om het onderhoud van je apparatuur op te volgen"
 
 #. module: surveyor
 #: model:account.analytic.account,name:surveyor.account_analytic_account_9
@@ -502,33 +1811,80 @@ msgid "Internal"
 msgstr "Intern"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Iris Joe, CFO"
-msgstr "Iris Joe, CFO"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid ""
-"Iris, with her international experience, helps us easily understand the "
-"numbers and improves them. She is determined to drive success and delivers "
-"her professional acumen to bring the company to the next level."
-msgstr ""
-"Iris, met haar internationale ervaring, helpt ons de cijfers gemakkelijk te "
-"begrijpen en te verbeteren. Ze is vastbesloten om succes te stimuleren en "
-"levert haar professionele inzicht om het bedrijf naar een hoger niveau te "
-"tillen."
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Invoicing &amp; Financial Follow-up 💳"
+msgstr "Facturatie &amp; financiële opvolging 💳"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_product_2_product_template
+#: model:sale.order.template,name:surveyor.sale_order_template_1
 #: model:sale.order.template.line,name:surveyor.sale_order_template_line_8
 msgid "Land measurement"
 msgstr "Landmeting"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid "Learn more"
-msgstr "Meer informatie"
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Lead Generation &amp; CRM 🚙"
+msgstr "Leadgeneratie &amp; CRM 🚙"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Legal survey documentation"
+msgstr "Juridische meetdocumentatie"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "Logo of Altitude"
+msgstr "Logo van Altitude"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of Bâtir Construction"
+msgstr "Logo van Bâtir Construction"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of DreamKey Realty"
+msgstr "Logo van DreamKey Realty"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of Odoo"
+msgstr "Logo van Odoo"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of Real Estate Heritage Advisory"
+msgstr "Logo van Real Estate Heritage Advisory"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of Urbanis"
+msgstr "Logo van Urbanis"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid "Logo of WonderWorld Adventures"
+msgstr "Logo van WonderWorld Adventures"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Lot creation and layout"
+msgstr "Creatie en indeling van kavels"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"Low-angle view of a multi-story modern residential apartment building with "
+"balconies under a clear blue sky"
+msgstr ""
+"Laag standpunt van een modern appartementsgebouw met meerdere verdiepingen "
+"en balkons onder een helderblauwe hemel"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_product_4_product_template
@@ -541,21 +1897,15 @@ msgid "Map printing"
 msgstr "Afdrukken op kaart"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Mich Stark, COO"
-msgstr "Mich Stark, COO"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
 msgid ""
-"Mich loves taking on challenges. With his multi-year experience as "
-"Commercial Director in the software industry, Mich has helped the company to "
-"get where it is today. Mich is among the best minds."
+"More than a name, it became the philosophy behind the company: "
+"<strong>precise data, clear understanding, and a higher perspective on every "
+"project.</strong>"
 msgstr ""
-"Mich gaat graag uitdagingen aan. Met zijn jarenlange ervaring als "
-"commercieel directeur in de softwaresector heeft hij het bedrijf geholpen te "
-"groeien tot waar het vandaag staat. Mich behoort tot de knapste koppen in "
-"het vak."
+"Het werd meer dan een naam, het werd de filosofie achter het bedrijf: "
+"<strong>nauwkeurige gegevens, helder inzicht en een hoger perspectief op elk "
+"project.</strong>"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
@@ -563,25 +1913,21 @@ msgid "My Company"
 msgstr "Mijn bedrijf"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.template_footer_centered
+msgid "Navigation"
+msgstr "Navigatie"
+
+#. module: surveyor
 #: model:project.task.type,name:surveyor.project_task_type_8
 msgid "New"
 msgstr "Nieuw"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Next"
-msgstr "Volgende"
-
-#. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid ""
-"Once the final documents are delivered to the customer, the surveyor can "
-"send the final invoice potentially adapting the hours spent on each service."
-"<br/>"
+msgid "Odoo offers even more ways to grow your surveying and mapping business:"
 msgstr ""
-"Zodra de einddocumenten bij de klant zijn afgeleverd, kan de landmeter de "
-"eindfactuur sturen, waarbij de uren die aan elke dienst zijn besteed kunnen "
-"worden aangepast.<br/>"
+"Odoo biedt nog meer mogelijkheden om je landmeetkundige en cartografische "
+"activiteiten uit te breiden:"
 
 #. module: surveyor
 #: model:project.task.type,name:surveyor.project_task_type_14
@@ -589,37 +1935,13 @@ msgid "Ongoing"
 msgstr "Lopend"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Our References"
-msgstr "Onze referenties"
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid ""
-"Our land surveying services are designed to provide you with accurate and "
-"reliable results that you can trust. From boundary surveys to topographic "
-"mapping, we have the expertise to deliver top-quality services."
-msgstr ""
-"Onze landmeetkundige diensten zijn ontworpen om je nauwkeurige en "
-"betrouwbare resultaten te leveren waarop je kunt vertrouwen. Van "
-"grensmetingen tot topografische kartering, wij hebben de expertise om "
-"diensten van topkwaliteit te leveren."
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid ""
-"Our team of experienced surveyor professionals provides accurate and "
-"reliable land surveying services for all your needs. From mapping to "
-"boundary surveys, we have the expertise to deliver top-quality results."
-msgstr ""
-"Ons team van ervaren landmeetkundige professionals levert nauwkeurige en "
-"betrouwbare landmeetkundige diensten voor al je behoeften. Van kartering tot "
-"grensmetingen, wij hebben de expertise om resultaten van topkwaliteit te "
-"leveren."
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Parcel and lot subdivision"
+msgstr "Opdeling van percelen in kavels"
 
 #. module: surveyor
 #: model:product.template,name:surveyor.product_product_6_product_template
+#: model:sale.order.template,name:surveyor.sale_order_template_3
 msgid "Parcels division"
 msgstr "Verdeling percelen"
 
@@ -636,29 +1958,45 @@ msgid "Planning permission"
 msgstr "Bouwvergunning"
 
 #. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Point cloud generation"
+msgstr "Generatie van puntenwolken"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "Portrait of Alice Dupont, surveyor engineer at Altitude"
+msgstr "Portret van Alice Dupont, landmeetkundig ingenieur bij Altitude"
+
+#. module: surveyor
 #: model:product.template,name:surveyor.product_template_10
 msgid "Precision leveling"
 msgstr "Nivelleren met precisie"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Previous"
-msgstr "Vorige"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "Progress bar"
+msgstr "Voortgangsbalk"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Property boundary and site surveys"
+msgstr "Opmetingen van perceelgrenzen en terreinen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Property corner identification"
+msgstr "Identificatie van perceelhoeken"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "Reach our experts and start talking about it!"
+msgstr "Neem contact op met onze experts!"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid ""
-"Quicker flow where the surveyor can directly create and send a quote to the "
-"lead."
-msgstr ""
-"Een snellere flow waarbij de landmeter direct een offerte kan maken en naar "
-"de lead kan sturen."
-
-#. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "Read more"
-msgstr "Lees meer"
+msgid "Reach us"
+msgstr "Contact"
 
 #. module: surveyor
 #: model:project.task.type,name:surveyor.project_task_type_11
@@ -666,49 +2004,96 @@ msgid "Redaction"
 msgstr "Redactie"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Section Subtitle"
-msgstr "Sectie subtitel"
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Resource &amp; Equipment Planning 🗓️"
+msgstr "Planning van medewerkers &amp; apparatuur 🗓️"
 
 #. module: surveyor
-#: model:base.automation,name:surveyor.automation_on_lead_proposition
-#: model:ir.actions.server,name:surveyor.action_send_quote_on_lead_proposition
-msgid "Send quote"
-msgstr "Stuur offerte"
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Sales Orders &amp; Automated Task Creation 📜"
+msgstr "Verkooporders &amp; automatisch taken aanmaken 📜"
 
 #. module: surveyor
-#: model:website.menu,name:surveyor.website_menu_10
-#: model:website.page,name:surveyor.website_page_6
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
+#: model_terms:ir.ui.view,arch_db:surveyor.option_footer_scrolltop
+msgid "Scroll To Top"
+msgstr "Naar boven scrollen"
+
+#. module: surveyor
+#: model:website.page,name:surveyor.page_services
 msgid "Services"
 msgstr "Diensten"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Start with the customer – find out what they want and give it to them."
-msgstr "Start bij de klant: ontdek wat ze nodig hebben en lever precies dat."
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Site and base plans"
+msgstr "Terrein- en basisplannen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Site control and level surveys"
+msgstr "Werfcontrole en hoogtemetingen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"Site survey<br/>\n"
+"                                            &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-fs\">We "
+"carry out the survey on site.</span>"
+msgstr ""
+"Opmeting<br/>\n"
+"                                            "
+"&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-fs\">We "
+"voeren de opmeting uit.</span>"
+
+#. module: surveyor
+#: model:ir.actions.server,name:surveyor.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Subdivision plans and documentation"
+msgstr "Verkavelingsplannen en bijbehorende documentatie"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.contactus
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
 msgid "Submit"
 msgstr "Indienen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-#: model_terms:ir.ui.view,arch_db:surveyor.homepage
-msgid "Surveying and Mapping Services"
-msgstr "Landmeetkundige en cartografische diensten"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"Support your construction projects with accurate measurements and reliable "
+"site control. From initial layout to final verification, our surveying "
+"services help ensure precision throughout every stage of your project."
+msgstr ""
+"Ondersteun je bouwprojecten met nauwkeurige metingen en betrouwbare "
+"referentiepunten op de werf. Van de eerste uitzetting tot de definitieve "
+"controle: onze landmeetkundige diensten garanderen precisie in elke fase van "
+"je project."
+
+#. module: surveyor
+#: model:ir.module.module,shortdesc:base.module_surveyor
+msgid "Surveying & Mapping"
+msgstr "Landmeten & kartering"
 
 #. module: surveyor
 #: model:planning.role,name:surveyor.planning_role_3
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid "Surveyor"
-msgstr "Surveyor"
+msgstr "Landmeter"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid "Surveyor meets the client"
-msgstr "Landmeter ontmoet de klant"
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"Surveyor engineer and drone operator wearing a high-visibility safety vest, "
+"holding a gray drone toward the camera."
+msgstr ""
+"Landmeter-ingenieur en dronepiloot in een reflecterend veiligheidsvest die "
+"een grijze drone richting de camera houdt."
 
 #. module: surveyor
 #: model:project.project,label_tasks:surveyor.project_project_1
@@ -732,41 +2117,139 @@ msgstr "Technisch onderzoek"
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"They also need subscriptions for long term relationships with larger "
-"companies that require several services per year."
+"The <b>CRM App</b> acts as your central inbox for incoming client survey "
+"requests."
 msgstr ""
-"Ze hebben ook abonnementen nodig voor langdurige relaties met grotere "
-"bedrijven die meerdere diensten per jaar nodig hebben."
+"De <b>CRM-app</b> fungeert als centraal aanspreekpunt voor alle "
+"binnenkomende aanvragen voor landmeetkundige opdrachten."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"They need a website to collect new leads and give access to produced "
-"documents."
+"The <b>Field Service App</b> connects office operations with field crews via "
+"mobile devices."
 msgstr ""
-"Ze hebben een website nodig om nieuwe leads te verzamelen en toegang te "
-"geven tot geproduceerde documenten."
+"De <b>Buitendienst-app</b> verbindt de kantooractiviteiten met de "
+"buitendienstteams via mobiele apparaten."
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"This setup is for surveyors that sell services like land measurement  &amp; "
-"mapping, planning permission, mediation counsel, etc to private customers as "
-"well as companies (architect, notary, real estate, …)."
+"The <b>Invoicing App</b> manages financial completion, combining milestone "
+"deposits, billable hours, and physical\n"
+"            items into clean, professional invoices."
 msgstr ""
-"Deze opzet is voor landmeters die diensten verkopen zoals landmeting &amp; "
-"cartografie, bouwvergunningen, bemiddelingsadviezen, etc. aan zowel "
-"particuliere klanten als bedrijven (architect, notaris, onroerend goed, ...)."
+"De <b>Facturatie-app</b> beheert de volledige financiële afhandeling. "
+"Voorschotten per mijlpaal, factureerbare uren en fysieke producten worden "
+"samengebracht in overzichtelijke, professionele facturen."
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
-msgid "Tony Fred, CEO"
-msgstr "Tony Fred, CEO"
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"The <b>Planning App</b> ensures optimal allocation of certified human "
+"resources and field equipment."
+msgstr ""
+"De <b>Planning-app</b> zorgt voor een optimale inzet van gekwalificeerde "
+"medewerkers en apparatuur op het terrein."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"The <b>Sales App</b> handles complex service quotes that combine service "
+"hours, project tasks, and physical items."
+msgstr ""
+"De <b>Verkoopapp</b> beheert complexe offertes waarin gepresteerde uren, "
+"projecttaken en fysieke producten worden gecombineerd."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"The <b>Timesheet App</b> records time spent on site, during transit, and in "
+"the office during post-processing."
+msgstr ""
+"De <b>Urenstaten-app</b> registreert de tijd die medewerkers besteden aan "
+"werkzaamheden op het terrein, verplaatsingen en de verdere verwerking op "
+"kantoor."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"They chose the name <strong>Altitude because elevation is one of the "
+"fundamental dimensions of surveying</strong>, but also because it reflected "
+"their ambition. To them, altitude means <strong>taking a broader view, "
+"understanding the land from every level, and seeing beyond the measurements "
+"themselves.</strong>"
+msgstr ""
+"Ze kozen de naam <strong>Altitude omdat hoogte een van de fundamentele "
+"dimensies van de landmeetkunde is</strong>, maar ook omdat dit hun ambitie "
+"weerspiegelde. Voor hen betekent hoogte <strong>een breder perspectief "
+"innemen, het terrein op elk niveau begrijpen en verder kijken dan de "
+"metingen zelf.</strong>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Timesheets &amp; Expense Tracking ⏱️"
+msgstr "Urenstaten &amp; onkostenregistratie ⏱️"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"Today, <strong>Altitude combines decades of collective experience</strong> "
+"with modern surveying and mapping technologies to help clients understand, "
+"develop and shape the land with confidence."
+msgstr ""
+"Tegenwoordig <strong>combineert Altitude decennia aan gezamenlijke ervaring</"
+"strong> met moderne landmeetkundige en cartografische technologieën om "
+"klanten te helpen het terrein met vertrouwen te begrijpen, te ontwikkelen en "
+"vorm te geven."
 
 #. module: surveyor
 #: model:planning.role,name:surveyor.planning_role_1
 msgid "Topographer"
 msgstr "Topograaf"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "Topographic Mapping • 3D Laser Scanning • International Projects •"
+msgstr "Topografische kartering • 3D-laserscanning • Internationale projecten •"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Topographic surveys"
+msgstr "Topografische opmetingen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_about_us
+msgid ""
+"Trusted by<br/>\n"
+"                                            <span class=\"text-o-"
+"color-2\"><strong>our Partners</strong></span>"
+msgstr ""
+"Vertrouwd door<br/>\n"
+"                                            <span class=\"text-o-color-2\">"
+"<strong>onze partners</strong></span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Try the <b>Inventory</b> app to manage inventory."
+msgstr "Probeer de app <b>Voorraad</b> om je voorraad te beheren."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid ""
+"Turn larger properties into clearly defined, development-ready lots. Our "
+"subdivision surveys provide the precise measurements and documentation "
+"needed to support property development, planning, and land sales."
+msgstr ""
+"Verdeel grotere percelen in duidelijk afgebakende, bouwklare kavels. Onze "
+"verkavelingsopmetingen leveren de nauwkeurige metingen en documentatie die "
+"nodig zijn voor vastgoedontwikkeling, ruimtelijke planning en de verkoop van "
+"grond."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_services
+msgid "Unit and common-area mapping"
+msgstr "Inmeting van wooneenheden en gemeenschappelijke ruimten"
 
 #. module: surveyor
 #: model:project.task.type,name:surveyor.project_task_type_12
@@ -780,17 +2263,50 @@ msgstr "Urbanistisch project"
 
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
-msgid ""
-"Visit the Contact us page: This form will create an opportunity in the CRM, "
-"with the right information."
+msgid "Use <b>SMS Marketing</b> to follow up with hot leads"
 msgstr ""
-"Bezoek de Contactpagina: Dit formulier maakt een kans aan in de CRM, met de "
-"juiste informatie."
+"Gebruik <b>Sms-marketing</b> om geïnteresseerde leads verder op te volgen"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
-msgid "We are in good company."
-msgstr "We zijn in goed gezelschap."
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "Use <b>Sign</b> to send contracts"
+msgstr "Gebruik <b>Ondertekenen</b> om contracten te versturen"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_contactus
+msgid ""
+"We get in touch<br/>\n"
+"                                            &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-fs\">We "
+"get back </span><span class=\"o_small-fs o_text_highlight "
+"o_text_highlight_bold\" style=\"--text-highlight-color: #CDFB2F; --text-"
+"highlight-width: 10px;\">within 5 business days</span><span class=\"o_small-"
+"fs\">.</span>"
+msgstr ""
+"We nemen contact op<br/>\n"
+"                                            "
+"&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;\n"
+"                                            <span class=\"o_small-fs\">We "
+"reageren </span><span class=\"o_small-fs o_text_highlight "
+"o_text_highlight_bold\" style=\"--text-highlight-color: #CDFB2F; --text-"
+"highlight-width: 10px;\">binnen 5 werkdagen</span><span class=\"o_small-fs\">"
+".</span>"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid ""
+"Welcome to the <b>Odoo Surveying &amp; Mapping</b> package guide!<br/>\n"
+"            This guide will help you manage your end-to-end geospatial "
+"business—from initial client inquiries and sales quote\n"
+"            creation to equipment planning, field data collection, timesheet "
+"tracking, and final invoicing."
+msgstr ""
+"Welkom bij de handleiding voor het pakket <b>Odoo Landmeten &amp; kartering</"
+"b>!<br/>\n"
+"Deze handleiding helpt je om je volledige geospatiale bedrijfsvoering te "
+"beheren: van de eerste klantaanvragen en het opstellen van offertes tot de "
+"planning van materiaal en apparatuur, het verzamelen van gegevens op het "
+"terrein, de registratie van werktijden en de uiteindelijke facturatie."
 
 #. module: surveyor
 #: model_terms:web_tour.tour,rainbow_man_message:surveyor.knowledge_tour
@@ -800,27 +2316,442 @@ msgstr "Welkom! Veel plezier met verkennen."
 #. module: surveyor
 #: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"When the quote is signed by the customer, a dedicated project is created "
-"with all the services listed in the quotation as a task."
+"Would you like to discuss your Odoo setup with us or explore more features?"
 msgstr ""
-"Wanneer de offerte door de klant is ondertekend, wordt er een speciaal "
-"project aangemaakt met alle diensten die in de offerte als taak zijn "
-"opgenomen."
+"Wil je je Odoo-configuratie met ons bespreken of meer functies ontdekken?"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.ir_ui_view_1918
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
 msgid ""
-"Write a quote here from one of your customers. Quotes are a great way to "
-"build confidence in your products or services."
+"Your Odoo Surveying &amp; Mapping package includes fully integrated apps "
+"designed to streamline office and field\n"
+"            operations:"
 msgstr ""
-"Schrijf hier een citaat van één van je klanten. Citaten zijn een geweldige "
-"manier om het vertrouwen in je producten of diensten te vergroten."
+"Je Odoo-pakket voor landmeetkunde &amp; kartering bevat volledig "
+"geïntegreerde apps die de werkzaamheden op kantoor en op het terrein "
+"stroomlijnen:"
 
 #. module: surveyor
-#: model_terms:ir.ui.view,arch_db:surveyor.about-us
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "if needed."
+msgstr "indien nodig."
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
 msgid ""
-"Write one or two paragraphs describing your product or services. To be "
-"successful your content needs to be useful to your readers."
+"man in black and yellow jacket wearing red helmet holding black and white "
+"stick"
+msgstr "man in zwart-gele jas met rode helm die een zwart-witte stok vasthoudt"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid ""
+"man in gray and orange jacket holding green and black dslr camera during "
+"daytime"
 msgstr ""
-"Schrijf een of twee alinea's die je product of diensten beschrijven. Om "
-"succesvol te zijn, moet je inhoud nuttig zijn voor je lezers."
+"man in grijs-oranje jas die overdag een groen-zwarte dslr-camera vasthoudt"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.welcome_article_body
+msgid "odoo.com/trial"
+msgstr "odoo.com/trial"
+
+#. module: surveyor
+#: model_terms:ir.ui.view,arch_db:surveyor.view_page_home
+msgid "seven construction workers standing on white field"
+msgstr "zeven bouwvakkers die op een wit veld staan"
+
+#~ msgid "(From a phone call)"
+#~ msgstr "(Uit een telefoongesprek)"
+
+#~ msgid "<b>ABOUT US</b>"
+#~ msgstr "<b>OVER ONS</b>"
+
+#~ msgid ""
+#~ "<b>CRM App</b>: Track potential projects and manage relationships with "
+#~ "developers, construction firms, and\n"
+#~ "                private property owners."
+#~ msgstr ""
+#~ "<b>CRM-app</b>: Houd potentiële projecten bij en beheer relaties met "
+#~ "ontwikkelaars, bouwbedrijven en particuliere vastgoedeigenaren."
+
+#~ msgid ""
+#~ "<b>Documents App</b>: Securely store, organize, and share heavy files "
+#~ "such as topographic maps, CAD drawings,\n"
+#~ "                and compliance reports."
+#~ msgstr ""
+#~ "<b>Documenten-app</b>: Sla grote bestanden zoals topografische kaarten, "
+#~ "CAD-tekeningen en nalevingsrapporten veilig op, organiseer ze en deel ze."
+
+#~ msgid ""
+#~ "<b>Invoicing App</b>: Bill clients accurately based on project milestones "
+#~ "or time spent on site, maintaining\n"
+#~ "                healthy cash flow."
+#~ msgstr ""
+#~ "<b>Facturatie-app</b>: Stuur leveranciersfacturen nauwkeurig uit op basis "
+#~ "van projectmijlpalen of tijd besteed op locatie, en behoud een gezonde "
+#~ "kasstroom."
+
+#~ msgid ""
+#~ "<b>Knowledge App</b>: Create a central repository for internal "
+#~ "procedures, safety guidelines, and technical\n"
+#~ "                standards accessible to all staff."
+#~ msgstr ""
+#~ "<b>Kennis-app</b>: Creëer een centrale opslagplaats voor interne "
+#~ "procedures, veiligheidsrichtlijnen en technische normen die voor alle "
+#~ "medewerkers toegankelijk is."
+
+#~ msgid ""
+#~ "<b>Planning App</b>: Optimize your field operations by visually "
+#~ "scheduling surveyors and equipment to specific\n"
+#~ "                locations and times."
+#~ msgstr ""
+#~ "<b>Planning-app</b>: Optimaliseer je veldwerkzaamheden door landmeters en "
+#~ "apparatuur visueel in te plannen op specifieke locaties en tijdstippen."
+
+#~ msgid ""
+#~ "<b>Project App</b>: Manage complex surveying sites as distinct projects, "
+#~ "tracking tasks like initial\n"
+#~ "                measurements, data processing, and report generation."
+#~ msgstr ""
+#~ "<b>Project-app</b>: Beheer complexe locaties als afzonderlijke projecten "
+#~ "en volg taken zoals initiële metingen, gegevensverwerking en "
+#~ "rapportgeneratie."
+
+#~ msgid ""
+#~ "<b>Sales App</b>: Generate detailed proposals and contracts for surveying "
+#~ "services, ensuring clear scope and\n"
+#~ "                pricing agreements."
+#~ msgstr ""
+#~ "<b>Verkoop-app</b>: Genereer gedetailleerde offertes en contracten voor "
+#~ "landmeetkundige diensten, zodat de omvang en prijsafspraken duidelijk "
+#~ "zijn."
+
+#~ msgid ""
+#~ "<font style=\"font-size: 62px;\">\n"
+#~ "                                        <b>— Surveying Solutions for You —"
+#~ "</b>\n"
+#~ "                                    </font>"
+#~ msgstr ""
+#~ "<font style=\"font-size: 62px;\">\n"
+#~ "                                        <b>– Landmeetkundige oplossingen "
+#~ "voor jou –</b>\n"
+#~ "                                    </font>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                                                <span>info@yourcompany.example.com</"
+#~ "span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                                                <span>info@yourcompany.example.com</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                                                <span "
+#~ "class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                                                <span "
+#~ "class=\"o_force_ltr\">3575 Fake Buena Vista Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                                                <span "
+#~ "class=\"o_force_ltr\">+1 (650) 555-0111</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                                                <span "
+#~ "class=\"o_force_ltr\">+1 (650) 555-0111</span>"
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-next-icon\"/>\n"
+#~ "                                        <span class=\"visually-"
+#~ "hidden\">Next</span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-next-icon\"/>\n"
+#~ "                                        <span class=\"visually-"
+#~ "hidden\">Volgende</span>"
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-prev-icon\"/>\n"
+#~ "                                        <span class=\"visually-"
+#~ "hidden\">Previous</span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-prev-icon\"/>\n"
+#~ "                                        <span class=\"visually-"
+#~ "hidden\">Vorige</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</"
+#~ "span>"
+
+#~ msgid "About us"
+#~ msgstr "Over ons"
+
+#~ msgid "Accurate Measurements"
+#~ msgstr "Nauwkeurige metingen"
+
+#~ msgid "Aline Turner, CTO"
+#~ msgstr "Aline Turner, CTO"
+
+#~ msgid ""
+#~ "Aline is one of the iconic people in life who can say they love what they "
+#~ "do. She mentors 100+ in-house developers and looks after the community of "
+#~ "thousands of developers."
+#~ msgstr ""
+#~ "Aline is een van de iconische mensen in het leven die kunnen zeggen dat "
+#~ "ze houden van wat ze doen. Ze begeleidt meer dan 100 interne "
+#~ "ontwikkelaars en zorgt voor de community van duizenden ontwikkelaars."
+
+#~ msgid ""
+#~ "At our company, we believe in putting our clients first and delivering "
+#~ "services that meet their specific needs and requirements."
+#~ msgstr ""
+#~ "Bij ons bedrijf geloven we dat we onze klanten op de eerste plaats moeten "
+#~ "zetten en dat we diensten moeten leveren die voldoen aan hun specifieke "
+#~ "behoeften en eisen."
+
+#~ msgid "Boundary Surveying"
+#~ msgstr "Grensmeting"
+
+#~ msgid "Business flows"
+#~ msgstr "Bedrijfsstromen"
+
+#~ msgid "Call new lead"
+#~ msgstr "Nieuwe lead bellen"
+
+#~ msgid "Changing the world is possible.<br/> We’ve done it before."
+#~ msgstr ""
+#~ "De wereld veranderen is mogelijk.<br/> We hebben het al eerder gedaan."
+
+#~ msgid "Discover more"
+#~ msgstr "Ontdek meer"
+
+#~ msgid "Efficient Project Management"
+#~ msgstr "Efficiënt projectbeheer"
+
+#~ msgid "Flow 1: Request a Quote"
+#~ msgstr "Stroom 1: Vraag een offerte aan"
+
+#~ msgid "Flow 2: Buy  &amp; deliver services"
+#~ msgstr "Stroom 2: Koop &amp; lever diensten"
+
+#~ msgid ""
+#~ "Founder and chief visionary, Tony is the driving force behind the "
+#~ "company. He loves\n"
+#~ "                                                                to keep "
+#~ "his hands full by participating in the development of the software,\n"
+#~ "                                                                marketing, "
+#~ "and customer experience strategies."
+#~ msgstr ""
+#~ "Als oprichter en visionair leider is Tony de drijvende kracht achter het "
+#~ "bedrijf. Hij houdt ervan\n"
+#~ "                                                                zijn "
+#~ "handen uit de mouwen bij de ontwikkeling van onze software,\n"
+#~ "                                                                marketing, "
+#~ "en klantbeleving."
+
+#~ msgid ""
+#~ "From the CRM, schedule a call or a meeting. Based on the client’s need, "
+#~ "you can create a quotation using the quotation templates."
+#~ msgstr ""
+#~ "Plan vanuit de CRM een gesprek of vergadering. Op basis van de behoefte "
+#~ "van de klant kun je een offerte maken met behulp van de offertesjablonen."
+
+#~ msgid "From the website"
+#~ msgstr "Van de website"
+
+#~ msgid ""
+#~ "In Planning, the surveyor can allocate the task to each employee "
+#~ "(himself, topographer or drawer)."
+#~ msgstr ""
+#~ "In Planning kan de landmeter de taak toewijzen aan elke medewerker "
+#~ "(zichzelf, topograaf of tekenaar)."
+
+#~ msgid ""
+#~ "In all cases, a surveyor will deliver documents. Therefore an integration "
+#~ "with Documents is enabled to easily share the created documents and "
+#~ "gather them if needed. To this intent a share link (share  &amp; upload) "
+#~ "can be generated for\n"
+#~ "            each project sub-workspace so that the customer has direct "
+#~ "access to it."
+#~ msgstr ""
+#~ "In alle gevallen zal een landmeter documenten aanleveren. Daarom is een "
+#~ "integratie met Documenten mogelijk om de gemaakte documenten eenvoudig te "
+#~ "delen en indien nodig te verzamelen. Hiertoe kan een link voor delen "
+#~ "(share &amp; upload) worden gegenereerd voor\n"
+#~ "            elke subwerkruimte van een project worden gegenereerd, zodat "
+#~ "de klant er direct toegang toe heeft."
+
+#~ msgid "Iris Joe, CFO"
+#~ msgstr "Iris Joe, CFO"
+
+#~ msgid ""
+#~ "Iris, with her international experience, helps us easily understand the "
+#~ "numbers and improves them. She is determined to drive success and "
+#~ "delivers her professional acumen to bring the company to the next level."
+#~ msgstr ""
+#~ "Iris, met haar internationale ervaring, helpt ons de cijfers gemakkelijk "
+#~ "te begrijpen en te verbeteren. Ze is vastbesloten om succes te stimuleren "
+#~ "en levert haar professionele inzicht om het bedrijf naar een hoger niveau "
+#~ "te tillen."
+
+#~ msgid "Learn more"
+#~ msgstr "Meer informatie"
+
+#~ msgid "Mich Stark, COO"
+#~ msgstr "Mich Stark, COO"
+
+#~ msgid ""
+#~ "Mich loves taking on challenges. With his multi-year experience as "
+#~ "Commercial Director in the software industry, Mich has helped the company "
+#~ "to get where it is today. Mich is among the best minds."
+#~ msgstr ""
+#~ "Mich gaat graag uitdagingen aan. Met zijn jarenlange ervaring als "
+#~ "commercieel directeur in de softwaresector heeft hij het bedrijf geholpen "
+#~ "te groeien tot waar het vandaag staat. Mich behoort tot de knapste koppen "
+#~ "in het vak."
+
+#~ msgid "Next"
+#~ msgstr "Volgende"
+
+#~ msgid ""
+#~ "Once the final documents are delivered to the customer, the surveyor can "
+#~ "send the final invoice potentially adapting the hours spent on each "
+#~ "service.<br/>"
+#~ msgstr ""
+#~ "Zodra de einddocumenten bij de klant zijn afgeleverd, kan de landmeter de "
+#~ "eindfactuur sturen, waarbij de uren die aan elke dienst zijn besteed "
+#~ "kunnen worden aangepast.<br/>"
+
+#~ msgid "Our References"
+#~ msgstr "Onze referenties"
+
+#~ msgid ""
+#~ "Our land surveying services are designed to provide you with accurate and "
+#~ "reliable results that you can trust. From boundary surveys to topographic "
+#~ "mapping, we have the expertise to deliver top-quality services."
+#~ msgstr ""
+#~ "Onze landmeetkundige diensten zijn ontworpen om je nauwkeurige en "
+#~ "betrouwbare resultaten te leveren waarop je kunt vertrouwen. Van "
+#~ "grensmetingen tot topografische kartering, wij hebben de expertise om "
+#~ "diensten van topkwaliteit te leveren."
+
+#~ msgid ""
+#~ "Our team of experienced surveyor professionals provides accurate and "
+#~ "reliable land surveying services for all your needs. From mapping to "
+#~ "boundary surveys, we have the expertise to deliver top-quality results."
+#~ msgstr ""
+#~ "Ons team van ervaren landmeetkundige professionals levert nauwkeurige en "
+#~ "betrouwbare landmeetkundige diensten voor al je behoeften. Van kartering "
+#~ "tot grensmetingen, wij hebben de expertise om resultaten van topkwaliteit "
+#~ "te leveren."
+
+#~ msgid "Previous"
+#~ msgstr "Vorige"
+
+#~ msgid ""
+#~ "Quicker flow where the surveyor can directly create and send a quote to "
+#~ "the lead."
+#~ msgstr ""
+#~ "Een snellere flow waarbij de landmeter direct een offerte kan maken en "
+#~ "naar de lead kan sturen."
+
+#~ msgid "Read more"
+#~ msgstr "Lees meer"
+
+#~ msgid "Section Subtitle"
+#~ msgstr "Sectie subtitel"
+
+#~ msgid "Send quote"
+#~ msgstr "Stuur offerte"
+
+#~ msgid ""
+#~ "Start with the customer – find out what they want and give it to them."
+#~ msgstr ""
+#~ "Start bij de klant: ontdek wat ze nodig hebben en lever precies dat."
+
+#~ msgid "Surveying and Mapping Services"
+#~ msgstr "Landmeetkundige en cartografische diensten"
+
+#~ msgid "Surveyor meets the client"
+#~ msgstr "Landmeter ontmoet de klant"
+
+#~ msgid ""
+#~ "They also need subscriptions for long term relationships with larger "
+#~ "companies that require several services per year."
+#~ msgstr ""
+#~ "Ze hebben ook abonnementen nodig voor langdurige relaties met grotere "
+#~ "bedrijven die meerdere diensten per jaar nodig hebben."
+
+#~ msgid ""
+#~ "They need a website to collect new leads and give access to produced "
+#~ "documents."
+#~ msgstr ""
+#~ "Ze hebben een website nodig om nieuwe leads te verzamelen en toegang te "
+#~ "geven tot geproduceerde documenten."
+
+#~ msgid ""
+#~ "This setup is for surveyors that sell services like land measurement  "
+#~ "&amp; mapping, planning permission, mediation counsel, etc to private "
+#~ "customers as well as companies (architect, notary, real estate, …)."
+#~ msgstr ""
+#~ "Deze opzet is voor landmeters die diensten verkopen zoals landmeting "
+#~ "&amp; cartografie, bouwvergunningen, bemiddelingsadviezen, etc. aan zowel "
+#~ "particuliere klanten als bedrijven (architect, notaris, onroerend "
+#~ "goed, ...)."
+
+#~ msgid "Tony Fred, CEO"
+#~ msgstr "Tony Fred, CEO"
+
+#~ msgid ""
+#~ "Visit the Contact us page: This form will create an opportunity in the "
+#~ "CRM, with the right information."
+#~ msgstr ""
+#~ "Bezoek de Contactpagina: Dit formulier maakt een kans aan in de CRM, met "
+#~ "de juiste informatie."
+
+#~ msgid "We are in good company."
+#~ msgstr "We zijn in goed gezelschap."
+
+#~ msgid ""
+#~ "When the quote is signed by the customer, a dedicated project is created "
+#~ "with all the services listed in the quotation as a task."
+#~ msgstr ""
+#~ "Wanneer de offerte door de klant is ondertekend, wordt er een speciaal "
+#~ "project aangemaakt met alle diensten die in de offerte als taak zijn "
+#~ "opgenomen."
+
+#~ msgid ""
+#~ "Write a quote here from one of your customers. Quotes are a great way to "
+#~ "build confidence in your products or services."
+#~ msgstr ""
+#~ "Schrijf hier een citaat van één van je klanten. Citaten zijn een "
+#~ "geweldige manier om het vertrouwen in je producten of diensten te "
+#~ "vergroten."
+
+#~ msgid ""
+#~ "Write one or two paragraphs describing your product or services. To be "
+#~ "successful your content needs to be useful to your readers."
+#~ msgstr ""
+#~ "Schrijf een of twee alinea's die je product of diensten beschrijven. Om "
+#~ "succesvol te zijn, moet je inhoud nuttig zijn voor je lezers."

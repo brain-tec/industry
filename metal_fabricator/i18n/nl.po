@@ -8,56 +8,152 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 19:19+0000\n"
-"PO-Revision-Date: 2026-04-04 13:00+0000\n"
+"POT-Creation-Date: 2026-12-10 18:34+0000\n"
+"PO-Revision-Date: 2026-12-18 16:07+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/"
 "metal_fabricator/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "&amp;nbsp; Architectural &amp;amp; Interior"
+msgstr "&amp;nbsp; Architectuur &amp;amp; interieur"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "&amp;nbsp; Engineering &amp;amp; Finishes"
+msgstr "&amp;nbsp; Engineering &amp;amp; afwerking"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "&amp;nbsp; Exterior &amp;amp; Structural"
+msgstr "&amp;nbsp; Exterieur &amp;amp; constructie"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid "&amp;nbsp;<br/>"
 msgstr "&amp;nbsp;<br/>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid ""
-"&amp;nbsp;For larger projects, we offer comprehensive services that include "
-"<b>on-site installation</b> and meticulous project management, ensuring a "
-"smooth and successful completion from start to finish."
-msgstr ""
-"&amp;nbsp;Voor grotere projecten bieden we uitgebreide diensten aan, "
-"waaronder <b>installatie ter plaatse</b> en nauwgezet projectbeheer, zodat "
-"het project van begin tot eind soepel en succesvol verloopt."
+#: model:website.page,url:metal_fabricator.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid ""
-"&amp;nbsp;Our expertise extends across diverse industries. We provide custom "
-"metal fabrication services for both <b>individuals</b> and <b>businesses</b> "
-"in sectors like <b>agriculture</b>, <b>automotive</b>, and "
-"<b>pharmaceuticals</b>, ensuring we meet the unique demands of each project."
-msgstr ""
-"&amp;nbsp;Onze expertise strekt zich uit over diverse bedrijfstakken. Wij "
-"bieden op maat gemaakte metaalbewerkingsdiensten voor zowel "
-"<b>particulieren</b> als <b>bedrijven</b> in sectoren zoals <b>landbouw</b>, "
-"<b>automobielindustrie</b> en <b>farmaceutica</b>, waarbij we ervoor zorgen "
-"dat we aan de unieke eisen van elk project voldoen."
+#: model:website,contact_us_link_url:metal_fabricator.website_industry
+#: model:website.page,url:metal_fabricator.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
+#: model:website.page,url:metal_fabricator.page_contactus_thanks
+msgid "/contactus-thank-you"
+msgstr "/contactus-thank-you"
+
+#. module: metal_fabricator
+#: model:website.page,url:metal_fabricator.page_services
+msgid "/services"
+msgstr "/services"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid ""
-"<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Get your project started</a>"
+"<a class=\"mb-2 o_translate_inline btn btn-primary\" href=\"/contactus\">Get "
+"Your Project Started</a>\n"
+"                                            <a class=\"mb-2 "
+"o_translate_inline btn btn-secondary\" href=\"/about-us#Images-Wall\">View "
+"Latest Projects</a>"
 msgstr ""
-"<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Je project opstarten</a>"
+"<a class=\"mb-2 o_translate_inline btn btn-primary\" href=\"/contactus\">"
+"Start je project</a>\n"
+"                                            <a class=\"mb-2 "
+"o_translate_inline btn btn-secondary\" href=\"/about-us#Images-Wall\">Bekijk "
+"nieuwste projecten</a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/services\">View "
+"Services</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/services\">Diensten "
+"bekijken</a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus_thanks
+msgid ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-primary\">Back to Home</a>"
+msgstr ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-primary\">Terug naar Start</"
+"a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<a href=\"mailto:info@fabriq.example.be\" class=\"o_translate_inline\">\n"
+"                                                        <span "
+"class=\"o_small-fs\">\n"
+"                                                            <span class=\"oi "
+"oi-filled img-thumbnail text-o-color-4 bg-o-color-2\" data-icon=\"mail\" "
+"style=\"border-color: rgba(2, 98, 231, 0.54) !important;\"/>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"text-o-"
+"color-4\">\n"
+"                                                            &amp;nbsp;<span "
+"class=\"h5-fs\">info@fabriq.example.be</span>\n"
+"                                                        </span>\n"
+"                                                    </a>"
+msgstr ""
+"<a href=\"mailto:info@fabriq.example.be\" class=\"o_translate_inline\">\n"
+"                                                        <span "
+"class=\"o_small-fs\">\n"
+"                                                            <span class=\"oi "
+"oi-filled img-thumbnail text-o-color-4 bg-o-color-2\" data-icon=\"mail\" "
+"style=\"border-color: rgba(2, 98, 231, 0.54) !important;\"/>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"text-o-"
+"color-4\">\n"
+"                                                            &amp;nbsp;<span "
+"class=\"h5-fs\">info@fabriq.voorbeeld.be</span>\n"
+"                                                        </span>\n"
+"                                                    </a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<a href=\"tel:+15555555556\" class=\"o_translate_inline\">\n"
+"                                                        <span style=\"font-"
+"weight: normal;\" class=\"o_small-fs text-o-color-4\">\n"
+"                                                            <span class=\"oi "
+"oi-filled img-thumbnail text-o-color-4 bg-o-color-2\" data-icon=\"phone\" "
+"style=\"border-color: rgba(2, 98, 231, 0.54);\"/>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"text-o-"
+"color-4\">\n"
+"                                                            &amp;nbsp;<span "
+"class=\"h5-fs\">+1 555-555-5556</span>\n"
+"                                                        </span>\n"
+"                                                    </a>"
+msgstr ""
+"<a href=\"tel:+15555555556\" class=\"o_translate_inline\">\n"
+"                                                        <span style=\"font-"
+"weight: normal;\" class=\"o_small-fs text-o-color-4\">\n"
+"                                                            <span class=\"oi "
+"oi-filled img-thumbnail text-o-color-4 bg-o-color-2\" data-icon=\"phone\" "
+"style=\"border-color: rgba(2, 98, 231, 0.54);\"/>\n"
+"                                                        </span>\n"
+"                                                        <span class=\"text-o-"
+"color-4\">\n"
+"                                                            &amp;nbsp;<span "
+"class=\"h5-fs\">+1 555-555-5556</span>\n"
+"                                                        </span>\n"
+"                                                    </a>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -162,6 +258,17 @@ msgstr "<b>De Inkoop-app instellen</b>"
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "<b>Validate the order</b> to confirm it."
 msgstr "<b>Valideer de order</b> om deze te bevestigen."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<br/>\n"
+"                                    <a class=\"o_translate_inline btn btn-"
+"primary\" href=\"/about-us\">About Us</a>"
+msgstr ""
+"<br/>\n"
+"                                    <a class=\"o_translate_inline btn btn-"
+"primary\" href=\"/about-us\">Over ons</a>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -304,6 +411,115 @@ msgstr ""
 "fst-normal\">⚠️</i>"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                                        <strong>Why Work</"
+"strong> <span class=\"text-o-color-1\"><strong>with Us?</strong></span>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                                        <strong>Waarom "
+"samenwerken</strong> <span class=\"text-o-color-1\"><strong>met ons?</strong>"
+"</span>\n"
+"                                                    </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Latest </strong>\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <strong>Projects</"
+"strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Recente </strong>\n"
+"                                                <span class=\"text-o-color-"
+"1\">\n"
+"                                                    <strong>projecten</"
+"strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Your Trusted</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"display-4-fs text-"
+"o-color-1\">\n"
+"                                                <strong>Partner</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Je betrouwbare</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"display-4-fs text-"
+"o-color-1\">\n"
+"                                                <strong>partner</strong>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Your ideas. <span "
+"class=\"text-o-color-1\">Our Expertise.</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                                <strong>Jouw ideeën. <span "
+"class=\"text-o-color-1\">Onze expertise.</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <strong>Office &amp;amp; "
+"Workshop</strong>\n"
+"                                        </span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <strong>Kantoor &amp;amp; "
+"werkplaats</strong>\n"
+"                                        </span>\n"
+"                                    </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"display-4-fs\">\n"
+"                                        <strong>How </strong>\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <strong>It Works</strong>\n"
+"                                        </span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"display-4-fs\">\n"
+"                                        <strong>Hoe </strong>\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <strong>het werkt</strong>\n"
+"                                        </span>\n"
+"                                    </span>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "<span class=\"h1-fs\"><strong>Activities</strong></span><br/>"
 msgstr "<span class=\"h1-fs\"><strong>Activiteiten</strong></span><br/>"
@@ -312,6 +528,46 @@ msgstr "<span class=\"h1-fs\"><strong>Activiteiten</strong></span><br/>"
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "<span class=\"h1-fs\"><strong>Basics</strong></span>"
 msgstr "<span class=\"h1-fs\"><strong>Basis</strong></span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"<span class=\"h2-fs\">\n"
+"                                        <em>\n"
+"                                            <span class=\"oi mx-auto d-block "
+"text-o-color-1 oi-2x\" data-icon=\"format_quote\"/>\n"
+"                                        </em>\n"
+"                                    </span>\n"
+"                                    <span class=\"o_animated_text o_animate "
+"o_anim_fade_in o_anim_from_bottom\" style=\"--wanim-intensity: 2; animation-"
+"delay: 0.2s;\">\n"
+"                                        <span class=\"h3-fs\">\n"
+"                                            <span class=\"text-o-"
+"color-1\"><em>Fabriq</em></span> <em><span class=\"text-o-color-4\">stands "
+"out as a key player in bespoke steel</span> <span class=\"text-o-"
+"color-4\">fabrication, setting new standards for quality, reliability, and</"
+"span> <span class=\"text-o-color-4\">precision execution.</span></em>\n"
+"                                        </span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"h2-fs\">\n"
+"                                        <em>\n"
+"                                            <span class=\"oi mx-auto d-block "
+"text-o-color-1 oi-2x\" data-icon=\"format_quote\"/>\n"
+"                                        </em>\n"
+"                                    </span>\n"
+"                                    <span class=\"o_animated_text o_animate "
+"o_anim_fade_in o_anim_from_bottom\" style=\"--wanim-intensity: 2; animation-"
+"delay: 0.2s;\">\n"
+"                                        <span class=\"h3-fs\">\n"
+"                                            <span class=\"text-o-color-1\">"
+"<em>Fabriq</em></span> <em><span class=\"text-o-color-4\">onderscheidt zich "
+"als een belangrijke speler in staalbewerking op maat</span> <span "
+"class=\"text-o-color-4\">en zet nieuwe standaarden voor kwaliteit, "
+"betrouwbaarheid en</span> <span class=\"text-o-color-4\">nauwkeurige "
+"uitvoering.</span></em>\n"
+"                                        </span>\n"
+"                                    </span>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -363,6 +619,87 @@ msgstr ""
 "span>"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "<span class=\"h5-fs text-o-color-3\">Jean Marchand</span>"
+msgstr "<span class=\"h5-fs text-o-color-3\">Jean Marchand</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <br/>\n"
+"                                                From concept to creation, "
+"<strong><span class=\"text-o-color-1\">Fabriq</span></strong> crafts custom "
+"metal parts tailored to your specifications, combining precision, expertise "
+"and quality craftsmanship.\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <br/>\n"
+"                                                Van concept tot creatie "
+"vervaardigt <strong><span class=\"text-o-color-1\">Fabriq</span></strong> "
+"metalen onderdelen op maat volgens jouw specificaties, waarbij precisie, "
+"expertise en kwaliteitsvakmanschap samenkomen.\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "<span class=\"h5-fs\">Serena Henin</span>"
+msgstr "<span class=\"h5-fs\">Serena Henin</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "<span class=\"h5-fs\">Tony Dupont</span>"
+msgstr "<span class=\"h5-fs\">Tony Dupont</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "<span class=\"h5-fs\">Younes Hakimi</span>"
+msgstr "<span class=\"h5-fs\">Younes Hakimi</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"h6-fs\" style=\"color: rgb(206, 198, 206);\">\n"
+"                                                <em>Fabriq is a certified "
+"company</em>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h6-fs\" style=\"color: rgb(206, 198, 206);\">\n"
+"                                                <em>Fabriq is een "
+"gecertificeerd bedrijf</em>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"h6-fs\" style=\"color: rgb(206, 198, 206);\">\n"
+"                                                <span class=\"oi oi-filled "
+"text-o-color-4\" data-icon=\"error\"/>\n"
+"                                                Visits and project "
+"discussions</span>\n"
+"                                            <span class=\"h6-fs "
+"o_text_highlight o_text_highlight_underline\" style=\"color: rgb(206, 198, "
+"206);\"> by appointment</span><span class=\"h6-fs\" style=\"color: rgb(206, "
+"198, 206);\">.</span>"
+msgstr ""
+"<span class=\"h6-fs\" style=\"color: rgb(206, 198, 206);\">\n"
+"                                                <span class=\"oi oi-filled "
+"text-o-color-4\" data-icon=\"error\"/>\n"
+"                                                Bezoeken en "
+"projectbesprekingen</span>\n"
+"                                            <span class=\"h6-fs "
+"o_text_highlight o_text_highlight_underline\" style=\"color: rgb(206, 198, "
+"206);\"> op afspraak</span><span class=\"h6-fs\" style=\"color: rgb(206, "
+"198, 206);\">.</span>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "<span class=\"h6-fs\">Manual Management</span>"
 msgstr "<span class=\"h6-fs\">Handmatig</span>"
@@ -398,64 +735,374 @@ msgid "<span class=\"h6-fs\">​</span><br/>"
 msgstr "<span class=\"h6-fs\"></span><br/>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
-msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"text-600\" style=\"--wanim-intensity: 5;\">— Editorial Team, European "
+"Metalworking Review</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"text-600\" style=\"--wanim-intensity: 5;\">— Redactieteam, European "
+"Metalworking Review</span>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 5; animation-delay: 0.2s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-3\">\n"
+"                                                    <strong>15+</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 5; animation-delay: 0.2s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-3\">\n"
+"                                                    <strong>15+</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 5; animation-delay: 0.6s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-4\">\n"
+"                                                    <strong>98%</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 5; animation-delay: 0.6s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-4\">\n"
+"                                                    <strong>98%</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\" style=\"animation-"
+"delay: 0.4s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-4\">\n"
+"                                                    <strong>500+</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\" style=\"animation-"
+"delay: 0.4s;\">\n"
+"                                                <span class=\"display-2-fs "
+"text-o-color-4\">\n"
+"                                                    <strong>500+</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Custom-made metalwork designed around your own "
+"needs, dimensions and exact project requirements.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Metaalwerk op maat, ontworpen volgens jouw eigen "
+"behoeften, afmetingen en exacte projecteisen.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Skilled craftsmanship and technical know-how "
+"built on years of hands-on metalworking experience.</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Vakmanschap en technische kennis op basis van "
+"jarenlange praktijkervaring in metaalbewerking.</span>\n"
+"                                                        <br/>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Smart material selection and precise finishing "
+"deliver durable, high-quality results every time.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Slimme materiaalkeuze en nauwkeurige afwerking "
+"leveren telkens weer duurzame, hoogwaardige resultaten.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">We manage every step of your project with care "
+"and focus, up to on-site installation.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">We begeleiden elke stap van je project met zorg "
+"en aandacht, tot en met de installatie op locatie.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Material Required</"
 "span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"s_website_form_label_content text-400\">Benodigd materiaal</"
 "span>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Company</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content text-400\">Subject</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw bedrijf</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"s_website_form_label_content text-400\">Onderwerp</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Type of Inquiry</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content text-400\">Type aanvraag</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Your Company</span>"
+msgstr "<span class=\"s_website_form_label_content text-400\">Je bedrijf</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Your Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content text-400\">E-mail</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Your Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content text-400\">Bericht</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content text-400\">Your Name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content text-400\">Naam</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "<span class=\"s_website_form_label_content text-400\">Your Phone</span>"
+msgstr "<span class=\"s_website_form_label_content text-400\">Telefoon</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">3D Modeling &amp;amp; Site Survey</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">3D-modellering &amp;amp; opmeting op locatie</"
 "span>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid ""
-"<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Balustrades &amp;amp; Railings</span>"
+msgstr "<span class=\"text-o-color-3\">Balustrades &amp;amp; leuningen</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Bespoke Staircases</span>"
+msgstr "<span class=\"text-o-color-3\">Trappen op maat</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Custom Metal Furniture</span>"
+msgstr "<span class=\"text-o-color-3\">Metalen meubels op maat</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Galvanization &amp;amp; Patinas</span>"
+msgstr "<span class=\"text-o-color-3\">Galvanisatie &amp;amp; patina's</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Gates &amp;amp; Automated Fences</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw e-mail</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"text-o-color-3\">Poorten &amp;amp; geautomatiseerde hekken</"
 "span>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid ""
-"<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Glass Partitions &amp;amp; Doors</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw naam</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"text-o-color-3\">Glazen scheidingswanden &amp;amp; deuren</"
 "span>"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Mezzanines &amp;amp; Platforms</span>"
+msgstr "<span class=\"text-o-color-3\">Mezzanines &amp;amp; platforms</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Pergolas &amp;amp; Canopies</span>"
+msgstr "<span class=\"text-o-color-3\">Pergola's &amp;amp; overkappingen</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<span class=\"text-o-color-3\">Powder Coating (RAL Colors)</span>"
+msgstr "<span class=\"text-o-color-3\">Poedercoating (RAL-kleuren)</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Question</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"text-o-color-3\">Precision Laser Cutting &amp;amp; TIG "
+"Welding</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">Precisielasersnijden &amp;amp; TIG-lassen</"
+"span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-3\">Structural Steel &amp;amp; Beams (IPN)</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">Constructiestaal &amp;amp; balken (IPN)</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-3\">We cut, weld, assemble and apply premium "
+"finishes with precision and care.</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">We snijden, lassen, monteren en brengen "
+"hoogwaardige afwerkingen aan met precisie en zorg.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-3\">We discuss your project, understand your "
+"requirements and develop the ideal design.</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">We bespreken je project, brengen je eisen in "
+"kaart en ontwikkelen het ideale ontwerp.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-3\">We inspect every detail before delivering and "
+"installing your finished metalwork.</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">We inspecteren elk detail voordat we je "
+"afgewerkte metaalwerk leveren en installeren.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-3\">We prepare technical drawings, 3D models, "
+"measurements and material selection.</span>"
+msgstr ""
+"<span class=\"text-o-color-3\">We bereiden technische tekeningen, 3D-"
+"modellen, metingen en de materiaalkeuze voor.</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">1</"
 "span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw vraag</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">1</"
 "span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">2</"
+"span>"
+msgstr ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">2</"
+"span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">3</"
+"span>"
+msgstr ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">3</"
+"span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">4</"
+"span>"
+msgstr ""
+"<span class=\"text-o-color-4\">0</span><span class=\"text-o-color-1\">4</"
+"span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "<span class=\"text-o-color-4\">Projects Delivered</span>"
+msgstr "<span class=\"text-o-color-4\">Opgeleverde projecten</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"btn btn-primary s_website_form_send "
+"o_translate_inline\">Send My Request</a>"
+msgstr ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"btn btn-primary s_website_form_send "
+"o_translate_inline\">Mijn aanvraag verzenden</a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"<span style=\"color: rgb(206, 198, 206);\">\n"
+"                                            <em>Fabriq is a certified "
+"company</em>\n"
+"                                        </span>"
+msgstr ""
+"<span style=\"color: rgb(206, 198, 206);\">\n"
+"                                            <em>Fabriq is een gecertificeerd "
+"bedrijf</em>\n"
+"                                        </span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span style=\"font-weight: normal;\" class=\"text-o-color-3\">Years of "
+"Experience</span>"
+msgstr ""
+"<span style=\"font-weight: normal;\" class=\"text-o-color-3\">Jaar ervaring</"
+"span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"<span style=\"font-weight: normal;\" class=\"text-o-color-4\">Client "
+"Satisfaction</span>"
+msgstr ""
+"<span style=\"font-weight: normal;\" class=\"text-o-color-4\">"
+"Klanttevredenheid</span>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -463,6 +1110,11 @@ msgid ""
 "<strong><span class=\"display-4-fs\">Metal Fabricator</span></strong><br/>"
 msgstr ""
 "<strong><span class=\"display-4-fs\">Metaalbewerker</span></strong><br/>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "<strong>About Us</strong>"
+msgstr "<strong>Over ons</strong>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -474,8 +1126,58 @@ msgstr ""
 "niet om plannen uit je tekensoftware bij te voegen."
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
-msgid "About us"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "<strong>Services</strong>"
+msgstr "<strong>Diensten</strong>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"A design engineer working on 3D CAD software and technical drawings at a "
+"computer desk inside a fabrication shop"
+msgstr ""
+"Een ontwerpingenieur die werkt met 3D CAD-software en technische tekeningen "
+"aan een computerbureau in een constructiewerkplaats"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"A showcase of our recent bespoke metalwork. <span class=\"text-o-"
+"color-1\"><strong>Cut, welded and finished in our own workshop</strong></"
+"span>, each project shows how our technical expertise brings complex custom "
+"structures to life."
+msgstr ""
+"Een overzicht van ons recente maatwerk in metaal. <span class=\"text-o-color-"
+"1\"><strong>In onze eigen werkplaats gesneden, gelast en afgewerkt</strong></"
+"span>, toont elk project hoe onze technische expertise complexe "
+"maatwerkconstructies tot leven brengt."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"A smiling secretary from the Fabriq company wearing a headset, ready to "
+"answer questions, with arms crossed"
+msgstr ""
+"Een glimlachende secretaresse van het bedrijf Fabriq met een headset op, "
+"klaar om vragen te beantwoorden, met de armen over elkaar"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"A technician inspecting a finished large metal gate structure near the "
+"loading dock of a warehouse before delivery"
+msgstr ""
+"Een technicus die een afgewerkte grote metalen poortconstructie inspecteert "
+"bij het laaddock van een magazijn voor levering"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
+msgid "About"
+msgstr "Over ons"
+
+#. module: metal_fabricator
+#: model:website.page,name:metal_fabricator.page_about_us
+msgid "About Us"
 msgstr "Over ons"
 
 #. module: metal_fabricator
@@ -490,16 +1192,6 @@ msgstr ""
 "bezorgdatum op de verkooporder)."
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid "All industries&amp;nbsp;<br/>"
-msgstr "Alle bedrijfstakken&amp;nbsp;<br/>"
-
-#. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid "All our fabrication services"
-msgstr "Al onze diensten"
-
-#. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_4_product_template
 msgid "Aluminium Bar 14*14*220"
 msgstr "Aluminiumstang 14*14*220"
@@ -510,13 +1202,23 @@ msgid "Aluminium Plate 2mm"
 msgstr "Aluminiumplaat 2 mm"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
+#: model:crm.tag,name:metal_fabricator.crm_tag_3
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Aluminum"
+msgstr "Aluminium"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "An address must be specified for a map to be embedded"
+msgstr "Er moet een adres worden opgegeven om een kaart in te sluiten"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid ""
-"As a custom metal fabricator, we specialize in creating bespoke metal "
-"solutions tailored to your exact specifications."
+"An employee working on a software program at their desk in an office setting."
 msgstr ""
-"Als fabrikant van metalen maatwerk zijn wij gespecialiseerd in metalen "
-"oplossingen die precies aan jouw specificaties voldoen."
+"Een werknemer die achter een bureau in een kantooromgeving aan een "
+"softwareprogramma werkt."
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -529,6 +1231,16 @@ msgid "Automatic Creation:"
 msgstr "Automatisch:"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Bespoke industrial metal staircase fabrication"
+msgstr "Productie van industriële metalen trappen op maat"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Bespoke welded steel construction assembly"
+msgstr "Montage van gelaste staalconstructies op maat"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid ""
 "By uploading this module's demo data, your database has been filled with a "
@@ -536,6 +1248,11 @@ msgid ""
 msgstr ""
 "Door de demodata van deze module te uploaden, is je database gevuld met een "
 "aantal contacten."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "CEO"
+msgstr "CEO"
 
 #. module: metal_fabricator
 #: model:sale.order.template.line,name:metal_fabricator.sale_order_template_line_10
@@ -575,20 +1292,19 @@ msgstr ""
 "strong> te maken."
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid "Contact us"
-msgstr "Contact"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"Close-up of two hands shaking, with a blurred 'Fabriq' company van in the "
+"background"
+msgstr ""
+"Close-up van twee handen die elkaar schudden, met op de achtergrond een "
+"onscherpe bedrijfswagen van 'Fabriq'"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid ""
-"Contact us about anything related to our company or services.<br/>\n"
-"                        We'll do our best to get back to you as soon as "
-"possible."
-msgstr ""
-"Neem contact met ons op voor alles wat met ons bedrijf of onze diensten te "
-"maken heeft.<br/>\n"
-"                        We doen ons best om zo snel mogelijk te reageren."
+#: model:website.page,name:metal_fabricator.page_contactus
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Contact Us"
+msgstr "Contact opnemen"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -607,19 +1323,24 @@ msgid "Custom Laser Cutting INOX"
 msgstr "Lasersnijden op maat INOX"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid "Custom Metal Product&amp;nbsp;<br/>"
-msgstr "Metalen product op maat&amp;nbsp;<br/>"
-
-#. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_3_product_template
 msgid "Custom Product"
 msgstr "Aangepast product"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Custom architectural metalwork structure"
+msgstr "Op maat gemaakte architecturale metaalconstructie"
+
+#. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_5
 msgid "Custom cut"
 msgstr "Gepersonaliseerd ontwerp"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Custom steel public furniture by Fabriq"
+msgstr "Stalen meubilair op maat voor de openbare ruimte van Fabriq"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -632,13 +1353,51 @@ msgid "Done"
 msgstr "Voltooid"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"Driven by craftsmanship and engineering rigor, <span class=\"text-o-"
+"color-1\">\n"
+"                                            <strong>Fabriq was founded by "
+"four experts</strong>\n"
+"                                        </span> to bring made-to-measure "
+"metalwork to life. From initial concept to the final weld, every project "
+"reflects our dedication to uncompromising quality and tailor-made precision."
+msgstr ""
+"<span class=\"text-o-color-1\"><strong>Fabriq werd opgericht door vier "
+"experts</strong></span>,\n"
+"                                            gedreven door vakmanschap en "
+"technische nauwkeurigheid\n"
+"                                        om maatwerk in metaal tot leven te "
+"brengen. Van het eerste concept tot de laatste lasnaad weerspiegelt elk "
+"project onze toewijding aan compromisloze kwaliteit en precisie op maat."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"Fabricators welding, cutting, and assembling custom metal frames on "
+"workbenches in a metalworking workshop"
+msgstr ""
+"Metaalbewerkers die op werkbanken in een metaalwerkplaats op maat gemaakte "
+"metalen frames lassen, snijden en assembleren"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
+msgid "Fabriq"
+msgstr "Fabriq"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "Fabriq: Metalwork, Made to Measure"
+msgstr "Fabriq: metaalwerk, op maat gemaakt"
+
+#. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_6
 msgid "Finish Products"
 msgstr "Producten afwerken"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
-msgid "Follow us"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
+msgid "Follow Us"
 msgstr "Volg ons"
 
 #. module: metal_fabricator
@@ -717,6 +1476,48 @@ msgstr ""
 "openstaande productieorders."
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "From Design to Installation"
+msgstr "Van ontwerp tot installatie"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid ""
+"From initial design to final installation, we combine technical expertise, "
+"precision engineering and skilled craftsmanship to deliver metalwork "
+"solutions built to last.\n"
+"                                            <br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary\">Get in Touch</a>"
+msgstr ""
+"Van het eerste ontwerp tot de uiteindelijke montage combineren we technische "
+"expertise, precisietechniek en deskundig vakmanschap om metaaloplossingen te "
+"leveren die gebouwd zijn om lang mee te gaan.\n"
+"                                            <br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary\">Contact opnemen</a>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"From initial design to final installation, we combine technical expertise, "
+"precision engineering and skilled craftsmanship to deliver metalwork "
+"solutions built to last.<br/>\n"
+"                                        <br/>\n"
+"                                        <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary\">Get in Touch</a>"
+msgstr ""
+"Van het eerste ontwerp tot de uiteindelijke installatie combineren we "
+"technische expertise, precisietechniek en vakkundig handwerk om "
+"metaaloplossingen te leveren die lang meegaan.<br/>\n"
+"                                        <br/>\n"
+"                                        <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary\">Contact opnemen</a>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid ""
 "From the <b>Inventory App</b>, you can adapt and validate all receipts or "
@@ -726,14 +1527,42 @@ msgstr ""
 "valideren."
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
-msgid "Get in touch"
-msgstr "Neem contact op"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "General Inquiry"
+msgstr "Algemene vraag"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.header_call_to_action
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
+msgid "Get in Touch"
+msgstr "Contact opnemen"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Head of Design &amp;amp; CAD Engineering"
+msgstr "Hoofd ontwerp &amp;amp; CAD-engineering"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Head of On-Site Commissioning"
+msgstr "Hoofd Inbedrijfstelling op locatie"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Head of Production &amp;amp; Fabrication"
+msgstr "Hoofd productie &amp;amp; fabricage"
+
+#. module: metal_fabricator
+#: model:website.page,name:metal_fabricator.page_home
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "Home"
 msgstr "Startpagina"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid "ISO 9001:2015 badge"
+msgstr "ISO 9001:2015-badge"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -812,6 +1641,21 @@ msgid "Invoicing"
 msgstr "Facturatie"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Jean Marchand, Head of Production & Fabrication"
+msgstr "Jean Marchand, Hoofd productie & fabricage"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Job Application"
+msgstr "Sollicitatie"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Large machined metal flanges and components"
+msgstr "Grote machinaal bewerkte metalen flenzen en onderdelen"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "Learn More"
 msgstr "Leer meer"
@@ -820,26 +1664,6 @@ msgstr "Leer meer"
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "Learn more"
 msgstr "Meer informatie"
-
-#. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
-msgid "Logo of MyCompany"
-msgstr "Logo van MijnBedrijf"
-
-#. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid ""
-"Looking for a unique metal piece? Our expertise lies in <b>custom metal "
-"products</b>, where we design and fabricate solutions for any project. "
-"Whether you need a functional <b>bike rack</b>, a stunning <b>range hood</"
-"b>, or custom <b>table legs</b>, we have the capabilities to create almost "
-"anything you can envision.<br/><br/>"
-msgstr ""
-"Op zoek naar een uniek metalen product? Wij zijn gespecialiseerd in <b>op "
-"maat gemaakte metalen producten</b>, waar we oplossingen ontwerpen en "
-"fabriceren voor elk project. Of je nu een functioneel <b>fietsenrek</b>, een "
-"prachtige <b>afzuigkap</b> of op maat gemaakte <b>tafelpoten</b> nodig hebt, "
-"wij kunnen het maken!<br/><br/>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -852,14 +1676,23 @@ msgid "Manufacturing"
 msgstr "Productie"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Map"
+msgstr "Kaart"
+
+#. module: metal_fabricator
+#: model:ir.module.module,shortdesc:base.module_metal_fabricator
 msgid "Metal Fabricator"
 msgstr "Metaalverwerkingsbedrijf"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
-msgid "MyCompany"
-msgstr "MijnBedrijf"
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"Monday - Tuesday: <span style=\"color: rgb(206, 198, 206);\">8:00 - 18:00</"
+"span>"
+msgstr ""
+"Maandag - dinsdag: <span style=\"color: rgb(206, 198, 206);\">8:00 - 18:00</"
+"span>"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -880,6 +1713,11 @@ msgstr ""
 "Dit is natuurlijk slechts een overzicht van de functies in dit pakket. Je "
 "kan gerust nieuwe apps toevoegen, demodata verwijderen/wijzigen en alles "
 "uitproberen!"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Office Hours"
+msgstr "Kantooruren"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -925,13 +1763,38 @@ msgid "Open the specific receipt or delivery."
 msgstr "Open de betreffende ontvangst of levering."
 
 #. module: metal_fabricator
+#: model:crm.tag,name:metal_fabricator.crm_tag_4
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Other / Not Sure Yet"
+msgstr "Anders / nog niet zeker"
+
+#. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_9_product_template
 msgid "Painting"
 msgstr "Schilderen"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"Planning a custom metalwork project or need a quote? Tell us about your "
+"needs and our team will get back to you as soon as possible."
+msgstr ""
+"Een project voor metaalbewerking op maat plannen of een offerte nodig? "
+"Vertel ons over je wensen en ons team neemt zo snel mogelijk contact met je "
+"op."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Precision metal fabrication project detail"
+msgstr "Projectdetail precisiemetaalbewerking"
+
+#. module: metal_fabricator
+#: model:sale.order.template,name:metal_fabricator.sale_order_template_2
+msgid "Product Template"
+msgstr "Productsjabloon"
+
+#. module: metal_fabricator
 #: model:sale.order.template.line,name:metal_fabricator.sale_order_template_line_2
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
 msgid "Products"
 msgstr "Producten"
 
@@ -941,9 +1804,14 @@ msgid "Project Management & Services"
 msgstr "Projectmanagement en diensten"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid "Project&amp;nbsp;<br/>"
-msgstr "Project&amp;nbsp;<br/>"
+#: model:sale.order.template,name:metal_fabricator.sale_order_template_1
+msgid "Project Template"
+msgstr "Projectsjabloon"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "Quality &amp;amp; Precision"
+msgstr "Kwaliteit &amp;amp; precisie"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -953,6 +1821,11 @@ msgid ""
 msgstr ""
 "Let op: De app genereert enkel een ontvangst voor fysieke goederen en niet "
 "voor diensten."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Request a Quote"
+msgstr "Offerte aanvragen"
 
 #. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_8_product_template
@@ -975,6 +1848,11 @@ msgid "Screw Box 50 4*5"
 msgstr "Doos schroeven 50 4*5"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.option_footer_scrolltop
+msgid "Scroll To Top"
+msgstr "Naar boven scrollen"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid ""
 "Select a <strong>quotation template,</strong> add the necessary products and "
@@ -984,7 +1862,13 @@ msgstr ""
 "en diensten toe."
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.footer
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Serena Henin, Head of Design & CAD Engineering"
+msgstr "Serena Henin, hoofd ontwerp & CAD-engineering"
+
+#. module: metal_fabricator
+#: model:website.page,name:metal_fabricator.page_services
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "Services"
 msgstr "Diensten"
 
@@ -998,6 +1882,17 @@ msgstr ""
 "gemaakt in een speciaal tekenprogramma."
 
 #. module: metal_fabricator
+#: model:ir.actions.server,name:metal_fabricator.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
+
+#. module: metal_fabricator
+#: model:crm.tag,name:metal_fabricator.crm_tag_2
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Stainless Steel"
+msgstr "Roestvrij staal"
+
+#. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_4
 msgid "Standard Products"
 msgstr "Standaardproducten"
@@ -1008,9 +1903,15 @@ msgid "Start by creating all your <strong>vendors</strong>"
 msgstr "Stel eerst al je <strong>leveranciers</strong> in"
 
 #. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.contactus
-msgid "Submit"
-msgstr "Indienen"
+#: model:crm.tag,name:metal_fabricator.crm_tag_1
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Steel"
+msgstr "Staal"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "Tailor-Made Solutions"
+msgstr "Oplossingen op maat"
 
 #. module: metal_fabricator
 #: model:project.project,label_tasks:metal_fabricator.project_project_1
@@ -1018,9 +1919,24 @@ msgid "Tasks"
 msgstr "Taken"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid "Technical Expertise"
+msgstr "Technische expertise"
+
+#. module: metal_fabricator
 #: model:project.project,name:metal_fabricator.project_project_1
 msgid "Template Project Management"
 msgstr "Sjabloon Projectmanagement"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus_thanks
+msgid "Thank You"
+msgstr "Bedankt"
+
+#. module: metal_fabricator
+#: model:website.page,name:metal_fabricator.page_contactus_thanks
+msgid "Thanks (Contact us)"
+msgstr "Bedankt (Neem contact op)"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1109,6 +2025,17 @@ msgstr ""
 "productieorders aangemaakt worden."
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"Thursday - Friday: <span style=\"color: rgb(206, 198, 206);\">8:00 - 18:00</"
+"span>\n"
+"                                            <br/><br/>"
+msgstr ""
+"Donderdag - vrijdag: <span style=\"color: rgb(206, 198, 206);\">8:00 - "
+"18:00</span>\n"
+"                                            <br/><br/>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid ""
 "To begin, open the <b>CRM app</b> and follow these steps to create a new "
@@ -1152,6 +2079,20 @@ msgstr "Volg deze stappen om een specifieke inkooporder te verwerken:"
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "To manage a transfer:"
 msgstr "Zo beheer je een verplaatsing:"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Tony Dupont, CEO of Fabriq"
+msgstr "Tony Dupont, CEO van Fabriq"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"Two engineers in an industrial workshop reviewing blueprints and discussing "
+"project plans over a wooden table"
+msgstr ""
+"Twee ingenieurs in een industriële werkplaats die bouwtekeningen bekijken en "
+"projectplannen bespreken aan een houten tafel"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1210,9 +2151,61 @@ msgid "Want to do more?"
 msgstr "Wil je nog meer doen?"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
+msgid ""
+"We combine craftsmanship, engineering expertise, and a passion for metalwork "
+"to create bespoke architectural solutions. From concept to completion, "
+"<strong><span class=\"text-o-color-1\">every project reflects our commitment "
+"to precision</span></strong>, quality, and timeless design."
+msgstr ""
+"We combineren vakmanschap, technische expertise en een passie voor "
+"metaalwerk om architecturale oplossingen op maat te creëren. Van concept tot "
+"oplevering: <strong><span class=\"text-o-color-1\">elk project weerspiegelt "
+"onze toewijding aan precisie</span></strong>, kwaliteit en tijdloos design."
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "Website"
 msgstr "Website"
+
+#. module: metal_fabricator
+#: model:crm.team,name:metal_fabricator.crm_team_1
+msgid "Website Inquiries"
+msgstr "Website-aanvragen"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid ""
+"Wednesday: <span style=\"color: rgb(206, 198, 206);\">8:00 - 12:00</span>"
+msgstr ""
+"Woensdag: <span style=\"color: rgb(206, 198, 206);\">8:00 - 12:00</span>"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"Welder busy welding, equipped with protective gear and a welding helmet "
+"displaying the 'Fabriq' company logo."
+msgstr ""
+"Lasser bezig met lassen, voorzien van beschermende uitrusting en een lashelm "
+"met het bedrijfslogo van 'Fabriq'."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"Welder in action, busy welding large metal components in a workshop with a "
+"shower of sparks."
+msgstr ""
+"Lasser in actie, druk bezig met het lassen van grote metalen onderdelen in "
+"een werkplaats met een vonkenregen."
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"Welder lifting the visor of their helmet and smiling at us, equipped with "
+"gloves and wearing an apron featuring the 'Fabriq' logo"
+msgstr ""
+"Lasser die het vizier van de helm optilt en naar ons glimlacht, uitgerust "
+"met handschoenen en een schort met het 'Fabriq'-logo"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1227,9 +2220,27 @@ msgstr ""
 "<b>Facturatie</b>."
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
+msgid ""
+"Whether you need rapid prototyping or full production runs, our skilled team "
+"works alongside your engineers to solve complex fabrication challenges with "
+"precision and speed.<br/>\n"
+"                                        <br/>"
+msgstr ""
+"Of je nu snelle prototyping of volledige productieseries nodig hebt, ons "
+"vakkundige team werkt samen met jouw ingenieurs om complexe productie-"
+"uitdagingen met precisie en snelheid op te lossen.<br/>\n"
+"                                        <br/>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "Work Orders"
 msgstr "Werkorders"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
+msgid "Workshop Visits"
+msgstr "Werkplaatsbezoeken"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1308,11 +2319,161 @@ msgstr ""
 "Sectoren &gt; Upgrade je pakket en vink het relevante selectievakje aan"
 
 #. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
+msgid "Younes Hakimi, Head of On-Site Commissioning"
+msgstr "Younes Hakimi, hoofd inbedrijfstelling op locatie"
+
+#. module: metal_fabricator
+#: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus_thanks
+msgid ""
+"Your request has been sent. <br/>We will get back to you shortly.<br/><br/>"
+msgstr ""
+"Je aanvraag is verzonden. <br/>We nemen zo snel mogelijk contact met je "
+"op.<br/><br/>"
+
+#. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
 msgid "about its features and capabilities."
 msgstr "over de functies en mogelijkheden van de offertecalculator."
 
-#. module: metal_fabricator
-#: model_terms:ir.ui.view,arch_db:metal_fabricator.homepage
-msgid "black and white floor tiles"
-msgstr "zwart-witte vloertegels"
+#~ msgid ""
+#~ "&amp;nbsp;For larger projects, we offer comprehensive services that "
+#~ "include <b>on-site installation</b> and meticulous project management, "
+#~ "ensuring a smooth and successful completion from start to finish."
+#~ msgstr ""
+#~ "&amp;nbsp;Voor grotere projecten bieden we uitgebreide diensten aan, "
+#~ "waaronder <b>installatie ter plaatse</b> en nauwgezet projectbeheer, "
+#~ "zodat het project van begin tot eind soepel en succesvol verloopt."
+
+#~ msgid ""
+#~ "&amp;nbsp;Our expertise extends across diverse industries. We provide "
+#~ "custom metal fabrication services for both <b>individuals</b> and "
+#~ "<b>businesses</b> in sectors like <b>agriculture</b>, <b>automotive</b>, "
+#~ "and <b>pharmaceuticals</b>, ensuring we meet the unique demands of each "
+#~ "project."
+#~ msgstr ""
+#~ "&amp;nbsp;Onze expertise strekt zich uit over diverse bedrijfstakken. Wij "
+#~ "bieden op maat gemaakte metaalbewerkingsdiensten voor zowel "
+#~ "<b>particulieren</b> als <b>bedrijven</b> in sectoren zoals <b>landbouw</"
+#~ "b>, <b>automobielindustrie</b> en <b>farmaceutica</b>, waarbij we ervoor "
+#~ "zorgen dat we aan de unieke eisen van elk project voldoen."
+
+#~ msgid ""
+#~ "<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Get your project started</a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Je project opstarten</a>"
+
+#~ msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+#~ msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Company</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw bedrijf</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw e-mail</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw naam</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Question</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw vraag</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid "About us"
+#~ msgstr "Over ons"
+
+#~ msgid "All industries&amp;nbsp;<br/>"
+#~ msgstr "Alle bedrijfstakken&amp;nbsp;<br/>"
+
+#~ msgid "All our fabrication services"
+#~ msgstr "Al onze diensten"
+
+#~ msgid ""
+#~ "As a custom metal fabricator, we specialize in creating bespoke metal "
+#~ "solutions tailored to your exact specifications."
+#~ msgstr ""
+#~ "Als fabrikant van metalen maatwerk zijn wij gespecialiseerd in metalen "
+#~ "oplossingen die precies aan jouw specificaties voldoen."
+
+#~ msgid "Contact us"
+#~ msgstr "Contact"
+
+#~ msgid ""
+#~ "Contact us about anything related to our company or services.<br/>\n"
+#~ "                        We'll do our best to get back to you as soon as "
+#~ "possible."
+#~ msgstr ""
+#~ "Neem contact met ons op voor alles wat met ons bedrijf of onze diensten "
+#~ "te maken heeft.<br/>\n"
+#~ "                        We doen ons best om zo snel mogelijk te reageren."
+
+#~ msgid "Custom Metal Product&amp;nbsp;<br/>"
+#~ msgstr "Metalen product op maat&amp;nbsp;<br/>"
+
+#~ msgid "Follow us"
+#~ msgstr "Volg ons"
+
+#~ msgid "Get in touch"
+#~ msgstr "Neem contact op"
+
+#~ msgid "Logo of MyCompany"
+#~ msgstr "Logo van MijnBedrijf"
+
+#~ msgid ""
+#~ "Looking for a unique metal piece? Our expertise lies in <b>custom metal "
+#~ "products</b>, where we design and fabricate solutions for any project. "
+#~ "Whether you need a functional <b>bike rack</b>, a stunning <b>range hood</"
+#~ "b>, or custom <b>table legs</b>, we have the capabilities to create "
+#~ "almost anything you can envision.<br/><br/>"
+#~ msgstr ""
+#~ "Op zoek naar een uniek metalen product? Wij zijn gespecialiseerd in <b>op "
+#~ "maat gemaakte metalen producten</b>, waar we oplossingen ontwerpen en "
+#~ "fabriceren voor elk project. Of je nu een functioneel <b>fietsenrek</b>, "
+#~ "een prachtige <b>afzuigkap</b> of op maat gemaakte <b>tafelpoten</b> "
+#~ "nodig hebt, wij kunnen het maken!<br/><br/>"
+
+#~ msgid "MyCompany"
+#~ msgstr "MijnBedrijf"
+
+#~ msgid "Project&amp;nbsp;<br/>"
+#~ msgstr "Project&amp;nbsp;<br/>"
+
+#~ msgid "Submit"
+#~ msgstr "Indienen"
+
+#~ msgid "black and white floor tiles"
+#~ msgstr "zwart-witte vloertegels"

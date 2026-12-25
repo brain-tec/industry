@@ -19,7 +19,6 @@
             <value eval="{'prevent_sale': True}"/>
         </function>
     </data>
-
     <!-- House Keeping -->
     <!-- Module setting -->
     <record id="x_setting_field_house_keeping" model="ir.model.fields">
@@ -28,6 +27,7 @@
         <field name="model_id" ref="base_setup.model_res_config_settings"/>
         <field name="name">x_module_house_keeping</field>
         <field name="store" eval="True"/>
+        <field name="depends">create_date</field>
         <field name="compute"><![CDATA[
 self['x_module_house_keeping'] = self.env.user.has_group('booking_engine.group_house_keeping')
 ]]></field>
@@ -40,7 +40,6 @@ for to_unarchive in [
     'automation_on_check_out',
     'automation_on_task_stage_clean',
     'automation_on_task_stage_ready',
-    'automation_on_task_stage_modified',
     'ir_cron_house_keeping_daily_update',
 ]:
     env.ref(f'booking_engine.{to_unarchive}')['active'] = True
@@ -77,7 +76,6 @@ for to_archive in [
     'automation_on_check_out',
     'automation_on_task_stage_clean',
     'automation_on_task_stage_ready',
-    'automation_on_task_stage_modified',
     'ir_cron_house_keeping_daily_update',
 ]:
     env.ref(f'booking_engine.{to_archive}')['active'] = False
@@ -160,6 +158,7 @@ self['x_setting_approvers'] = self.env['ir.config_parameter'].get_bool('booking_
         <field name="model_id" ref="base_setup.model_res_config_settings"/>
         <field name="name">x_setting_steering</field>
         <field name="store" eval="True"/>
+        <field name="depends">create_date</field>
         <field name="compute"><![CDATA[
 self['x_setting_steering'] = self.env['ir.config_parameter'].get_bool('booking_engine.x_steering_setting', False)
 ]]></field>
@@ -347,7 +346,6 @@ self['x_setting_automated_assignment'] = self.env['ir.config_parameter'].get_boo
 cloc_entries = [
     'x_time_allocated_today_field_resource_resource',
     'x_cleaning_points_field_resource_resource',
-    'server_action_assign_house_keeping_tasks',
 ]
 env['ir.config_parameter'].set_bool('booking_engine.x_automated_assignment_setting', bool(record.x_setting_automated_assignment))
 if record.x_setting_automated_assignment:
@@ -452,4 +450,5 @@ else:
             </xpath>
         </field>
     </record>
+   
 </odoo>

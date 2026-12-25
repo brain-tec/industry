@@ -9,26 +9,53 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 18:34+0000\n"
-"PO-Revision-Date: 2026-04-04 12:46+0000\n"
+"POT-Creation-Date: 2026-12-10 17:42+0000\n"
+"PO-Revision-Date: 2026-12-15 12:59+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-"
-"s19-2/3pl_logistic_company/es/>\n"
+"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s20-1/"
+"3pl_logistic_company/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid ""
-"&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Contact us</a>"
-msgstr ""
-"&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Contacta con nosotros</a>"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "&amp;gt; 250"
+msgstr "&amp;gt; 250"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: 3pl_logistic_company
+#: model:website,contact_us_link_url:3pl_logistic_company.website_industry
+#: model:website.page,url:3pl_logistic_company.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_privacy
+msgid "/privacy"
+msgstr "/privacy"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_services
+msgid "/services"
+msgstr "/services"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "1000+ shipments / day"
+msgstr "Más de 1000 envíos al día"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "20 – 100 shipments / day"
+msgstr "20 a 100 envíos al día"
 
 #. module: 3pl_logistic_company
 #: model:spreadsheet.dashboard.group,name:3pl_logistic_company.spreadsheet_dashboard_group_3pl
@@ -41,16 +68,202 @@ msgid "3PL Data"
 msgstr "3PL - Datos"
 
 #. module: 3pl_logistic_company
+#: model:ir.module.module,shortdesc:base.module_3pl_logistic_company
+msgid "3PL Logistic Company"
+msgstr "Empresa logística 3PL"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.server_action_account_move_create_next
 msgid "3PL Logistic Company: Invoice - create next action"
 msgstr "Empresa de logística 3PL: Factura - crear siguiente acción"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "501 – 1000 shipments / day"
+msgstr "501 a 1000 envíos al día"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Get Started <span class=\"fa fa-angle-right ms-2\"/></a>"
+"<a class=\"mb-2 o_translate_inline o_animate o_anim_fade_in btn btn-lg btn-"
+"primary\" href=\"/contactus#Form-Aside2\" style=\"animation-delay: 0.3s;\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">REQUEST A QUOTE</span>\n"
+"                                            </a>"
 msgstr ""
+"<a class=\"mb-2 o_translate_inline o_animate o_anim_fade_in btn btn-lg btn-"
+"primary\" href=\"/contactus#Form-Aside2\" style=\"animation-delay: 0.3s;\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">SOLICITAR UN PRESUPUESTO</span>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" href=\"#%23meet\">\n"
+"                                                LEARN MORE<span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" href=\"#%23meet\">\n"
+"                                                OBTENER MÁS INFORMACIÓN<span "
+"class=\"oi\" style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" "
+"href=\"#Warehousing\">\n"
+"                                                <span class=\"o_small-"
+"fs\">DISCOVER ALL SERVICES</span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" "
+"href=\"#Warehousing\">\n"
+"                                                <span class=\"o_small-fs\">"
+"DESCUBRE TODOS NUESTROS SERVICIOS</span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<a class=\"o_translate_inline mb-2 btn btn-outline-primary\" href=\"#ask-"
+"your-quotation\">\n"
+"                                                <span class=\"o_small-"
+"fs\">GET IN TOUCH </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline "
+"mb-2 btn btn-outline-secondary\" href=\"#Form-Aside\">\n"
+"                                                <span class=\"o_small-"
+"fs\">FAQ </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline mb-2 btn btn-outline-primary\" href=\"#ask-"
+"your-quotation\">\n"
+"                                                <span class=\"o_small-fs\">"
+"CONTÁCTANOS </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline mb-"
+"2 btn btn-outline-secondary\" href=\"#Form-Aside\">\n"
+"                                                <span class=\"o_small-fs\">"
+"PREGUNTAS FRECUENTES </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/\" class=\"o_footer_logo logo o-float-start-parent "
+"o_translate_inline\">\n"
+"                                            <img src=\"/web/image/"
+"3pl_logistic_company.img_custom_stockio_image_40\" alt=\"Stockio\" "
+"class=\"img-fluid float-start me-auto img o_we_custom_image "
+"o_attachment_pending_record_id\" data-format-mimetype=\"image/webp\" data-"
+"resize-width=\"690\" data-mimetype=\"image/webp\" loading=\"lazy\" "
+"style=\"width: 63% !important;\"/>\n"
+"                                        </a>"
+msgstr ""
+"<a href=\"/\" class=\"o_footer_logo logo o-float-start-parent "
+"o_translate_inline\">\n"
+"                                            <img src=\"/web/image/"
+"3pl_logistic_company.img_custom_stockio_image_40\" alt=\"Stockio\" "
+"class=\"img-fluid float-start me-auto img o_we_custom_image "
+"o_attachment_pending_record_id\" data-format-mimetype=\"image/webp\" data-"
+"resize-width=\"690\" data-mimetype=\"image/webp\" loading=\"lazy\" "
+"style=\"width: 63% !important;\"/>\n"
+"                                        </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/about-us\" class=\"o_translate_inline\">About us</a>"
+msgstr "<a href=\"/about-us\" class=\"o_translate_inline\">Sobre nosotros</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/contactus\" class=\"o_translate_inline\">Contact us</a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline\">Contacta con nosotros</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<a href=\"/contactus#ask-your-quotation\" class=\"o_translate_inline btn btn-"
+"lg btn-primary\">REQUEST A QUOTE</a>"
+msgstr ""
+"<a href=\"/contactus#ask-your-quotation\" class=\"o_translate_inline btn btn-"
+"lg btn-primary\">SOLICITAR UN PRESUPUESTO</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/services\" class=\"o_translate_inline\">Services</a>"
+msgstr "<a href=\"/services\" class=\"o_translate_inline\">Servicios</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#Warehousing\" class=\"o_translate_inline\">Warehousing</"
+"a>"
+msgstr ""
+"<a href=\"/services#Warehousing\" class=\"o_translate_inline\">"
+"Almacenamiento</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#orderfulfil\" class=\"o_translate_inline\">Order "
+"fulfilment</a>"
+msgstr ""
+"<a href=\"/services#orderfulfil\" class=\"o_translate_inline\">Procesamiento "
+"de pedidos</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#tailored\" class=\"o_translate_inline\">Tailored "
+"Services</a>"
+msgstr ""
+"<a href=\"/services#tailored\" class=\"o_translate_inline\">Servicios "
+"personalizados</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#transportation\" class=\"o_translate_inline\">Packaging</"
+"a>"
+msgstr ""
+"<a href=\"/services#transportation\" class=\"o_translate_inline\">Embalaje</"
+"a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"https://www.google.com/maps/place/Roderveldlaan+3,+2600+Antwerpen/"
+"@51.1908206,4.4359323,17z/data=!3m1!4b1!4m6!3m5!"
+"1s0x47c3f747e8c72e4d:0x3bc97852f48dedc2!8m2!3d51.1908173!4d4.4385072!"
+"16s%2Fg%2F11hbsv3wc9?"
+"entry=ttu&amp;g_ep=EgoyMDI2MDkxNS4wIKXMDSoASAFQAw%3D%3D\" "
+"class=\"o_translate_inline\" target=\"_blank\">Roderveldlaan 3, 2600 "
+"Antwerpen</a>"
+msgstr ""
+"<a href=\"https://www.google.com/maps/place/Roderveldlaan+3,+2600+Antwerpen/"
+"@51.1908206,4.4359323,17z/"
+"data=!3m1!4b1!4m6!3m5!1s0x47c3f747e8c72e4d:0x3bc97852f48dedc2!8m2!3d51.1908173!4d4.4385072!16s%2Fg%2F11hbsv3wc9?entry=ttu&amp;g_ep=EgoyMDI2MDkxNS4wIKXMDSoASAFQAw%3D%3D\" "
+"class=\"o_translate_inline\" target=\"_blank\">Roderveldlaan 3, 2600, "
+"Amberes</a>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -345,13 +558,106 @@ msgid "<b>Validate</b> to finalize the order."
 msgstr "<b>Valida</b> para finalizar el pedido."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<br/>Leverage advanced 3PL automation and real-time transparency for "
-"unparalleled efficiency and competitive advantage.<br/><br/>"
+"<br/>\n"
+"                                            <strong>Stockio takes care of "
+"your inventory operations</strong>, from receiving and storage to order "
+"processing and packaging."
 msgstr ""
-"<br/>Sácale partido a la automatización avanzada 3PL y a la visibilidad en "
-"tiempo real para trabajar de forma más eficiente competitiva.<br/><br/>"
+"<br/>\n"
+"                                            <strong>Stockio se encarga de "
+"tus operaciones de inventario</strong>, desde la recepción y el "
+"almacenamiento hasta el procesamiento de pedidos y el embalaje."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<br/>\n"
+"                                            Have a question, need a "
+"<strong>tailored logistics solution</strong>, or <strong>looking for a "
+"quotation</strong>? Our team is here to help you find the right way forward."
+msgstr ""
+"<br/>\n"
+"                                            ¿Tienes alguna pregunta, "
+"necesitas una <strong>solución logística a medida</strong> o <strong>quieres "
+"solicitar un presupuesto</strong>? Nuestro equipo está aquí para ayudarte "
+"con lo que necesites."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>Every business has different logistics requirements. Our tailored 3PL "
+"solutions adapt to your operations, from warehousing and inventory "
+"management to picking, packing, and shipping."
+msgstr ""
+"<br/>Cada empresa tiene necesidades logísticas diferentes. Nuestras "
+"soluciones 3PL a medida se adaptan a tus operaciones, desde el "
+"almacenamiento y la gestión del inventario hasta la preparación de pedidos, "
+"el embalaje y el envío."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>From warehousing to fulfillment, Stockio provides the infrastructure, "
+"technology, and expertise to <strong>simplify your supply chain</strong>."
+msgstr ""
+"<br/>Desde el almacenamiento hasta la gestión de pedidos, Stockio "
+"proporciona la infraestructura, la tecnología y la experiencia que necesitas "
+"para <strong>simplificar tu cadena de suministro</strong>."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<br/>Since <strong>1975</strong>, Stockio has been building the expertise, "
+"infrastructure, and partnerships that keep businesses moving.\n"
+"                                            <br/><br/>\n"
+"                                            Today, our <strong>European "
+"network</strong> brings together thousands of people united by a shared "
+"commitment to smarter, more reliable logistics."
+msgstr ""
+"<br/>Desde <strong>1975</strong>, Stockio ha ido desarrollando la "
+"experiencia, la infraestructura y las alianzas que mantienen a las empresas "
+"en marcha.\n"
+"                                           <br/><br/> \n"
+"                                            Hoy en día, nuestra <strong>red "
+"europea</strong> reúne a miles de personas unidas por un compromiso "
+"compartido con una logística más inteligente y fiable."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>We handle every step of your order fulfillment process,<strong> from "
+"picking and packing to shipping</strong>.<br/><br/>With reliable operations "
+"and a strategic network of warehouses across Europe, we ensure your orders "
+"reach your customers quickly and accurately."
+msgstr ""
+"<br/>Nos encargamos de cada paso de tu proceso de gestión de "
+"pedidos:<strong> preparación de pedidos, embalaje y envío</strong>.<br/><br/>"
+"Gracias a unas operaciones fiables y una red estratégica de almacenes en "
+"toda Europa, nos aseguramos de que tus pedidos lleguen a tus clientes de "
+"forma rápida y precisa."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>We handle every step of your packaging process, <strong>from product "
+"preparation and picking to packing and labeling</strong>."
+msgstr ""
+"<br/>Nos encargamos de cada paso de tu proceso de embalaje, <strong>desde la "
+"preparación del producto y el picking hasta el empaquetado y el etiquetado</"
+"strong>."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>With a wide network of over <strong>70 strategically located warehouses,"
+"</strong> we always have a solution close to your business and your "
+"customers."
+msgstr ""
+"<br/>Con una amplia red de más de <strong>70 almacenes ubicados "
+"estratégicamente,</strong> siempre tenemos una solución cerca de tu negocio "
+"y de tus clientes."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -472,79 +778,110 @@ msgstr ""
 "solicitudes de servicio y documentos descargables."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                        <span>info@yourcompany.example.com</span>"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
 msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                                            <span>info@sucompañía.ejemplo.com</"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">✅</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">✅</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">💡</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">💡</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
+msgid ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">🚀</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
+"normal\">🚀</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                                Your Logistics.<br/>\n"
+"                                                Our Playground.\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                Tu logística.<br/>\n"
+"                                                Nuestra especialidad.\n"
+"                                           </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">Are external platform and tracking links "
+"approved?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">¿Están aprobados los enlaces de seguimiento y de "
+"plataformas externas?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">Can I track my inventory in real time?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">¿Puedo hacer un seguimiento de mi inventario en "
+"tiempo real?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"flex-grow-1\">How are your goods and data secured?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">¿Cómo se protegen tus productos y datos?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">How does your fulfillment and packaging process "
+"work?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">¿Cómo funciona el proceso de preparación y "
+"embalaje?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"flex-grow-1\">What makes our 3PL services unique?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">¿Qué hace que nuestros servicios de logística "
+"sean únicos?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">What support do we offer for daily operations?</"
 "span>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
 msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
-msgid ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Info\">💡</i>"
-msgstr ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Info\">💡</i>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
-msgid ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Success\">✅</i>"
-msgstr ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Success\">✅</i>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
-msgid ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Warning\">⚠️</i>"
-msgstr ""
-"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner Warning\">⚠️</i>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
-msgid ""
-"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
-"normal\">💡</i>"
-msgstr ""
-"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
-"normal\">💡</i>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
-msgid ""
-"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
-"normal\">🚀</i>"
-msgstr ""
-"<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
-"normal\">🚀</i>"
+"<span class=\"flex-grow-1\">¿Qué asistencia ofrecemos para las operaciones "
+"diarias?</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -610,8 +947,7 @@ msgstr "<span class=\"h2-fs\">Gestiona clientes y productos 📖</span>"
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "<span class=\"h2-fs\">Manage Stock Moves 🔄</span>"
-msgstr ""
-"<span class=\"h2-fs\">Gestiona todos los movimientos de stock 🔄</span>"
+msgstr "<span class=\"h2-fs\">Gestiona todos los movimientos de stock 🔄</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -622,6 +958,136 @@ msgstr "<span class=\"h2-fs\">Gestiona presupuestos 🤝</span>"
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "<span class=\"h2-fs\">Manage your Website 🌐</span>"
 msgstr "<span class=\"h2-fs\">Gestiona tu sitio web 🌐</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    1000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    +1000<span class=\"text-"
+"o-color-1\"></span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    25<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    +25<span class=\"text-o-"
+"color-1\"></span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    70<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    +70<span class=\"text-o-"
+"color-1\"></span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    8000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    +8000<span class=\"text-"
+"o-color-1\"></span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Expertise Behind Your Operations</"
+"span><br/>\n"
+"                                            <span class=\"h2-fs text-o-"
+"color-5\">\n"
+"                                                You Grow Your Way,<br/>\n"
+"                                                We Handle the Rest\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">Experiencia detrás de tus operaciones</"
+"span><br/>\n"
+"                                            <span class=\"h2-fs text-o-color-"
+"5\">\n"
+"                                                Tú creces a tu manera<br/>\n"
+"                                                y nosotros nos encargamos "
+"del resto\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Our Partners</span><br/>\n"
+"                                            Built on Trusted Partnerships"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">Nuestros partners</span><br/>\n"
+"                                            Partners de confianza"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Why Working With Stockio?<br/></span>\n"
+"                                            <span class=\"h2-fs text-o-"
+"color-5\">A 3PL Network Built for Your Business</span>"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">¿Por qué trabajar con Stockio?<br/></"
+"span>\n"
+"                                            <span class=\"h2-fs text-o-color-"
+"5\">Una red logística externa (3PL) diseñada para tu negocio</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>\n"
+"                                                        <span class=\"text-o-"
+"color-1\">1000+</span>\n"
+"                                                    </strong>\n"
+"                                                </span><br/>\n"
+"                                                <strong>Happy partners</"
+"strong>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>\n"
+"                                                        <span class=\"text-o-"
+"color-1\">+1000</span>\n"
+"                                                    </strong>\n"
+"                                                </span><br/>\n"
+"                                                <strong>partners "
+"satisfechos</strong>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -671,6 +1137,389 @@ msgstr ""
 "                <strong>Permite que los clientes accedan al stock en tiempo "
 "real</strong>\n"
 "            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">1. Who We Are</span>"
+msgstr "<span class=\"h4-fs\">1. Quiénes somos</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">1.Antwerp<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Gateway to Northern Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">1. Amberes<br/></span>\n"
+"                                                   <span class=\"h5-fs text-"
+"o-color-1\">La puerta de entrada al norte de Europa</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">2. Information We Collect</span>"
+msgstr "<span class=\"h4-fs\">2. Información que recopilamos</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">2.Lyon<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Expanding Across Southern Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">2. Lyon<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Expansión por el sur de Europa</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">3. How We Use Your Information</span>"
+msgstr "<span class=\"h4-fs\">3. Cómo utilizamos tu información</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">3.Duisburg<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Connecting Central Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">3.Duisburgo<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Conectando Europa Central</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">4. Legal Bases for Processing</span>"
+msgstr ""
+"<span class=\"h4-fs\">4. Bases legales para el tratamiento de datos</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">5. Cookies and Similar Technologies</span>"
+msgstr "<span class=\"h4-fs\">5. Cookies y tecnologías similares</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">6. Third-Party Services</span>"
+msgstr "<span class=\"h4-fs\">6. Servicios de terceros</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Aarav Sharma</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CTO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Aarav Sharma</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CTO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Joelle Michiels</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span class=\"h4-fs text-"
+"o-color-1\" style=\"font-weight: normal;\">CFO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Joelle Michiels</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span class=\"h4-fs text-"
+"o-color-1\" style=\"font-weight: normal;\">CFO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"h4-fs\">Let's Talk Logistics</span>"
+msgstr "<span class=\"h4-fs\">Hablemos de logística</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "<span class=\"h4-fs\">Logistics Built Around Your Business</span>"
+msgstr "<span class=\"h4-fs\">Logística adaptada a tu negocio</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "<span class=\"h4-fs\">Logistics Without the Complexity</span>"
+msgstr "<span class=\"h4-fs\">Logística sin complicaciones</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Roland Durandal</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CEO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Roland Durandal</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CEO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Zoe Denamur</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CCO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Zoe Denamur</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CCO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>50+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    YEARS<br/>\n"
+"                                                    OF EXPERIENCE\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>+50</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    AÑOS<br/>\n"
+"                                                    DE EXPERIENCIA\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>70+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    WAREHOUSES<br/>\n"
+"                                                    ACROSS EUROPE\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>+70</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    ALMACENES<br/>\n"
+"                                                    EN TODA EUROPA\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>AGILITY</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>ALWAYS MOVING<br/"
+">FORWARD</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>AGILIDAD</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>AVANZANDO<br/>"
+"SIEMPRE</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>EMAIL</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@stockio.example.com\" class=\"o_translate_inline\">\n"
+"                                                    <span "
+"class=\"text-900\">info@stockio.example.com</span>\n"
+"                                                </a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>CORREO ELECTRÓNICO</"
+"strong>\n"
+"                                            </span>\n"
+"                                           <span class=\"h3-fs\"><br/></span>"
+"\n"
+"                                           <span class=\"h6-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@stockio.example.com\" class=\"o_translate_inline\">\n"
+"                                                   <span class=\"text-900\">"
+"info@stockio.example.com</span>\n"
+"                                                </a>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>Europe</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>WIDE<br/>NETWORK</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>Europa</strong>\n"
+"                                            </span>\n"
+"                                           <span class=\"h3-fs\"><br/></span>"
+"\n"
+"                                           <span class=\"o_small-fs\">\n"
+"                                                <strong>AMPLIA<br/>RED</"
+"strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>OFFICE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-"
+"fs\"><strong>ANTWERP, BELGIUM</strong></span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>OFICINA</strong>\n"
+"                                            </span>\n"
+"                                           <span class=\"h3-fs\"><br/></span>"
+"\n"
+"                                           <span class=\"o_small-fs\">"
+"<strong>AMBERES, BÉLGICA</strong></span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>PEOPLE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>OUR GREATEST<br/"
+">STRENGTH</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>PERSONAS</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>NUESTRO MAYOR<br/>"
+"VALOR</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>PHONE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-"
+"fs\"><strong>+16505550105</strong></span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>TELÉFONO</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-fs\"><strong>"
+"+16505550105</strong></span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>TRUST</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-1\"><br/></span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>PARTNERSHIPS "
+"BUILT<br/>TO LAST</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>CONFIANZA</strong>\n"
+"                                            </span>\n"
+"                                           <span class=\"h4-fs text-o-color-"
+"1\"><br/></span>\n"
+"                                           <span class=\"o_small-fs\">\n"
+"                                                <strong>ALIANZAS QUE<br/>"
+"PERDURAN</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Get in Touch</span>"
+msgstr "<span class=\"h5-fs\">Contacta con nosotros</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h5-fs\">Information Collected Automatically</span>"
+msgstr "<span class=\"h5-fs\">Información recopilada automáticamente</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h5-fs\">Information You Provide to Us</span>"
+msgstr "<span class=\"h5-fs\">Información que nos facilitas</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Logistics Built Around Your Business</span>"
+msgstr "<span class=\"h5-fs\">Logística adaptada a tu negocio</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Navigation</span>"
+msgstr "<span class=\"h5-fs\">Navegación</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Services</span>"
+msgstr "<span class=\"h5-fs\">Servicios</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -767,8 +1616,8 @@ msgstr ""
 "                la gestión de palés y el transporte. Puedes gestionar sin "
 "esfuerzo el stock de los clientes, programar\n"
 "                movimientos, garantizar una trazabilidad completa, optimizar "
-"la facturación y ofrecer a los clientes <font class=\"text-o-"
-"color-5\">visibilidad del stock en tiempo real.</font></span>\n"
+"la facturación y ofrecer a los clientes <font class=\"text-o-color-5\">"
+"visibilidad del stock en tiempo real.</font></span>\n"
 "            <br/>"
 
 #. module: 3pl_logistic_company
@@ -869,64 +1718,368 @@ msgstr ""
 "            <br/>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"o_force_ltr\">+1 650-555-0105</span>"
+msgstr "<span class=\"o_force_ltr\">+1 650-555-0105</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Paul Dawson</"
+"strong><br/>\n"
+"                                                        <span class=\"text-"
+"muted\">CEO of Verdanis</span>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Paul Dawson</"
+"strong><br/>\n"
+"                                                        <span class=\"text-"
+"muted\">CEO de Verdanis</span>\n"
+"                                                    </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <em>\"Outsourcing "
+"Verdanis’ inventory management to Stockio was one of the best decisions we "
+"made. Their expertise has streamlined our operations, improved efficiency, "
+"and allowed us to focus more on growing our business\".</em>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <em>«Externalizar la "
+"gestión de inventario de Verdanis con Stockio fue una de las mejores "
+"decisiones que hemos tomado. Su experiencia ha optimizado nuestras "
+"operaciones, mejorado la eficiencia y nos ha permitido centrarnos más en el "
+"crecimiento de nuestro negocio».</em>\n"
+"                                                </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    <span style=\"color: "
+"rgba(33, 37, 41, 0.64);\">\n"
+"                                                        Fields marked with * "
+"are required.\n"
+"                                                    </span>\n"
+"                                                </strong>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    <span style=\"color: rgba"
+"(33, 37, 41, 0.64);\">\n"
+"                                                        Los campos marcados "
+"con * son obligatorios.\n"
+"                                                    </span>\n"
+"                                                </strong>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"oi\" data-icon=\"send\"/> Send"
+msgstr "<span class=\"oi\" data-icon=\"send\"/> Enviar"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>1M+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>YEARLY TRANSACTIONS</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                               <span class=\"h3-fs\">\n"
+"                                                    <strong>Más de 1 millón</"
+"strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                           <span class=\"o_small-fs\">\n"
+"                                                <strong>DE TRANSACCIONES AL "
+"AÑO</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>500k</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>INVENTORY MOVES / "
+"YEAR</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                               <span class=\"h3-fs\">\n"
+"                                                    <strong>500.000</strong>"
+"\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                           <span class=\"o_small-fs\">\n"
+"                                                <strong>MOVIMIENTOS DE "
+"INVENTARIO AL AÑO</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>70+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>WAREHOUSES</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>+70</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>ALMACENES</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Business Sector</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Sector empresarial</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company Name</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre de la empresa</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Company Size</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Tamaño de la empresa</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Daily Order Volume</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">              *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Volumen diario de pedidos</span>"
+"\n"
+"                                                               <span "
+"class=\"s_website_form_mark\">              *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Correo</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Mensaje</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Asunto</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Company</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\" style=\"font-size: 36px;\">Warehousing</"
+"span><br/>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Close to Your Business, Wherever You Grow</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su empresa</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\" style=\"font-size: 36px;\">Almacenamiento</"
+"span><br/>\n"
+"                                           <span class=\"h4-fs text-o-color-"
+"5\">Cerca de tu negocio</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">\n"
+"                                        Our Three Strategic Hubs Connecting "
+"Europe<br/>\n"
+"                                    </span>\n"
+"                                    <span class=\"text-black\">\n"
+"                                        <span style=\"font-weight: normal; "
+"font-size: 32px;\">\n"
+"                                            Through Antwerp and Our Two "
+"Other Strategic Hubs\n"
+"                                        </span>\n"
+"                                    </span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su correo electrónico</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">\n"
+"                                        Nuestros tres centros estratégicos "
+"que conectan Europa<br/>\n"
+"                                    </span>\n"
+"                                   <span class=\"text-black\">\n"
+"                                        <span style=\"font-weight: normal; "
+"font-size: 32px;\">\n"
+"                                            A través de Amberes y nuestros "
+"otros dos centros estratégicos\n"
+"                                        </span>\n"
+"                                    </span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">50+ Years</span><br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">of Experience</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su nombre</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">Más de 50 años</span><br/>\n"
+"                                           <span class=\"text-o-color-5\">de "
+"experiencia</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "<span class=\"text-o-color-1\">About Us</span>"
+msgstr "<span class=\"text-o-color-1\">Sobre nosotros</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Question</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">Ask Your Quotation<br/></span>\n"
+"                                    <span class=\"h4-fs text-black\">Or Get "
+"in Touch With Our Team for Any Other Questions</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">Solicita tu presupuesto<br/></span>\n"
+"                                   <span class=\"h4-fs text-black\">O ponte "
+"en contacto con nuestro equipo si tienes otras preguntas</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"text-o-color-1\">Contact Us</span>"
+msgstr "<span class=\"text-o-color-1\">Contacta con nosotros</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"text-o-color-1\">FAQ<br/></span>\n"
+"                                            <span class=\"h4-fs text-"
+"black\">Frequently Asked Questions</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">FAQ<br/></span>\n"
+"                                            <span class=\"h4-fs text-black\">"
+"Preguntas frecuentes</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"text-o-color-1\">Meet the Executive Team<br/></span>\n"
+"                                    <span style=\"font-size: 32px;\" "
+"class=\"text-o-color-5\">\n"
+"                                        Led by Passion. Driven by "
+"Ambition<br/><br/>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"text-o-color-1\">Conoce al equipo ejecutivo<br/></span>\n"
+"                                    <span style=\"font-size: 32px;\" "
+"class=\"text-o-color-5\">\n"
+"                                        Nos guía la pasión. Nos impulsa la "
+"ambición<br/><br/>\n"
+"                                    </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"text-o-color-1\">Privacy Policy</span>"
+msgstr "<span class=\"text-o-color-1\">Política de privacidad</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "<span class=\"text-o-color-1\">Services</span>"
+msgstr "<span class=\"text-o-color-1\">Servicios</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Fulfilment</span>"
+msgstr "<span style=\"font-size: 18px;\">Gestión</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Packaging</span>"
+msgstr "<span style=\"font-size: 18px;\">Embalaje</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Tailored</span>"
+msgstr "<span style=\"font-size: 18px;\">Personalizado</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Warehousing</span>"
+msgstr "<span style=\"font-size: 18px;\">Almacenaje</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -935,11 +2088,43 @@ msgstr ""
 "<span style=\"font-size: 21px;\">Aplicación de código de barras</span> 🤳"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
 msgid ""
-"<span style=\"font-weight: normal;\">Your Logistics, Perfected.</span>\n"
-"                  <br/>"
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Order "
+"Fulfilment<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Every Order, Delivered With Precision</span>"
 msgstr ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Preparación de "
+"pedidos<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Cada pedido, entregado con precisión</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Packaging<br/></"
+"span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Fast, Efficient, and Reliable Packaging</span>"
+msgstr ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Embalaje<br/></"
+"span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Embalaje rápido, eficiente y fiable</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Tailored "
+"Services<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Fulfillment Solutions Built Around Your Business</span>"
+msgstr ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Servicios a "
+"medida<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Soluciones de cumplimiento adaptadas a tu negocio</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -954,9 +2139,56 @@ msgstr ""
 "            </strong>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<strong><br/>With over 50 years of experience</strong>, Stockio combines "
+"strategic warehouse locations across Europe with a <strong>strong presence "
+"near Antwerp and Rotterdam, two of Europe’s key logistics hubs and gateways "
+"to global trade</strong>."
+msgstr ""
+"<strong><br/>Con más de 50 años de experiencia</strong>, Stockio combina "
+"ubicaciones estratégicas de almacenes en toda Europa con una <strong>fuerte "
+"presencia cerca de Amberes y Róterdam, dos de los centros logísticos clave "
+"de Europa y puertas de entrada al comercio mundial</strong>."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "<strong>Accounting made easy 🧮</strong>"
 msgstr "<strong>Contabilidad simplificada 🧮</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Consent:</strong> where you have given us permission to process your "
+"information for a specific purpose."
+msgstr ""
+"<strong>Consentimiento:</strong> cuando nos has dado permiso para tratar tu "
+"información con un fin específico."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<strong>Email:</strong>"
+msgstr "<strong>Correo electrónico:</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<strong>From warehousing to fulfillment, we simplify your logistics so you "
+"can focus on growing your business</strong>"
+msgstr ""
+"<strong>Desde el almacenamiento hasta la preparación de pedidos, "
+"simplificamos tu logística para que puedas centrarte en hacer crecer tu "
+"negocio</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<strong>From warehousing to packaging, we simplify your logistics so you can "
+"focus on growing your business</strong>"
+msgstr ""
+"<strong>Desde el almacenamiento hasta el embalaje, simplificamos tu "
+"logística para que puedas centrarte en hacer crecer tu negocio</strong>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -969,10 +2201,111 @@ msgid "<strong>Inbound</strong>"
 msgstr "<strong>Entrante</strong>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<strong>Last updated: October 7, 2026</strong>"
+msgstr "<strong>Última actualización: 7 de octubre de 2026</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Legal obligations:</strong> when we are required to process or "
+"retain information to comply with applicable laws."
+msgstr ""
+"<strong>Obligaciones legales:</strong> cuando estamos obligados a tratar o "
+"conservar información para cumplir con las leyes aplicables."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Legitimate interests:</strong> when processing is necessary for "
+"purposes such as improving our services, maintaining security, or preventing "
+"fraud, provided that these interests do not override your rights."
+msgstr ""
+"<strong>Intereses legítimos:</strong> cuando el tratamiento es necesario "
+"para fines como la mejora de nuestros servicios, el mantenimiento de la "
+"seguridad o la prevención del fraude, siempre que estos intereses no "
+"prevalezcan sobre tus derechos."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<strong>Our purpose is to simplify the complex</strong>. We empower "
+"businesses with connected supply chain solutions, human expertise, and the "
+"flexibility to grow in an ever-changing world."
+msgstr ""
+"<strong>Nuestro objetivo es simplificar lo complejo</strong>. Potenciamos a "
+"las empresas con soluciones de cadena de suministro conectadas, experiencia "
+"humana y la flexibilidad para crecer en un mundo en constante cambio."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Performance of a contract:</strong> when processing is necessary to "
+"provide the services you requested."
+msgstr ""
+"<strong>Cumplimiento de un contrato:</strong> cuando el tratamiento es "
+"necesario para prestar los servicios solicitados."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio employee working in the warehouse, scanning boxes to track "
+"inventory and manage stock efficiently."
+msgstr ""
+"Un empleado de Stockio trabajando en el almacén, escaneando cajas para "
+"realizar el seguimiento del inventario y gestionar las existencias de manera "
+"eficiente."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio team member and a colleague discussing inventory management on a "
+"laptop during a meeting in a modern office."
+msgstr ""
+"Un miembro del equipo de Stockio y un compañero hablando sobre la gestión de "
+"inventario desde un portátil durante una reunión en una oficina moderna."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio warehouse employee wearing a high-visibility vest seals a "
+"cardboard box with branded packing tape, surrounded by pallets of inventory "
+"and warehouse shelving."
+msgstr ""
+"Un empleado de almacén de Stockio con un chaleco de alta visibilidad sella "
+"una caja de cartón con cinta de embalar de la marca, rodeado de palés de "
+"inventario y estanterías de almacén."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"A dynamic warehouse and logistics scene that reflects Stockio’s reliable "
+"handling, efficient storage, and smooth end-to-end fulfillment."
+msgstr ""
+"Una escena dinámica de almacén y logística que refleja la gestión fiable, el "
+"almacenamiento eficiente y la fluidez en el cumplimiento de principio a fin "
+"de Stockio."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "A group of 3 worker, 2 sitting, one standing and asking for information"
+msgstr ""
+"Un grupo de 3 trabajadores, 2 sentados y uno de pie pidiendo información"
+
+#. module: 3pl_logistic_company
 #: model_terms:sale.order.template,note:3pl_logistic_company.sale_order_template_1
 msgid "A monthly invoice will be generated using actual, collected data."
 msgstr ""
 "Se generará una factura mensual utilizando los datos reales recopilados."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A red plastic box containing inventory items being transported through the "
+"warehouse."
+msgstr ""
+"Una caja de plástico roja que contiene artículos de inventario mientras se "
+"transporta por el almacén."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -982,6 +2315,16 @@ msgid ""
 msgstr ""
 "Tienes disponible un informe específico para ver tu ocupación basada en "
 "suscripciones."
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_about_us
+msgid "About us"
+msgstr "Sobre nosotros"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Account information"
+msgstr "Información de la cuenta"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1016,14 +2359,75 @@ msgstr ""
 "            propia oportunidad."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Altura"
+msgstr "Altura"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "An animatede gif showing the importance of Antwerp's hub in Europe."
+msgstr ""
+"Un GIF animado que muestra la importancia del centro logístico de Amberes en "
+"Europa."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Any other information you voluntarily submit through the website"
+msgstr ""
+"Cualquier otra información que envíes voluntariamente a través del sitio web"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"At Stockio, we respect your privacy and are committed to protecting your "
+"personal data. This Privacy Policy explains what information we collect, how "
+"we use it, how we protect it, and what rights you have regarding your "
+"personal data."
+msgstr ""
+"En Stockio, respetamos tu privacidad y nos comprometemos a proteger tus "
+"datos personales. Esta política de privacidad explica qué información "
+"recopilamos, cómo la usamos, cómo la protegemos y qué derechos tienes en "
+"relación con tus datos personales."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Aurelia"
+msgstr "Aurelia"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Aurora"
+msgstr "Aurora"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
 msgid "Available quantity"
 msgstr "Cantidad disponible"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Billing or transaction information"
+msgstr "Información de facturación o transacciones"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Black forklift truck with a warehouse operator wearing a high-visibility "
+"vest, illustrating over 50 years of experience in materials handling."
+msgstr ""
+"Carretilla elevadora negra con un operario de almacén que lleva un chaleco "
+"de alta visibilidad, lo que ilustra más de 50 años de experiencia en la "
+"manipulación de materiales."
+
+#. module: 3pl_logistic_company
 #: model:uom.uom,name:3pl_logistic_company.uom_uom_29
 msgid "Box"
 msgstr "Caja"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Browser type and version"
+msgstr "Tipo y versión del navegador"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1051,6 +2455,15 @@ msgid ""
 msgstr ""
 "Al subir los datos de demostración de este módulo, tu base de datos \n"
 "            ahora tiene algunos contactos."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"By using the Stockio website and services, you acknowledge the practices "
+"described in this Privacy Policy."
+msgstr ""
+"Al utilizar el sitio web y los servicios de Stockio, confirmas que aceptas "
+"las prácticas descritas en esta política de privacidad."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1082,30 +2495,29 @@ msgstr "Haz clic en el botón «<b>Crear siguiente</b>» en esa factura."
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Click the gear icon (⚙️) and choose <b>\"Grant portal access.\"</b>"
 msgstr ""
-"Haz clic en el icono de engranaje (⚙️) y elige <b>«Conceder acceso al portal»."
-"</b>"
+"Haz clic en el icono de engranaje (⚙️) y elige <b>«Conceder acceso al portal"
+"».</b>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "Contact us"
-msgstr "Contáctenos"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Comply with applicable legal obligations"
+msgstr "Cumple con las obligaciones legales aplicables"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"Contact us about anything related to our company or services.<br/>\n"
-"                                    We'll do our best to get back to you as "
-"soon as possible."
-msgstr ""
-"Contáctenos sobre cualquier cosa relacionada con nuestra empresa o servicios."
-"<br/>\n"
-"                                    Haremos todo lo posible por responderle "
-"a la brevedad."
+#: model:website.page,name:3pl_logistic_company.page_contactus
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.header_call_to_action
+msgid "Contact Us"
+msgstr "Contacta con nosotros"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_point_id_title_field_quality_check
 msgid "Control Point Title"
 msgstr "Título del punto de control"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Countries"
+msgstr "Países"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1120,6 +2532,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Create a new internal transfer."
 msgstr "Crea un nuevo traslado interno."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Create and manage your account"
+msgstr "Crea y gestiona tu cuenta"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1192,9 +2609,50 @@ msgid "Current Occupation"
 msgstr "Ocupación actual"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Customer-focused and relationship-driven, Zoe, our CCO leads Stockio's "
+"commercial strategy. Passionate about building lasting partnerships, she "
+"connects customer needs with tailored logistics solutions that drive "
+"business growth."
+msgstr ""
+"Zoe, nuestra directora comercial, se centra en el cliente y en la gestión de "
+"relaciones para liderar la estrategia comercial de Stockio. Le apasiona "
+"crear relaciones duraderas y conecta las necesidades de los clientes con "
+"soluciones logísticas personalizadas que impulsan el crecimiento empresarial."
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_date_field_x_stock_history
 msgid "Date"
 msgstr "Fecha"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Date and time of your visit"
+msgstr "Fecha y hora de tu visita"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Depending on how you use Stockio, we may collect the following types of "
+"information:"
+msgstr ""
+"Dependiendo de cómo utilices Stockio, es posible que recopilemos los "
+"siguientes tipos de información:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Detect, prevent, and address fraud, abuse, security issues, or technical "
+"problems"
+msgstr ""
+"Detectar, prevenir y abordar fraudes, abusos, problemas de seguridad o "
+"problemas técnicos"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Device type"
+msgstr "Tipo de dispositivo"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
@@ -1222,6 +2680,16 @@ msgstr ""
 "                paquete dentro de uno más grande."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Email address"
+msgstr "Dirección de correo electrónico"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Employees"
+msgstr "Empleados"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_7
 msgid "Energy Bar"
 msgstr "Barra energética"
@@ -1245,11 +2713,6 @@ msgstr ""
 "Asegúrate de seleccionar el <b>periodo de facturación correcto</b> y "
 "especificar\n"
 "                                la <b>fecha de factura</b> adecuada."
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "Entrust your logistics to an expert!&amp;nbsp;"
-msgstr ""
 
 #. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.action_change_product_storable_lots
@@ -1293,6 +2756,11 @@ msgstr ""
 "Filtra por el cliente al que quieres cobrar y el rango de fechas pertinente."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Follow us"
+msgstr "Síguenos"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "For each category, select the appropriate <b>removal strategy</b>.\n"
@@ -1303,8 +2771,25 @@ msgstr ""
 "Para cada categoría, selecciona la <b>estrategia de salida</b> adecuada.\n"
 "                                    Si no eliges ninguna estrategia, el "
 "sistema utilizará por defecto <b>FIFO\n"
-"                                    (primero en entrar, primero en salir)</"
-"b>."
+"                                    (primero en entrar, primero en salir)</b>"
+"."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Founder and visionary leader, Roland is the driving force behind Stockio. "
+"Passionate about innovation and people, he leads the company in building "
+"smarter, more connected logistics solutions across Europe."
+msgstr ""
+"Roland, fundador y líder visionario, es la fuerza motriz detrás de Stockio. "
+"Apasionado por la innovación y las personas, dirige la empresa en el "
+"desarrollo de soluciones logísticas más inteligentes y conectadas en toda "
+"Europa."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "General usage and interaction data"
+msgstr "Datos generales de uso e interacción"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1317,6 +2802,11 @@ msgid "Goods FEFO"
 msgstr "Bienes FEFO"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Group of ten people standing on pavement from above"
+msgstr "Grupo de diez personas de pie en la acera, visto desde arriba"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_15
 msgid "Handling Charges Input"
 msgstr "Gastos de manipulación de entrada"
@@ -1325,6 +2815,11 @@ msgstr "Gastos de manipulación de entrada"
 #: model:product.template,name:3pl_logistic_company.product_template_16
 msgid "Handling Charges Output"
 msgstr "Gastos de manipulación de salida"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Happy Partners"
+msgstr "Partners satisfechos"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1344,9 +2839,20 @@ msgid "Here's how:"
 msgstr "Te explicamos cómo:"
 
 #. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Home"
+msgstr "Inicio"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_5
 msgid "Hydrate powder"
 msgstr "Polvo para hidratación"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "IP address"
+msgstr "Dirección IP"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1374,6 +2880,15 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "If it's the first time invoicing:"
 msgstr "Si se trata de la primera facturación:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"If you have any questions about this Privacy Policy or how your personal "
+"data is handled, you can contact us at:"
+msgstr ""
+"Si tienes alguna pregunta sobre esta política de privacidad o sobre cómo se "
+"tratan tus datos personales, puedes contactarnos a través de:"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1414,6 +2929,11 @@ msgid "If you've invoiced this customer before:"
 msgstr "Si ya has facturado a este cliente con anterioridad:"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Improve our website, products, and services"
+msgstr "Mejorar nuestro sitio web, productos y servicios"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "In the <b>Inventory App</b>, click on <b>Pick</b> and then <b>Create a new "
@@ -1435,8 +2955,8 @@ msgid ""
 "new one</b>\n"
 "                ."
 msgstr ""
-"En la <b>aplicación Inventario</b> haz clic en <b>Recepción</b> y después "
-"<b>Crear nuevo</b>\n"
+"En la <b>aplicación Inventario</b> haz clic en <b>Recepción</b> y después <b>"
+"Crear nuevo</b>\n"
 "                ."
 
 #. module: 3pl_logistic_company
@@ -1445,9 +2965,26 @@ msgid "In the pop-up window, click <b>\"Grant Access.\"</b>"
 msgstr "En la ventana emergente, haz clic en <b>«Conceder acceso».</b>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Information you provide when contacting us"
+msgstr "Información que nos proporcionas al contactar con nosotros"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_invoice_period_id_field_account_move
 msgid "Invoice Period"
 msgstr "Periodo de facturación"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Located along Europe’s major inland logistics corridors, our Duisburg hub "
+"supports seamless distribution across Germany and Central Europe, bringing "
+"logistics closer to key industrial and consumer markets."
+msgstr ""
+"Nuestro centro logístico de Duisburgo se encuentra en los principales "
+"corredores logísticos interiores de Europa. Su objetivo es permitir una "
+"distribución fluida por toda Alemania y Europa Central, acercando la "
+"logística a los principales mercados industriales y de consumo."
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_location_id_field_x_stock_history
@@ -1465,6 +3002,13 @@ msgid "Lot/SN"
 msgstr "Lote/número de serie"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Man scanning items in the warehouse, holding a tablet on his right hand"
+msgstr ""
+"Hombre escaneando artículos en el almacén, mientras sostiene una tablet con "
+"la mano derecha"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "Manage agreements for rented warehouse space with the <b>Subscription\n"
@@ -1472,8 +3016,8 @@ msgid ""
 "subscriptions, such as a set\n"
 "            number of pallet spots for a specific period (e.g., 3 months)."
 msgstr ""
-"Gestiona los acuerdos de alquiler de espacio del almacén con la "
-"<b>aplicación\n"
+"Gestiona los acuerdos de alquiler de espacio del almacén con la <b>"
+"aplicación\n"
 "            Suscripciones</b>. Esto te permitirá ofrecer a los clientes "
 "suscripciones de espacio fijo, como un\n"
 "            número determinado de palés durante un periodo específico (por "
@@ -1490,14 +3034,30 @@ msgid "Manutention"
 msgstr "Manutención"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "My Company"
-msgstr "Mi Compañía"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Montera"
+msgstr "Montera"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_name_field_x_fee_rate
 msgid "Name"
 msgstr "Nombre"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Narbo Furnitures"
+msgstr "Muebles Narbo"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Nexora"
+msgstr "Nexora"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Odoo"
+msgstr "Odoo"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1506,8 +3066,8 @@ msgid ""
 "entire\n"
 "                    business from your phone</b>.<br/>"
 msgstr ""
-"Odoo está totalmente integrado en una aplicación. Descárgala "
-"para<b>gestionar todo\n"
+"Odoo está totalmente integrado en una aplicación. Descárgala para<b>"
+"gestionar todo\n"
 "                    tu negocio desde el móvil</b>.<br/>"
 
 #. module: 3pl_logistic_company
@@ -1593,6 +3153,11 @@ msgid "Open the <b>Subscription app</b> and create a new subscription."
 msgstr "Abre la aplicación <b>Suscripciones</b> y crea una nueva suscripción."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Operating system"
+msgstr "Sistema operativo"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_stored_picking_type_id_field_stock_move_line
 msgid "Operation Type"
 msgstr "Tipo de operación"
@@ -1603,9 +3168,79 @@ msgid "Others"
 msgstr "Otros"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "Our solutions are custom-built to meet your exact needs.<br/><br/>"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our <strong>main hub in Antwerp </strong>is a major strategic advantage, "
+"located near one of Europe's largest ports, enabling efficient access to "
+"international trade and global supply chains."
 msgstr ""
+"Nuestro <strong>centro principal en Amberes </strong>nos ofrece una gran "
+"ventaja estratégica, al estar situado cerca de uno de los mayores puertos de "
+"Europa, lo que permite un acceso eficiente al comercio internacional y a las "
+"cadenas de suministro globales."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Our extensive 3PL network and scalable fulfillment infrastructure provide "
+"the flexibility and capacity to store, process, <strong>package and prepare "
+"goods for dispatch efficiently and reliably across European markets.</"
+"strong><br/><br/>"
+msgstr ""
+"Nuestra amplia red de proveedores externos y nuestra infraestructura de "
+"gestión de pedidos escalable proporcionan la flexibilidad y la capacidad "
+"necesarias para almacenar, procesar, <strong>embalar y preparar mercancías "
+"para su envío de forma eficiente y fiable en los mercados europeos.</strong>"
+"<br/><br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our fulfillment solutions are designed to scale with your business, giving "
+"you the flexibility and peace of mind to focus."
+msgstr ""
+"Nuestras soluciones de gestión de pedidos están diseñadas para adaptarse a "
+"tu negocio, dándote la flexibilidad y tranquilidad necesarias para centrarte "
+"en tus objetivos."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Our infrastructure is designed to scale with your business, allowing us to "
+"<strong>manage high-volume operations seamlessly</strong>, so you can focus "
+"on growing your business.<br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/services\" "
+"class=\"o_translate_inline btn btn-outline-secondary\">\n"
+"                                                <span style=\"font-weight: "
+"normal;\" class=\"h6-fs\">\n"
+"                                                    EXPLORE SERVICES\n"
+"                                                </span>\n"
+"                                            </a>"
+msgstr ""
+"Nuestra infraestructura está diseñada para adaptarse a tu negocio, lo que "
+"nos permite <strong>gestionar operaciones de gran volumen con facilidad</"
+"strong> para que puedas centrarte en hacer crecer tu negocio.<br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/services\" "
+"class=\"o_translate_inline btn btn-outline-secondary\">\n"
+"                                                <span style=\"font-weight: "
+"normal;\" class=\"h6-fs\">\n"
+"                                                    EXPLORA LOS SERVICIOS\n"
+"                                                </span>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our packaging solutions are designed to scale with your business, giving you "
+"the <strong>flexibility and efficiency</strong> to handle growing volumes "
+"while you focus on what matters most."
+msgstr ""
+"Nuestras soluciones de embalaje están diseñadas para adaptarse a tu negocio, "
+"dándote la <strong>flexibilidad y eficiencia</strong> necesarias para "
+"gestionar volúmenes cada vez más grandes mientras te centras en lo que "
+"realmente importa."
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_history_owner_id_field_x_stock_history
@@ -1635,6 +3270,11 @@ msgid "Packages"
 msgstr "Paquetes"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Pages or features you access"
+msgstr "Páginas o funciones a las que accedes"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.act_window,name:3pl_logistic_company.action_window_partner_see_products
 msgid "Partner related products view"
 msgstr "Vista de los productos relacionados al contacto"
@@ -1643,6 +3283,46 @@ msgstr "Vista de los productos relacionados al contacto"
 #: model:stock.picking.type,name:3pl_logistic_company.picking_type_pick
 msgid "Pick"
 msgstr "Pick"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Aarav Sharma, CTO"
+msgstr "Retrato de Aarav Sharma, CTO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Joelle Michiels, CFO"
+msgstr "Retrato de Joelle Michiels, CFO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Portrait of Paul Dawson, CEO of Verdanis"
+msgstr "Retrato de Paul Dawson, CEO de Verdanis"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Roland Durandal, CEO"
+msgstr "Retrato de Roland Durandal, CEO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Zoe Denamur, CCO"
+msgstr "Retrato de Zoe Denamur, CCO"
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_privacy
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Process transactions and subscriptions"
+msgstr "Procesar transacciones y suscripciones"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_product_id_field_x_stock_history
@@ -1657,6 +3337,16 @@ msgid "Products"
 msgstr "Productos"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Provide customer support"
+msgstr "Ofrecer asistencia al cliente"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Provide, operate, and maintain Stockio"
+msgstr "Proporcionar, operar y mantener Stockio"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_quantity_field_x_stock_history
 msgid "Quantity"
 msgstr "Cantidad"
@@ -1665,6 +3355,16 @@ msgstr "Cantidad"
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Quantity data is stored in this report every night."
 msgstr "Los datos de cantidad se almacenan en este informe cada noche."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Real-Time Order Visibility"
+msgstr "Visibilidad de los pedidos en tiempo real"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Referring website or source"
+msgstr "Sitio web o fuente de referencia"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1694,9 +3394,19 @@ msgid "Reserved quantity"
 msgstr "Cantidad reservada"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Respond to your questions and requests"
+msgstr "Responder a tus preguntas y solicitudes"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.product_route
 msgid "Route displaying products"
 msgstr "Ruta que muestra los productos"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Scalable Fulfillment Capacity"
+msgstr "Capacidad de preparación de pedidos escalable"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1779,6 +3489,25 @@ msgid "Select their contact in the <b>Contacts</b> app."
 msgstr "Selecciona su contacto en la aplicación <b>Contactos</b>."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Send important service-related communications"
+msgstr "Enviar comunicaciones importantes relacionadas con el servicio"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Send marketing communications where permitted and where you have provided "
+"the necessary consent"
+msgstr ""
+"Enviar comunicaciones de marketing cuando esté permitido y hayas "
+"proporcionado el consentimiento necesario"
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_services
+msgid "Services"
+msgstr "Servicios"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_2
 msgid "Shampoo"
 msgstr "Champú"
@@ -1789,9 +3518,42 @@ msgid "Soap"
 msgstr "Jabón"
 
 #. module: 3pl_logistic_company
+#: model:ir.actions.server,name:3pl_logistic_company.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia flexible"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Some cookies may be necessary for the website to function, while others may "
+"be used for analytics, personalization, or other purposes."
+msgstr ""
+"Algunas cookies pueden ser necesarias para que el sitio web funcione, "
+"mientras que otras pueden utilizarse para análisis, personalización u otros "
+"fines."
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_6
 msgid "Sports Gel"
 msgstr "Gel deportivo"
+
+#. module: 3pl_logistic_company
+#: model:sale.order.template,name:3pl_logistic_company.sale_order_template_1
+msgid "Standard Quotation"
+msgstr "Presupuesto estándar"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Start Focusing on Your Business<br/>\n"
+"                                            <span style=\"font-size: 36px;\" "
+"class=\"text-o-color-1\">We'll Handle the Rest!</span>"
+msgstr ""
+"Céntrate en tu negocio...<br/>\n"
+"                                            <span style=\"font-size: 36px;\" "
+"class=\"text-o-color-1\">¡Nosotros nos encargamos del resto!</span>"
 
 #. module: 3pl_logistic_company
 #: model:ir.actions.act_window,name:3pl_logistic_company.action_window_stock_history_list_view
@@ -1814,6 +3576,25 @@ msgid "Stock Occupation"
 msgstr "Ocupación de stock"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Stockio (\"Stockio\", \"we\", \"us\", or \"our\") operates the Stockio "
+"website and related services."
+msgstr ""
+"Stockio («Stockio», «nosotros» o «nuestro») opera el Sitio web de Stockio y "
+"servicios relacionados."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Stockio may use cookies and similar technologies to operate the website, "
+"remember preferences, understand website usage, and improve our services."
+msgstr ""
+"Stockio puede utilizar cookies y tecnologías similares para operar el sitio "
+"web, recordar tus preferencias, comprender cómo se utiliza el sitio web y "
+"mejorar nuestros servicios."
+
+#. module: 3pl_logistic_company
 #: model:stock.picking.type,name:3pl_logistic_company.picking_type_store
 msgid "Storage"
 msgstr "Almacenamiento"
@@ -1834,9 +3615,66 @@ msgid "Storage - High-Bay"
 msgstr "Almacenamiento - Gran altura"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "Submit"
-msgstr "Enviar"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Strategic European Locations"
+msgstr "Ubicaciones estratégicas en Europa"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategic and growth-focused, our CFO leads Stockio’s financial strategy. "
+"Passionate about sustainable growth, she combines financial expertise with "
+"operational insight to look for optimizations."
+msgstr ""
+"Con un enfoque estratégico y orientado al crecimiento, nuestra directora "
+"financiera lidera la estrategia financiera de Stockio. Apasionada por el "
+"crecimiento sostenible, combina su experiencia financiera con una visión "
+"operativa para buscar optimizaciones."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategically positioned at the heart of Europe’s logistics network, our "
+"Antwerp hub provides a strong base for warehousing, fulfillment and "
+"packaging across key European markets. Its proximity to the Netherlands is a "
+"real asset, offering flexibility and operational reach across the region."
+msgstr ""
+"Estratégicamente situado en el corazón de la red logística de Europa, "
+"nuestro centro de Amberes proporciona una base sólida para el "
+"almacenamiento, el cumplimiento de pedidos y el embalaje en los principales "
+"mercados europeos. Su proximidad a los Países Bajos es una gran ventaja, ya "
+"que ofrece flexibilidad y alcance operativo en toda la región."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategically positioned between Northern and Southern Europe, our Lyon hub "
+"provides a strong operational base for warehousing and fulfillment across "
+"France and neighboring markets. Its strategic location supports flexible, "
+"scalable solutions for growing businesses."
+msgstr ""
+"Nuestro centro de Lyon, estratégicamente situado entre el norte y el sur de "
+"Europa, proporciona una base operativa sólida para el almacenamiento y el "
+"cumplimiento de pedidos en Francia y los mercados vecinos. Su ubicación "
+"estratégica permite ofrecer soluciones flexibles y escalables para empresas "
+"en crecimiento."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Technology-driven and innovation-focused, Aarav Sharma leads Stockio's "
+"digital transformation. He is passionate about developing smart solutions "
+"that enhance operational efficiency and connect logistics through technology."
+msgstr ""
+"Aarav Sharma, experto en tecnología e innovación, lidera la transformación "
+"digital de Stockio. Le apasiona desarrollar soluciones inteligentes que "
+"mejoren la eficiencia operativa y conecten la logística a través de la "
+"tecnología."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Terms and Conditions"
+msgstr "Términos y condiciones"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1946,6 +3784,15 @@ msgid "There are currently no products for your account."
 msgstr "Ahora mismo no hay productos para tu cuenta."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"This information may be collected through cookies, analytics tools, logs, "
+"and similar technologies."
+msgstr ""
+"Esta información puede recopilarse mediante cookies, herramientas de "
+"análisis, registros y tecnologías similares."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "Through the portal, customers can view their current stock levels with the "
@@ -2019,6 +3866,16 @@ msgstr "Pasta de dientes"
 #: model:product.template,name:3pl_logistic_company.product_template_18
 msgid "Transport"
 msgstr "Transporte"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "Under 20 shipments / day"
+msgstr "Menos de 20 envíos al día"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Understand how users interact with Stockio"
+msgstr "Comprender cómo interactúan los usuarios con Stockio"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
@@ -2107,11 +3964,75 @@ msgstr ""
 "este informe."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Verdanis"
+msgstr "Verdanis"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Warehouses"
+msgstr "Almacenes"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
-"We handle your entire supply chain, from <b>stock management</b> and <b>on-"
-"time delivery</b> to <b>re-packaging</b> and <b>quality checks</b>.&amp;nbsp;"
+"We deliver tailored 3PL solutions that scale with your business. From custom "
+"packaging to flexible storage, we treat your supply chain as if it were our "
+"own."
 msgstr ""
+"Ofrecemos soluciones de logística externa personalizada que se adaptan al "
+"crecimiento de tu negocio. Desde embalaje a medida hasta almacenamiento "
+"flexible, tratamos tu cadena de suministro como si fuera nuestra."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"We manage the full process from receiving and storing your inventory to "
+"picking, order processing, and packaging. Our team ensures every order is "
+"handled accurately and prepared according to your requirements before "
+"leaving our warehouse."
+msgstr ""
+"Gestionamos todo el proceso, desde la recepción y el almacenamiento de tu "
+"inventario hasta la preparación de pedidos, su tramitación y su embalaje. "
+"Nuestro equipo garantiza que cada pedido se gestione con precisión y se "
+"prepare según tus requisitos antes de salir de nuestro almacén."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "We may use your personal information to:"
+msgstr "Podemos utilizar tu información personal para:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"We may work with third-party providers that help us operate Stockio and "
+"provide our services. These providers may process personal information on "
+"our behalf for purposes such as:"
+msgstr ""
+"Podemos trabajar con proveedores externos que nos ayudan a gestionar Stockio "
+"y a prestar nuestros servicios. Estos proveedores pueden tratar información "
+"personal en nuestro nombre para fines tales como:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "We only use personal information when we have a lawful basis to do so."
+msgstr ""
+"Solo utilizamos datos personales cuando contamos con una base jurídica para "
+"hacerlo."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"We provide flexible storage solutions, faster fulfillment, and scalable "
+"logistics tailored to your needs."
+msgstr ""
+"Ofrecemos soluciones de almacenamiento flexibles, una preparación de pedidos "
+"más rápida y una logística escalable adaptada a tus necesidades."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "We'd like to collaborate with you."
+msgstr "Nos gustaría colaborar contigo."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2130,6 +4051,118 @@ msgstr ""
 "y permite un\n"
 "                        seguimiento adecuado del pedido de venta y la "
 "facturación."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"When you create an account, contact us, subscribe to a service, or otherwise "
+"interact with Stockio, you may provide information such as:"
+msgstr ""
+"Cuando creas una cuenta, te pones en contacto con nosotros, te suscribes a "
+"un servicio o interactúas de cualquier otra forma con Stockio, es posible "
+"que proporciones información como:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"When you visit or use Stockio, certain information may be collected "
+"automatically, including:"
+msgstr ""
+"Cuando visitas o utilizas Stockio, es posible que se recopile cierta "
+"información de forma automática, lo que incluye:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Where applicable under data protection laws such as the GDPR, we process "
+"personal data on one or more of the following legal bases:"
+msgstr ""
+"Cuando proceda de conformidad con las leyes de protección de datos, como el "
+"RGPD, tratamos datos personales con arreglo a una o más de las siguientes "
+"bases jurídicas:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Where required by applicable law, we will ask for your consent before "
+"placing non-essential cookies on your device."
+msgstr ""
+"Cuando así lo exija la legislación aplicable, solicitaremos tu "
+"consentimiento antes de instalar cookies no esenciales en tu dispositivo."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Where we rely on consent, you may withdraw your consent at any time."
+msgstr ""
+"Cuando el tratamiento se base en tu consentimiento, podrás retirarlo en "
+"cualquier momento."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Whether you're growing your business or optimizing your supply chain, let's "
+"connect and make logistics simpler."
+msgstr ""
+"Tanto si tu negocio está creciendo como si estás optimizando tu cadena de "
+"suministro, ponte en contacto con nosotros y simplifiquemos la logística."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Whether you're scaling up, entering new markets, or optimizing your supply "
+"chain, <strong>we provide flexible fulfillment services designed around your "
+"business.</strong> Your needs, our expertise, a seamless logistics "
+"experience."
+msgstr ""
+"Tanto si estás ampliando tu negocio, entrando en nuevos mercados u "
+"optimizando tu cadena de suministro, <strong>ofrecemos servicios de "
+"cumplimiento flexibles diseñados en torno a tu empresa.</strong> Tus "
+"necesidades, nuestra experiencia y una experiencia logística impecable."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"While our client portal connects with external platform APIs and third-party "
+"tools, we are not responsible for policies on third-party websites outside "
+"our core operating agreement."
+msgstr ""
+"Aunque nuestro portal de cliente se conecta con las API de plataformas "
+"externas y herramientas de terceros, no nos hacemos responsables de las "
+"políticas de sitios web de terceros ajenos a nuestro acuerdo operativo "
+"principal."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"With a strategic network across Europe, we streamline your storage and order "
+"processing, wherever your business takes you.<br/><br/>"
+msgstr ""
+"Con una red estratégica en toda Europa, optimizamos tu almacenamiento y "
+"procesamiento de pedidos, estés donde estés.<br/><br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"With our fulfillment expertise, scalable infrastructure and connected "
+"systems, we ensure your goods are <strong>handled efficiently, accurately "
+"and reliably</strong>, even when managing large volumes."
+msgstr ""
+"Gracias a nuestra experiencia en cumplimiento, infraestructura escalable y "
+"sistemas conectados, nos aseguramos de que tus productos se <strong>"
+"gestionen de forma eficiente, precisa y fiable</strong>, incluso cuando "
+"trabajamos con grandes volúmenes."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"With reliable operations and <strong>a strategic network of warehouses "
+"across Europe</strong>, we ensure your products are <strong>packed "
+"accurately, securely and ready for dispatch</strong>."
+msgstr ""
+"Gracias a unas operaciones fiables y <strong>una red estratégica de "
+"almacenes en toda Europa</strong>, nos aseguramos de que tus productos se "
+"<strong>embalen de forma precisa, segura y estén listos para su envío</"
+"strong>."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2159,6 +4192,18 @@ msgstr ""
 "posibilidades?"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Yes. Our cloud-based WMS integrates directly <strong>with</strong> <b>Odoo</"
+"b>, giving you live visibility into stock levels, order statuses, and "
+"fulfillment activity from our warehouses."
+msgstr ""
+"Sí. Nuestro sistema de gestión de almacenes en la nube se integra "
+"directamente <strong>con</strong> <b>Odoo</b>, lo que te ofrece visibilidad "
+"en tiempo real de los niveles de stock, el estado de los pedidos y la "
+"actividad de cumplimiento de nuestros almacenes."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "You can access every installed App in your Odoo database on your main "
@@ -2179,6 +4224,17 @@ msgstr ""
 "                    proyectada para cualquier fecha futura. Recuerda que "
 "este filtro muestra la situación\n"
 "                    para una fecha concreta, no para un rango de fechas."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"You can also manage or disable cookies through your browser settings. "
+"However, disabling certain cookies may affect the functionality of the "
+"website."
+msgstr ""
+"También puedes gestionar o desactivar las cookies desde la configuración de "
+"tu navegador. Sin embargo, si desactivas ciertas cookies puede que haya un "
+"impacto en algunas funcionalidades del sitio web."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2240,19 +4296,77 @@ msgstr ""
 "correspondiente"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"You get a dedicated logistics manager alongside our operational support team "
+"to handle daily warehouse operations, inventory management."
+msgstr ""
+"Dispondrás de un gestor de logística asignado y de nuestro equipo de soporte "
+"operativo para gestionar las operaciones diarias de almacén y la gestión de "
+"inventario."
+
+#. module: 3pl_logistic_company
 #: model:portal.entry,name:3pl_logistic_company.portal_my_home_products
 msgid "Your Products"
 msgstr "Tus productos"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "brown wooden shelf on white floor tiles"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Your name"
+msgstr "Tu nombre"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Your physical inventory is stored in 24/7 monitored, secure facilities, "
+"while your digital order data is protected by enterprise-grade encryption "
+"and secure API integrations."
 msgstr ""
+"Tu inventario físico se almacena en instalaciones seguras vigiladas las 24 "
+"horas del día, los 7 días de la semana, mientras que los datos digitales de "
+"los pedidos están protegidos mediante cifrado de nivel empresarial e "
+"integraciones de API seguras."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"a warehouse corridor filled with plenty of items on the right and left "
+"shelves"
+msgstr ""
+"un pasillo de almacén lleno de artículos en las estanterías de la derecha y "
+"la izquierda"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "closeup of mail app icon on phone"
+msgstr "primer plano del icono de la aplicación de correo en un teléfono"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "container ships docked at a port terminal at night"
+msgstr ""
+"buques portacontenedores atracados en una terminal portuaria por la noche"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "info@stockio.example.com"
+msgstr "info@stockio.example.com"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "man in blue polo shirt using laptop computer"
+msgstr "hombre con un polo azul que utiliza un ordenador portátil"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_operation_type_field_stock_move_line
 msgid "operation type"
 msgstr "un tipo de operación"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "the entrance of the Duisburg Stockio Warehouse"
+msgstr "la entrada del almacén de Stockio en Duisburgo"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2360,3 +4474,106 @@ msgstr "🎓 Firma electrónica"
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "🎓 Third party carrier"
 msgstr "🎓 Transportista externo"
+
+#~ msgid ""
+#~ "&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Contact us</a>"
+#~ msgstr ""
+#~ "&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Contacta con nosotros</a>"
+
+#~ msgid ""
+#~ "<br/>Leverage advanced 3PL automation and real-time transparency for "
+#~ "unparalleled efficiency and competitive advantage.<br/><br/>"
+#~ msgstr ""
+#~ "<br/>Sácale partido a la automatización avanzada 3PL y a la visibilidad "
+#~ "en tiempo real para trabajar de forma más eficiente competitiva.<br/><br/>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                        <span>info@yourcompany.example.com</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                                            <span>info@sucompañía.ejemplo.com</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Asunto</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Company</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su empresa</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su correo electrónico</"
+#~ "span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su nombre</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Question</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid "Contact us"
+#~ msgstr "Contáctenos"
+
+#~ msgid ""
+#~ "Contact us about anything related to our company or services.<br/>\n"
+#~ "                                    We'll do our best to get back to you "
+#~ "as soon as possible."
+#~ msgstr ""
+#~ "Contáctenos sobre cualquier cosa relacionada con nuestra empresa o "
+#~ "servicios.<br/>\n"
+#~ "                                    Haremos todo lo posible por "
+#~ "responderle a la brevedad."
+
+#~ msgid "My Company"
+#~ msgstr "Mi Compañía"
+
+#~ msgid "Submit"
+#~ msgstr "Enviar"

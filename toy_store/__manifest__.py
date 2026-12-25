@@ -1,6 +1,6 @@
 {
     'name': 'Toy Store',
-    'version': '1.4',
+    'version': '1.6',
     'category': 'Retail',
     'depends': [
         'base_industry_data',

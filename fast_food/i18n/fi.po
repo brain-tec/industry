@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:09+0000\n"
+"POT-Creation-Date: 2026-12-18 18:16+0000\n"
 "PO-Revision-Date: 2026-04-11 14:11+0000\n"
 "Last-Translator: Saara Hakanen <sahak@odoo.com>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-s19-2/"
@@ -102,12 +102,9 @@ msgstr ""
 msgid ""
 "3. If you select Max Frite as a customer for your order, you can see that "
 "there is a Loyalty Program running on your Point of Sale. Every money spent "
-"provide a loyalty point, and 200 loyalty points give access to a free Combo "
-"Menu."
+"provide a loyalty point, and 200 loyalty points give access to a free Cheese "
+"burger."
 msgstr ""
-"3. Jos valitset tilauksen asiakkaaksi Max Friten, näet kassajärjestelmässä "
-"aktiivisen kanta-asiakasohjelman. Jokainen käytetty euro tuo kanta-"
-"asiakaspisteen, ja 200 pisteellä saa ilmaisen Combo-aterian."
 
 #. module: fast_food
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
@@ -259,14 +256,14 @@ msgstr ""
 "sulkemisen."
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_3
-msgid "Bank"
-msgstr "Pankki"
-
-#. module: fast_food
 #: model:planning.role,name:fast_food.planning_role_2
 msgid "Bar"
 msgstr "Palkki"
+
+#. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_3
+msgid "Bar Tender"
+msgstr ""
 
 #. module: fast_food
 #: model:product.template,name:fast_food.product_product_54_product_template
@@ -303,14 +300,14 @@ msgstr ""
 "tuotteen, kassajärjestelmän asetukset sekä esimerkkisuunnittelun."
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_4
-msgid "Cash (Restaurant)"
-msgstr "Käteinen (ravintolassa)"
-
-#. module: fast_food
 #: model:product.template,name:fast_food.product_product_56_product_template
 msgid "Cheese 250gr"
 msgstr "Juusto 250g"
+
+#. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_1
+msgid "Chef"
+msgstr ""
 
 #. module: fast_food
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
@@ -360,6 +357,11 @@ msgid ""
 msgstr ""
 "Jokainen tilaus lähetetään valmistelunäytöillesi. Jos et määritä erikseen "
 "maksupäätettä jokaiselle, ne voi maksaa suoraan verkossa."
+
+#. module: fast_food
+#: model:ir.module.module,shortdesc:base.module_fast_food
+msgid "Fast Food"
+msgstr ""
 
 #. module: fast_food
 #: model:loyalty.program,name:fast_food.loyalty_program_2
@@ -420,6 +422,11 @@ msgstr ""
 #: model:product.template,name:fast_food.product_product_57_product_template
 msgid "Ketchup 500ml"
 msgstr "Ketsuppi 500ml"
+
+#. module: fast_food
+#: model:pos.config,name:fast_food.pos_config_kiosk
+msgid "Kiosk"
+msgstr ""
 
 #. module: fast_food
 #: model:planning.role,name:fast_food.planning_role_3
@@ -582,19 +589,25 @@ msgstr ""
 "haastavaa."
 
 #. module: fast_food
+#: model:pos.config,name:fast_food.pos_config_restaurant
+msgid "Restaurant"
+msgstr ""
+
+#. module: fast_food
 #: model:product.template,name:fast_food.product_product_58_product_template
 msgid "Sanitizer 250ml"
 msgstr "Desinfiointiaine 250ml"
 
 #. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_2
 #: model:planning.role,name:fast_food.planning_role_1
 msgid "Service"
 msgstr "Palvelu"
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_1
-msgid "Sodexo Card Payment"
-msgstr "Sodexo-korttimaksu"
+#: model:ir.actions.server,name:fast_food.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr ""
 
 #. module: fast_food
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
@@ -825,3 +838,23 @@ msgstr "jos tarvitset apua! <br/>"
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
 msgid "request a demo"
 msgstr "pyydä demoa"
+
+#~ msgid ""
+#~ "3. If you select Max Frite as a customer for your order, you can see that "
+#~ "there is a Loyalty Program running on your Point of Sale. Every money "
+#~ "spent provide a loyalty point, and 200 loyalty points give access to a "
+#~ "free Combo Menu."
+#~ msgstr ""
+#~ "3. Jos valitset tilauksen asiakkaaksi Max Friten, näet "
+#~ "kassajärjestelmässä aktiivisen kanta-asiakasohjelman. Jokainen käytetty "
+#~ "euro tuo kanta-asiakaspisteen, ja 200 pisteellä saa ilmaisen Combo-"
+#~ "aterian."
+
+#~ msgid "Bank"
+#~ msgstr "Pankki"
+
+#~ msgid "Cash (Restaurant)"
+#~ msgstr "Käteinen (ravintolassa)"
+
+#~ msgid "Sodexo Card Payment"
+#~ msgstr "Sodexo-korttimaksu"

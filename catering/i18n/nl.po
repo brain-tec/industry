@@ -7,17 +7,33 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 18:44+0000\n"
-"PO-Revision-Date: 2026-04-30 07:13+0000\n"
+"POT-Creation-Date: 2026-12-10 17:54+0000\n"
+"PO-Revision-Date: 2026-12-18 16:06+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s19-3/"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/"
 "catering/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "&amp;amp; OUR MENU"
+msgstr "&amp;amp; ONS MENU"
+
+#. module: catering
+#: model:website.page,url:catering.page_our_catering
+msgid "/catering"
+msgstr "/catering"
+
+#. module: catering
+#: model:website,contact_us_link_url:catering.website_industry
+#: model:website.page,url:catering.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: catering
 #: model:project.project,name:catering.project_project_2
@@ -50,13 +66,67 @@ msgid "4Comp New Years Event"
 msgstr "4Comp Nieuwjaarsevenement"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Contact Us</a>"
+"<a class=\"o_translate_inline o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom btn btn-primary\" href=\"/catering\" data-scroll-zone-"
+"start=\"0\" data-scroll-zone-end=\"100\">DISCOVER OUR CATERING</a>"
 msgstr ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Contact</a>"
+"<a class=\"o_translate_inline o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom btn btn-primary\" href=\"/catering\" data-scroll-zone-"
+"start=\"0\" data-scroll-zone-end=\"100\">ONTDEK ONZE CATERING</a>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<a href=\"/appointment\" class=\"o_translate_inline o_animate o_anim_fade_in "
+"o_animate_both_scroll o_anim_from_bottom btn btn-secondary\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">DISCOVER OUR "
+"EXPERIENCES</a>"
+msgstr ""
+"<a href=\"/appointment\" class=\"o_translate_inline o_animate o_anim_fade_in "
+"o_animate_both_scroll o_anim_from_bottom btn btn-secondary\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">ONTDEK ONZE "
+"ERVARINGEN</a>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<a href=\"/appointment/breathtaking-cocktails-200\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">BOOK AN EXPERIENCE</a>"
+msgstr ""
+"<a href=\"/appointment/breathtaking-cocktails-200\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">BOEK EEN BELEVING</a>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<a href=\"/appointment/culinary-experience-199\" class=\"o_translate_inline "
+"o_animate o_anim_fade_in o_animate_both_scroll o_anim_from_bottom btn btn-"
+"secondary\" style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">BOOK AN "
+"EXPERIENCE</a>"
+msgstr ""
+"<a href=\"/appointment/culinary-experience-199\" class=\"o_translate_inline "
+"o_animate o_anim_fade_in o_animate_both_scroll o_anim_from_bottom btn btn-"
+"secondary\" style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">BOEK EEN "
+"ERVARING</a>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<a href=\"/appointment/local-products-discovery-201\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">BOOK AN EXPERIENCE</a>"
+msgstr ""
+"<a href=\"/appointment/local-products-discovery-201\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">BOEK EEN BELEVING</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -169,6 +239,61 @@ msgstr ""
 "beperkingen van de cateraar met betrekking tot de locatie."
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<br/><br/><br/>\n"
+"                                            <span class=\"display-1-fs text-"
+"o-color-5\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">From Our</span>\n"
+"                                                <br/>\n"
+"                                                <em>\n"
+"                                                    <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Kitchen</span>\n"
+"                                                </em>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">to Your</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Table</span>\n"
+"                                            </span>"
+msgstr ""
+"<br/><br/><br/>\n"
+"                                            <span class=\"display-1-fs text-"
+"o-color-5\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Van onze</span>\n"
+"                                                <br/>\n"
+"                                                <em>\n"
+"                                                    <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">keuken</span>\n"
+"                                                </em>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">naar jouw</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">tafel</span>\n"
+"                                            </span>"
+
+#. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid ""
 "<font class=\"text-o-color-1\"><b>The CRM &amp; Sales Apps:</b></font> "
@@ -186,36 +311,6 @@ msgstr ""
 "<font class=\"text-o-color-1\"><b>De Website-app:</b></font> Gebruik deze "
 "app als een virtuele showroom en een krachtig hulpmiddel voor het genereren "
 "van nieuwe leads."
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "<font class=\"text-o-color-1\">Cocktail</font>"
-msgstr "<font class=\"text-o-color-1\">Cocktail</font>"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"<font class=\"text-o-color-1\">Corporate Event</font>\n"
-"                      <br/>"
-msgstr "<font class=\"text-o-color-1\">Bedrijfsevenement</font> <br/>"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"<font class=\"text-o-color-1\">Reception</font>\n"
-"                      <br/>"
-msgstr ""
-"<font class=\"text-o-color-1\">Receptie</font>\n"
-"                      <br/>"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"<font class=\"text-o-color-1\">Wedding</font>\n"
-"                      <br/>"
-msgstr ""
-"<font class=\"text-o-color-1\">Bruiloft</font>\n"
-"                      <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -388,6 +483,118 @@ msgstr ""
 "    "
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-"
+"hidden\">Next slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-hidden\">"
+"Volgende dia</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Next "
+"slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Volgende "
+"dia</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-"
+"hidden\">Previous slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-hidden\">"
+"Vorige dia</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous "
+"slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Vorige "
+"dia</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                                        MAIN<br/>\n"
+"                                                        COURSES\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                        HOOFDGERECHTEN\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"display-1-fs\">CANAPÉS</span>"
+msgstr "<span class=\"display-1-fs\">HAPJES</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"display-1-fs\">DESSERTS</span>"
+msgstr "<span class=\"display-1-fs\">DESSERTS</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"display-1-fs\">STARTERS</span>"
+msgstr "<span class=\"display-1-fs\">VOORGERECHTEN</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"display-3-fs\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">\n"
+"                                                    <em>Contact</em> Us\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">\n"
+"                                                    Neem <em>contact</em> "
+"met ons op\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"display-3-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">The Archive of "
+"<em>Taste</em>\n"
+"                                        </span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Het archief van de <em>"
+"smaak</em>\n"
+"                                        </span>\n"
+"                                    </span>"
+
+#. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid "<span class=\"h1-fs\"><strong>Activities</strong></span><br/>"
 msgstr "<span class=\"h1-fs\"><strong>Activiteiten</strong></span><br/>"
@@ -431,19 +638,6 @@ msgstr ""
 ">"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"<span class=\"h3-fs\">Our approach is centered around quality and "
-"creativity. What began as a small kitchen has transformed into a catering "
-"service committed to delivering exceptional food and personalized service "
-"for every occasion.</span>"
-msgstr ""
-"<span class=\"h3-fs\">Wij richten ons op kwaliteit en creativiteit. Wat "
-"begon als een kleine keuken is uitgegroeid tot een cateringservice die "
-"uitzonderlijk eten en persoonlijke service voor elke gelegenheid voorziet.</"
-"span>"
-
-#. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid ""
 "<span class=\"h4-fs\">\n"
@@ -470,6 +664,123 @@ msgid ""
 msgstr ""
 "<span class=\"h4-fs\"><b><u>Van keuken naar evenementlocatie</u></b>\n"
 "            </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Beef Tenderloin, "
+"Bone Marrow Jus, Potato Mille-Feuille</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Ossenhaas, "
+"beenmergjus, aardappelmillefeuille</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Bluefin Tuna "
+"Crudo, Citrus, Fennel</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Crudo van "
+"blauwvintonijn, citrus, venkel</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Caramelized "
+"Turbot, Champagne Butter, Leeks</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Gekarameliseerde "
+"tarbot, champagneboter, prei</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Comté Gougère</"
+"em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Comté-gougère</"
+"em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Glazed Short "
+"Rib, Red Wine Jus, Celeriac</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Geglazuurde "
+"short rib, rodewijnjus, knolselderij</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Lobster "
+"Croquette, Saffron Aioli</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Kreeftenkroket, "
+"saffraanaioli</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Oscietra Caviar, "
+"Crème Fraîche, Blini</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Oscietrakaviaar, "
+"crème fraîche, blini</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Valrhona "
+"Chocolate, Tonka, Salted Caramel</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Valrhona-"
+"chocolade, tonka, gezouten karamel</em>\n"
+"                                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Vanilla Parfait, "
+"Raspberry, Almond Tuile</em>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>Vanilleparfait, "
+"framboos, amandeltuile</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -526,55 +837,1056 @@ msgid "<span class=\"h6-fs\">​</span><br/>"
 msgstr "<span class=\"h6-fs\"></span><br/>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
 msgid ""
-"<span class=\"s_number display-1-fs\">100+</span>\n"
-"                      <br/>\n"
-"                      <span class=\"h5-fs\">Satisfied clients</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_anim_from_bottom o_animate "
+"o_animate_on_scroll\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Planning a wedding, a corporate dinner or a private celebration? "
+"Tell us about your event and we will craft a bespoke menu around it.</span>"
 msgstr ""
-"<span class=\"s_number display-1-fs\">100+</span><br/><span class=\"h5-"
-"fs\">Tevreden klanten</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_anim_from_bottom o_animate "
+"o_animate_on_scroll\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Plan je een bruiloft, een bedrijfsdiner of een privéfeest? "
+"Vertel ons over je evenement en wij stellen er een menu op maat voor samen.</"
+"span>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid ""
-"<span class=\"s_number display-1-fs\">30h</span>\n"
-"                      <br/>\n"
-"                      <span class=\"h5-fs\">Average delivery time</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">For us, every plate is a masterpiece and quality is our "
+"unwavering mantra. From avant-garde appetizers to refined main courses, we "
+"challenge the status quo to deliver an exceptional culinary journey that "
+"transforms your event into an unforgettable memory.</span>"
 msgstr ""
-"<span class=\"s_number display-1-fs\">30u</span><br/><span class=\"h5-"
-"fs\">Gemiddelde levertijd</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Voor ons is elk bord een meesterwerk en is kwaliteit onze "
+"onwrikbare mantra. Van avant-gardistische voorgerechten tot verfijnde "
+"hoofdgerechten: we dagen de status quo uit voor een uitzonderlijke culinaire "
+"reis die jouw evenement omtovert tot een onvergetelijke herinnering.</span>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid ""
-"<span class=\"s_number display-1-fs\">4.8</span>\n"
-"                      <br/>\n"
-"                      <span class=\"h5-fs\">Customer Satisfaction Rate</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Our menu is a celebration of bold flavors and culinary "
+"excellence, meticulously crafted to elevate your most special occasions. We "
+"specialize in bespoke dining experiences that showcase the finest local "
+"products and seasonal ingredients, whether you are hosting in Brussels, "
+"across Belgium, or abroad.</span>"
 msgstr ""
-"<span class=\"s_number display-1-fs\">4,8</span>\n"
-"                      <br/>\n"
-"                      <span class=\"h5-fs\">Klantenbeoordeling</span>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">Ons menu is een ode aan uitgesproken smaken en culinaire "
+"topkwaliteit, met zorg samengesteld om je meest bijzondere gelegenheden naar "
+"een hoger niveau te tillen. We zijn gespecialiseerd in culinaire ervaringen "
+"op maat met de beste lokale producten en seizoensingrediënten, of je nu iets "
+"organiseert in Brussel, elders in België of in het buitenland.</span>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid ""
-"<strong>\n"
-"                        <font class=\"text-o-color-1\">OUR APPROACH</font>\n"
-"                      </strong>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll\" "
+"data-scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">DISCOVER MORE</"
+"span>\n"
+"                                                    <br/>"
 msgstr ""
-"<strong>\n"
-"                        <font class=\"text-o-color-1\">ONZE AANPAK</font>\n"
-"                      </strong>"
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll\" "
+"data-scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">ONTDEK MEER</span>"
+"\n"
+"                                                    <br/>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid ""
-"<strong><b>The art of making your special moments shine.</b>&amp;nbsp;</"
-"strong>&amp;nbsp;"
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">From the first canapé to the last dessert, we pair creative cooking "
+"with flawless execution to turn your gathering into a lasting memory.</"
+"span>\n"
+"                                                        <br/>"
 msgstr ""
-"<strong><b>De kunst om speciale momenten onvergetelijk te maken.</"
-"b>&amp;nbsp;</strong>&amp;nbsp;"
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">Van het eerste hapje tot het laatste dessert combineren we creatief "
+"koken met een vlekkeloze uitvoering om van je bijeenkomst een blijvende "
+"herinnering te maken.</span>\n"
+"                                                        <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">Our bartenders turn seasonal fruits, fresh herbs and craft spirits "
+"into signature cocktails that match your menu.</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">Onze bartenders verwerken seizoensfruit, verse kruiden en "
+"ambachtelijke distillaten tot kenmerkende cocktails die bij je menu passen.</"
+"span>\n"
+"                                                        <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">We partner with nearby farms and growers, building every menu "
+"around what the season has to offer.</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">We werken samen met boerderijen en telers in de buurt en stellen "
+"elk menu samen rond wat het seizoen te bieden heeft.</span>\n"
+"                                                        <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Local<br/>\n"
+"                                                            Products "
+"Discovery\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Lokale<br/>\n"
+"                                                            producten "
+"ontdekken\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointments_card_top
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 2.2113vw, "
+"400px);\">BOOK AN EXPERIENCE</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 2.2113vw, "
+"400px);\">BOEK EEN ERVARING</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">Exquisite</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.25s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">&amp;amp;</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">\n"
+"                                                    <em>Bespoke</"
+"em>&amp;nbsp;</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.75s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">Menus</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">Verfijnde</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.25s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">&amp;amp;</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">\n"
+"                                                    <em>op maat gemaakte</em>"
+"&amp;nbsp;</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.75s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">menu's</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">GET IN TOUCH</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">NEEM CONTACT OP</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">OUR CATERING</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">ONZE CATERING</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.website_calendar_index_topbar
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10;\">Choose</span>\n"
+"                    <br/>\n"
+"                    <span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.25s;"
+"\">Your</span>\n"
+"                    <br/>\n"
+"                    <em>\n"
+"                        <span class=\"o_animated_text o_animate "
+"o_anim_fade_in o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-"
+"delay: 0.5s;\">Experience</span>\n"
+"                    </em>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10;\">Kies</span>\n"
+"                    <br/>\n"
+"                    <span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">jouw</span>\n"
+"                    <br/>\n"
+"                    <em>\n"
+"                        <span class=\"o_animated_text o_animate "
+"o_anim_fade_in o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-"
+"delay: 0.5s;\">ervaring</span>\n"
+"                    </em>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Breathtaking<br/"
+">\n"
+"                                                            Cocktails\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            "
+"Adembenemende<br/>\n"
+"                                                            cocktails\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Culinary<br/>\n"
+"                                                            Experience\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Culinaire<br/>\n"
+"                                                            beleving\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            Memorable<br/>\n"
+"                                                            Celebrations\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            "
+"Onvergetelijke<br/>\n"
+"                                                            feesten\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"animation-delay: 0.25s; --wanim-intensity: "
+"10;\">We elevate your most cherished occasions into extraordinary events, "
+"ensuring every celebration is a refined experience tailored to your unique "
+"story.</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"animation-delay: 0.25s; --wanim-intensity: "
+"10;\">We tillen je meest dierbare gelegenheden naar buitengewone evenementen "
+"en zorgen ervoor dat elk feest een verfijnde ervaring is, afgestemd op jouw "
+"unieke verhaal.</span>\n"
+"                                                        <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                                <a href=\"/catering#menu\" "
+"class=\"o_translate_inline\">\n"
+"                                                    DISCOVER MORE<br/>\n"
+"                                                    <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                                </a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                                <a href=\"/catering#menu\" "
+"class=\"o_translate_inline\">\n"
+"                                                    ONTDEK MEER<br/>\n"
+"                                                    <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                                </a>\n"
+"                                            </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointments_card_top
+msgid ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                            <a href=\"/"
+"appointment#experience\" class=\"o_translate_inline\">\n"
+"                                                DISCOVER MORE<br/>\n"
+"                                                <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                            </a>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                            <a href=\"/"
+"appointment#experience\" class=\"o_translate_inline\">\n"
+"                                                ONTDEK MEER<br/>\n"
+"                                                <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                            </a>\n"
+"                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"o_small-fs text-o-color-1\"><a href=\"/contactus#contact\" "
+"class=\"o_translate_inline\">DISCOVER MORE<br/><img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/></a></span>"
+msgstr ""
+"<span class=\"o_small-fs text-o-color-1\"><a href=\"/contactus#contact\" "
+"class=\"o_translate_inline\">ONTDEK MEER<br/><img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/></a></span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in\" style=\"animation-delay: 0.75s;\">WE CARE FOR "
+"EVERY DETAIL</span>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in\" style=\"animation-delay: 0.75s;\">WE ZORGEN VOOR "
+"ELK DETAIL</span>\n"
+"                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                        <br/>\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">OUR VENUES</span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                        <br/>\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">ONZE LOCATIES</span>\n"
+"                                    </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs\">A refined classic with a silky finish.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Een verfijnde klassieker met een zijdezachte "
+"afdronk.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs\">Clean, bright, and beautifully balanced.</span>"
+msgstr "<span class=\"o_small-fs\">Zuiver, fris en prachtig in balans.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"o_small-fs\">Creamy, fruity, and delicately crisp.</span>"
+msgstr "<span class=\"o_small-fs\">Romig, fruitig en subtiel krokant.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"o_small-fs\">Crisp, delicate, and elegant.</span>"
+msgstr "<span class=\"o_small-fs\">Fris, verfijnd en elegant.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"o_small-fs\">Dark, smooth, and elegantly balanced.</span>"
+msgstr "<span class=\"o_small-fs\">Donker, zacht en elegant in balans.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs\">Deeply flavorful, tender, and indulgent.</span>"
+msgstr "<span class=\"o_small-fs\">Rijk van smaak, mals en verrukkelijk.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "<span class=\"o_small-fs\">Light, warm, and deeply savory.</span>"
+msgstr "<span class=\"o_small-fs\">Licht, warm en intens hartig.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs\">Silky fish with a rich, refined sauce.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Zijdezachte vis met een rijke, verfijnde saus.</"
+"span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid ""
+"<span class=\"o_small-fs\">Slow-cooked, glossy, and deeply comforting.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Langzaam gegaard, glanzend en intens "
+"hartverwarmend.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_field_description small form-text text-"
+"muted\">We typically respond within 1-2 business days.</span>"
+msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">"
+"We reageren doorgaans binnen 1-2 werkdagen.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">Bedrijf</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">E-mail</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Bericht</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Naam</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We partner directly "
+"with the region's most dedicated artisans and farmers to source seasonal "
+"ingredients and handcrafted goods at their peak.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We werken rechtstreeks "
+"samen met de meest toegewijde ambachtslieden en boeren uit de regio om "
+"seizoensgebonden ingrediënten en ambachtelijke producten op hun best in te "
+"kopen.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Every service is built "
+"on exclusive local partnerships, blending genuine regional heritage with "
+"meticulous precision.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Elke service is "
+"gebaseerd op exclusieve lokale samenwerkingen, waarbij authentiek regionaal "
+"erfgoed wordt gecombineerd met nauwgezette precisie.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We focus on direct "
+"sourcing and expert craftsmanship to create a sophisticated atmosphere that "
+"reflects the true story of our terroir.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We richten ons op "
+"directe inkoop en vakmanschap om een verfijnde sfeer te creëren die het ware "
+"verhaal van ons terroir weerspiegelt.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We harmonize our "
+"commitment to authenticity with your unique requirements to deliver a "
+"precisely curated result.</span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We stemmen onze "
+"toewijding aan authenticiteit af op je unieke wensen om een zorgvuldig "
+"samengesteld resultaat te leveren.</span>\n"
+"                                    </span>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">A private bar and "
+"lounge corner for welcome drinks and late-night cocktails.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Een privébar en "
+"loungehoek voor welkomstdrankjes en cocktails tot in de late uurtjes.</span>"
+"\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We partner directly "
+"with the region's most dedicated artisans and farmers to source seasonal "
+"ingredients and handcrafted goods at their peak.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We werken rechtstreeks "
+"samen met de meest toegewijde ambachtslieden en boeren uit de regio om "
+"seizoensingrediënten en ambachtelijke producten op hun allerbest te "
+"selecteren.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Wine pairings from "
+"small Belgian and French estates.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Bijpassende wijnen van "
+"kleine Belgische en Franse wijndomeinen.</span>\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">An open kitchen, so "
+"your guests can follow every course from the pass to the plate.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Een open keuken, zodat "
+"je gasten elke gang van de pas tot op het bord kunnen volgen.</span>\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Every service is built "
+"on exclusive local partnerships, blending genuine regional heritage with "
+"meticulous precision.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Elke service is "
+"gebaseerd op exclusieve lokale samenwerkingen, waarbij echt regionaal "
+"erfgoed wordt gecombineerd met uiterste precisie.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Hosts up to 120 guests "
+"for a seated dinner, or 200 for a standing reception.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Geschikt voor maximaal "
+"120 gasten voor een zittend diner, of 200 voor een staande receptie.</span>\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Oak tables, linen and "
+"tableware made by local craftsmen, laid out to your floor plan.</span>\n"
+"                                </span>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Eiken tafels, linnen en "
+"servies gemaakt door lokale ambachtslieden, opgesteld volgens je zaalplan.</"
+"span>\n"
+"                                </span>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Our chefs finish and "
+"present every dish at the table.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Onze chefs werken elk "
+"gerecht aan tafel af en presenteren het daar.</span>\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Seats up to 40 guests, "
+"around a single chef's table or at smaller tables.</span>\n"
+"                                </span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Geschikt voor maximaal "
+"40 gasten, rond één grote chef's table of aan kleinere tafels.</span>\n"
+"                                </span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Tasting menus written "
+"each season with our partner farmers and producers.</span>\n"
+"                                </span>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">Proefmenu's die elk "
+"seizoen worden samengesteld met onze partnerboeren en -producenten.</span>\n"
+"                                </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We focus on direct "
+"sourcing and expert craftsmanship to create a sophisticated atmosphere that "
+"reflects the true story of our terroir.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We richten ons op "
+"directe inkoop en deskundig vakmanschap om een verfijnde sfeer te creëren "
+"die het ware verhaal van ons terroir weerspiegelt.</span>\n"
+"                                </span>\n"
+"                                <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We harmonize our "
+"commitment to authenticity with your unique requirements to deliver a "
+"precisely curated result.</span>\n"
+"                                </span>"
+msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                    <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">We stemmen onze "
+"toewijding aan authenticiteit perfect af op jouw unieke wensen voor een tot "
+"in de puntjes verzorgd resultaat.</span>\n"
+"                                </span>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+msgid ""
+"<span class=\"text-o-color-5\">A former craftsman's workshop turned dining "
+"hall, with exposed beams, long oak tables and an open kitchen where our "
+"chefs cook in front of your guests.</span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">Een voormalige ambachtswerkplaats die is "
+"omgetoverd tot eetzaal, met zichtbare balken, lange eiken tafels en een open "
+"keuken waar onze chefs voor de ogen van je gasten koken.</span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"<span class=\"text-o-color-5\">An intimate room built around our chef's "
+"table, where seasonal produce from our partner farms takes center stage.</"
+"span>\n"
+"                                <br>"
+msgstr ""
+"<span class=\"text-o-color-5\">Een intieme ruimte ingericht rond onze chef's "
+"table, waar seizoensproducten van onze partnerboerderijen centraal staan.</"
+"span>\n"
+"                                <br>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid ""
+"<span class=\"text-o-color-5\">We work with local artisans and producers we "
+"know by name, so every dish we serve carries the true character of our "
+"region.</span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">We werken samen met lokale ambachtslieden en "
+"producenten die we bij naam kennen, zodat elk gerecht dat we serveren het "
+"ware karakter van onze regio uitdraagt.</span>\n"
+"                                    <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"<span class=\"text-o-color-5\">We work with local artisans and producers we "
+"know by name, so every dish we serve carries the true character of our "
+"region.</span>\n"
+"                                <br/>"
+msgstr ""
+"<span class=\"text-o-color-5\">We werken samen met lokale ambachtslieden en "
+"producenten die we bij naam kennen, zodat elk gerecht dat we serveren het "
+"echte karakter van onze streek draagt.</span>\n"
+"                                <br/>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "<span class=\"visually-hidden\">Slide 1 of 2</span>"
+msgstr "<span class=\"visually-hidden\">Dia 1 van 2</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "<span class=\"visually-hidden\">Slide 2 of 2</span>"
+msgstr "<span class=\"visually-hidden\">Dia 2 van 2</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                Breathtaking<br/"
+">\n"
+"                                                                Cocktails\n"
+"                                                            </em>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                "
+"Adembenemende<br/>\n"
+"                                                                cocktails\n"
+"                                                            </em>\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                Local<br/>\n"
+"                                                                Products "
+"Discovery\n"
+"                                                            </em>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                Lokale<br/>\n"
+"                                                                producten "
+"ontdekken\n"
+"                                                            </em>\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                Memorable<br/"
+">\n"
+"                                                                Celebrations\n"
+"                                                            </em>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>\n"
+"                                                                "
+"Onvergetelijke<br/>\n"
+"                                                                feesten\n"
+"                                                            </em>\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>Culinary "
+"Experience</em>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"color: rgba(242, 242, 243, 0.19);\" class=\"o_rfs\">\n"
+"                                                            <em>Culinaire "
+"ervaring</em>\n"
+"                                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span style=\"font-size: clamp(8px, 1em + 3.125vw, 400px);\" "
+"class=\"o_rfs\">\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10;\">Make</span>\n"
+"                                                    <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10; animation-delay: 0.25s;\">It</span>\n"
+"                                                </span>\n"
+"                                            </a>\n"
+"                                        </span>"
+msgstr ""
+"<span style=\"font-size: clamp(8px, 1em + 3.125vw, 400px);\" class=\"o_rfs\">"
+"\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline\">\n"
+"                                                <span class=\"text-o-color-"
+"1\">\n"
+"                                                    <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10;\">Onvergetelijke\n"
+"                                                </span>\n"
+"                                            </a>\n"
+"                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span style=\"font-size: clamp(8px, 1em + 3.125vw, 400px);\" "
+"class=\"o_rfs\">\n"
+"                                            <em>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10; animation-delay: 0.5s;\">\n"
+"                                                    <a href=\"/contactus\" "
+"class=\"o_translate_inline\">\n"
+"                                                        <span class=\"text-o-"
+"color-1\">Happen.</span>\n"
+"                                                    </a>\n"
+"                                                </span>\n"
+"                                            </em>\n"
+"                                        </span>"
+msgstr ""
+"<span style=\"font-size: clamp(8px, 1em + 3.125vw, 400px);\" class=\"o_rfs\">"
+"\n"
+"                                            <em>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10; animation-delay: 0.5s;\">\n"
+"                                                    <a href=\"/contactus\" "
+"class=\"o_translate_inline\">\n"
+"                                                        <span class=\"text-o-"
+"color-1\">Feesten.</span>\n"
+"                                                    </a>\n"
+"                                                </span>\n"
+"                                            </em>\n"
+"                                        </span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\"><a href=\"tel:+15555555556\" class=\"o_translate_inline\">+1 "
+"555-555-5556</a>. <a href=\"mailto:info@latable.example.com\" "
+"class=\"o_translate_inline\">INFO@LATABLE.EXAMPLE.COM</a></span>"
+msgstr ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\"><a href=\"tel:+15555555556\" class=\"o_translate_inline\">+1 "
+"555-555-5556</a>. <a href=\"mailto:info@latable.example.com\" "
+"class=\"o_translate_inline\">INFO@LATABLE.VOORBEELD.COM</a></span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\">LA TABLE. RUE DU LAID BURNIAT 5. 1348 OTTIGNIES-LOUVAIN-LA-"
+"NEUVE.</span>"
+msgstr ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\">LA TABLE. RUE DU LAID BURNIAT 5. 1348 OTTIGNIES-LOUVAIN-LA-"
+"NEUVE.</span>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
+msgid ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\">© . LA TABLE. ALL RIGHTS RESERVED</span>"
+msgstr ""
+"<span style=\"font-size: clamp(8px, 1em - 0.2451vw, 400px);\" "
+"class=\"o_rfs\">© . LA TABLE. ALLE RECHTEN VOORBEHOUDEN</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -594,6 +1906,16 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid "<strong>Accounting made easy 🧮</strong>"
 msgstr "<strong>Eenvoudig boekhouden 🧮</strong>"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "ACME Corp"
+msgstr "ACME Corp"
+
+#. module: catering
+#: model:blog.tag,name:catering.blog_tag_3
+msgid "ARTISANAL"
+msgstr "AMBACHTELIJK"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -670,6 +1992,11 @@ msgid "B2C"
 msgstr "B2C"
 
 #. module: catering
+#: model:sale.order.template,name:catering.sale_order_template_1
+msgid "B2C Outdoor event"
+msgstr "B2C-buitenevenement"
+
+#. module: catering
 #: model:sale.order.template.line,name:catering.sale_order_template_line_24
 #: model:sale.order.template.line,name:catering.sale_order_template_line_3
 msgid "BAR SERVICE"
@@ -679,6 +2006,12 @@ msgstr "BARSERVICE"
 #: model:crm.tag,name:catering.crm_tag_31
 msgid "BBQ"
 msgstr "Bbq"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
+msgid "BOOK AN EXPERIENCE"
+msgstr "BOEK EEN ERVARING"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_228_product_template
@@ -721,11 +2054,6 @@ msgid "Bell Pepper (Red - kg)"
 msgstr "Paprika (rood - kg)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Ben Cole"
-msgstr "Ben Cole"
-
-#. module: catering
 #: model:product.category,name:catering.product_category_30
 msgid "Beverages"
 msgstr "Dranken"
@@ -755,6 +2083,11 @@ msgid "Bread"
 msgstr "Brood"
 
 #. module: catering
+#: model:appointment.type,name:catering.appointment_type_2
+msgid "Breathtaking Cocktails"
+msgstr "Adembenemende cocktails"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_230_product_template
 msgid "Butter (Unsalted - kg)"
 msgstr "Boter (Ongezouten - kg)"
@@ -781,6 +2114,11 @@ msgstr ""
 "aantal contacten."
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.header_call_to_action
+msgid "CONTACT US"
+msgstr "NEEM CONTACT OP"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_238_product_template
 msgid "Calamari (Rings - kg)"
 msgstr "Calamares (Ringen - kg)"
@@ -801,9 +2139,9 @@ msgid "Catalog Request"
 msgstr "Catalogus-aanvraag"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Catering Specialist"
-msgstr "Cateringspecialist"
+#: model:ir.module.module,shortdesc:base.module_catering
+msgid "Catering"
+msgstr "Catering"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_92_product_template
@@ -851,7 +2189,13 @@ msgid "Consulting"
 msgstr "Advies"
 
 #. module: catering
+#: model:website.page,name:catering.page_contactus
+msgid "Contact Us"
+msgstr "Contact"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_130_product_template
+#: model:sale.order.template,name:catering.sale_order_template_3
 msgid "Corporate Night Event"
 msgstr "Bedrijfsevent avond"
 
@@ -886,9 +2230,9 @@ msgid "Create a Project Template"
 msgstr "Projectsjabloon aanmaken"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Culinary Consultant"
-msgstr "Culinair adviseur"
+#: model:appointment.type,name:catering.appointment_type_1
+msgid "Culinary Experience"
+msgstr "Culinaire ervaring"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -947,6 +2291,11 @@ msgid "Delivery Fee (Local Area)"
 msgstr "Bezorgkosten (in de buurt)"
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "Describe your request"
+msgstr "Beschrijf je verzoek"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_87_product_template
 msgid "Dessert Fork"
 msgstr "Dessertvork"
@@ -992,6 +2341,11 @@ msgid "Duck Breast (Frozen - kg)"
 msgstr "Eendenborst (Bevroren - kg)"
 
 #. module: catering
+#: model:blog.tag,name:catering.blog_tag_2
+msgid "ELEGANCE"
+msgstr "ELEGANTIE"
+
+#. module: catering
 #: model:sale.order.template.line,name:catering.sale_order_template_line_20
 #: model:sale.order.template.line,name:catering.sale_order_template_line_40
 msgid "EVENT"
@@ -1029,24 +2383,9 @@ msgid "Espresso/Coffee Bar Setup (per event)"
 msgstr "Espresso-/koffiebar opzetten (per evenement)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Evan Ray"
-msgstr "Evan Ray"
-
-#. module: catering
 #: model:product.template,name:catering.product_product_113_product_template
 msgid "Event Coordination (Half-day)"
 msgstr "Evenementencoördinatie (halve dag)"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Event Coordinator"
-msgstr "Evenementcoördinator"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Event Manager"
-msgstr "Eventmanager"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_114_product_template
@@ -1145,6 +2484,11 @@ msgid "Ground Beef (80/20 - kg)"
 msgstr "Rundergehakt (80/20 - kg)"
 
 #. module: catering
+#: model:blog.tag,name:catering.blog_tag_4
+msgid "HALL"
+msgstr "ZAAL"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_116_product_template
 msgid "Heater Rental (Propane)"
 msgstr "Verhuur van verwarmingstoestellen (Propaan)"
@@ -1163,6 +2507,11 @@ msgstr "High-end"
 #: model:product.template,name:catering.product_product_117_product_template
 msgid "High-Top Cocktail Table Rental"
 msgstr "Verhuur van hoge statafels"
+
+#. module: catering
+#: model:website.page,name:catering.page_home
+msgid "Home"
+msgstr "Start"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -1191,14 +2540,9 @@ msgstr ""
 "gebruikers</b> en <b> ze genereren geen extra Odoo-kosten</b>.)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Interested in our services?"
-msgstr "Geïnteresseerd in onze diensten?"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Jane Ford"
-msgstr "Jane Ford"
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "John Doe"
+msgstr "John Doe"
 
 #. module: catering
 #: model:planning.role,name:catering.planning_role_3
@@ -1221,13 +2565,6 @@ msgid "Late Night Cleanup Service"
 msgstr "Nachtelijke schoonmaakdienst"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Let's discuss how we can elevate your event<br/><br/>"
-msgstr ""
-"Laten we bespreken hoe we je evenement naar een hoger niveau kunnen tillen."
-"<br/><br/>"
-
-#. module: catering
 #: model:product.template,name:catering.product_product_219_product_template
 msgid "Lettuce (Romaine - head)"
 msgstr "Sla (Romeins - krop)"
@@ -1246,6 +2583,11 @@ msgstr "Textiel"
 #: model:crm.tag,name:catering.crm_tag_24
 msgid "Local Ingredients"
 msgstr "Lokale ingrediënten"
+
+#. module: catering
+#: model:appointment.type,name:catering.appointment_type_3
+msgid "Local Products Discovery"
+msgstr "Lokale producten ontdekken"
 
 #. module: catering
 #: model:product.category,name:catering.product_category_25
@@ -1286,15 +2628,6 @@ msgstr "Maître d'hôtel"
 #: model:product.category,name:catering.product_category_44
 msgid "Meat & Poultry"
 msgstr "Vlees & gevogelte"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"Meet the culinary experts behind our catering service. With them, your event "
-"is sure to impress."
-msgstr ""
-"Maak kennis met de culinaire experts achter onze cateringservice. Met hen "
-"wordt je evenement gegarandeerd een succes."
 
 #. module: catering
 #: model:product.category,name:catering.product_category_4
@@ -1347,11 +2680,6 @@ msgid "Menu: Vegan Quinoa Salad (per serving)"
 msgstr "Menu: Veganistische quinoasalade (per portie)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Mia Lee"
-msgstr "Mia Lee"
-
-#. module: catering
 #: model:project.project,name:catering.project_project_5
 msgid "Mike Brown Wedding"
 msgstr "Bruiloft van Mike Brown"
@@ -1372,6 +2700,11 @@ msgid "Mussels (Fresh - kg)"
 msgstr "Mosselen (vers - kg)"
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Next slide"
+msgstr "Volgende dia"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_105_product_template
 msgid "Non-alcoholic Beverage Package (per person)"
 msgstr "Non-alcoholisch drankenpakket (per persoon)"
@@ -1381,6 +2714,27 @@ msgstr "Non-alcoholisch drankenpakket (per persoon)"
 #: model:sale.order.template.line,name:catering.sale_order_template_line_5
 msgid "OPTIONS"
 msgstr "OPTIES"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
+msgid "OUR CATERING"
+msgstr "ONZE CATERING"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "OUR SERVICES"
+msgstr "ONZE DIENSTEN"
+
+#. module: catering
+#: model:blog.post,name:catering.blog_post_1
+msgid "OUR SIGNATURE ARTISANAL HALL"
+msgstr "ONZE KENMERKENDE AMBACHTELIJKE ZAAL"
+
+#. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid "OUR VENUES"
+msgstr "ONZE LOCATIES"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -1481,25 +2835,27 @@ msgid "Onion (Yellow - kg)"
 msgstr "Ui (Geel - kg)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
+#: model:website.page,name:catering.page_our_catering
+msgid "Our Catering"
+msgstr "Onze catering"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
 msgid ""
-"Our journey began with a love for culinary excellence and exceptional "
-"service. From a small kitchen, we've expanded into a premier catering "
-"provider dedicated to creating unforgettable dining experiences."
+"Our<br/>\n"
+"                                    <em>Commitment</em>"
 msgstr ""
-"Onze reis begon met een passie voor culinaire excellentie en uitzonderlijke "
-"service. We zijn uitgegroeid van een kleine keuken tot een vooraanstaande "
-"cateraar die onvergetelijke eetervaringen wil creëren."
+"Onze<br/>\n"
+"                                    <em>belofte</em>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Our menu offerings"
-msgstr "Ons menu-aanbod"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Our talented culinary team"
-msgstr "Ons getalenteerde culinaire team"
+#: model_terms:ir.ui.view,arch_db:catering.appointment_form
+msgid ""
+"Our<br/>\n"
+"                                <em>Commitment</em>"
+msgstr ""
+"Onze<br/>\n"
+"                                <em>belofte</em>"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_108_product_template
@@ -1542,9 +2898,24 @@ msgid "Potato (Russet - kg)"
 msgstr "Aardappel (Russet - kg)"
 
 #. module: catering
+#: model_terms:blog.post,content:catering.blog_post_1
+#: model_terms:blog.post,content:catering.blog_post_2
+msgid ""
+"Practical<br>\n"
+"                                <em>Information</em>"
+msgstr ""
+"Praktische<br>\n"
+"                                <em>informatie</em>"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_106_product_template
 msgid "Premium Wine Pairing (per person)"
 msgstr "Premium wijnarrangement (per persoon)"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Previous slide"
+msgstr "Vorige dia"
 
 #. module: catering
 #: model:crm.tag,name:catering.crm_tag_34
@@ -1573,14 +2944,14 @@ msgid "Recurring"
 msgstr "Terugkerend"
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "SEND US A MESSAGE"
+msgstr "STUUR ONS EEN BERICHT"
+
+#. module: catering
 #: model:product.template,name:catering.product_product_235_product_template
 msgid "Salmon Fillet (kg)"
 msgstr "Zalmfilet (kg)"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Schedule a consultation"
-msgstr "Afspraak maken"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -1655,14 +3026,44 @@ msgid "Sides"
 msgstr "Bijgerechten"
 
 #. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 1 of 2"
+msgstr "Dia 1 van 2"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 1 of 4"
+msgstr "Dia 1 van 4"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 2 of 2"
+msgstr "Dia 2 van 2"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 2 of 4"
+msgstr "Dia 2 van 4"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 3 of 4"
+msgstr "Dia 3 van 4"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "Slide 4 of 4"
+msgstr "Dia 4 van 4"
+
+#. module: catering
 #: model:crm.tag,name:catering.crm_tag_27
 msgid "Small Event"
 msgstr "Klein evenement"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Some of the latest events we had the pleasure to cater"
-msgstr "Enkele recente evenementen die we met veel plezier hebben gecaterd"
+#: model:ir.actions.server,name:catering.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
 
 #. module: catering
 #: model:product.category,name:catering.product_category_48
@@ -1707,6 +3108,16 @@ msgstr "Dienst: Installatie van lichtslingers"
 #: model:product.template,name:catering.product_product_243_product_template
 msgid "Sugar (Granulated - kg)"
 msgstr "Suiker (Kristal - kg)"
+
+#. module: catering
+#: model:blog.tag,name:catering.blog_tag_1
+msgid "TERROIR"
+msgstr "TERROIR"
+
+#. module: catering
+#: model:blog.post,name:catering.blog_post_2
+msgid "TERROIR & ELEGANCE"
+msgstr "TERROIR & ELEGANTIE"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_115_product_template
@@ -1777,21 +3188,25 @@ msgstr "Financiële verslaglegging."
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_5_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_12
 msgid "The menu includes 2 starters, main course, and dessert"
 msgstr "Het menu bestaat uit 2 voorgerechten, een hoofdgerecht en een dessert"
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_3_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_6
 msgid "The menu includes a main course and dessert"
 msgstr "Het menu bestaat uit een hoofdgerecht en een dessert"
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_4_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_11
 msgid "The menu includes a starter, main course, and dessert"
 msgstr "Het menu bestaat uit een voorgerecht, hoofdgerecht en dessert"
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_126_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_16
 msgid ""
 "The package includes the following per-person items:\n"
 "- 2 Glasses of Champagne (for toasting or reception).\n"
@@ -1861,6 +3276,8 @@ msgstr ""
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_127_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_18
+#: model:sale.order.template.line,name:catering.sale_order_template_line_38
 msgid ""
 "This package includes a dedicated wait staff positioned behind the bar for "
 "the entire duration of the event. Please note, this service does not cover "
@@ -1895,6 +3312,8 @@ msgstr ""
 
 #. module: catering
 #: model:product.template,description_sale:catering.product_product_128_product_template
+#: model:sale.order.template.line,name:catering.sale_order_template_line_19
+#: model:sale.order.template.line,name:catering.sale_order_template_line_39
 msgid "This will add Champagne to the Standard bar Service"
 msgstr "Hiermee voeg je champagne toe aan de standaard barservice"
 
@@ -2002,11 +3421,6 @@ msgid "Tomato (Roma - kg)"
 msgstr "Tomaat (Roma - kg)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "Trusted by top organizations"
-msgstr "Vertrouwd door toonaangevende organisaties"
-
-#. module: catering
 #: model:product.template,name:catering.product_product_227_product_template
 msgid "Turkey Thigh (kg)"
 msgstr "Kalkoenbout (kg)"
@@ -2111,9 +3525,19 @@ msgid "Water Pitcher Rental"
 msgstr "Verhuur waterkan"
 
 #. module: catering
+#: model:crm.team,name:catering.crm_team_1
+msgid "Website Inquiries"
+msgstr "Website-aanvragen"
+
+#. module: catering
 #: model:crm.tag,name:catering.crm_tag_22
 msgid "Wedding"
 msgstr "Bruiloft"
+
+#. module: catering
+#: model:sale.order.template,name:catering.sale_order_template_2
+msgid "Wedding 1-Day"
+msgstr "Bruiloft 1 dag"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -2140,6 +3564,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid "Would you like to discuss your Odoo setup with us or go even further?"
 msgstr "Wil je je Odoo-configuratie met ons bespreken of nog verder uitbouwen?"
+
+#. module: catering
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "Write down your message"
+msgstr "Schrijf je bericht"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -2216,38 +3645,19 @@ msgstr ""
 "de dienst, die dan automatisch gedupliceerd wordt."
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid ""
-"Your catering service, transforming every occasion, from intimate dinners to "
-"grand corporate events and fairytale weddings,&amp;nbsp;"
-msgstr ""
-"Onze cateringservice transformeert elke gelegenheid, van intieme diners tot "
-"grootse bedrijfsevenementen en sprookjesachtige bruiloften,&amp;nbsp;"
-
-#. module: catering
 #: model:product.template,name:catering.product_product_216_product_template
 msgid "Zucchini (Green - kg)"
 msgstr "Courgette (Groen - kg)"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "a buffet line with a variety of appetizers"
-msgstr "een buffet met verschillende hapjes"
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "carousel"
+msgstr "carrousel"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "a room filled with lots of tables and chairs"
-msgstr "een kamer vol met tafels en stoelen"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "a white plate topped with mini desserts covered in fruit"
-msgstr "een wit bord met daarop mini-desserts bedekt met fruit"
-
-#. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "clear wine glass lot on table"
-msgstr "transparante wijnglazen op tafel"
+#: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
+msgid "example@mail.com"
+msgstr "voorbeeld@mail.com"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -2255,9 +3665,9 @@ msgid "feature. <b/>"
 msgstr ".<b/>"
 
 #. module: catering
-#: model_terms:ir.ui.view,arch_db:catering.homepage
-msgid "into a masterpiece of flavor and style."
-msgstr "in een meesterwerk van smaak en stijl."
+#: model_terms:ir.ui.view,arch_db:catering.view_page_home
+msgid "slide"
+msgstr "dia"
 
 #. module: catering
 #: model:product.template,name:catering.product_product_251_product_template
@@ -2323,3 +3733,172 @@ msgstr "🎓 Enquêtes"
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
 msgid "🎓 Website"
 msgstr "🎓 Website"
+
+#~ msgid ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Contact Us</a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Contact</a>"
+
+#~ msgid "<font class=\"text-o-color-1\">Cocktail</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Cocktail</font>"
+
+#~ msgid ""
+#~ "<font class=\"text-o-color-1\">Corporate Event</font>\n"
+#~ "                      <br/>"
+#~ msgstr "<font class=\"text-o-color-1\">Bedrijfsevenement</font> <br/>"
+
+#~ msgid ""
+#~ "<font class=\"text-o-color-1\">Reception</font>\n"
+#~ "                      <br/>"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-1\">Receptie</font>\n"
+#~ "                      <br/>"
+
+#~ msgid ""
+#~ "<font class=\"text-o-color-1\">Wedding</font>\n"
+#~ "                      <br/>"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-1\">Bruiloft</font>\n"
+#~ "                      <br/>"
+
+#~ msgid ""
+#~ "<span class=\"h3-fs\">Our approach is centered around quality and "
+#~ "creativity. What began as a small kitchen has transformed into a catering "
+#~ "service committed to delivering exceptional food and personalized service "
+#~ "for every occasion.</span>"
+#~ msgstr ""
+#~ "<span class=\"h3-fs\">Wij richten ons op kwaliteit en creativiteit. Wat "
+#~ "begon als een kleine keuken is uitgegroeid tot een cateringservice die "
+#~ "uitzonderlijk eten en persoonlijke service voor elke gelegenheid voorziet."
+#~ "</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">100+</span>\n"
+#~ "                      <br/>\n"
+#~ "                      <span class=\"h5-fs\">Satisfied clients</span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">100+</span><br/><span class=\"h5-"
+#~ "fs\">Tevreden klanten</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">30h</span>\n"
+#~ "                      <br/>\n"
+#~ "                      <span class=\"h5-fs\">Average delivery time</span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">30u</span><br/><span class=\"h5-"
+#~ "fs\">Gemiddelde levertijd</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">4.8</span>\n"
+#~ "                      <br/>\n"
+#~ "                      <span class=\"h5-fs\">Customer Satisfaction Rate</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">4,8</span>\n"
+#~ "                      <br/>\n"
+#~ "                      <span class=\"h5-fs\">Klantenbeoordeling</span>"
+
+#~ msgid ""
+#~ "<strong>\n"
+#~ "                        <font class=\"text-o-color-1\">OUR APPROACH</"
+#~ "font>\n"
+#~ "                      </strong>"
+#~ msgstr ""
+#~ "<strong>\n"
+#~ "                        <font class=\"text-o-color-1\">ONZE AANPAK</"
+#~ "font>\n"
+#~ "                      </strong>"
+
+#~ msgid ""
+#~ "<strong><b>The art of making your special moments shine.</b>&amp;nbsp;</"
+#~ "strong>&amp;nbsp;"
+#~ msgstr ""
+#~ "<strong><b>De kunst om speciale momenten onvergetelijk te maken.</"
+#~ "b>&amp;nbsp;</strong>&amp;nbsp;"
+
+#~ msgid "Ben Cole"
+#~ msgstr "Ben Cole"
+
+#~ msgid "Catering Specialist"
+#~ msgstr "Cateringspecialist"
+
+#~ msgid "Culinary Consultant"
+#~ msgstr "Culinair adviseur"
+
+#~ msgid "Evan Ray"
+#~ msgstr "Evan Ray"
+
+#~ msgid "Event Coordinator"
+#~ msgstr "Evenementcoördinator"
+
+#~ msgid "Event Manager"
+#~ msgstr "Eventmanager"
+
+#~ msgid "Interested in our services?"
+#~ msgstr "Geïnteresseerd in onze diensten?"
+
+#~ msgid "Jane Ford"
+#~ msgstr "Jane Ford"
+
+#~ msgid "Let's discuss how we can elevate your event<br/><br/>"
+#~ msgstr ""
+#~ "Laten we bespreken hoe we je evenement naar een hoger niveau kunnen "
+#~ "tillen.<br/><br/>"
+
+#~ msgid ""
+#~ "Meet the culinary experts behind our catering service. With them, your "
+#~ "event is sure to impress."
+#~ msgstr ""
+#~ "Maak kennis met de culinaire experts achter onze cateringservice. Met hen "
+#~ "wordt je evenement gegarandeerd een succes."
+
+#~ msgid "Mia Lee"
+#~ msgstr "Mia Lee"
+
+#~ msgid ""
+#~ "Our journey began with a love for culinary excellence and exceptional "
+#~ "service. From a small kitchen, we've expanded into a premier catering "
+#~ "provider dedicated to creating unforgettable dining experiences."
+#~ msgstr ""
+#~ "Onze reis begon met een passie voor culinaire excellentie en "
+#~ "uitzonderlijke service. We zijn uitgegroeid van een kleine keuken tot een "
+#~ "vooraanstaande cateraar die onvergetelijke eetervaringen wil creëren."
+
+#~ msgid "Our menu offerings"
+#~ msgstr "Ons menu-aanbod"
+
+#~ msgid "Our talented culinary team"
+#~ msgstr "Ons getalenteerde culinaire team"
+
+#~ msgid "Schedule a consultation"
+#~ msgstr "Afspraak maken"
+
+#~ msgid "Some of the latest events we had the pleasure to cater"
+#~ msgstr "Enkele recente evenementen die we met veel plezier hebben gecaterd"
+
+#~ msgid "Trusted by top organizations"
+#~ msgstr "Vertrouwd door toonaangevende organisaties"
+
+#~ msgid ""
+#~ "Your catering service, transforming every occasion, from intimate dinners "
+#~ "to grand corporate events and fairytale weddings,&amp;nbsp;"
+#~ msgstr ""
+#~ "Onze cateringservice transformeert elke gelegenheid, van intieme diners "
+#~ "tot grootse bedrijfsevenementen en sprookjesachtige bruiloften,&amp;nbsp;"
+
+#~ msgid "a buffet line with a variety of appetizers"
+#~ msgstr "een buffet met verschillende hapjes"
+
+#~ msgid "a room filled with lots of tables and chairs"
+#~ msgstr "een kamer vol met tafels en stoelen"
+
+#~ msgid "a white plate topped with mini desserts covered in fruit"
+#~ msgstr "een wit bord met daarop mini-desserts bedekt met fruit"
+
+#~ msgid "clear wine glass lot on table"
+#~ msgstr "transparante wijnglazen op tafel"
+
+#~ msgid "into a masterpiece of flavor and style."
+#~ msgstr "in een meesterwerk van smaak en stijl."

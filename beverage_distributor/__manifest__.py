@@ -1,6 +1,6 @@
 {
     'name': 'Beverage Distributor',
-    'version': '2.8',
+    'version': '2.10',
     'category': 'Supply Chain',
     'depends': [
         'base_automation',
@@ -41,6 +41,7 @@
         'data/delivery_carrier.xml',
         'data/pos_config.xml',
         'data/res_config_settings.xml',
+        'data/product_pricelist_item.xml',
         'data/knowledge_tour.xml',
     ],
     'demo': [

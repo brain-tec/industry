@@ -109,6 +109,40 @@ class TestEnv(IndustryCase):
                     ),
                 )
 
+    def _get_all_pricelists(self):
+        if 'product.pricelist' not in self.env:
+            return None
+        return self.env['product.pricelist'].with_context(active_test=False).search([])
+
+    def test_pricelists_have_xmlid(self):
+        if not (pricelists := self._get_all_pricelists()):
+            return
+        pricelists_with_xmlid = self.env['ir.model.data'].search([
+            ('model', '=', 'product.pricelist'),
+            ('res_id', 'in', pricelists.ids),
+        ]).mapped('res_id')
+        pricelists_without_xmlid = pricelists.filtered(lambda p: p.id not in pricelists_with_xmlid)
+        self.assertFalse(
+            pricelists_without_xmlid,
+            "Found pricelists without xmlid: %s. Activating the pricelist setting creates a 'Default' "
+            "pricelist when the company has no pricelist without rules yet: define your own pricelist "
+            "(without items) in 'data/product_pricelist.xml', loaded before the settings, and create "
+            "its items after the settings."
+            % ", ".join(pricelists_without_xmlid.mapped('display_name')),
+        )
+
+    def test_no_pricelist_without_setting(self):
+        if not (pricelists := self._get_all_pricelists()):
+            return
+        if self.env['res.groups']._is_feature_enabled('product.group_product_pricelist'):
+            return
+        self.assertFalse(
+            pricelists,
+            "Found pricelists while the pricelist setting is not activated: %s. Either activate "
+            "'group_product_pricelist' in the settings, or remove the pricelists."
+            % ", ".join(pricelists.mapped('display_name')),
+        )
+
     def test_knowledge_article_links_use_latest(self):
         pattern = r'https?://www\.odoo\.com/documentation/(?!latest/)(.*)/'
         for module in self.installed_modules:
@@ -202,4 +236,16 @@ class TestEnv(IndustryCase):
                     module,
                     demo_pos_count,
                     demo_load_count + data_load_count,
+                )
+
+    def test_pos_config_owned_by_industry(self):
+        if 'pos.config' not in self.env:
+            return
+        configs = self.env['pos.config'].with_context(active_test=False).search([])
+        for config in configs:
+            xmlids = config._get_external_ids()[config.id]
+            if not any(xmlid.split('.')[0] in self.installed_modules for xmlid in xmlids):
+                _logger.warning(
+                    "The POS '%s' (%s) is not owned by an industry module: uninstalling the industry would leave it behind.",
+                    config.name, ', '.join(xmlids) or 'no xmlid',
                 )

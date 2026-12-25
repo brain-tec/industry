@@ -9,58 +9,157 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:46+0000\n"
-"PO-Revision-Date: 2026-03-21 12:32+0000\n"
+"POT-Creation-Date: 2026-12-18 18:51+0000\n"
+"PO-Revision-Date: 2026-12-15 14:37+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s20-1/"
 "team_sports_club/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "&amp;nbsp;"
+msgstr "&amp;nbsp;"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
 msgid ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Get Involved</a>"
+"&amp;nbsp;Contact us <i class=\"oi\" data-icon=\"arrow_right\" aria-"
+"hidden=\"true\"/>"
 msgstr ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">¡Únase!</a>"
+"&amp;nbsp;Contacta con nosotros <i class=\"oi\" data-icon=\"arrow_right\" "
+"aria-hidden=\"true\"/>"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "<font class=\"text-o-color-1\">Season Ticket Sales</font>"
-msgstr "<font class=\"text-o-color-1\">Venta de abonos de temporada</font>"
+#: model:website.page,url:team_sports_club.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "<font class=\"text-o-color-1\">Skyline FC Youth Academy</font>"
-msgstr ""
-"<font class=\"text-o-color-1\">Academia juvenil del club de fútbol Skyline</"
-"font>"
+#: model:website,contact_us_link_url:team_sports_club.website_industry
+#: model:website.page,url:team_sports_club.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "<font class=\"text-o-color-1\">Skyline Football Club</font>"
-msgstr "<font class=\"text-o-color-1\">Club de fútbol Skyline</font>"
+#: model:website.page,url:team_sports_club.page_cookie_policy
+msgid "/cookie-policy"
+msgstr "/cookie-policy"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "<font class=\"text-o-color-1\">Stadium Renovation Project</font>"
-msgstr ""
-"<font class=\"text-o-color-1\">Proyecto de renovación del estadio</font>"
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_9
+msgid "100% Polyester"
+msgstr "100 % poliéster"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
 msgid ""
-"<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> AVAILABLE FOR "
-"NEW SIGNINGS&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;"
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/event/"
+"season-2026-2027-127/register\">\n"
+"                                                Get Your "
+"Pass&amp;nbsp;&amp;nbsp;<span class=\"oi\" data-icon=\"arrow_right\"/>\n"
+"                                            </a>"
 msgstr ""
-"<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> DISPONIBLE "
-"PARA NUEVAS INSCRIPCIONES&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;"
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/event/"
+"season-2026-2027-127/register\">\n"
+"                                                Consigue tu "
+"abono&amp;nbsp;&amp;nbsp;<span class=\"oi\" data-icon=\"arrow_right\"/>\n"
+"                                            </a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-secondary\" href=\"/about-us\">Learn "
+"more</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-secondary\" href=\"/about-us\">Saber "
+"más</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<a class=\"o_translate_inline\" href=\"/events\">Events &amp; Matches</a>"
+msgstr ""
+"<a class=\"o_translate_inline\" href=\"/events\">Eventos y partidos</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "<a href=\"/\" class=\"o_translate_inline\">Home</a>"
+msgstr "<a href=\"/\" class=\"o_translate_inline\">Inicio</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<a href=\"/about-us#Our-history\" class=\"o_translate_inline\">History</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/about-us#Our-awards\" "
+"class=\"o_translate_inline\">Awards</a>"
+msgstr ""
+"<a href=\"/about-us#Our-history\" class=\"o_translate_inline\">Historia</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/about-us#Our-awards\" "
+"class=\"o_translate_inline\">Palmarés</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "<a href=\"/appointment\" class=\"o_translate_inline\">Book a Trial</a>"
+msgstr ""
+"<a href=\"/appointment\" class=\"o_translate_inline\">Reserva una prueba</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "<a href=\"/contactus\" class=\"o_translate_inline\">Contact us</a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline\">Contacta con nosotros</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<a href=\"/event/tags/youth-camp-175\" class=\"o_translate_inline\">Youth "
+"Camps</a>"
+msgstr ""
+"<a href=\"/event/tags/youth-camp-175\" class=\"o_translate_inline\">Campus "
+"juveniles</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "<a href=\"/shop\" class=\"o_translate_inline\">Fan Shop</a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline\">Tienda de aficionados</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<br/>\n"
+"                                            <a href=\"/event/tags/season-"
+"ticket-174\" class=\"o_translate_inline\">Season Pass</a>"
+msgstr ""
+"<br/>\n"
+"                                            <a href=\"/event/tags/season-"
+"ticket-174\" class=\"o_translate_inline\">Abono de temporada</a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<br/>\n"
+"                                        <span class=\"h4-fs\">Stadium</span>"
+msgstr ""
+"<br/>\n"
+"                                        <span class=\"h4-fs\">Estadio</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<br/><br/><br/><br/>\n"
+"                                        FC Apex Stadium"
+msgstr ""
+"<br/><br/><br/><br/>\n"
+"                                        FC Apex Stadium"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -69,7 +168,7 @@ msgid ""
 "label=\"Banner Info\">💡</i>"
 msgstr ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner de información\">💡</i>"
+"label=\"Banner Info\">💡</i>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -78,7 +177,101 @@ msgid ""
 "label=\"Banner Success\">✅</i>"
 msgstr ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
-"label=\"Banner de éxito\">✅</i>"
+"label=\"Banner Success\">✅</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">✅</i>"
+msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">✅</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"location_on\"/>\n"
+"                                            <span class=\"o_force_ltr\">\n"
+"                                                <span>Chaussée de Namur 40, "
+"1367 Ramillies</span>\n"
+"                                            </span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"location_on\"/>\n"
+"                                            <span class=\"o_force_ltr\">\n"
+"                                                <span>Chaussée de Namur "
+"40,1367 Ramillies</span>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"mail\"/>\n"
+"                                                <span>\n"
+"                                                    <a "
+"href=\"mailto:info@fcapex.be\" class=\"o_translate_inline\">info@fcapex.be</"
+"a>\n"
+"                                                </span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"mail\"/>\n"
+"                                                <span>\n"
+"                                                    <a "
+"href=\"mailto:info@fcapex.be\" class=\"o_translate_inline\">info@fcapex.be</"
+"a>\n"
+"                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"business\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    <span>Avenue des "
+"déportés 48,&amp;nbsp;1367 Ramillies</span>\n"
+"                                                    <br/>\n"
+"                                                    <br/>\n"
+"                                                </span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"business\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    <span>Avenue des "
+"déportés 48,&amp;nbsp;1367 Ramillies</span>\n"
+"                                                    <br/>\n"
+"                                                    <br/>\n"
+"                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"phone\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    +32 81 65 47 20<br/>\n"
+"                                                    <br/>\n"
+"                                                </span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw me-2 rounded-circle bg-o-color-1\" data-"
+"icon=\"phone\"/>\n"
+"                                                <span "
+"class=\"o_force_ltr\">\n"
+"                                                    +32 81 65 47 20<br/>\n"
+"                                                    <br/>\n"
+"                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"circle\" aria-hidden=\"true\"/>\n"
+"                                                &amp;nbsp;<span style=\"font-"
+"size: 13px;\">LOOKING FOR U14 PLAYERS&amp;nbsp;|</span>"
+msgstr ""
+"<i class=\"oi text-success\" data-icon=\"circle\" aria-hidden=\"true\"/>\n"
+"                                                &amp;nbsp;<span style=\"font-"
+"size: 13px;\">BUSCAMOS JUGADORES SUB-14&amp;nbsp;|</span>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -95,8 +288,260 @@ msgid ""
 "<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
 "fst-normal\">⚠️</i>"
 msgstr ""
-"<i data-oe-aria-label=\"Banner de advertencia\" class=\"o_editor_banner_icon "
-"mb-3 fst-normal\">⚠️</i>"
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>A historic double secured in 2002, and a dramatic penalty-shootout "
+"victory in 2019.</i>"
+msgstr ""
+"<i>Un doblete histórico logrado en 2002 y una victoria dramática en los "
+"penaltis en 2019.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>A thrilling 3-2 victory against our fiercest rivals FC SAP, to kick off "
+"the new decade in style.</i>"
+msgstr ""
+"<i>Un vibrante 3-2 frente a nuestro mayor rival, el FC SAP, para empezar "
+"ladécada por todo lo alto.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>Awarded to our captain for an outstanding campaign of 22 goals and 15 "
+"assists.</i>"
+msgstr ""
+"<i>Concedido a nuestro capitán tras una temporada espectacular con 22 golesy "
+"15 asistencias.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>Honoring tactical excellence and leadership after our historic unbeaten "
+"league run.</i>"
+msgstr ""
+"<i>En reconocimiento al acierto táctico y al liderazgo tras una racha "
+"invicta histórica en liga.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>Inaugural win in 2002, followed by back-to-back dominant seasons in 2015 "
+"and 2016.</i>"
+msgstr ""
+"<i>Primer título en 2002, seguido de dos temporadas consecutivas de "
+"dominioen 2015 y 2016.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<i>Recognizing the league's top goalscorer wearing the legendary black and "
+"gold jersey.</i>"
+msgstr ""
+"<i>Al máximo goleador de la liga defendiendo la camiseta negra y dorada.</i>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<small class=\"text-muted\">13/06/1936</small>"
+msgstr "<small class=\"text-muted\">13/06/1936</small>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<small class=\"text-muted\">13/06/1945</small>"
+msgstr "<small class=\"text-muted\">13/06/1945</small>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<small class=\"text-muted\">13/06/1975</small>"
+msgstr "<small class=\"text-muted\">13/06/1975</small>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">\n"
+"                                                                    <b>Domestic "
+"Cup</b>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"h6-fs o_text_highlight o_text_highlight_bold_1\" style=\"--text-"
+"highlight-color: #F5B548; --text-highlight-width: 20px;\">x2</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">\n"
+"                                                                    <b>Copanacional</"
+"b>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"h6-fs o_text_highlight o_text_highlight_bold_1\" style=\"--text-"
+"highlight-color: #F5B548; --text-highlight-width: 20px;\">x2</span>\n"
+"                                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">\n"
+"                                                                    <b>Player "
+"of the Season</b>&amp;nbsp;</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">2025</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">\n"
+"                                                                    <b>Jugador "
+"de la temporada</b>&amp;nbsp;</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">2025</span>\n"
+"                                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">D1 Championship</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"h6-fs o_text_highlight o_text_highlight_bold_1\" style=\"--text-"
+"highlight-color: #F5B548; --text-highlight-width: 20px;\">x3</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Campeonato D1</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"h6-fs o_text_highlight o_text_highlight_bold_1\" style=\"--text-"
+"highlight-color: #F5B548; --text-highlight-width: 20px;\">x3</span>\n"
+"                                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Golden Boot</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">x4</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Bota de oro</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">x4</span>\n"
+"                                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Manager of the Year</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">2016</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Entrenador del año</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 20px;\">2016</span>\n"
+"                                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Super Cup</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold_1\" style=\"--text-highlight-"
+"color: #F5B548; --text-highlight-width: 20px;\">2020</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"d-flex flex-grow-1 align-items-center\">\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_name\">Supercopa</span>\n"
+"                                                                <span "
+"class=\"s_pricelist_boxed_item_line flex-grow-1 ms-2 border-top\"/>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_pricelist_boxed_item_price ms-auto ps-3\">\n"
+"                                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold_1\" style=\"--text-highlight-"
+"color: #F5B548; --text-highlight-width: 20px;\">2020</span>\n"
+"                                                            </span>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -110,27 +555,815 @@ msgstr ""
 "                    </span>"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:event.event,description:team_sports_club.event_event_7
 msgid ""
-"<span class=\"h3-fs\">Our approach is rooted in teamwork and dedication. "
-"What started as a local club has evolved into a community-driven football "
-"team committed to excellence and fostering strong relationships with our "
-"supporters.</span>"
+"<span class=\"h3-fs\"><strong>⚽ First Women's team Football Match: Apex FC "
+"vs. SC Ragnies</strong></span>"
 msgstr ""
-"<span class=\"h3-fs\">Nuestro enfoque se basa en el trabajo en equipo y el "
-"compromiso. Lo que comenzó como un club local se ha convertido en un equipo "
-"de fútbol orientado a la comunidad, que apuesta por la excelencia y mantiene "
-"una estrecha relación con sus aficionados.</span>"
+"<span class=\"h3-fs\"><strong>⚽ Partido del primer equipo femenino: Apex "
+"FCvs. SC Ragnies</strong></span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_1
+msgid ""
+"<span class=\"h3-fs\"><strong>⚽ First team Football Match: FC Apex vs. JS "
+"Thuin</strong></span>"
+msgstr ""
+"<span class=\"h3-fs\"><strong>⚽ Partido del primer equipo: FC Apex vs. JS "
+"Thuin</strong></span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">Join Us This Summer!</span>"
+msgstr "<span class=\"h3-fs\">¡Únete este verano!</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h3-fs\">Membership Benefits</span>"
+msgstr "<span class=\"h3-fs\">Ventajas de socio</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">More Than Just Football</span>"
+msgstr "<span class=\"h3-fs\">Mucho más que fútbol</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">Professional Coaching</span>"
+msgstr "<span class=\"h3-fs\">Entrenamiento profesional</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">Train Like a Pro This Summer</span>"
+msgstr "<span class=\"h3-fs\">Entrena como un profesional este verano</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">What You'll Learn</span>"
+msgstr "<span class=\"h3-fs\">Qué aprenderás</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h3-fs\">What's Included</span>"
+msgstr "<span class=\"h3-fs\">Qué incluye</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "<span class=\"h3-fs\">Who Can Join?</span>"
+msgstr "<span class=\"h3-fs\">¿Quién puede apuntarse?</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h3-fs\">Why Become a Season Pass Holder?</span>"
+msgstr ""
+"<span class=\"h3-fs\">¿Por qué hacerte con el abono de temporada?</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h4-fs\">&amp;nbsp;10% Fan Shop Discount</span>"
+msgstr ""
+"<span class=\"h4-fs\">&amp;nbsp;10 % de descuento en la tienda de "
+"aficionados</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h4-fs\">&amp;nbsp;VIP Seating Guarantee</span>"
+msgstr "<span class=\"h4-fs\">&amp;nbsp;Asiento VIP garantizado</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h4-fs\">Exclusive Event Priority</span>"
+msgstr "<span class=\"h4-fs\">Prioridad exclusiva en eventos</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"h4-fs\">Fast Track Queue Entry</span>\n"
+"                                            <br/><br/>"
+msgstr ""
+"<span class=\"h4-fs\">Acceso rápido sin colas</span>\n"
+"                                            <br/><br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "<span class=\"h4-fs\">Headquarters</span>"
+msgstr "<span class=\"h4-fs\">Sede central</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h4-fs\">⚽ Access to Every Home Match</span>"
+msgstr "<span class=\"h4-fs\">⚽ Entrada a todos los partidos en casa</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h4-fs\">🎟️ Priority Match Access</span>"
+msgstr "<span class=\"h4-fs\">🎟️ Acceso prioritario a partidos</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h4-fs\">👕 Member-Only Benefits</span>"
+msgstr "<span class=\"h4-fs\">👕 Ventajas exclusivas para socios</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h4-fs\">💰 Exclusive Member Discounts</span>"
+msgstr "<span class=\"h4-fs\">💰 Descuentos exclusivos para socios</span>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<span class=\"h4-fs\">📱 Digital Season Pass</span>"
+msgstr "<span class=\"h4-fs\">📱 Abono de temporada digital</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Competitive Opportunities</span>"
+msgstr "<span class=\"h6-fs\">Competición a tu medida</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Expert Coaching</span>"
+msgstr "<span class=\"h6-fs\">Entrenadores cualificados</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Feel at Home</span>"
+msgstr "<span class=\"h6-fs\">Como en casa</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Modern Facilities</span>"
+msgstr "<span class=\"h6-fs\">Instalaciones modernas</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Player Development</span>"
+msgstr "<span class=\"h6-fs\">Desarrollo de jugadores</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span class=\"h6-fs\">Strong Team Spirit</span>"
+msgstr "<span class=\"h6-fs\">Espíritu de equipo</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                            <strong>/ </"
+"strong>\n"
+"                                                        </span>\n"
+"                                                        OUR PRIDE\n"
+"                                                        <strong>\n"
+"                                                            <span "
+"style=\"color: rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                                        </strong>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                            <strong>/ </"
+"strong>\n"
+"                                                        </span>\n"
+"                                                        NUESTRO ORGULLO\n"
+"                                                        <strong>\n"
+"                                                            <span "
+"style=\"color: rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                                        </strong>\n"
+"                                                    </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                        <strong>/ </strong>\n"
+"                                                    </span>\n"
+"                                                    SHOW YOUR COLORS\n"
+"                                                    <strong>\n"
+"                                                        <span style=\"color: "
+"rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                                    </strong>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                        <strong>/ </strong>\n"
+"                                                    </span>\n"
+"                                                    LUCE TUS COLORES\n"
+"                                                    <strong>\n"
+"                                                        <span style=\"color: "
+"rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                                    </strong>\n"
+"                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <strong>/ </strong>\n"
+"                                                </span>\n"
+"                                                <span>JOIN THE FAMILY</"
+"span>\n"
+"                                                <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <strong>/ </strong>\n"
+"                                                </span>\n"
+"                                                <span>ÚNETE A LA FAMILIA</"
+"span>\n"
+"                                                <span style=\"color: "
+"rgb(246, 188, 90);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                <span style=\"color: "
+"rgb(255, 255, 255);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <strong/>\n"
+"                                                </span>\n"
+"                                                <span>SINCE 1936</span>\n"
+"                                                <span style=\"color: "
+"rgb(255, 255, 255);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                <span style=\"color: "
+"rgb(255, 255, 255);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                                <span class=\"text-o-"
+"color-1\">\n"
+"                                                    <strong/>\n"
+"                                                </span>\n"
+"                                                <span>DESDE 1936</span>\n"
+"                                                <span style=\"color: "
+"rgb(255, 255, 255);\">\n"
+"                                                    <strong>/</strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">\n"
+"                                                <strong>/ </strong>\n"
+"                                            </span>\n"
+"                                            YEARS OF PASSION\n"
+"                                            <strong>\n"
+"                                                <span style=\"color: "
+"rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                            </strong>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">\n"
+"                                                <strong>/ </strong>\n"
+"                                            </span>\n"
+"                                            AÑOS DE PASIÓN\n"
+"                                            <strong>\n"
+"                                                <span style=\"color: "
+"rgb(246, 188, 90);\">&amp;nbsp;/</span>\n"
+"                                            </strong>\n"
+"                                        </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span style=\"color: rgb(246, 188, "
+"90);\">\n"
+"                                            <strong>/ </strong>\n"
+"                                        </span>\n"
+"                                        <span class=\"text-900\">COMMUNITY</"
+"span>\n"
+"                                        <strong>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">&amp;nbsp;/</span>\n"
+"                                        </strong>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span style=\"color: rgb(246, 188, "
+"90);\">\n"
+"                                            <strong>/ </strong>\n"
+"                                        </span>\n"
+"                                        <span class=\"text-900\">COMUNIDAD</"
+"span>\n"
+"                                        <strong>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">&amp;nbsp;/</span>\n"
+"                                        </strong>\n"
+"                                    </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span style=\"color: rgb(246, 188, "
+"90);\">\n"
+"                                            <strong>/ </strong>\n"
+"                                        </span>\n"
+"                                        GUIDING OUR CLUB, SHAPING OUR "
+"FUTURE\n"
+"                                        <strong>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">&amp;nbsp;/</span>\n"
+"                                        </strong>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span style=\"color: rgb(246, 188, "
+"90);\">\n"
+"                                            <strong>/ </strong>\n"
+"                                        </span>\n"
+"                                        GUIANDO AL CLUB, CONSTRUYENDO EL "
+"FUTURO\n"
+"                                        <strong>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">&amp;nbsp;/</span>\n"
+"                                        </strong>\n"
+"                                    </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid ""
+"<span class=\"o_small-fs\">Chaussée de Namur 40, 1367 Ramillies</span>\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <br/>\n"
+"                                            <span style=\"font-size: 13px;"
+"\">\n"
+"                                                <span class=\"oi\" data-"
+"icon=\"streetview\"/>\n"
+"                                                <a href=\"https://"
+"maps.app.goo.gl/f5W92xmU9a3hVt8Z9\" class=\"o_translate_inline\" "
+"target=\"_blank\"> Google Maps</a>\n"
+"                                            </span>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_small-fs\">Chaussée de Namur 40, 1367 Ramillies</span>\n"
+"                                        <span class=\"text-o-color-1\">\n"
+"                                            <br/>\n"
+"                                            <span style=\"font-size: 13px;"
+"\">\n"
+"                                                <span class=\"oi\" data-"
+"icon=\"streetview\"/>\n"
+"                                                <a href=\"https://"
+"maps.app.goo.gl/f5W92xmU9a3hVt8Z9\" class=\"o_translate_inline\" "
+"target=\"_blank\">Google Maps</a>\n"
+"                                            </span>\n"
+"                                        </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
+msgid "<span class=\"o_stat_text\">Games</span>"
+msgstr "<span class=\"o_stat_text\">Partidos</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
+msgid "<span class=\"o_stat_text\">Players</span>"
+msgstr "<span class=\"o_stat_text\">Jugadores</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
+msgid "<span class=\"o_stat_text\">Staff</span>"
+msgstr "<span class=\"o_stat_text\">Personal</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_form_view
+msgid "<span class=\"o_stat_text\">Staffs</span>"
+msgstr "<span class=\"o_stat_text\">Personal</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_form_view
+msgid "<span class=\"o_stat_text\">Teams</span>"
+msgstr "<span class=\"o_stat_text\">Equipos</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
+msgid "<span class=\"o_stat_text\">Trainings</span>"
+msgstr "<span class=\"o_stat_text\">Entrenamientos</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_over_underline text-o-"
+"color-3\" style=\"--text-highlight-color: var(--o-color-1); --text-highlight-"
+"width: 2px; font-size: 27px;\">\n"
+"                                                WHERE CHAMPIONS ARE MADE<br/"
+"><br/>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_over_underline text-o-"
+"color-3\" style=\"--text-highlight-color: var(--o-color-1); --text-highlight-"
+"width: 2px; font-size: 27px;\">\n"
+"                                                DONDE SE FORJAN CAMPEONES<br/"
+"><br/>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"oi oi-filled\" data-icon=\"send\"/>\n"
+"                                                                &amp;nbsp;Send"
+msgstr ""
+"<span class=\"oi oi-filled\" data-icon=\"send\"/>\n"
+"                                                                &amp;nbsp;Enviar"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"oi rounded-circle bg-o-color-1\" data-icon=\"trophy\"/>\n"
+"                                                                &amp;nbsp;"
+msgstr ""
+"<span class=\"oi rounded-circle bg-o-color-1\" data-icon=\"trophy\"/>\n"
+"                                                                &amp;nbsp;"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_badge badge text-bg-secondary o_animable display-3-fs\" data-"
+"name=\"Badge\" data-vxml=\"001\" data-snippet=\"s_badge\">\n"
+"                                    <em>Fields marked with * are required</"
+"em>\n"
+"                                </span>\n"
+"                                <br/>"
+msgstr ""
+"<span class=\"s_badge badge text-bg-secondary o_animable display-3-fs\" data-"
+"name=\"Badge\" data-vxml=\"001\" data-snippet=\"s_badge\">\n"
+"                                    <em>Los campos marcados con * son "
+"obligatorios</em>\n"
+"                                </span>\n"
+"                                <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Age</span>"
+msgstr "<span class=\"s_website_form_label_content\">Edad</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">Empresa</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">Enviar a</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Correo electrónico</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Mensaje</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Reason for your inquiry</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Motivo de la consulta</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Asunto</span>\n"
+"\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">*</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span class=\"text-200\">Learn about our club, its history, its "
+"achievements, its people &amp; culture</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-200\">Conoce nuestro club, su historia, logros, equipo "
+"ycultura</span>\n"
+"                                            <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span class=\"text-200\">We'll get back to you as soon as possible!</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-200\">¡Te responderemos lo antes posible!</span>\n"
+"                                            <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <span class=\"o_small-fs\">\n"
+"                                                    <strong>/ </strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <span>\n"
+"                                                <span class=\"o_small-"
+"fs\">JOIN THE INNER CIRCLE</span>\n"
+"                                            </span>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">\n"
+"                                                <span class=\"o_small-fs\">\n"
+"                                                    &amp;nbsp;<strong>/</"
+"strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <span class=\"o_small-fs\">\n"
+"                                                    <strong>/ </strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <span>\n"
+"                                                <span class=\"o_small-"
+"fs\">ÚNETE AL CÍRCULO DEL CLUB</span>\n"
+"                                            </span>\n"
+"                                            <span style=\"color: rgb(246, "
+"188, 90);\">\n"
+"                                                <span class=\"o_small-fs\">\n"
+"                                                    &amp;nbsp;<strong>/</"
+"strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>PUSH "
+"YOUR LIMITS</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>SUPERA "
+"TUS LÍMITES</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>REACH "
+"YOUR POTENTIAL</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>ALCANZA "
+"TU POTENCIAL</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>SUPPORTIVE "
+"COMMUNITY</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>COMUNIDAD "
+"CERCANA</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>TOP-"
+"CLASS FACILITIES</strong>\n"
+"                                                                </span>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>INSTALACIONES "
+"DE PRIMER NIVEL</strong>\n"
+"                                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>TRAIN "
+"WITH THE BEST</strong>\n"
+"                                                                </span>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>ENTRENA "
+"CON LOS MEJORES</strong>\n"
+"                                                                </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>UNITED "
+"WE GROW</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"text-600\">\n"
+"                                                                    <strong>CRECEMOS "
+"JUNTOS</strong>\n"
+"                                                                </span>\n"
+"                                                                <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Compete at your level and challenge "
+"yourself throughout the season.</span>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Compite a tu nivel y supérate durante "
+"todala temporada.</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Join a passionate community that supports "
+"you both on and off the pitch.</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Únete a una afición que te apoya dentro y "
+"fuera del campo.</span>\n"
+"                                                    <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Learn from qualified coaches dedicated to "
+"helping every player reach their full potential.</span>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Aprende con entrenadores titulados "
+"centrados en sacar lo mejor de cada jugador.</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Progress through a personalized pathway "
+"built to strengthen every part of your game.</span>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Avanza con un plan adaptado para reforzar "
+"cada faceta de tu juego.</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Train alongside teammates who push each "
+"other to give their best, every single day.</span>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Entrena con compañeros que se exigen al "
+"máximo cada día.</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span style=\"font-size: 13px;\">Train and play on high-quality pitches with "
+"professional equipment.</span>"
+msgstr ""
+"<span style=\"font-size: 13px;\">Entrena y compite en campos de calidad "
+"conmaterial profesional.</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Aline Turner</span>"
+msgstr "<span style=\"font-size: 30px;\">Aline Turner</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Excellence</span>"
+msgstr "<span style=\"font-size: 30px;\">Excelencia</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">John Doe</span>"
+msgstr "<span style=\"font-size: 30px;\">John Doe</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Mich Stark</span>"
+msgstr "<span style=\"font-size: 30px;\">Mich Stark</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Passion</span>"
+msgstr "<span style=\"font-size: 30px;\">Pasión</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Resilience</span>"
+msgstr "<span style=\"font-size: 30px;\">Resiliencia</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "<span style=\"font-size: 30px;\">Wil Kowalski</span>"
+msgstr "<span style=\"font-size: 30px;\">Wil Kowalski</span>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "<span style=\"font-size: 34px;\">Basics</span>"
-msgstr "<span style=\"font-size: 34px;\">Básicos</span>"
+msgstr "<span style=\"font-size: 34px;\">Lo esencial</span>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "<span style=\"font-size: 34px;\">Want to Go Further?</span>"
-msgstr "<span style=\"font-size: 34px;\">¿Desea saber más?</span>"
+msgstr "<span style=\"font-size: 34px;\">¿Quieres saber más?</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"<span style=\"font-size: 52px;\">About us</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span style=\"font-size: 52px;\">Sobre nosotros</span>\n"
+"                                            <br/>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid ""
+"<span style=\"font-size: 52px;\">Contact us</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span style=\"font-size: 52px;\">Contacta con nosotros</span>\n"
+"                                            <br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -144,17 +1377,53 @@ msgstr ""
 "            </span>"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span style=\"font-size: 65px;\">We are FC Apex</span>"
+msgstr "<span style=\"font-size: 65px;\">Somos FC Apex</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
 msgid ""
-"<strong>\n"
-"                        <font class=\"text-o-color-1\">OUR PHILOSOPHY</"
-"font>\n"
-"                      </strong>"
+"<span style=\"font-weight: normal;\">\n"
+"                                                <a href=\"/events\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\">VIEW NEXT EVENTS</a>\n"
+"                                                <a href=\"/appointment\" "
+"class=\"o_translate_inline mb-2 btn btn-outline-secondary\">BOOK YOUR TRIAL</"
+"a>\n"
+"                                            </span>"
 msgstr ""
-"<strong>\n"
-"                        <font class=\"text-o-color-1\">NUESTRA FILOSOFÍA</"
-"font>\n"
-"                      </strong>"
+"<span style=\"font-weight: normal;\">\n"
+"                                                <a href=\"/events\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\">VER PRÓXIMOS EVENTOS</a>\n"
+"                                                <a href=\"/appointment\" "
+"class=\"o_translate_inline mb-2 btn btn-outline-secondary\">RESERVA TU "
+"PRUEBA</a>\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"<span>\n"
+"                                                JOIN OUR TEAM\n"
+"                                                <br/><br/>\n"
+"\n"
+"                                            </span>"
+msgstr ""
+"<span>\n"
+"                                                ÚNETE A NUESTRO EQUIPO\n"
+"                                                <br/><br/>\n"
+"\n"
+"                                            </span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span>ABOUT US</span>"
+msgstr "<span>SOBRE NOSOTROS</span>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "<span>Get Your Season Pass</span>"
+msgstr "<span>Consigue tu abono de temporada</span>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -163,6 +1432,9 @@ msgid ""
 "potential sponsors and managing\n"
 "                    sponsorship deals effectively.<br/>"
 msgstr ""
+"<strong><b>Aplicación CRM</b>: </strong>profesionaliza tu financiación "
+"siguiendo patrocinadores potenciales y gestionando\n"
+"                    los acuerdos de patrocinio con eficacia.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -171,6 +1443,9 @@ msgid ""
 "tickets and managing registrations\n"
 "                    for tournaments or social events online.<br/>"
 msgstr ""
+"<strong><b>Aplicación Eventos</b>: </strong>implica a la afición vendiendo "
+"entradas de partido y gestionando inscripciones\n"
+"                    a torneos o eventos en línea.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -179,6 +1454,9 @@ msgid ""
 "invoicing members and sponsors\n"
 "                    and tracking incoming payments.<br/>"
 msgstr ""
+"<strong><b>Aplicación Facturación</b>: </strong>mantén saneadas las "
+"cuentasdel club facturando a socios y patrocinadores\n"
+"                    y controlando los cobros.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -187,6 +1465,9 @@ msgid ""
 "field and court bookings to\n"
 "                    prevent conflicts between teams.<br/>"
 msgstr ""
+"<strong><b>Aplicación Planificación</b>: </strong>optimiza las instalaciones "
+"programando reservas de campos y pistas para\n"
+"                    evitar solapamientos entre equipos.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -195,6 +1476,9 @@ msgid ""
 "merchandise shop efficiently, handling\n"
 "                    sales of drinks, snacks, and team jerseys.<br/>"
 msgstr ""
+"<strong><b>Aplicación Punto de venta</b>: </strong>gestiona el bar o la "
+"tienda del club con agilidad, controlando\n"
+"                    las ventas de bebidas, aperitivos y camisetas.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -203,6 +1487,9 @@ msgid ""
 "player recruitment drives and trial\n"
 "                    days with clear tasks and timelines.<br/>"
 msgstr ""
+"<strong><b>Aplicación Proyecto</b>: </strong>coordina procesos amplios —como "
+"captación de jugadores y jornadas de pruebas—\n"
+"                    con tareas y plazos claros.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -211,6 +1498,9 @@ msgid ""
 "and formal contribution requests\n"
 "                    to secure revenue.<br/>"
 msgstr ""
+"<strong><b>Aplicación Ventas</b>: </strong>elabora ofertas de patrocinio y "
+"solicitudes de cuota formales\n"
+"                    para asegurar ingresos.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -219,6 +1509,10 @@ msgid ""
 "managing rosters, assigning players to\n"
 "                    specific squads, and tracking team compositions.<br/>"
 msgstr ""
+"<strong><b>Aplicación Equipos</b>: </strong>estructura el club gestionando "
+"plantillas, asignando jugadores a\n"
+"                    categorías y revisando la composición de cada equipo.<br/"
+">"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -227,6 +1521,9 @@ msgid ""
 "showcase team profiles, sell\n"
 "                    merchandise, and manage online enrollments.<br/>"
 msgstr ""
+"<strong><b>Aplicación Sitio web</b>: </strong>crea un espacio digital para "
+"el club donde mostrar equipos, vender\n"
+"                    «merchandising» y gestionar inscripciones en línea.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -234,8 +1531,8 @@ msgid ""
 "<strong>Dashboards</strong> to monitor sponsorship revenue, ticket sales, "
 "recruitment pipeline, and bookings."
 msgstr ""
-"<strong>Tableros</strong> para controlar ingresos de patrocinios, venta de "
-"entradas, flujo de reclutamiento y reservas."
+"<strong>Tableros</strong> para seguir ingresos por patrocinios, venta de "
+"entradas, captación y reservas."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -243,9 +1540,8 @@ msgid ""
 "<strong>Engage fans</strong>: Add newsletter signup and match highlights to "
 "your website to boost retention."
 msgstr ""
-"<strong>Motive a los aficionados</strong>: añada el registro al boletín "
-"informativo y resúmenes de los partidos en el sitio web para aumentar la "
-"retención."
+"<strong>Fideliza a la afición</strong>: añade suscripción al boletín y "
+"resúmenes de partidos en tu sitio web para aumentar la fidelización."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -253,9 +1549,8 @@ msgid ""
 "<strong>Keep sponsor data fresh</strong>: Use CRM activity templates for "
 "scheduled check-ins or renewals."
 msgstr ""
-"<strong>Mantenga actualizada la información de los patrocinadores</strong>: "
-"utilice las plantillas de actividades de CRM para realizar inscripciones o "
-"renovaciones programadas."
+"<strong>Mantén al día los datos de patrocinadores</strong>: usa plantillas "
+"de actividades en CRM para seguimientos o renovaciones."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -263,17 +1558,16 @@ msgid ""
 "<strong>Keep your eCommerce slick</strong>: Use bundled offers—e.g., season "
 "pass + team kit—to drive value."
 msgstr ""
-"<strong>Optimice el comercio electrónico</strong>: utilice ofertas "
-"combinadas para aumentar el valor percibido, por ejemplo, agrupe abonos de "
-"temporada y kits de equipo."
+"<strong>Cuida tu comercio electrónico</strong>: usa packs —p. ej., abono "
+"detemporada más equipación— para aportar más valor."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid ""
 "<strong>Marketing Automation</strong> to engage fans and sponsors over time."
 msgstr ""
-"<strong>Automatización de marketing</strong> para interactuar con los "
-"seguidores y patrocinadores."
+"<strong>Automatización de marketing</strong> para mantener el vínculo con "
+"aficionados y patrocinadores."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -281,7 +1575,7 @@ msgid ""
 "<strong>Membership/subscription services</strong> with recurring billing via "
 "Recurring Invoices."
 msgstr ""
-"<strong>Servicios de membresía y suscripción</strong> con la función de "
+"<strong>Cuotas y suscripciones</strong> con facturación periódica mediante "
 "facturas recurrentes."
 
 #. module: team_sports_club
@@ -290,8 +1584,24 @@ msgid ""
 "<strong>Organize recruitment</strong>: Standardize evaluation forms in "
 "Projects to compare prospects easily."
 msgstr ""
-"<strong>Organice el reclutamiento</strong>: estandarice los formularios de "
-"evaluación en Proyectos para comparar fácilmente a los candidatos."
+"<strong>Ordena la captación</strong>: unifica fichas de valoración en "
+"Proyectos para comparar candidatos con facilidad."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "<strong>Pricing: 400 euros</strong>"
+msgstr "<strong>Precio: 400 €</strong>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"<strong>Pro tip:</strong> If you use monthly memberships, use the "
+"Subscriptions app instead. If your members only pay once a year, follow this "
+"workflow:"
+msgstr ""
+"<strong>Consejo:</strong> si trabajas con cuotas mensuales, usa la "
+"aplicación Suscripciones. Si los socios pagan solo una vez al año, sigue "
+"este flujo:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -299,8 +1609,8 @@ msgid ""
 "<strong>Promote events early</strong>: Link your Events app with your "
 "website to boost ticket sales."
 msgstr ""
-"<strong>Promocione eventos con anticipación</strong>: vincule la aplicación "
-"Eventos con el sitio web para aumentar la venta de entradas."
+"<strong>Anuncia eventos con antelación</strong>: enlaza Eventos con tu sitio "
+"web para impulsar la venta de entradas."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -308,12 +1618,11 @@ msgid ""
 "<strong>SMS Marketing</strong> for last-minute match alerts or ticket "
 "promotions."
 msgstr ""
-"<strong>Marketing por SMS</strong> para alertas de partidos de último minuto "
+"<strong>Marketing por SMS</strong> para avisos de última hora sobre partidos "
 "o promociones de entradas."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
-#, fuzzy
 msgid ""
 "<strong>Sign app</strong> to facilitate digital agreements with sponsors or "
 "suppliers."
@@ -327,24 +1636,46 @@ msgid ""
 "<strong>Simplify bookings</strong>: Share Planning booking links with "
 "members or locals to reduce admin overhead."
 msgstr ""
-"<strong>Simplifique las reservas</strong>: comparta enlaces de reserva con "
-"miembros o locales para reducir las tareas administrativas."
+"<strong>Facilita las reservas</strong>: comparte enlaces de reserva de "
+"Planificación con socios o vecinos y ahorra gestión."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "<strong>We are Skyline FC.</strong>"
-msgstr "<strong>Somos Skyline CF.</strong>"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "A New Home Stadium"
+msgstr "Un nuevo estadio"
 
 #. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_1
-msgid "<strong>⚽ U5 Football Match: Odoo vs. Football Club Industry</strong>"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"A commitment to continuous self-improvement, fostering a winning culture, "
+"and demanding the best of oneself at every single training session."
 msgstr ""
-"<strong>⚽ Partido de fútbol U5: Odoo contra Football Club Industry</strong>"
+"El compromiso de superarse cada día, fomentar una cultura ganadora y "
+"exigirlo mejor de uno mismo en cada entrenamiento."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"A decisive goal in front of a packed stadium sealed our first championship "
+"title."
+msgstr ""
+"Un gol decisivo ante un estadio lleno selló nuestro primer título de liga."
+
+#. module: team_sports_club
+#: model:website.page,name:team_sports_club.page_about_us
+msgid "About"
+msgstr "Acerca de"
 
 #. module: team_sports_club
 #: model:product.public.category,name:team_sports_club.product_public_category_3
 msgid "Accessories"
 msgstr "Accesorios"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_player_search_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_staff_search_view
+msgid "Active Team"
+msgstr "Equipo activo"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_11
@@ -357,11 +1688,31 @@ msgid "Adjustable baseball cap with embroidered club logo."
 msgstr "Gorra de béisbol ajustable con el logotipo del club bordado."
 
 #. module: team_sports_club
+#: model:product.pricelist,name:team_sports_club.product_pricelist_1
+msgid "Adult"
+msgstr "Adulto"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Advertising &amp; Marketing<br/>(optional)"
+msgstr "Publicidad y marketing<br/>(opcional)"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "All Events"
+msgstr "Todos los eventos"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "All ability levels welcome"
+msgstr "Abierto a todos los niveles"
+
+#. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Allow fans to enroll or register players for next season or camps."
 msgstr ""
-"Permite que los aficionados se inscriban o registren jugadores para la "
-"próxima temporada o campus."
+"Permite que los aficionados inscriban o registren jugadores para la "
+"próximatemporada o los campus."
 
 #. module: team_sports_club
 #: model_terms:product.template,description_ecommerce:team_sports_club.product_template_15
@@ -370,7 +1721,28 @@ msgid ""
 "personalization as the home version."
 msgstr ""
 "Camiseta alternativa del club con un diseño llamativo para los partidos como "
-"visitante. Misma calidad y opciones de personalización que la versión local."
+"visitante, con la misma calidad y opciones de personalización que la primera "
+"equipación."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Analytics<br/>(optional)"
+msgstr "Analítica<br/>(opcional)"
+
+#. module: team_sports_club
+#: model:event.event,name:team_sports_club.event_event_3
+msgid "Anderlecht"
+msgstr "Anderlecht"
+
+#. module: team_sports_club
+#: model:event.event,name:team_sports_club.event_event_1
+msgid "Apex FC vs JS Thuin"
+msgstr "Apex FC vs. JS Thuin"
+
+#. module: team_sports_club
+#: model:event.event,name:team_sports_club.event_event_7
+msgid "Apex FC vs SC Ragnies"
+msgstr "Apex FC vs. SC Ragnies"
 
 #. module: team_sports_club
 #: model:product.public.category,name:team_sports_club.product_public_category_1
@@ -381,8 +1753,17 @@ msgstr "Ropa"
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Assign players to teams, track positions, and manage roster changes."
 msgstr ""
-"Asigne jugadores a equipos, haga seguimiento de sus posiciones y gestione "
-"los cambios en la plantilla."
+"Asigna jugadores a equipos, sigue sus posiciones y gestiona los cambios de "
+"plantilla."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"Assign pricelists: Set the appropriate price list for each contact (e.g., "
+"Youth, Adult, Family)"
+msgstr ""
+"Asigna listas de precios: indica la lista de precios correspondiente a cada "
+"contacto (p. ej., Juvenil, Adulto o Familiar)"
 
 #. module: team_sports_club
 #: model:project.task.type,name:team_sports_club.project_task_type_4
@@ -390,24 +1771,72 @@ msgid "Assigned to a team"
 msgstr "Asignado a un equipo"
 
 #. module: team_sports_club
+#: model:res.partner.category,name:team_sports_club.res_partner_category_17
+msgid "Assistant coach"
+msgstr "Segundo entrenador"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Authenticate users, protect user data and allow the website to deliver the "
+"services users expects,\n"
+"                                                        such as maintaining "
+"the content of their cart, or allowing file uploads."
+msgstr ""
+"Autentica a los usuarios, protege sus datos y permite que el sitio web "
+"preste los servicios que esperan,\n"
+"                                                        como mantener el "
+"carrito o subir archivos."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"Automate renewals: When members pay via the link, their status will "
+"automatically update to the new level (2028 Members)."
+msgstr ""
+"Automatiza las renovaciones: cuando los socios paguen desde el enlace, su "
+"categoría pasará automáticamente al nuevo nivel (Socios 2028)."
+
+#. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Avoid scheduling conflicts with clear, live availability."
-msgstr ""
-"Evite conflictos en los horarios con disponibilidad clara y en tiempo real."
+msgstr "Evita solapamientos con una disponibilidad clara y en tiempo real."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Awards"
+msgstr "Palmarés"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_15
 msgid "Away Jersey"
-msgstr "Camiseta de visitante"
+msgstr "Camiseta visitante"
+
+#. module: team_sports_club
+#: model:pos.config,name:team_sports_club.pos_config_bar
+msgid "Bar"
+msgstr ""
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Being a Season Pass holder means more than supporting the team on matchday."
+msgstr "Tener el abono de temporada va más allá de animar el día de partido."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Boys and girls aged <strong>12-14 (U14)</strong>"
+msgstr "Chicos y chicas de <strong>12 a 14 años (sub-14)</strong>"
 
 #. module: team_sports_club
 #: model_terms:event.event,description:team_sports_club.event_event_1
+#: model_terms:event.event,description:team_sports_club.event_event_7
 msgid ""
-"Bring your energy, your team colors, and your cheers — let’s make this a day "
-"to remember for our future stars!"
+"Bring your energy, your team colors, and your cheers — let's make this a day "
+"to remember!"
 msgstr ""
-"¡Traiga energía, los colores de su equipo y sus cánticos! Hagamos de este "
-"día una experiencia inolvidable para nuestras futuras estrellas."
+"¡Trae tu energía, los colores del club y tus ánimos para hacer de este un "
+"día inolvidable!"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -415,18 +1844,27 @@ msgid ""
 "Build professional sponsorship proposals (e.g., Platinum, Gold, Silver "
 "tiers)."
 msgstr ""
-"Cree propuestas profesionales de patrocinio (por ejemplo: nivel Platino, "
-"Oro, Plata)."
-
-#. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.contri_form_view_custom
-msgid "Cancel"
-msgstr "Cancelar"
+"Prepara propuestas de patrocinio profesionales (p. ej., niveles Platino, Oro "
+"y Plata)."
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_18
 msgid "Cap"
 msgstr "Gorra"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Carry your Season Pass conveniently on your mobile device for quick and easy "
+"stadium entry."
+msgstr ""
+"Lleva tu abono de temporada en el móvil para entrar al estadio de forma "
+"rápida y cómoda."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Category of Cookie"
+msgstr "Categoría de cookie"
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_10
@@ -439,9 +1877,29 @@ msgid "Central Midfielder"
 msgstr "Centrocampista"
 
 #. module: team_sports_club
+#: model:event.event,subtitle:team_sports_club.event_event_1
+#: model:event.event,subtitle:team_sports_club.event_event_7
+msgid "Championship Game"
+msgstr "Partido de campeonato"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"Close the campaign: Once the renewal window ends, simply unpublish the "
+"product from your eCommerce store."
+msgstr ""
+"Cierra la campaña: cuando termine el plazo de renovación, despublica el "
+"producto de tu tienda en línea."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Club"
+msgstr "Club"
+
+#. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Club Bar &amp; Merchandise Sales 🍻"
-msgstr "Bar del club y tienda de merchandising 🍻"
+msgstr "Bar del club y venta de «merchandising» 🍻"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -449,105 +1907,178 @@ msgid "Club Presence, Shop &amp; Enrollment 🌐"
 msgstr "Presencia del club, tienda e inscripciones 🌐"
 
 #. module: team_sports_club
-#: model:ir.model.fields.selection,name:team_sports_club.partnership_model_res_partner_grade_x_type_field_selection_coach
-#: model:res.partner.category,name:team_sports_club.res_partner_category_2
-msgid "Coach"
-msgstr "Entrenador"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Club President"
+msgstr "Presidencia del club"
 
 #. module: team_sports_club
-#: model:ir.actions.act_window,name:team_sports_club.coaches_menu_action
-#: model:ir.ui.menu,name:team_sports_club.teams_coaches_menu
-#: model:product.pricelist,name:team_sports_club.product_pricelist_10
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_14
-msgid "Coaches"
-msgstr "Entrenadores"
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "Club events"
+msgstr "Eventos del club"
 
 #. module: team_sports_club
 #: model_terms:product.template,description_ecommerce:team_sports_club.product_template_19
 msgid ""
 "Comfortable cotton hoodie with large front pocket and embroidered crest."
 msgstr ""
-"Una sudadera cómoda de algodón con capucha, gran bolsillo delantero y escudo "
-"bordado."
+"Sudadera cómoda de algodón con capucha, bolsillo canguro y escudo bordado."
 
 #. module: team_sports_club
 #: model_terms:product.public.category,website_description:team_sports_club.product_public_category_3
 msgid "Complete your look with must-have team gear."
-msgstr "Complete su estilo con los artículos esenciales del club."
+msgstr "Completa tu equipación con los básicos del club."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Contact us <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
-msgstr "Contacto <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
+#: model:website.page,name:team_sports_club.page_contactus
+msgid "Contact Us"
+msgstr "Contacta con nosotros"
 
 #. module: team_sports_club
-#: model:ir.model,name:team_sports_club.model_x_contribution
 #: model:product.template,name:team_sports_club.product_template_9
+#: model:sale.order.template,name:team_sports_club.sale_order_template_1
 msgid "Contribution"
-msgstr "Contribución"
+msgstr "Cuota"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid ""
 "Convert sponsorship agreements, ticket orders, or shop sales into invoices."
 msgstr ""
-"Convierta los contratos de patrocinio, los pedidos de entradas o las ventas "
-"de la tienda en facturas."
+"Convierte acuerdos de patrocinio, pedidos de entradas o ventas de la "
+"tiendaen facturas."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.contri_form_view_custom
-msgid "Create SO"
-msgstr "Crear un pedido de venta"
+#: model:website.page,name:team_sports_club.page_cookie_policy
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Cookie Policy"
+msgstr "Política de cookies"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Cookies are small bits of text sent by our servers to your computer or "
+"device when you access our services.\n"
+"                                    They are stored in your browser and "
+"later sent back to our servers so that we can provide contextual content.\n"
+"                                    Without cookies, using the web would be "
+"a much more frustrating experience.\n"
+"                                    We use them to support your activities "
+"on our website. For example, your session (so you don't have to login again) "
+"or your shopping cart.\n"
+"                                    <br/>\n"
+"                                    Cookies are also used to help us "
+"understand your preferences based on previous or current activity on our "
+"website (the pages you have\n"
+"                                    visited), your language and country, "
+"which enables us to provide you with improved services.\n"
+"                                    We also use cookies to help us compile "
+"aggregate data about site traffic and site interaction so that we can offer\n"
+"                                    better site experiences and tools in the "
+"future."
+msgstr ""
+"Las cookies son pequeños archivos de texto que nuestros servidores envían "
+"atu equipo o dispositivo cuando usas nuestros servicios.\n"
+"                                    Se guardan en tu navegador y vuelven a "
+"enviarse a nuestros servidores para ofrecerte contenido adaptado.\n"
+"                                    Sin cookies, navegar por la web sería "
+"mucho menos fluido.\n"
+"                                    Las usamos para facilitar tu actividad "
+"en el sitio web, por ejemplo para mantener tu sesión abierta o guardar tu "
+"carrito.\n"
+"                                    <br/>\n"
+"                                    También nos ayudan a conocer tus "
+"preferencias según tu actividad en el sitio web (las páginas que\n"
+"                                    visitas), tu idioma y tu país, para "
+"ofrecerte un mejor servicio.\n"
+"                                    Asimismo, reunimos datos agregados sobre "
+"el tráfico y la interacción para mejorar\n"
+"                                    la experiencia y las herramientas en "
+"elfuturo."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.footer_copyright_company_name
+msgid "Copyright © FC Apex"
+msgstr "Copyright © FC Apex"
+
+#. module: team_sports_club
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_10
+msgid "Cotton"
+msgstr "Algodón"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Create and manage matches or fundraising event pages."
-msgstr ""
-"Cree y gestione páginas de partidos o eventos de recaudación de fondos."
+msgstr "Crea y gestiona páginas de partidos o eventos solidarios."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Create and manage teams for different age groups or levels."
-msgstr "Cree y gestione equipos para distintos grupos de edad o niveles."
+msgstr "Crea y gestiona equipos para distintas categorías o niveles."
 
 #. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_5
-#: model:res.partner.category,name:team_sports_club.res_partner_category_18
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_9
-msgid "D1"
-msgstr "D1"
-
-#. module: team_sports_club
-#: model:res.partner.category,name:team_sports_club.res_partner_category_19
-msgid "D2"
-msgstr "D2"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_grade_list_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
+msgid "Dates"
+msgstr "Fechas"
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_12
 msgid "Defensive Midfielder"
-msgstr "Centrocampista defensivo"
+msgstr "Pivote defensivo"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
 msgid ""
-"Discover our merchandising collection and support your club on a daily "
-"basis.&amp;nbsp;"
-msgstr ""
-"Descubra nuestra colección de merchandising y apoye al club todos los "
-"días.&amp;nbsp;"
+"Discover the story behind the club and see how our legacy continues today."
+msgstr "Descubre la historia del club y cómo sigue vivo su legado hoy en día."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.header_call_to_action
-msgid "Enrollment"
-msgstr "Inscripción"
+#: model:project.task.type,name:team_sports_club.project_task_type_6
+msgid "Done"
+msgstr "Hecho"
 
 #. module: team_sports_club
-#: model:res.partner.category,name:team_sports_club.res_partner_category_6
-msgid "Entrainement NOK"
-msgstr "Entrenamiento NOK"
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_emergency_contact_field
+msgid "Emergency Contact "
+msgstr "Contacto de emergencia "
 
 #. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_2
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_emergency_member_field
+msgid "Emergency Contact (Member)"
+msgstr "Contacto de emergencia (socio)"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_emergency_phone_no_field
+msgid "Emergency Phone Number"
+msgstr "Teléfono de emergencia"
+
+#. module: team_sports_club
+#: model:event.event,subtitle:team_sports_club.event_event_8
+msgid "Enjoy every game played at home!"
+msgstr "¡Disfruta de cada partido en casa!"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "Enjoy special pricing on:"
+msgstr "Aprovecha tarifas especiales en:"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "Enroll now!"
+msgstr "¡Apúntate ya!"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.project_task_model_x_event_id_field
+msgid "Event"
+msgstr "Evento"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Events"
+msgstr "Eventos"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_3
 msgid ""
 "Every year we invite our community, partners and end-users to come and meet "
 "us! It's the ideal event to get together and present new features, roadmap "
@@ -557,28 +2088,43 @@ msgid ""
 "studies, methodology or developments. Be there and see directly from the "
 "source the features of the new version!"
 msgstr ""
-"¡Cada año invitamos a nuestra comunidad, socios y usuarios finales a que "
-"vengan a conocernos! Es el evento ideal para reunirse y presentar nuevas "
-"funciones, planes para futuras versiones, logros del software, talleres, "
-"sesiones de capacitación, etc...\n"
-"            Este evento también es una oportunidad para mostrar los casos de "
-"estudio, metodologías y desarrollos de nuestros partners. ¡Asista y "
-"presencie las funciones de la nueva versión directamente desde la fuente!"
+"¡Cada año invitamos a nuestra comunidad, partners y usuarios finales a "
+"conocernos! Es la cita ideal para reunirnos y presentar novedades, la hoja "
+"de ruta de próximas versiones, avances del software, talleres, sesiones "
+"formativas, etc.\n"
+"            También es una gran ocasión para conocer casos de éxito, "
+"metodologías o desarrollos de nuestros partners. ¡Ven a descubrir de primera "
+"mano lo que trae la nueva versión!"
 
 #. module: team_sports_club
-#: model:ir.actions.server,name:team_sports_club.generate_contribution_sale_order_action
-msgid "Execute Code"
-msgstr "Ejecutar código"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Examples"
+msgstr "Ejemplos"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Executive Committee"
+msgstr "Junta directiva"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Expand club management with:"
-msgstr "Amplíe la gestión del club con:"
+msgstr "Amplía la gestión del club con:"
 
 #. module: team_sports_club
-#: model:event.event,name:team_sports_club.event_event_2
-msgid "FC Barcelone P2"
-msgstr "FC Barcelone P2"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.header_social_links
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: team_sports_club
+#: model:product.pricelist,name:team_sports_club.product_pricelist_3
+msgid "Family"
+msgstr "Familiar"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "Fan Shop"
+msgstr "Tienda de aficionados"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -586,26 +2132,68 @@ msgid "Field Bookings 📅"
 msgstr "Reservas de campos 📅"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+#: model_terms:ir.ui.view,arch_db:team_sports_club.header_social_links
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Follow us"
+msgstr "Síguenos"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
 msgid ""
-"For annual contributions, you can easily manage specific prices for each "
-"team by setting up pricelists. Once this is set up in the Teams app, you can "
-"select all the players to whom you want to send the contribution request. A "
-"smart button, <em>Request Contribution</em>, will appear. Click it to select "
-"the correct product, assign a tag corresponding to the period, and generate "
-"all the Sales Orders."
+"Founded in 1936, FC Apex began as a small local club driven by passion. "
+"Decades later, those same values continue to shape every match, every "
+"player, and every supporter."
 msgstr ""
-"Para las cuotas anuales, puede gestionar fácilmente precios específicos para "
-"cada equipo configurando listas de precios. Una vez configurado en la "
-"aplicación Equipos, podrá seleccionar a todos los jugadores a los que quiere "
-"enviar la solicitud de pago. Aparecerá un botón intelligente <em>Solicitar "
-"cuota</em>. Haga clic en él para elegir el producto correcto, asignar un día "
-"para el periodo y generar todas los pedidos de venta."
+"Fundado en 1936, el FC Apex nació como un modesto club local movido por la "
+"pasión. Décadas después, esos mismos valores marcan cada partido, cada "
+"jugador y cada aficionado."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid ""
+"Founded in 1936, FC Apex began as a small local club driven by passion. "
+"Decades later, those same values continue to shape every match, every "
+"player, and every supporter.\n"
+"                                            <br/><br/>\n"
+"                                            Discover the story behind the "
+"club and see how our legacy continues today."
+msgstr ""
+"Fundado en 1936, el FC Apex nació como un modesto club local movido por la "
+"pasión. Décadas después, esos mismos valores marcan cada partido, cada "
+"jugador y cada aficionado.\n"
+"                                            <br/><br/>\n"
+"                                            Descubre la historia del club "
+"ycómo sigue vivo su legado hoy en día."
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_team_model_x_from_date_field
+msgid "From Date"
+msgstr "Fecha de inicio"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.project_project_model_x_game_field
+msgid "Game"
+msgstr "Partido"
+
+#. module: team_sports_club
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_grade_games
+#: model:project.project,name:team_sports_club.project_project_2
+msgid "Games"
+msgstr "Partidos"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Generate quotation templates for swift turnaround."
-msgstr "Genere plantillas de presupuesto para una respuesta rápida."
+msgstr "Crea plantillas de presupuesto para responder rápido."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Get first access to cup fixtures, playoffs, and high-demand matches before "
+"general sale."
+msgstr ""
+"Accede antes que nadie a eliminatorias de copa, «play-offs» y partidos de "
+"máxima demanda antes de la venta general."
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_8
@@ -615,30 +2203,64 @@ msgstr "Portero"
 #. module: team_sports_club
 #: model_terms:product.public.category,website_description:team_sports_club.product_public_category_4
 msgid "Grab unique items that celebrate our club's legacy."
-msgstr "Consiga artículos únicos para celebrar el legado de nuestro club."
+msgstr "Llévate piezas únicas que celebran la historia de nuestro club."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Handle cash, card, or digital payments."
-msgstr "Gestione pagos en efectivo, con tarjeta o digitales."
+msgstr "Gestiona cobros en efectivo, con tarjeta o digitales."
+
+#. module: team_sports_club
+#: model:res.partner.category,name:team_sports_club.res_partner_category_18
+msgid "Head Coach"
+msgstr "Entrenador principal"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_height_field
+msgid "Height"
+msgstr "Altura"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Here is an overview of the cookies that may be stored on your device when "
+"you visit our website:"
+msgstr ""
+"Aquí tienes un resumen de las cookies que pueden guardarse en tu dispositivo "
+"al visitar nuestro sitio web:"
+
+#. module: team_sports_club
+#: model:website.page,name:team_sports_club.page_home
+msgid "Home"
+msgstr "Inicio"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_14
 msgid "Home Jersey"
-msgstr "Camiseta de local"
+msgstr "Camiseta local"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_19
 msgid "Hoodie"
-msgstr "Sudadera"
+msgstr "Sudadera con capucha"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "I have a general question"
+msgstr "Tengo una consulta general"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_contactus
+msgid "I want to play for your team"
+msgstr "Quiero jugar en vuestro equipo"
 
 #. module: team_sports_club
 #: model_terms:product.template,description_ecommerce:team_sports_club.product_template_17
 msgid ""
 "Iconic club scarf, perfect for waving on match day or staying warm in winter."
 msgstr ""
-"Bufanda icónica del club, perfecta para ondear el día del partido o para "
-"abrigarte en invierno."
+"Bufanda clásica del club, ideal para animar en el campo o abrigarte en "
+"invierno."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -646,13 +2268,33 @@ msgid ""
 "If you want to easily discover every features of this package, try "
 "downloading the Demo Data."
 msgstr ""
-"Descargue los datos de demostración si desea descubrir todas las funciones "
-"de este paquete con facilidad."
+"Si quieres descubrir todas las funciones de este paquete con facilidad, "
+"prueba a descargar los datos de demostración."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Interested in joining us?"
-msgstr "¿Le interesa unirse a nosotros?"
+#: model:event.event,subtitle:team_sports_club.event_event_2
+msgid "Improve your skills!"
+msgstr "¡Mejora tu nivel!"
+
+#. module: team_sports_club
+#: model:ir.model.fields.selection,name:team_sports_club.x_status_selection_inactive
+msgid "Injured"
+msgstr "Lesionado"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.header_social_links
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Interaction History<br/>(optional)"
+msgstr "Historial de interacción<br/>(opcional)"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.project_task_model_x_is_game_field
+msgid "Is Game"
+msgstr "Es partido"
 
 #. module: team_sports_club
 #: model:ir.model.fields,field_description:team_sports_club.partnership_model_res_partner_grade_x_is_a_team_field
@@ -660,9 +2302,25 @@ msgid "Is a team"
 msgstr "Es un equipo"
 
 #. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.base_model_res_partner_x_jersey_field
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"It means becoming part of the FC Apex community—sharing unforgettable "
+"victories, standing together through every challenge, and helping create the "
+"atmosphere that drives the team forward."
+msgstr ""
+"Significa formar parte de la comunidad del FC Apex: compartir victorias "
+"inolvidables, apoyar en cada reto y aportar al ambiente que impulsa al "
+"equipo."
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_player_model_x_jersey_field
 msgid "Jersey"
 msgstr "Camiseta"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.base_model_res_partner_x_jersey_size_field
+msgid "Jersey Size"
+msgstr "Talla de camiseta"
 
 #. module: team_sports_club
 #: model:product.public.category,name:team_sports_club.product_public_category_4
@@ -670,23 +2328,27 @@ msgid "Jerseys"
 msgstr "Camisetas"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Join our fan club"
-msgstr "Únase a nuestro club de aficionados"
+#: model_terms:event.event,description:team_sports_club.event_event_7
+msgid ""
+"Join us for an exciting football showdown as Apex Women <strong>first team</"
+"strong>takes on <strong>SC Ragnies</strong>!"
+msgstr ""
+"¡Acompáñanos en un partidazo mientras el <strong>primer equipo</strong> "
+"femenino del Apex se enfrenta al <strong>SC Ragnies</strong>!"
 
 #. module: team_sports_club
 #: model_terms:event.event,description:team_sports_club.event_event_1
 msgid ""
-"Join us for an exciting U5 football showdown as <strong>Odoo U5</strong> "
-"takes on <strong>Football Club Industry U5</strong>!"
+"Join us for an exciting football showdown as Apex's <strong>first team</"
+"strong> takes on <strong>JS Thuin</strong>!"
 msgstr ""
-"Acompáñenos en un emocionante partido de fútbol U5 donde <strong>Odoo U5</"
-"strong> se enfrenta a <strong>Football Club Industry U5</strong>."
+"¡Acompáñanos en un partidazo mientras el <strong>primer equipo</strong> "
+"delApex se enfrenta al <strong>JS Thuin</strong>!"
 
 #. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_2
+#: model_terms:event.event,description:team_sports_club.event_event_3
 msgid "Join us for this 24 hours Event"
-msgstr "Acompáñanos en este evento de 24 horas"
+msgstr "¡Únete a este evento de 24 horas!"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -694,13 +2356,26 @@ msgid ""
 "Just be careful, once demo data are uploaded, it cannot be easily deleted. "
 "But you can restart a fresh database on"
 msgstr ""
-"Tenga cuidado, una vez que haya subido los datos de prueba no podrá "
-"eliminarlos con facilidad, pero podrá crear una nueva base de datos en"
+"Ten en cuenta que, una vez cargados los datos de demostración, no se "
+"puedenborrar fácilmente. Eso sí, puedes empezar con una base de datos nueva "
+"en"
 
 #. module: team_sports_club
-#: model:res.partner.category,name:team_sports_club.res_partner_category_5
-msgid "Late"
-msgstr "Retrasado"
+#: model:ir.model.fields.selection,name:team_sports_club.x_jersey_size_selection_large
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_5
+msgid "L"
+msgstr "L"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Led by <strong>professional UEFA-qualified coaches and experienced football "
+"trainers</strong>, every session is designed to challenge, inspire, and "
+"develop each player in a fun, supportive atmosphere."
+msgstr ""
+"Dirigido por <strong>entrenadores con licencia UEFA y técnicos con "
+"experiencia</strong>, cada entrenamiento reta, motiva y hace crecer a cada "
+"jugador en un ambiente cercano."
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_11
@@ -713,26 +2388,54 @@ msgid "Left Winger"
 msgstr "Extremo izquierdo"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Let's discuss how we can enhance your matchday experience<br/><br/>"
-msgstr ""
-"Hablemos de cómo podemos mejorar su experiencia el día de partido<br/><br/>"
-
-#. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Leverage the <strong>POS app</strong> to:"
-msgstr "Aproveche de la aplicación <strong>TPV</strong> :"
+msgstr "Aprovecha la aplicación <strong>TPV</strong> para:"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_license_no_field
+msgid "License Number"
+msgstr "Número de licencia"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Limited places available to ensure high-quality coaching and individual "
+"attention"
+msgstr ""
+"Plazas limitadas para garantizar un entrenamiento de calidad y atención "
+"individualizada"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"Love for the game, the shirt, and the vibrant energy that drives players on "
+"the pitch and ignites fans in the stands."
+msgstr ""
+"Pasión por el juego, por la camiseta y por esa energía que mueve a los "
+"jugadores en el campo y enciende la grada."
+
+#. module: team_sports_club
+#: model:ir.model.fields.selection,name:team_sports_club.x_jersey_size_selection_medium
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_6
+msgid "M"
+msgstr "M"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Manage Your Cookie Preferences"
+msgstr "Gestionar preferencias de cookies"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Manage proposal stages: initial outreach → negotiation → closed deal."
 msgstr ""
-"Gestione etapas de propuestas: primer contacto → negociación → trato cerrado."
+"Gestiona las etapas de propuesta: primer contacto → negociación → cierre."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Manage recruitment using:"
-msgstr "Gestione el reclutamiento:"
+msgstr "Gestiona la captación con:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -740,20 +2443,92 @@ msgid "Match &amp; Special Event Ticketing 🎟️"
 msgstr "Entradas para partidos y eventos especiales 🎟️"
 
 #. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Matches"
+msgstr "Partidos"
+
+#. module: team_sports_club
+#: model:product.attribute,name:team_sports_club.product_attribute_9
+msgid "Material"
+msgstr "Material"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_form_view
+msgid "Medical Info"
+msgstr "Información médica"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_player_model_x_partner_category_ids_field
+#: model:ir.model.fields,field_description:team_sports_club.x_staff_model_x_partner_category_ids_field
+msgid "Member Categories"
+msgstr "Categorías de socio"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_form_view
+msgid "Members"
+msgstr "Socios"
+
+#. module: team_sports_club
+#: model:res.partner.grade,name:team_sports_club.res_partner_grade_1
+msgid "Members 2027"
+msgstr "Socios 2027"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+msgid "Menu"
+msgstr "Menú"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"Never giving up, staying strong through difficult moments, and having the "
+"mental toughness to turn a game around."
+msgstr ""
+"No rendirse nunca, mantenerse firme en los momentos difíciles y tener temple "
+"para darle la vuelta a un partido."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Never miss a minute of the action. Your Season Pass grants entry to all FC "
+"Apex home league matches throughout the 2026/2027 season."
+msgstr ""
+"No te pierdas ni un minuto de juego: tu abono de temporada incluye todos los "
+"partidos de liga en casa del FC Apex durante la campaña 2026/2027."
+
+#. module: team_sports_club
 #: model:project.task.type,name:team_sports_club.project_task_type_1
-#, fuzzy
 msgid "New"
 msgstr "Nuevo"
 
 #. module: team_sports_club
 #: model:appointment.type,name:team_sports_club.appointment_type_1
 msgid "New Player Test"
-msgstr "Prueba de nuevo jugador"
+msgstr "Prueba de jugador"
 
 #. module: team_sports_club
-#: model:event.event,name:team_sports_club.event_event_1
-msgid "Odoo D1"
-msgstr "Odoo D1"
+#: model:project.task.type,name:team_sports_club.project_task_type_5
+msgid "Next Games"
+msgstr "Próximos partidos"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_player_search_view
+msgid "Not Member"
+msgstr "No socio"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Note that some third-party services may install additional cookies on your "
+"browser in order to identify you."
+msgstr ""
+"Ten en cuenta que algunos servicios externos pueden instalar cookies "
+"adicionales en tu navegador para identificarte."
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_team_model_x_notes_field
+msgid "Notes"
+msgstr "Notas"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -761,13 +2536,23 @@ msgid "Odoo.com/trial"
 msgstr "odoo.com/trial"
 
 #. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "Official FC Apex merchandise"
+msgstr "«Merchandising» oficial del FC Apex"
+
+#. module: team_sports_club
 #: model_terms:product.template,description_ecommerce:team_sports_club.product_template_14
 msgid ""
 "Official match-day jersey with club crest, sponsor logos, and player "
 "customization options."
 msgstr ""
-"Camiseta oficial del partido con el escudo del club, los logos de los "
-"patrocinadores y opciones de personalización."
+"Camiseta oficial de partido con el escudo del club, patrocinadores y "
+"opciones de personalización."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Our Executive Committee"
+msgstr "Nuestra junta directiva"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.products
@@ -775,63 +2560,38 @@ msgid "Our Fan Shop"
 msgstr "Nuestra tienda de aficionados"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.partners_website_page
-msgid "Our Players"
-msgstr ""
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Our First Major Title"
+msgstr "Nuestro primer gran título"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Our achievements"
-msgstr "Nuestros logros"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Our History"
+msgstr "Nuestra historia"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Our merchandising"
-msgstr "Nuestros artículos de merchandising"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.template_footer_mega_links
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Our Values"
+msgstr "Nuestros valores"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:event.event,description:team_sports_club.event_event_2
 msgid ""
-"Our story began with a love for football and community. From humble "
-"beginnings, we've grown into a club focused on achieving success and "
-"building lasting connections with our fans."
+"Our coaching team brings years of experience working with youth academies "
+"and competitive football environments. Every player receives individual "
+"guidance and constructive feedback to help unlock their full potential."
 msgstr ""
-"Nuestra historia comenzó gracias al amor por el fútbol y la comunidad. Desde "
-"nuestros humildes inicios, crecimos hasta convertirnos en un club enfocado "
-"en alcanzar el éxito y crear vínculos duraderos con nuestra afición."
+"Nuestro cuerpo técnico acumula años de experiencia en canteras y fútbol de "
+"competición. Cada jugador recibe seguimiento individual y comentarios "
+"constructivos para desarrollar todo su potencial."
 
 #. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_6
-#: model:res.partner.category,name:team_sports_club.res_partner_category_17
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_10
-msgid "P1"
-msgstr "P1"
-
-#. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_7
-#: model:res.partner.category,name:team_sports_club.res_partner_category_20
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_11
-msgid "P2"
-msgstr "P24"
-
-#. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_8
-#: model:res.partner.category,name:team_sports_club.res_partner_category_21
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_12
-msgid "P3"
-msgstr "P3"
-
-#. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_9
-#: model:res.partner.category,name:team_sports_club.res_partner_category_22
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_13
-msgid "P4"
-msgstr "P4"
-
-#. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.x_contribution_model_x_partner_ids_field
-msgid "Partners"
-msgstr "Contactos"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"Our founding squad poses for their very first official team photo, back in "
+"1936."
+msgstr "La plantilla fundadora posa para su primera foto oficial en 1936."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -839,51 +2599,76 @@ msgid "Payments &amp; Accounts 💰"
 msgstr "Pagos y cuentas 💰"
 
 #. module: team_sports_club
+#: model:res.partner.category,name:team_sports_club.res_partner_category_19
+msgid "Physio"
+msgstr "Fisioterapeuta"
+
+#. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid ""
 "Plan follow-up actions (calls, emails, meetings) to nurture sponsorship "
 "relationships."
 msgstr ""
-"Planifique acciones de seguimiento (llamadas, correos, reuniones) para "
-"fortalecer las relaciones con sus patrocinadores."
+"Planifica acciones de seguimiento (llamadas, correos o reuniones) para "
+"cuidar la relación con patrocinadores."
+
+#. module: team_sports_club
+#: model:ir.model,name:team_sports_club.model_x_player
+#: model:ir.model.fields,field_description:team_sports_club.x_player_model_x_partner_id_field
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_player_form_view
+msgid "Player"
+msgstr "Jugador"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Player Recruitment &amp; Trials 📝"
-msgstr "Reclutamiento y pruebas de jugadores 📝"
+msgstr "Captación y pruebas de jugadores 📝"
 
 #. module: team_sports_club
 #: model:ir.model.fields,field_description:team_sports_club.project_model_project_project_x_player_recruitement_field
 msgid "Player recruitement"
-msgstr "Reclutamiento de jugadores"
+msgstr "Captación de jugadores"
 
 #. module: team_sports_club
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_grade_players
 #: model:ir.actions.act_window,name:team_sports_club.players_menu_action
+#: model:ir.model.fields,field_description:team_sports_club.partnership_model_res_partner_grade_x_player_ids_field
 #: model:ir.ui.menu,name:team_sports_club.teams_players_menu
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_x_player_list_view
 msgid "Players"
 msgstr "Jugadores"
 
 #. module: team_sports_club
 #: model:project.project,name:team_sports_club.project_project_1
 msgid "Players Recruitement"
-msgstr "Reclutamiento de jugadores"
+msgstr "Captación de jugadores"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Position-specific coaching"
+msgstr "Entrenamiento específico por puesto"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Preferences<br/>(essential)"
+msgstr "Preferencias<br/>(esenciales)"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Process on-site bar and shop purchases during matches or club events."
 msgstr ""
-"Procese compras en el bar o la tienda durante los partidos o eventos del "
+"Gestiona las compras en el bar y en la tienda durante partidos o eventos del "
 "club."
 
 #. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.x_contribution_model_x_product_id_field
-msgid "Product"
-msgstr "Producto"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Purpose"
+msgstr "Finalidad"
 
 #. module: team_sports_club
 #: model:project.task.type,name:team_sports_club.project_task_type_3
 msgid "Qualified"
-msgstr "Calificado"
+msgstr "Cualificado"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -891,32 +2676,48 @@ msgid "Reach us"
 msgstr "Contacto"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
-msgid "Reconcile payments with sponsorship contracts and membership dues."
-msgstr "Concilie pagos con contratos de patrocinio y cuotas pendientes."
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Receive exclusive content, behind-the-scenes updates, and invitations to "
+"club activities throughout the season."
+msgstr ""
+"Recibe contenido exclusivo, novedades entre bastidores e invitaciones a "
+"actividades del club durante toda la temporada."
 
 #. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid "Reconcile payments with sponsorship contracts and membership dues."
+msgstr "Concilia cobros con contratos de patrocinio y cuotas de socios."
+
+#. module: team_sports_club
+#: model:event.event.ticket,name:team_sports_club.event_ticket_1
 #: model:product.template,name:team_sports_club.product_template_39
 msgid "Registration"
 msgstr "Inscripción"
 
 #. module: team_sports_club
-#: model:event.event.ticket,name:team_sports_club.event_event_ticket_3
 #: model:product.template,name:team_sports_club.product_template_13
 msgid "Registration + Bus"
 msgstr "Inscripción y autobús"
 
 #. module: team_sports_club
-#: model:event.event.ticket,name:team_sports_club.event_event_ticket_1
-#: model:event.event.ticket,name:team_sports_club.event_event_ticket_2
-msgid "Registration for U5 vs Odoo U5"
-msgstr "Inscripción para U5 contra Odoo U5"
+#: model:event.event.ticket,name:team_sports_club.event_ticket_4
+msgid "Registration for Season 2026-2027"
+msgstr "Inscripción para la temporada 2026-2027"
 
 #. module: team_sports_club
-#: model:ir.actions.act_window,name:team_sports_club.request_contibution_act_window
-#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_list_view
-msgid "Request Contribution"
-msgstr "Solicitar cuota"
+#: model:event.event.ticket,name:team_sports_club.event_ticket_3
+msgid "Registration for U14 Youth Camp"
+msgstr "Inscripción para el campus juvenil sub-14"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Remember information about the preferred look or behavior of the website, "
+"such as your preferred language or region."
+msgstr ""
+"Guarda preferencias de visualización o comportamiento del sitio web, como el "
+"idioma o la región."
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_9
@@ -929,20 +2730,41 @@ msgid "Right Winger"
 msgstr "Extremo derecho"
 
 #. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_player_model_x_role_ids_field
+#: model:ir.model.fields,field_description:team_sports_club.x_staff_model_x_role_ids_field
+msgid "Roles / Position"
+msgstr "Roles y puesto"
+
+#. module: team_sports_club
+#: model:ir.model.fields.selection,name:team_sports_club.x_jersey_size_selection_small
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_7
+msgid "S"
+msgstr "S"
+
+#. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_17
 msgid "Scarf"
 msgstr "Bufanda"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "See All"
-msgstr "Ver todos"
+#: model:event.event,name:team_sports_club.event_event_8
+msgid "Season 2026-2027"
+msgstr "Temporada 2026-2027"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-#, fuzzy
-msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "Ver todos<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#: model:event.tag,name:team_sports_club.event_tag_2
+msgid "Season Ticket"
+msgstr "Abono de temporada"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "See All"
+msgstr "Ver todo"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
+msgid "See all<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+msgstr "Ver todo<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -951,43 +2773,61 @@ msgid ""
 "new smart button. This allows you to easily schedule trainings for the "
 "entire year and invite your players to register for each session."
 msgstr ""
-"Seleccione <em>Eventos con varios espacios</em> y acceda a los calendarios "
-"desde el nuevo botón inteligente. Esto te permite programar fácilmente los "
-"entrenamientos para todo el año e invitar a sus jugadores a inscribirse en "
-"cada sesión."
+"Elige <em>Evento con varias franjas</em> y entra en los calendarios de "
+"franjas desde el nuevo botón inteligente. Así puedes programar los "
+"entrenamientos de todo el año e invitar a tus jugadores a apuntarse a cada "
+"sesión."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "Selected partner offers"
+msgstr "Ofertas seleccionadas de partners"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Sell and validate tickets online or on-site."
-msgstr "Venda y valide entradas en línea o en el lugar del evento."
+msgstr "Vende y valida entradas en línea o en taquilla."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Sell merchandise (jerseys, accessories) and event tickets online."
-msgstr ""
-"Venda merchandising (camisetas, accesorios) y entradas para eventos en línea."
+msgstr "Vende «merchandising» (camisetas, accesorios) y entradas en línea."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Send invoices immediately and track payments."
-msgstr "Envíe facturas al instante y realice el seguimiento de los pagos."
+msgstr "Envía facturas al momento y controla los cobros."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"Send the renewal campaign: In the Email Marketing app, email all current "
+"members (e.g., 2027 Members) with a direct link to the new contribution "
+"product."
+msgstr ""
+"Envía la campaña de renovación: desde la aplicación Marketing por correo "
+"electrónico, escribe a los socios actuales (p. ej., Socios 2027) con un "
+"enlace directo a la nueva cuota."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Session &amp; Security<br/>(essential)"
+msgstr "Sesión y seguridad<br/>(esenciales)"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Set up available time slots for field or court usage."
-msgstr "Configure los espacios disponibles para el uso de campos o terrenos."
+msgstr "Configura las franjas disponibles para usar el campo o la pista."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Set up recurring offers for annual club contributions or memberships."
-msgstr ""
-"Configure ofertas recurrentes para las cuotas anuales al club o las "
-"membresías."
+msgstr "Configura cuotas periódicas o suscripciones anuales del club."
 
 #. module: team_sports_club
 #: model_terms:product.public.category,website_description:team_sports_club.product_public_category_1
 msgid "Show your team spirit with our exclusive clothing line."
-msgstr "Muestre el espíritu de su equipo con nuestra exclusiva línea de ropa."
+msgstr "Muestra tu orgullo por el club con nuestra línea de ropa exclusiva."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -995,13 +2835,28 @@ msgid ""
 "Showcase club history, mission, teams, coaching staff, and calendar of "
 "events."
 msgstr ""
-"Muestre la historia del club, su misión, equipos, cuerpo técnico y "
+"Muestra la historia del club, su misión, los equipos, el cuerpo técnico y el "
 "calendario de eventos."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Some of the latest matches we had the pleasure to play"
-msgstr "Algunos de los últimos partidos que hemos disputado con alegría"
+#: model:event.tag,name:team_sports_club.event_tag_1
+msgid "Single Match Ticket"
+msgstr "Entrada individual"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Small-sided games and match scenarios"
+msgstr "Partidillos y situaciones reales de juego"
+
+#. module: team_sports_club
+#: model:ir.actions.server,name:team_sports_club.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia flexible"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Speed, agility, and coordination training"
+msgstr "Trabajo de velocidad, agilidad y coordinación"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1016,7 +2871,7 @@ msgstr "Patrocinio Oro"
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Sponsorship Offers &amp; Membership Contributions 📄"
-msgstr "Ofertas de patrocinio y cuotas de membresía 📄"
+msgstr "Ofertas de patrocinio y cuotas de socios 📄"
 
 #. module: team_sports_club
 #: model:product.category,name:team_sports_club.product_category_8
@@ -1024,16 +2879,28 @@ msgid "Sponsorships"
 msgstr "Patrocinios"
 
 #. module: team_sports_club
-#: model:ir.model.fields.selection,name:team_sports_club.partnership_model_res_partner_grade_x_type_field_selection_staff
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_grade_staff
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_staff_teams
+#: model:ir.model,name:team_sports_club.model_x_staff
+#: model:ir.model.fields,field_description:team_sports_club.partnership_model_res_partner_grade_x_staff_ids_field
+#: model:ir.model.fields,field_description:team_sports_club.x_staff_model_x_partner_id_field
 #: model:ir.ui.menu,name:team_sports_club.teams_staffs_menu
-#: model:res.partner.grade,name:team_sports_club.res_partner_grade_15
+#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_grade_list_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_x_staff_list_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_staff_form_view
 msgid "Staff"
-msgstr ""
+msgstr "Personal"
 
 #. module: team_sports_club
 #: model:ir.actions.act_window,name:team_sports_club.staffs_menu_action
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_staff_ids_field
 msgid "Staffs"
-msgstr ""
+msgstr "Personal"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.base_model_res_partner_x_status_field
+msgid "Status "
+msgstr "Estado "
 
 #. module: team_sports_club
 #: model:res.partner.category,name:team_sports_club.res_partner_category_15
@@ -1044,53 +2911,106 @@ msgstr "Delantero centro"
 #: model_terms:product.template,description_ecommerce:team_sports_club.product_template_20
 msgid "Stylish or sporty socks in club colors, ideal for fans and players."
 msgstr ""
-"Calcetines elegantes o deportivos en los colores del club, ideales para "
+"Calcetines elegantes o deportivos con los colores del club, ideales para "
 "aficionados y jugadores."
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid "Supported by passionate fans"
-msgstr "Apoyado por aficionados apasionados"
+#: model:event.event,name:team_sports_club.event_event_2
+msgid "Summer - U14 Youth Camp"
+msgstr "Verano - Campus juvenil sub-14"
+
+#. module: team_sports_club
+#: model:ir.model.fields.selection,name:team_sports_club.x_status_selection_active
+msgid "Suspended"
+msgstr "Suspendido"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Sync inventory for on-the-fly restocking and managing stock levels."
 msgstr ""
-"Sincronice el inventario para reponer sus productos al momento y gestionar "
-"los niveles de stock."
+"Sincroniza el inventario para reponer sobre la marcha y controlar las "
+"existencias."
 
 #. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.x_contribution_model_x_tag_ids_field
-msgid "Tags"
-msgstr "Etiquetas"
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Tactical awareness: positioning, movement, decision-making, and game "
+"understanding"
+msgstr ""
+"Lectura táctica: colocación, movimientos, toma de decisiones y comprensión "
+"del juego"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Take your game to the next level with our <strong>U14 Summer Football Camp</"
+"strong>, designed for ambitious young players aged 12-14. Whether you're "
+"looking to sharpen your technical skills, improve your game intelligence, or "
+"prepare for the upcoming season, this camp offers the perfect environment to "
+"grow."
+msgstr ""
+"Lleva tu juego al siguiente nivel con nuestro <strong>campus de verano de "
+"fútbol sub-14</strong>, pensado para jóvenes de 12 a 14 años con ganas de "
+"mejorar. Tanto si buscas pulir la técnica como ganar visión de juego o "
+"preparar la temporada, es el entorno ideal para crecer."
 
 #. module: team_sports_club
 #: model:project.project,label_tasks:team_sports_club.project_project_1
+#: model:project.project,label_tasks:team_sports_club.project_project_2
+#: model:project.project,label_tasks:team_sports_club.project_project_3
 msgid "Tasks"
 msgstr "Tareas"
 
 #. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.appointment_model_appointment_type_x_team_field
-#: model:ir.model.fields,field_description:team_sports_club.calendar_model_calendar_event_x_team_field
-#: model:ir.model.fields,field_description:team_sports_club.event_model_event_registration_x_team_field
-#: model:ir.model.fields.selection,name:team_sports_club.partnership_model_res_partner_grade_x_type_field_selection_team
-#: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_form_view
+#: model:ir.model,name:team_sports_club.model_x_team
+#: model:ir.model.fields,field_description:team_sports_club.appointment_type_model_x_team_field
+#: model:ir.model.fields,field_description:team_sports_club.calendar_event_model_x_team_field
+#: model:ir.model.fields,field_description:team_sports_club.x_player_model_x_team_id_field
+#: model:ir.model.fields,field_description:team_sports_club.x_staff_model_x_team_id_field
+#: model:ir.model.fields,field_description:team_sports_club.x_team_model_x_name_field
 #: model_terms:ir.ui.view,arch_db:team_sports_club.res_partner_search_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_player_search_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_staff_search_view
+#: model_terms:ir.ui.view,arch_db:team_sports_club.x_team_form_view
 msgid "Team"
 msgstr "Equipo"
 
 #. module: team_sports_club
+#: model:ir.module.module,shortdesc:base.module_team_sports_club
+msgid "Team Sports Club"
+msgstr "Club de deportes en equipo"
+
+#. module: team_sports_club
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_player_teams
 #: model:ir.actions.act_window,name:team_sports_club.teams_menu_action
+#: model:ir.model.fields,field_description:team_sports_club.project_task_model_x_team_ids_field
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_player_ids_field
 #: model:ir.ui.menu,name:team_sports_club.teams_menu_root
 #: model:ir.ui.menu,name:team_sports_club.teams_teams_menu
-#: model:website.menu,name:team_sports_club.website_menu_13
 msgid "Teams"
 msgstr "Equipos"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Teams: Roster Management 🏅"
-msgstr "Equipos: gestión de plantilla 🏅"
+msgstr "Equipos: gestión de plantillas 🏅"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Teamwork, communication, and leadership"
+msgstr "Trabajo en equipo, comunicación y liderazgo"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Technical Director"
+msgstr "Dirección técnica"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Technical skills: passing, dribbling, shooting, first touch, and ball control"
+msgstr ""
+"Aspectos técnicos: pase, conducción, golpeo, primer toque y control del balón"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1099,12 +3019,33 @@ msgid ""
 "training sessions with prospective players."
 msgstr ""
 "La aplicación <strong>Citas</strong> para programar pruebas, entrevistas o "
-"entrenamientos con jugadores potenciales."
+"entrenamientos con posibles jugadores."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"The <strong>Email Marketing app</strong> makes it easy to stay in touch with "
+"all your members."
+msgstr ""
+"La aplicación <strong>Marketing por correo electrónico</strong> te "
+"facilitamantener el contacto con todos los socios."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"The <strong>FC Apex Season Pass 2026/2027</strong> is more than a ticket—"
+"it's your place in the heart of the club. Experience every home match, "
+"celebrate every goal, and stand behind the team throughout an unforgettable "
+"season."
+msgstr ""
+"El <strong>abono de temporada 2026/2027 del FC Apex</strong> es más que "
+"unaentrada: es tu sitio en el corazón del club. Vive cada partido en casa, "
+"celebra cada gol y apoya al equipo durante una temporada inolvidable."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "The <strong>Invoicing app</strong> helps you:"
-msgstr "La aplicación <strong>Facturación</strong> le ayuda:"
+msgstr "La aplicación <strong>Facturación</strong> te ayuda a:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1112,30 +3053,68 @@ msgid ""
 "The <strong>Project app</strong> to track each recruit’s progress, "
 "documents, communications, and evaluation steps."
 msgstr ""
-"La aplicación <strong>Proyectos</strong> para hacer seguimiento del progreso "
-"de reclutamiento, de los documentos, las comunicaciones y los pasos de "
-"evaluación."
+"La aplicación <strong>Proyecto</strong> para seguir el avance de cada "
+"incorporación, su documentación, los mensajes y las fases de valoración."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "The <strong>Sales app</strong> enables you to:"
-msgstr "La aplicación <strong>Ventas</strong> le permite hacer lo siguiente:"
+msgstr "La aplicación <strong>Ventas</strong> te permite:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "The <strong>Teams app</strong> empowers you to:"
-msgstr "La aplicación <strong>Equipos</strong> le permite lo siguiente:"
+msgstr "La aplicación <strong>Equipos</strong> te permite:"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "The Founding of the Club"
+msgstr "Fundación del club"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid ""
+"The inauguration of our new stadium opened a new era for the club and its "
+"fans."
+msgstr ""
+"La inauguración del nuevo estadio abrió una nueva etapa para el club y su "
+"afición."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"The website will not work properly if you reject or discard those cookies."
+msgstr ""
+"El sitio web no funcionará como es debido si rechazas o descartas estas "
+"cookies."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "The website will still work if you reject or discard those cookies."
+msgstr ""
+"El sitio web seguirá funcionando aunque rechaces o descartes estas cookies."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"This camp is about building confidence, making new friends, and enjoying the "
+"game. Players will train in a positive, motivating environment where effort, "
+"respect, and passion for football come first."
+msgstr ""
+"Este campus busca ganar confianza, hacer nuevos amigos y disfrutar del "
+"fútbol. Los jugadores entrenarán en un entorno positivo y motivador donde lo "
+"primero son el esfuerzo, el respeto y la pasión por este deporte."
 
 #. module: team_sports_club
 #: model_terms:event.event,description:team_sports_club.event_event_1
+#: model_terms:event.event,description:team_sports_club.event_event_7
 msgid ""
-"This friendly yet spirited match is the perfect occasion to support our "
-"youngest talents as they show off their skills, teamwork, and passion for "
-"the game."
+"This championship match is the perfect occasion to support our first team as "
+"they show off their skills, teamwork, and passion for the game!"
 msgstr ""
-"Este partido amistoso y lleno de energía es la ocasión perfecta para apoyar "
-"a nuestros talentos más jóvenes mientras muestran sus habilidades, trabajo "
-"en equipo y pasión por el juego."
+"¡Este partido de campeonato es la ocasión perfecta para animar al primer "
+"equipo mientras despliega su calidad, su juego en equipo y su pasión por "
+"elfútbol!"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1143,22 +3122,60 @@ msgid ""
 "This guide helps you manage your club end-to-end—from sponsorships and "
 "events to player management, fan engagement, and bookings."
 msgstr ""
-"Esta guía le ayuda a gestionar todo el club: desde patrocinio y eventos "
-"hasta la gestión de jugadores, fidelización de aficionados y reservas."
+"Esta guía te ayuda a gestionar el club de principio a fin, desde patrocinios "
+"y eventos hasta la gestión de jugadores, la fidelización de aficionados y "
+"las reservas."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid "Throughout the camp, players will focus on:"
+msgstr "Durante el campus trabajaremos en:"
+
+#. module: team_sports_club
+#: model:event.tag.category,name:team_sports_club.event_tag_category_1
+msgid "Ticket Type"
+msgstr "Tipo de entrada"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.header_call_to_action
+msgid "Tickets"
+msgstr "Entradas"
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.x_team_model_x_to_date_field
+msgid "To Date"
+msgstr "Fecha de fin"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Track attendance and issue reminders or notifications."
-msgstr ""
-"Realice el seguimiento de la asistencia y envíe recordatorios o "
-"notificaciones."
+msgstr "Controla la asistencia y envía recordatorios o avisos."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Track potential sponsors, categorize and track their interest."
 msgstr ""
-"Identifique posibles patrocinadores, clasifíquelos y haga un seguimiento de "
-"su interés."
+"Haz seguimiento de posibles patrocinadores, clasifícalos y anota su interés."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_2
+msgid ""
+"Train with professionals, improve your skills, and make unforgettable "
+"memories on and off the pitch. Whether you're preparing for your next season "
+"or simply love the game, our U14 Summer Football Camp is the perfect place "
+"to develop your talent."
+msgstr ""
+"Entrena con profesionales, mejora tu nivel y crea recuerdos imborrables "
+"dentro y fuera del campo. Tanto si preparas la próxima temporada como si "
+"teapasiona el fútbol, nuestro campus de verano sub-14 es el lugar perfecto "
+"para desarrollar tu talento."
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.project_project_model_x_training_field
+#: model:project.project,name:team_sports_club.project_project_3
+#: model:project.task.type,name:team_sports_club.project_task_type_7
+msgid "Training"
+msgstr "Entrenamiento"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_20
@@ -1166,39 +3183,101 @@ msgid "Training Jersey"
 msgstr "Camiseta de entrenamiento"
 
 #. module: team_sports_club
-#: model:ir.model.fields,field_description:team_sports_club.partnership_model_res_partner_grade_x_type_field
-msgid "Type"
-msgstr "Tipo"
+#: model:ir.actions.act_window,name:team_sports_club.action_res_partner_grade_trainings
+msgid "Trainings"
+msgstr "Entrenamientos"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Treasurer"
+msgstr "Tesorería"
 
 #. module: team_sports_club
 #: model:planning.role,name:team_sports_club.planning_role_5
 msgid "U15"
-msgstr "U15"
+msgstr "Sub-15"
 
 #. module: team_sports_club
 #: model:planning.role,name:team_sports_club.planning_role_4
 msgid "U16"
-msgstr "U16"
+msgstr "Sub-16"
 
 #. module: team_sports_club
 #: model:planning.role,name:team_sports_club.planning_role_3
 msgid "U17"
-msgstr "U17"
+msgstr "Sub-17"
 
 #. module: team_sports_club
 #: model:planning.role,name:team_sports_club.planning_role_1
 msgid "U18"
-msgstr "U18"
+msgstr "Sub-18"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Understand how visitors engage with our website, via Google Analytics.\n"
+"                                                        Learn more about <a "
+"class=\"o_translate_inline\" href=\"https://support.google.com/analytics/"
+"answer/11397207?hl=en\">Analytics cookies and privacy information.</a>"
+msgstr ""
+"Entiende cómo interactúan los visitantes con nuestro sitio web mediante "
+"Google Analytics.\n"
+"                                                        Más información "
+"sobre <a class=\"o_translate_inline\" href=\"https://support.google.com/"
+"analytics/answer/11397207?hl=en\">las cookies de analítica y la privacidad.</"
+"a>"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "Update My Cookie Preferences"
+msgstr "Actualizar preferencias de cookies"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
+msgid ""
+"Update the contribution product: Create or update the contribution product "
+"and link it to the upcoming membership level (e.g., 2028 Members)."
+msgstr ""
+"Actualiza el producto de cuota: crea o modifica el producto de cuota y "
+"vincúlalo al próximo nivel de socio (p. ej., Socios 2028)."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Use the <strong>CRM app</strong> to:"
-msgstr "Utilcie la aplicación <strong>CRM</strong> :"
+msgstr "Usa la aplicación <strong>CRM</strong> para:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Use the <strong>Events app</strong> to:"
-msgstr "Utilice la aplicación <strong>Eventos</strong> :"
+msgstr "Usa la aplicación <strong>Eventos</strong> para:"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Used to collect information about your interactions with the website, the "
+"pages you've seen,\n"
+"                                                        and any specific "
+"marketing campaign that brought you to the website."
+msgstr ""
+"Se utiliza para recopilar información sobre tu interacción con el sitio web, "
+"las páginas vistas\n"
+"                                                        y la campaña de "
+"marketing que te ha llevado hasta aquí."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Used to make advertising more engaging to users and more valuable to "
+"publishers and advertisers,\n"
+"                                                        such as providing "
+"more relevant ads when you visit other websites that display ads or to "
+"improve reporting on ad campaign performance."
+msgstr ""
+"Se utiliza para que los anuncios resulten más relevantes y útiles para "
+"usuarios, editores y anunciantes,\n"
+"                                                        por ejemplo "
+"mostrando anuncios más acordes en otros sitios web o mejorando los "
+"informesde campañas."
 
 #. module: team_sports_club
 #: model:project.task.type,name:team_sports_club.project_task_type_2
@@ -1206,14 +3285,37 @@ msgid "Verifications"
 msgstr "Verificaciones"
 
 #. module: team_sports_club
-#: model:ir.model.fields.selection,name:team_sports_club.partnership_model_res_partner_grade_x_type_field_selection_volunteer
-msgid "Volunteer"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"We do not currently support Do Not Track signals, as there is no industry "
+"standard for compliance."
 msgstr ""
+"Por el momento no admitimos señales de «No rastrear» («Do Not Track»), ya "
+"que no existe un estándar del sector para cumplirlas."
 
 #. module: team_sports_club
-#: model:product.pricelist,name:team_sports_club.product_pricelist_11
-msgid "Volunteers"
-msgstr "Voluntarios"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"We may not be able to provide the best service to you if you reject those "
+"cookies, but the website will work."
+msgstr ""
+"Si rechazas estas cookies es posible que no podamos ofrecerte la mejor "
+"experiencia, aunque el sitio web seguirá funcionando."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"We use cookies to enhance your experience on our website and personalize "
+"content. You have full control over your choices and can update your "
+"preferences at any time."
+msgstr ""
+"Usamos cookies para mejorar tu experiencia en el sitio web y adaptar el "
+"contenido. Tú decides y puedes cambiar tus preferencias cuando quieras."
+
+#. module: team_sports_club
+#: model:ir.model.fields,field_description:team_sports_club.res_partner_model_x_weight_field
+msgid "Weight"
+msgstr "Peso"
 
 #. module: team_sports_club
 #: model:product.template,name:team_sports_club.product_template_10
@@ -1223,32 +3325,45 @@ msgstr "Paquete de bienvenida"
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Welcome to the Odoo Team Sport Clubs package!"
-msgstr "¡Bienvenido al paquete para clubes deportivos de equipos de Odoo!"
+msgstr ""
+"¡Te damos la bienvenida al paquete de Odoo para clubes deportivos de equipos!"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid ""
+"Whether you've been with us from the beginning or you're joining the Apex "
+"family for the first time, this is your chance to be part of every moment."
+msgstr ""
+"Tanto si llevas con nosotros desde el principio como si te sumas por primera "
+"vez a la familia del Apex, aquí tienes tu sitio en cada momento."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "With the <strong>Planning app</strong>, you can:"
-msgstr ""
-"Con la aplicación <strong>Planificación</strong> puede hacer lo siguiente:"
+msgstr "Con la aplicación <strong>Planificación</strong> puedes:"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid ""
 "Would you like to discuss your Odoo setup with us or explore more features?"
 msgstr ""
-"¿Te gustaría hablar con nosotros sobre tu configuración de Odoo o explorar "
-"más funcionalidades?"
+"¿Quieres que comentemos tu configuración de Odoo o explorar más funciones?"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
-msgid ""
-"Write one or two paragraphs describing your club, its values, or a specific "
-"feature.<br/> To be successful, your content needs to resonate with our fans "
-"and community.<br/><br/>"
-msgstr ""
-"Escriba uno o dos párrafos que describan su club, sus valores o una "
-"característica específica.<br/>Para tener éxito, su contenido debe conectar "
-"con la afición y la comunidad.<br/><br/>"
+#: model:ir.model.fields.selection,name:team_sports_club.x_jersey_size_selection_extra_large
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_2
+msgid "XL"
+msgstr "XL"
+
+#. module: team_sports_club
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_8
+msgid "XS"
+msgstr "XS"
+
+#. module: team_sports_club
+#: model:product.attribute.value,name:team_sports_club.product_attribute_value_1
+msgid "XXL"
+msgstr "XXL"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1256,29 +3371,64 @@ msgid ""
 "You can also use the Events app to plan recurring trainings and matches with "
 "the Slots system."
 msgstr ""
-"También puedes utilizar la aplicación Eventos para planificar entrenamientos "
-"y partidos recurrentes con el sistema de horarios y espacios."
+"También puedes usar la aplicación Eventos para planificar entrenamientos y "
+"partidos recurrentes con el sistema de franjas."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"You can choose to have your computer warn you each time a cookie is being "
+"sent, or you can choose to turn off all cookies.\n"
+"                                    Each browser is a little different, so "
+"look at your browser's Help menu to learn the correct way to modify your "
+"cookies."
+msgstr ""
+"Puedes configurar el equipo para que te avise cada vez que se envíe una "
+"cookie o desactivar todas las cookies.\n"
+"                                    Cada navegador funciona de una manera, "
+"así que consulta su menú de ayuda para ver cómo ajustarlas."
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "You can still do it by upgrading your package in Apps."
-msgstr "Todavía puede hacerlo si actualiza su paquete en Aplicaciones."
+msgstr "Aún puedes hacerlo actualizando el paquete en Aplicaciones."
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"You may opt-out of a third-party's use of cookies by visiting the <a "
+"class=\"o_translate_inline\" href=\"https://optout.networkadvertising.org/?"
+"c=1\" rel=\"nofollow\">Network Advertising Initiative opt-out page</a>.\n"
+"                                                        The website will "
+"still work if you reject or discard those cookies."
+msgstr ""
+"Puedes oponerte al uso de cookies de terceros desde la <a "
+"class=\"o_translate_inline\" href=\"https://optout.networkadvertising.org/?"
+"c=1\" rel=\"nofollow\">página de exclusión de Network Advertising "
+"Initiative</a>.\n"
+"                                                        El sitio web seguirá "
+"funcionando aunque rechaces o descartes estas cookies."
+
+#. module: team_sports_club
+#: model:product.pricelist,name:team_sports_club.product_pricelist_2
+msgid "Young"
+msgstr "Juvenil"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
 msgid "Your <strong>Website &amp; eCommerce setup</strong> allows you to:"
 msgstr ""
-"La <strong>configuración de Sitio web y Comercio electrónico</strong> le "
+"La <strong>configuración de Sitio web y Comercio electrónico</strong> te "
 "permite:"
 
 #. module: team_sports_club
-#: model_terms:ir.ui.view,arch_db:team_sports_club.ir_ui_view_2179
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_home
 msgid ""
 "Your Dynamic Snippet will be displayed here... This message is displayed "
 "because you did not provide both a filter and a template to use.<br/>"
 msgstr ""
-"Su fragmento dinámico aparecerá aquí... Este mensaje aparece porque no "
-"proporcionó ni el filtro ni la plantilla a usar.<br/>"
+"Tu snippet dinámico se mostrará aquí... Este mensaje aparece porque no has "
+"indicado ni el filtro ni la plantilla a usar.<br/>"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1286,9 +3436,115 @@ msgid ""
 "Your Odoo <strong>Team Sport Clubs package</strong> includes all the "
 "essential apps to centralize and simplify your club operations:"
 msgstr ""
-"El <strong>paquete de clubes deportivos de equipos</strong> de Odoo incluye "
-"todas las aplicaciones indispensables para centralizar y simplificar las "
-"operaciones del club:"
+"El <strong>paquete de clubes deportivos de equipos</strong> de Odoo "
+"incluyelas aplicaciones clave para centralizar y simplificar la gestión del "
+"club:"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"Your experience may be degraded if you discard those cookies, but the "
+"website will still work."
+msgstr ""
+"Si descartas estas cookies la experiencia puede verse limitada, pero el "
+"sitio web seguirá funcionando."
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "Your support fuels every match."
+msgstr "Tu apoyo impulsa cada partido."
+
+#. module: team_sports_club
+#: model:event.tag,name:team_sports_club.event_tag_3
+msgid "Youth Camp"
+msgstr "Campus juvenil"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "Youth Coordinator"
+msgstr "Coordinación de cantera"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"__gads (Google)<br/>\n"
+"                                                    __gac (Google)"
+msgstr ""
+"__gads (Google)<br/>\n"
+"                                                    __gac (Google)"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"_ga (Google)<br/>\n"
+"                                                    _gat (Google)<br/>\n"
+"                                                    _gid (Google)<br/>\n"
+"                                                    _gac_* (Google)"
+msgstr ""
+"_ga (Google)<br/>\n"
+"                                                    _gat (Google)<br/>\n"
+"                                                    _gid (Google)<br/>\n"
+"                                                    _gac_* (Google)"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "frontend_lang (Odoo)"
+msgstr "frontend_lang (Odoo)"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid ""
+"im_livechat_previous_operator (Odoo)<br/>\n"
+"                                                    utm_campaign (Odoo)<br/"
+">\n"
+"                                                    utm_source (Odoo)<br/>\n"
+"                                                    utm_medium (Odoo)"
+msgstr ""
+"im_livechat_previous_operator (Odoo)<br/>\n"
+"                                                    utm_campaign (Odoo)<br/"
+">\n"
+"                                                    utm_source (Odoo)<br/>\n"
+"                                                    utm_medium (Odoo)"
+
+#. module: team_sports_club
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_cookie_policy
+msgid "session_id (Odoo)<br/>"
+msgstr "session_id (Odoo)<br/>"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Access to club news and exclusive content"
+msgstr "✓ Acceso a noticias del club y contenido exclusivo"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Dedicated supporter communications"
+msgstr "✓ Avisos dedicados a la afición"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Digital membership card"
+msgstr "✓ Carné de socio digital"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Exclusive member discounts"
+msgstr "✓ Descuentos exclusivos para socios"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Guaranteed seat for every home league match"
+msgstr "✓ Localidad asegurada en cada partido de liga en casa"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Invitations to selected club events"
+msgstr "✓ Invitaciones a eventos seleccionados del club"
+
+#. module: team_sports_club
+#: model_terms:event.event,description:team_sports_club.event_event_8
+msgid "✓ Priority access to additional fixtures"
+msgstr "✓ Acceso prioritario a otros encuentros"
 
 #. module: team_sports_club
 #: model_terms:ir.ui.view,arch_db:team_sports_club.welcome_article_body
@@ -1336,23 +3592,250 @@ msgid "🎓 Website"
 msgstr "🎓 Sitio web"
 
 #. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_1
-msgid "🎟️ <strong>Entry:</strong> 5€ - 10€ with bus from our club."
-msgstr ""
-"🎟️ <strong>Entrada:</strong> 5-10 € con transporte en autobús desde nuestro "
-"club."
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "🏆 National Titles"
+msgstr "🏆 Títulos nacionales"
 
 #. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_1
-msgid "📍 <strong>Location: Away - Odoo Football Club</strong>"
-msgstr "📍 <strong>Ubicación: Visitante - Odoo Football Club</strong>"
+#: model_terms:ir.ui.view,arch_db:team_sports_club.view_page_about_us
+msgid "🥇 Individual Awards"
+msgstr "🥇 Premios individuales"
 
-#. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_1
-msgid "🕒 <strong>Time: 2:00 PM to 4:00 PM</strong>"
-msgstr "🕒 <strong>Hora: de las 14:00 a las 16:00 </strong>"
+#~ msgid ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Get Involved</a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">¡Únase!</a>"
 
-#. module: team_sports_club
-#: model_terms:event.event,description:team_sports_club.event_event_1
-msgid "🗓️ <strong>Date:</strong> 02.08.2025"
-msgstr "🗓️ <strong>Fecha:</strong> 02.08.2025"
+#~ msgid "<font class=\"text-o-color-1\">Season Ticket Sales</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Venta de abonos de temporada</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Skyline FC Youth Academy</font>"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-1\">Academia juvenil del club de fútbol "
+#~ "Skyline</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Skyline Football Club</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Club de fútbol Skyline</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Stadium Renovation Project</font>"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-1\">Proyecto de renovación del estadio</font>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> AVAILABLE "
+#~ "FOR NEW SIGNINGS&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;"
+#~ msgstr ""
+#~ "<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> DISPONIBLE "
+#~ "PARA NUEVAS INSCRIPCIONES&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;"
+
+#~ msgid ""
+#~ "<span class=\"h3-fs\">Our approach is rooted in teamwork and dedication. "
+#~ "What started as a local club has evolved into a community-driven football "
+#~ "team committed to excellence and fostering strong relationships with our "
+#~ "supporters.</span>"
+#~ msgstr ""
+#~ "<span class=\"h3-fs\">Nuestro enfoque se basa en el trabajo en equipo y "
+#~ "el compromiso. Lo que comenzó como un club local se ha convertido en un "
+#~ "equipo de fútbol orientado a la comunidad, que apuesta por la excelencia "
+#~ "y mantiene una estrecha relación con sus aficionados.</span>"
+
+#~ msgid ""
+#~ "<strong>\n"
+#~ "                        <font class=\"text-o-color-1\">OUR PHILOSOPHY</"
+#~ "font>\n"
+#~ "                      </strong>"
+#~ msgstr ""
+#~ "<strong>\n"
+#~ "                        <font class=\"text-o-color-1\">NUESTRA FILOSOFÍA</"
+#~ "font>\n"
+#~ "                      </strong>"
+
+#~ msgid "<strong>We are Skyline FC.</strong>"
+#~ msgstr "<strong>Somos Skyline CF.</strong>"
+
+#~ msgid ""
+#~ "<strong>⚽ U5 Football Match: Odoo vs. Football Club Industry</strong>"
+#~ msgstr ""
+#~ "<strong>⚽ Partido de fútbol U5: Odoo contra Football Club Industry</"
+#~ "strong>"
+
+#~ msgid ""
+#~ "Bring your energy, your team colors, and your cheers — let’s make this a "
+#~ "day to remember for our future stars!"
+#~ msgstr ""
+#~ "¡Traiga energía, los colores de su equipo y sus cánticos! Hagamos de este "
+#~ "día una experiencia inolvidable para nuestras futuras estrellas."
+
+#~ msgid "Cancel"
+#~ msgstr "Cancelar"
+
+#~ msgid "Coach"
+#~ msgstr "Entrenador"
+
+#~ msgid "Coaches"
+#~ msgstr "Entrenadores"
+
+#~ msgid ""
+#~ "Contact us <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
+#~ msgstr "Contacto <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
+
+#~ msgid "Create SO"
+#~ msgstr "Crear un pedido de venta"
+
+#~ msgid "D1"
+#~ msgstr "D1"
+
+#~ msgid "D2"
+#~ msgstr "D2"
+
+#~ msgid ""
+#~ "Discover our merchandising collection and support your club on a daily "
+#~ "basis.&amp;nbsp;"
+#~ msgstr ""
+#~ "Descubra nuestra colección de merchandising y apoye al club todos los "
+#~ "días.&amp;nbsp;"
+
+#~ msgid "Enrollment"
+#~ msgstr "Inscripción"
+
+#~ msgid "Entrainement NOK"
+#~ msgstr "Entrenamiento NOK"
+
+#~ msgid "Execute Code"
+#~ msgstr "Ejecutar código"
+
+#~ msgid "FC Barcelone P2"
+#~ msgstr "FC Barcelone P2"
+
+#~ msgid ""
+#~ "For annual contributions, you can easily manage specific prices for each "
+#~ "team by setting up pricelists. Once this is set up in the Teams app, you "
+#~ "can select all the players to whom you want to send the contribution "
+#~ "request. A smart button, <em>Request Contribution</em>, will appear. "
+#~ "Click it to select the correct product, assign a tag corresponding to the "
+#~ "period, and generate all the Sales Orders."
+#~ msgstr ""
+#~ "Para las cuotas anuales, puede gestionar fácilmente precios específicos "
+#~ "para cada equipo configurando listas de precios. Una vez configurado en "
+#~ "la aplicación Equipos, podrá seleccionar a todos los jugadores a los que "
+#~ "quiere enviar la solicitud de pago. Aparecerá un botón intelligente "
+#~ "<em>Solicitar cuota</em>. Haga clic en él para elegir el producto "
+#~ "correcto, asignar un día para el periodo y generar todas los pedidos de "
+#~ "venta."
+
+#~ msgid "Interested in joining us?"
+#~ msgstr "¿Le interesa unirse a nosotros?"
+
+#~ msgid "Join our fan club"
+#~ msgstr "Únase a nuestro club de aficionados"
+
+#~ msgid ""
+#~ "Join us for an exciting U5 football showdown as <strong>Odoo U5</strong> "
+#~ "takes on <strong>Football Club Industry U5</strong>!"
+#~ msgstr ""
+#~ "Acompáñenos en un emocionante partido de fútbol U5 donde <strong>Odoo U5</"
+#~ "strong> se enfrenta a <strong>Football Club Industry U5</strong>."
+
+#~ msgid "Late"
+#~ msgstr "Retrasado"
+
+#~ msgid "Let's discuss how we can enhance your matchday experience<br/><br/>"
+#~ msgstr ""
+#~ "Hablemos de cómo podemos mejorar su experiencia el día de partido<br/><br/"
+#~ ">"
+
+#~ msgid "Odoo D1"
+#~ msgstr "Odoo D1"
+
+#~ msgid "Our achievements"
+#~ msgstr "Nuestros logros"
+
+#~ msgid "Our merchandising"
+#~ msgstr "Nuestros artículos de merchandising"
+
+#~ msgid ""
+#~ "Our story began with a love for football and community. From humble "
+#~ "beginnings, we've grown into a club focused on achieving success and "
+#~ "building lasting connections with our fans."
+#~ msgstr ""
+#~ "Nuestra historia comenzó gracias al amor por el fútbol y la comunidad. "
+#~ "Desde nuestros humildes inicios, crecimos hasta convertirnos en un club "
+#~ "enfocado en alcanzar el éxito y crear vínculos duraderos con nuestra "
+#~ "afición."
+
+#~ msgid "P1"
+#~ msgstr "P1"
+
+#~ msgid "P2"
+#~ msgstr "P24"
+
+#~ msgid "P3"
+#~ msgstr "P3"
+
+#~ msgid "P4"
+#~ msgstr "P4"
+
+#~ msgid "Partners"
+#~ msgstr "Contactos"
+
+#~ msgid "Product"
+#~ msgstr "Producto"
+
+#~ msgid "Registration for U5 vs Odoo U5"
+#~ msgstr "Inscripción para U5 contra Odoo U5"
+
+#~ msgid "Request Contribution"
+#~ msgstr "Solicitar cuota"
+
+#, fuzzy
+#~ msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "Ver todos<span class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid "Some of the latest matches we had the pleasure to play"
+#~ msgstr "Algunos de los últimos partidos que hemos disputado con alegría"
+
+#~ msgid "Supported by passionate fans"
+#~ msgstr "Apoyado por aficionados apasionados"
+
+#~ msgid "Tags"
+#~ msgstr "Etiquetas"
+
+#~ msgid ""
+#~ "This friendly yet spirited match is the perfect occasion to support our "
+#~ "youngest talents as they show off their skills, teamwork, and passion for "
+#~ "the game."
+#~ msgstr ""
+#~ "Este partido amistoso y lleno de energía es la ocasión perfecta para "
+#~ "apoyar a nuestros talentos más jóvenes mientras muestran sus habilidades, "
+#~ "trabajo en equipo y pasión por el juego."
+
+#~ msgid "Type"
+#~ msgstr "Tipo"
+
+#~ msgid "Volunteers"
+#~ msgstr "Voluntarios"
+
+#~ msgid ""
+#~ "Write one or two paragraphs describing your club, its values, or a "
+#~ "specific feature.<br/> To be successful, your content needs to resonate "
+#~ "with our fans and community.<br/><br/>"
+#~ msgstr ""
+#~ "Escriba uno o dos párrafos que describan su club, sus valores o una "
+#~ "característica específica.<br/>Para tener éxito, su contenido debe "
+#~ "conectar con la afición y la comunidad.<br/><br/>"
+
+#~ msgid "🎟️ <strong>Entry:</strong> 5€ - 10€ with bus from our club."
+#~ msgstr ""
+#~ "🎟️ <strong>Entrada:</strong> 5-10 € con transporte en autobús desde "
+#~ "nuestro club."
+
+#~ msgid "📍 <strong>Location: Away - Odoo Football Club</strong>"
+#~ msgstr "📍 <strong>Ubicación: Visitante - Odoo Football Club</strong>"
+
+#~ msgid "🕒 <strong>Time: 2:00 PM to 4:00 PM</strong>"
+#~ msgstr "🕒 <strong>Hora: de las 14:00 a las 16:00 </strong>"
+
+#~ msgid "🗓️ <strong>Date:</strong> 02.08.2025"
+#~ msgstr "🗓️ <strong>Fecha:</strong> 02.08.2025"
