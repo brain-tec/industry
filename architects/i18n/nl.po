@@ -13,17 +13,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 17:38+0000\n"
-"PO-Revision-Date: 2026-04-11 14:07+0000\n"
+"POT-Creation-Date: 2026-12-10 17:45+0000\n"
+"PO-Revision-Date: 2026-12-18 16:06+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/"
 "architects/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
@@ -57,18 +57,97 @@ msgstr ""
 "klantenservice\">+1555-555-5556</a>"
 
 #. module: architects
+#: model:website.page,url:architects.page_about_us
+msgid "/aboutus"
+msgstr "/aboutus"
+
+#. module: architects
+#: model:website,contact_us_link_url:architects.website_industry
+#: model:website.page,url:architects.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: architects
+#: model:website.page,url:architects.page_contactus_thanks
+msgid "/contactus-thank-you"
+msgstr "/contactus-thank-you"
+
+#. module: architects
+#: model:website.page,url:architects.page_projects
+msgid "/projects"
+msgstr "/projects"
+
+#. module: architects
 #: model:product.template,name:architects.product_product_36_product_template
 msgid "3D Images"
 msgstr "3D-beelden"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
 msgid ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Get Started</a>"
+"<a class=\"o_translate_inline btn btn-primary\" href=\"#Who-we-are\">More "
+"about us</a>"
 msgstr ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Aan de slag</a>"
+"<a class=\"o_translate_inline btn btn-primary\" href=\"#Who-we-are\">Meer "
+"over ons</a>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus_thanks
+msgid ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-primary\">Back to Home</a>"
+msgstr ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-primary\">Terug naar Start</"
+"a>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<a href=\"/appointment/199\" class=\"o_translate_inline btn btn-"
+"primary\">Meet with us</a>"
+msgstr ""
+"<a href=\"/appointment/199\" class=\"o_translate_inline btn btn-primary\">"
+"Afspraak maken</a>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<a href=\"/appointment/199\" class=\"o_translate_inline btn btn-sm btn-"
+"primary\">Start your journey with us</a>"
+msgstr ""
+"<a href=\"/appointment/199\" class=\"o_translate_inline btn btn-sm btn-"
+"primary\">Start je project met ons</a>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<a href=\"/projects\" class=\"o_translate_inline btn btn-sm btn-"
+"secondary\">Projects</a>&amp;nbsp;&amp;nbsp;<a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-sm btn-secondary\">Contact</a>"
+msgstr ""
+"<a href=\"/projects\" class=\"o_translate_inline btn btn-sm btn-secondary\">"
+"Projecten</a>&amp;nbsp;&amp;nbsp;<a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-sm btn-secondary\">Contact</a>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<a href=\"mailto:info@archidukes.example.com\" class=\"o_translate_inline h5-"
+"fs\">info@archidukes.example.com</a>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h5-fs\">\n"
+"                                                <a href=\"tel:+15555555556\" "
+"class=\"o_translate_inline\">+1 555-555-5556</a>\n"
+"                                            </span>"
+msgstr ""
+"<a href=\"mailto:info@archidukes.example.com\" class=\"o_translate_inline h5-"
+"fs\">info@archidukes.voorbeeld.com</a>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h5-fs\">\n"
+"                                                <a href=\"tel:+15555555556\" "
+"class=\"o_translate_inline\">+1 555-555-5556</a>\n"
+"                                            </span>"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
@@ -148,60 +227,20 @@ msgstr ""
 "                en locatiebezoeken."
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "<font class=\"text-o-color-1\">Eco-Friendly Office Space</font>"
-msgstr "<font class=\"text-o-color-1\">Milieuvriendelijke kantoorruimte</font>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "<font class=\"text-o-color-1\">Luxury Apartment Development</font>"
-msgstr "<font class=\"text-o-color-1\">Luxe appartementencomplex</font>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "<font class=\"text-o-color-1\">Modern Home Design</font>"
-msgstr "<font class=\"text-o-color-1\">Moderne huizen</font>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "<font class=\"text-o-color-1\">Urban Oasis Project</font>"
-msgstr "<font class=\"text-o-color-1\">Project Stedelijk Oase</font>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus_thanks
 msgid ""
-"<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> AVAILABLE FOR "
-"NEW PROJECTS"
+"<br/>\n"
+"                                            Your message has been sent.<br/"
+">\n"
+"                                            We will get back to you shortly."
+"<br/>\n"
+"                                            <br/>"
 msgstr ""
-"<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> BESCHIKBAAR "
-"VOOR NIEUWE PROJECTEN"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.contactus
-msgid ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                            Office"
-msgstr ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                            Kantoor"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.contactus
-msgid ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                            Email"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                            E-mail"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.contactus
-msgid ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                            Phone"
-msgstr ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                            Telefoon"
+"<br/>\n"
+"                                            Je bericht is verzonden.<br/>\n"
+"                                            We nemen zo snel mogelijk "
+"contact met je op.<br/>\n"
+"                                            <br/>"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
@@ -213,58 +252,350 @@ msgstr ""
 "label=\"Infobanner\">💡</i>"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
+#: model_terms:ir.ui.view,arch_db:architects.contactus
 msgid ""
-"<span class=\"h3-fs\">Our approach is rooted in creativity and innovation. "
-"What started as a small team has evolved into a firm dedicated to delivering "
-"exceptional designs through strategic planning and fostering long-term "
-"client partnerships.</span>"
+"<i class=\"oi oi-filled oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                            Email"
 msgstr ""
-"<span class=\"h3-fs\">Onze aanpak is gebaseerd op creativiteit en innovatie. "
-"Wat begon als een klein team is uitgegroeid tot een bedrijf dat zich richt "
-"geweldige ontwerpen door middel van strategische planning en het opbouwen "
-"van langdurige relaties met klanten.</span>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid ""
-"<span class=\"s_number display-1-fs\">4.5</span>\n"
-"                            <br/>\n"
-"                            <span class=\"h5-fs\">Client Satisfaction Rate</"
-"span>"
-msgstr ""
-"<span class=\"s_number display-1-fs\">4,5</span>\n"
-"                            <br/> <span class=\"h5-fs\"> Klantenbeoordeling</"
-"span>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid ""
-"<span class=\"s_number display-1-fs\">40h</span>\n"
-"                            <br/>\n"
-"                            <span class=\"h5-fs\">Average project timeline</"
-"span>"
-msgstr ""
-"<span class=\"s_number display-1-fs\">40u</span>\n"
-"                            <br/>\n"
-"                            <span class=\"h5-fs\">Gemiddelde duur van "
-"projecten</span>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid ""
-"<span class=\"s_number display-1-fs\">50+</span>\n"
-"                            <br/>\n"
-"                            <span class=\"h5-fs\">Satisfied clients</span>"
-msgstr ""
-"<span class=\"s_number display-1-fs\">50+</span>\n"
-"                            <br/>\n"
-"                            <span class=\"h5-fs\">Tevreden klanten</span>"
+"<i class=\"oi oi-filled oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                            E-mail"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                            Phone"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                            Telefoon"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.contactus
+msgid ""
+"<i class=\"oi oi-filled oi-fw\" role=\"presentation\" data-icon=\"business\"/"
+">\n"
+"                            Office"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw\" role=\"presentation\" data-"
+"icon=\"business\"/>\n"
+"                            Kantoor"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "<span class=\"display-3-fs\">Our Projects</span>"
+msgstr "<span class=\"display-3-fs\">Onze projecten</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"h6-fs\">\n"
+"                                                    <strong>Let’s Connect</"
+"strong>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"h6-fs\">\n"
+"                                                    <strong>Contact opnemen</"
+"strong>\n"
+"                                                </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid ""
+"<span class=\"h6-fs\"><strong>Archidukes is a small studio of architects, "
+"designers, and project managers. We only design houses. That focus lets us "
+"give each project the time it needs and understand what makes a home work, "
+"beyond how it looks.</strong></span>"
+msgstr ""
+"<span class=\"h6-fs\"><strong>Archidukes is een kleine studio van "
+"architecten, ontwerpers en projectmanagers. We ontwerpen alleen huizen. Door "
+"die focus kunnen we elk project de tijd geven die het nodig heeft en "
+"begrijpen we wat ervoor zorgt dat een huis werkt, verder dan alleen hoe het "
+"eruitziet.</strong></span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                Boulder House in Naples, "
+"Florida<br/>\n"
+"                                                <span class=\"text-o-"
+"color-2\">Original briefing and design</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                Boulder House in Naples, "
+"Florida<br/>\n"
+"                                                <span class=\"text-o-color-"
+"2\">Oorspronkelijke briefing en ontwerp</span>\n"
+"                                            </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                Cabin House in Sicily, "
+"Italy<br/>\n"
+"                                                <span class=\"text-o-"
+"color-2\">Site study and design</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                Cabin House in Sicilië, "
+"Italië<br/>\n"
+"                                                <span class=\"text-o-color-"
+"2\">Locatieonderzoek en ontwerp</span>\n"
+"                                            </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                Dune House in Comporta, "
+"Portugal<br/>\n"
+"                                                <span class=\"text-o-"
+"color-2\">Renovation and redesign of the staircase and living room</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                Dune House in Comporta, "
+"Portugal<br/>\n"
+"                                                <span class=\"text-o-color-"
+"2\">Renovatie en herontwerp van de trap en woonkamer</span>\n"
+"                                            </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                Stone Terrace House in "
+"Mallorca, Spain<br/>\n"
+"                                                <span class=\"text-o-"
+"color-2\">Concept, permits and construction</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                Stone Terrace House in "
+"Mallorca, Spanje<br/>\n"
+"                                                <span class=\"text-o-color-"
+"2\">Concept, vergunningen en bouw</span>\n"
+"                                            </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                Villa Serena in Lake Como, "
+"Italy<br/>\n"
+"                                                <span class=\"text-o-"
+"color-2\">A to Z project, from original idea to handover</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                Villa Serena aan het "
+"Comomeer, Italië<br/>\n"
+"                                                <span class=\"text-o-color-"
+"2\">Project van A tot Z, van oorspronkelijk idee tot oplevering</span>\n"
+"                                            </span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Archie Bald</span>"
+msgstr "<span class=\"o_small-fs\">Archie Bald</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Architect</span>"
+msgstr "<span class=\"o_small-fs\">Architect</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">CEO</span>"
+msgstr "<span class=\"o_small-fs\">CEO</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Cabin House</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Cabin House</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid "<span class=\"o_small-fs\">Comporta, Portugal</span>"
+msgstr "<span class=\"o_small-fs\">Comporta, Portugal</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Dune House</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Dune House</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid ""
+"<span class=\"o_small-fs\">Each home is a conversation between light, land, "
+"and the people who live there, shaped slowly, built with care, and designed "
+"to feel more beautiful with every passing season.</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Elk huis is een dialoog tussen licht, land en de "
+"mensen die er wonen; langzaam gevormd, met zorg gebouwd en ontworpen om met "
+"elk voorbijgaand seizoen mooier te worden.</span>\n"
+"                                            <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Eddy Fish</span>"
+msgstr "<span class=\"o_small-fs\">Eddy Fish</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Lake Como, Italy</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Comomeer, Italië</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Lin Tel</span>"
+msgstr "<span class=\"o_small-fs\">Lin Tel</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Mallorca, Spain</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Mallorca, Spanje</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Ray Lings</span>"
+msgstr "<span class=\"o_small-fs\">Ray Lings</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"o_small-fs\">Rue du Laid Burniat 5</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">1348 "
+"Louvain-la-Neuve</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-"
+"fs\">Belgium</span>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Rue du Laid Burniat 5</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">1348 "
+"Louvain-la-Neuve</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">"
+"België</span>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Sicily, Italy</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Sicilië, Italië</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Stone Terrace House</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Stone Terrace House</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "<span class=\"o_small-fs\">Support</span>"
+msgstr "<span class=\"o_small-fs\">Ondersteuning</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">Villa Serena</span>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">Villa Serena</span>\n"
+"                                                        <br/>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Company</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Bedrijf</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">E-mail</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Naam</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.contactus
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Question</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Vraag</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
+"                                                                    <span "
+"class=\"s_website_form_mark\">  *</span>"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
@@ -500,24 +831,6 @@ msgstr ""
 "de bouwplaats, energie-efficiëntiebeoordeling.</span>"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid ""
-"<strong>\n"
-"                              <font class=\"text-o-color-1\">OUR APPROACH</"
-"font>\n"
-"                            </strong>"
-msgstr ""
-"<strong>\n"
-"                              <font class=\"text-o-color-1\">ONZE AANPAK</"
-"font>\n"
-"                            </strong>"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "<strong>We are ArchiDesign.</strong>"
-msgstr "<strong>Wij zijn ArchiDesign.</strong>"
-
-#. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
 msgid "A phone call activity is created when there's a new opportunity"
 msgstr ""
@@ -531,6 +844,26 @@ msgid ""
 msgstr ""
 "Er wordt een To-do-activiteit aangemaakt wanneer de verkoopkans naar de fase "
 "\"behoefteanalyse\" gaat"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "About"
+msgstr "Over ons"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "About Us"
+msgstr "Over ons"
+
+#. module: architects
+#: model:website.page,name:architects.page_about_us
+msgid "About us"
+msgstr "Over ons"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "Archidukes"
+msgstr "Archidukes"
 
 #. module: architects
 #: model:planning.role,name:architects.planning_role_1
@@ -549,11 +882,6 @@ msgid "Architects: Uninstall Hook"
 msgstr "Architecten: De-installatie-hook"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Architectural Designer"
-msgstr "Architectonisch ontwerper"
-
-#. module: architects
 #: model:documents.document,name:architects.documents_document_15
 #: model:project.project,name:architects.project_project_3
 msgid "Architectural Project"
@@ -568,6 +896,16 @@ msgstr "Architecturale projecten"
 #: model:ir.model.fields.selection,name:architects.crm_lead_project_type_selection_design
 msgid "Architectural design"
 msgstr "Architectonisch ontwerp"
+
+#. module: architects
+#: model:ir.module.module,shortdesc:base.module_architects
+msgid "Architecture Firm"
+msgstr "Architectenbureau"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid "Architecture, Rooted in Nature"
+msgstr "Architectuur, geworteld in de natuur"
 
 #. module: architects
 #: model:ir.model.fields,field_description:architects.project_associated_location
@@ -595,9 +933,9 @@ msgid "Basics"
 msgstr "Basis"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Ben Cole"
-msgstr "Ben Cole"
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "Boulder House in Naples, Florida"
+msgstr "Boulder House in Napels, Florida"
 
 #. module: architects
 #: model:product.template,name:architects.product_product_37_product_template
@@ -614,6 +952,12 @@ msgstr "Bedrijfsstromen"
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
 msgid "CRM Documentation"
 msgstr "CRM-documentatie"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "Cabin House in Sicily, Italy"
+msgstr "Cabin House op Sicilië, Italië"
 
 #. module: architects
 #: model:ir.model.fields,field_description:architects.project_cadastral_number
@@ -642,16 +986,16 @@ msgid "Consultants & Engineering"
 msgstr "Adviseurs & Engineering"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.contactus
-msgid "Contact Us"
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "Contact"
 msgstr "Contact"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Contact us <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
-msgstr ""
-"Neem contact met ons op <i class=\"fa fa-long-arrow-right\" aria-"
-"hidden=\"true\"/>"
+#: model:website.page,name:architects.page_contactus
+#: model_terms:ir.ui.view,arch_db:architects.contactus
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid "Contact Us"
+msgstr "Contact"
 
 #. module: architects
 #: model:sale.order.template.line,name:architects.sale_order_template_line_18
@@ -708,14 +1052,25 @@ msgid "Drawings & Plans"
 msgstr "Tekeningen en plannen"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Evan Ray"
-msgstr "Evan Ray"
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "Dune House in Comporta, Portugal"
+msgstr "Dune House in Comporta, Portugal"
+
+#. module: architects
+#: model:sale.order.template,name:architects.sale_order_template_3
+msgid "Energy-Efficiency Assessments"
+msgstr "Energie-efficiëntiebeoordelingen"
 
 #. module: architects
 #: model:product.template,name:architects.product_product_38_product_template
 msgid "Execution Study"
 msgstr "Uitvoeringsonderzoek"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "Facebook"
+msgstr "Facebook"
 
 #. module: architects
 #: model:product.template,name:architects.product_product_39_product_template
@@ -735,6 +1090,25 @@ msgid "First Floor Plan.jpg"
 msgstr "Plan begane grond.jpg"
 
 #. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "Follow us"
+msgstr "Volg ons"
+
+#. module: architects
+#: model:sale.order.template,name:architects.sale_order_template_1
+msgid "Full Mission"
+msgstr "Volledige missie"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
+msgid ""
+"Get in touch with us and start your project. The first meeting is free, and "
+"there’s no commitment."
+msgstr ""
+"Neem contact met ons op en start je project. De eerste afspraak is gratis en "
+"geheel vrijblijvend."
+
+#. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
 msgid ""
 "Get in touch with your customers to provide them with better service. You "
@@ -744,11 +1118,15 @@ msgstr ""
 "formuliervelden aanpassen om preciezere informatie te verzamelen."
 
 #. module: architects
-#. odoo-javascript
-#: code:addons/architects/static/src/js/my_tour.js:0
-msgid "Get on track and explore our recommendations for your Odoo usage here!"
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"Guided by natural light, local materials, and the rhythm of the seasons, "
+"each residence is a calm, open retreat where indoors and outdoors quietly "
+"become one."
 msgstr ""
-"Kom goed op weg en bekijk hier onze aanbevelingen voor je Odoo-gebruik!"
+"Geleid door natuurlijk licht, lokale materialen en het ritme van de "
+"seizoenen is elke woning een rustig, open toevluchtsoord waar binnen en "
+"buiten stilletjes één worden."
 
 #. module: architects
 #: model:sale.order.template.line,name:architects.sale_order_template_line_17
@@ -766,9 +1144,18 @@ msgid "Handover & Post-Construction"
 msgstr "Oplevering & post-constructie"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Interested in our services?"
-msgstr "Geïnteresseerd in onze diensten?"
+#: model:website.page,name:architects.page_home
+msgid "Home"
+msgstr "Start"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"Home,<br/>\n"
+"                                            Designed for Light"
+msgstr ""
+"Thuis,<br/>\n"
+"                                            Ontworpen voor licht"
 
 #. module: architects
 #: model:ir.model.fields,field_description:architects.res_partner_project_location
@@ -781,25 +1168,14 @@ msgid "Is not a project location"
 msgstr "Is geen projectlocatie"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Jane Ford"
-msgstr "Jane Ford"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Lead Architect"
-msgstr "Hoofdarchitect"
-
-#. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
 msgid "Let's Connect"
 msgstr "Laten we contact maken"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Let's discuss how we can bring your vision to life<br/><br/>"
-msgstr ""
-"Laten we eens bespreken hoe we jouw ideeën kunnen realiseren.<br/><br/>"
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "LinkedIn"
+msgstr "LinkedIn"
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
@@ -818,18 +1194,9 @@ msgstr ""
 "Markeer als To-do wanneer een kans geanalyseerd moet worden - serveracties"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid ""
-"Meet the masterminds behind our firm. With them, your project is in good "
-"hands for sure."
-msgstr ""
-"Maak kennis met de mensen achter ons bedrijf. Bij hen is je project zeker in "
-"goede handen."
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Mia Lee"
-msgstr "Mia Lee"
+#: model_terms:ir.ui.view,arch_db:architects.header_call_to_action
+msgid "Meet with us"
+msgstr "Maak een afspraak"
 
 #. module: architects
 #: model:sale.order.template.line,name:architects.sale_order_template_line_22
@@ -862,25 +1229,22 @@ msgid "Ongoing"
 msgstr "Lopend"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Our portfolio"
-msgstr "Ons portfolio"
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid "Our Projects"
+msgstr "Onze projecten"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
 msgid ""
-"Our story began with a passion for architecture and design. From a small "
-"team, we've grown into a firm focused on creating innovative spaces and "
-"building lasting client relationships."
+"Over the years, we’ve designed and built residences in coastal, rural, and "
+"mountain settings. They differ in size and style, but they share a few "
+"principles: good natural light, honest materials, and layouts that suit the "
+"people who live in them."
 msgstr ""
-"Ons verhaal begon met een passie voor architectuur en design. Van een klein "
-"team zijn we uitgegroeid tot een bedrijf dat zich richt op het creëren van "
-"innovatieve ruimtes en het opbouwen van duurzame klantrelaties."
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Our talented team"
-msgstr "Ons getalenteerde team"
+"In de loop der jaren hebben we woningen ontworpen en gebouwd aan de kust, op "
+"het platteland en in de bergen. Ze verschillen in grootte en stijl, maar "
+"delen een aantal principes: goed natuurlijk licht, eerlijke materialen en "
+"indelingen die passen bij de bewoners."
 
 #. module: architects
 #: model:ir.model.fields.selection,name:architects.crm_lead_project_type_selection_peb
@@ -893,6 +1257,31 @@ msgid "Permitting"
 msgstr "Vergunningverlening"
 
 #. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "Portrait of Archie Bald"
+msgstr "Portret van Archie Bald"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "Portrait of Eddy Fish"
+msgstr "Portret van Eddy Fish"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "Portrait of Lin Tel"
+msgstr "Portret van Lin Tel"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "Portrait of Ray Lings"
+msgstr "Portret van Ray Lings"
+
+#. module: architects
+#: model:sale.order.template,name:architects.sale_order_template_2
+msgid "Pre project mission"
+msgstr "Pre-projectmissie"
+
+#. module: architects
 #: model:sale.order.template.line,name:architects.sale_order_template_line_12
 msgid "Pre-Design & Feasibility"
 msgstr "Voorontwerp & haalbaarheid"
@@ -903,24 +1292,19 @@ msgid "Pre-project Study "
 msgstr "Pre-project studie "
 
 #. module: architects
+#: model:spreadsheet.dashboard,name:architects.spreadsheet_dashboard_progress_report
+msgid "Progress Report"
+msgstr "Voortgangsrapport"
+
+#. module: architects
 #: model:documents.document,name:architects.documents_document_24
 msgid "Project Administration"
 msgstr "Projectadministratie"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Project Coordinator"
-msgstr "Projectcoördinator"
-
-#. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.welcome_article_body
 msgid "Project Documentation"
 msgstr "Projectdocumentatie"
-
-#. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Project Manager"
-msgstr "Projectmanager"
 
 #. module: architects
 #: model:ir.model.fields,field_description:architects.crm_lead_project_expected_start_date
@@ -936,6 +1320,12 @@ msgstr "Referentie project"
 #: model:ir.model.fields,field_description:architects.crm_lead_project_type
 msgid "Project type"
 msgstr "Project type"
+
+#. module: architects
+#: model:website.page,name:architects.page_projects
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "Projects"
+msgstr "Projecten"
 
 #. module: architects
 #: model:ir.model.fields,field_description:architects.project_promoter
@@ -972,11 +1362,6 @@ msgid "Sales Documentation"
 msgstr "Verkoopdocumentatie"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Schedule a consultation"
-msgstr "Afspraak maken voor een consult"
-
-#. module: architects
 #: model:product.template,name:architects.product_product_25_product_template
 msgid "Schematic Design (APS)"
 msgstr "Schematisch ontwerp (APS)"
@@ -1003,9 +1388,9 @@ msgid "Sketches"
 msgstr "Schetsen"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Some of the latest projects we had the pleasure to work on"
-msgstr "Enkele van de laatste projecten waar we aan hebben mogen werken"
+#: model:ir.actions.server,name:architects.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
 
 #. module: architects
 #: model:documents.document,name:architects.documents_document_30
@@ -1013,9 +1398,25 @@ msgid "Specifications & Materials"
 msgstr "Specificaties & materialen"
 
 #. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "Stone Terrace House in Mallorca, Spain"
+msgstr "Stone Terrace House in Mallorca, Spain"
+
+#. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus
 msgid "Submit"
 msgstr "Indienen"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"Sustainable.<br/>\n"
+"                                            By Design."
+msgstr ""
+"Duurzaam.<br/>\n"
+"                                            Vanaf het ontwerp."
 
 #. module: architects
 #: model:product.template,name:architects.product_product_43_product_template
@@ -1042,6 +1443,15 @@ msgstr ""
 "aanbesteding"
 
 #. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"Tell us how you want to live, and we’ll draw, refine, and build it with you, "
+"step by step. We’re certain you’ll love collaborating with us!"
+msgstr ""
+"Vertel ons hoe je wilt wonen, en wij tekenen, verfijnen en bouwen het stap "
+"voor stap samen met je. We weten zeker dat je graag met ons zult samenwerken!"
+
+#. module: architects
 #: model:documents.document,name:architects.documents_document_31
 msgid "Tendering & Procurement"
 msgstr "Aanbestedingen & inkoop"
@@ -1052,14 +1462,64 @@ msgid "Tendering (ACT)"
 msgstr "Aanbesteding (ACT)"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
-msgid "Trusted by industry leaders"
-msgstr "Vertrouwd door marktleiders"
+#: model_terms:ir.ui.view,arch_db:architects.view_page_contactus_thanks
+msgid "Thank You"
+msgstr "Bedankt"
+
+#. module: architects
+#: model:website.page,name:architects.page_contactus_thanks
+msgid "Thanks (Contact us)"
+msgstr "Bedankt (Contact opnemen)"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "The Team"
+msgstr "Het team"
 
 #. module: architects
 #: model:appointment.type,name:architects.appointment_type_1
 msgid "Video Call"
 msgstr "Videogesprek"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+#: model_terms:ir.ui.view,arch_db:architects.view_page_projects
+msgid "Villa Serena in Lake Como, Italy"
+msgstr "Villa Serena aan het Comomeer, Italië"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"We build homes that respect the land they stand on, using local stone, "
+"responsibly sourced timber, and passive solar principles that keep every "
+"room bright, comfortable, and naturally cool."
+msgstr ""
+"We bouwen woningen met respect voor het land waarop ze staan, met lokale "
+"natuursteen, verantwoord gewonnen hout en passieve zonne-energieprincipes "
+"die elke kamer licht, comfortabel en natuurlijk koel houden."
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"We create refined private residences where space, light, and landscape come "
+"together to shape the way you live."
+msgstr ""
+"We ontwerpen verfijnde privéwoningen waarin ruimte, licht en landschap "
+"samenkomen om de manier waarop je leeft vorm te geven."
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid "We design homes that grow out of their landscape."
+msgstr "We ontwerpen woningen die opgaan in het landschap."
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
+msgid ""
+"We design homes where light shapes every space, every hour, and every moment "
+"of daily life."
+msgstr ""
+"We ontwerpen woningen waarin licht elke ruimte, elk uur en elk moment van "
+"het dagelijks leven vormgeeft."
 
 #. module: architects
 #: model_terms:ir.ui.view,arch_db:architects.contactus
@@ -1074,9 +1534,18 @@ msgstr ""
 "helpen en zal zo snel mogelijk reageren. Bedankt voor je contact!"
 
 #. module: architects
-#: model_terms:web_tour.tour,rainbow_man_message:architects.knowledge_tour
-msgid "Welcome! Happy exploring."
-msgstr "Welkom! Veel plezier met verkennen."
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid ""
+"We’re a small architecture studio and we design private homes, from the "
+"first sketch to the day you move in."
+msgstr ""
+"We zijn een kleine architectuurstudio en ontwerpen privéwoningen, van de "
+"eerste schets tot de dag dat je erin trekt."
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_about_us
+msgid "Who We Are"
+msgstr "Wie we zijn"
 
 #. module: architects
 #: model:product.template,name:architects.product_product_45_product_template
@@ -1098,17 +1567,209 @@ msgstr ""
 "woonproject van minder dan 12 maanden"
 
 #. module: architects
-#: model_terms:ir.ui.view,arch_db:architects.homepage
+#: model_terms:ir.ui.view,arch_db:architects.footer_custom
+msgid "X"
+msgstr "X"
+
+#. module: architects
+#: model_terms:ir.ui.view,arch_db:architects.view_page_home
 msgid ""
-"Write one or two paragraphs describing your architectural services, design "
-"philosophy, or a specific project.<br/> To be successful, your content needs "
-"to resonate with your audience.<br/><br/>"
+"Your Vision,<br/>\n"
+"                                            Our Craft"
 msgstr ""
-"Schrijf een paar alinea's over je architectuurdiensten, je ontwerpfilosofie "
-"of een specifiek project.<br/> Om succesvol te zijn, moet je content "
-"aanslaan bij je publiek.<br/><br/>"
+"Jouw visie,<br/>\n"
+"                                            ons vakmanschap"
 
 #. module: architects
 #: model:documents.document,name:architects.documents_document_36
 msgid "plan.jpg"
 msgstr "plan.jpg"
+
+#~ msgid ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Get Started</a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Aan de slag</a>"
+
+#~ msgid "<font class=\"text-o-color-1\">Eco-Friendly Office Space</font>"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-1\">Milieuvriendelijke kantoorruimte</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Luxury Apartment Development</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Luxe appartementencomplex</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Modern Home Design</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Moderne huizen</font>"
+
+#~ msgid "<font class=\"text-o-color-1\">Urban Oasis Project</font>"
+#~ msgstr "<font class=\"text-o-color-1\">Project Stedelijk Oase</font>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> AVAILABLE "
+#~ "FOR NEW PROJECTS"
+#~ msgstr ""
+#~ "<i class=\"fa fa-circle text-success\" aria-hidden=\"true\"/> BESCHIKBAAR "
+#~ "VOOR NIEUWE PROJECTEN"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
+#~ "                            Office"
+#~ msgstr ""
+#~ "<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
+#~ "                            Kantoor"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
+#~ "                            Email"
+#~ msgstr ""
+#~ "<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
+#~ "                            E-mail"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
+#~ "                            Phone"
+#~ msgstr ""
+#~ "<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
+#~ "                            Telefoon"
+
+#~ msgid ""
+#~ "<span class=\"h3-fs\">Our approach is rooted in creativity and "
+#~ "innovation. What started as a small team has evolved into a firm "
+#~ "dedicated to delivering exceptional designs through strategic planning "
+#~ "and fostering long-term client partnerships.</span>"
+#~ msgstr ""
+#~ "<span class=\"h3-fs\">Onze aanpak is gebaseerd op creativiteit en "
+#~ "innovatie. Wat begon als een klein team is uitgegroeid tot een bedrijf "
+#~ "dat zich richt geweldige ontwerpen door middel van strategische planning "
+#~ "en het opbouwen van langdurige relaties met klanten.</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">4.5</span>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"h5-fs\">Client Satisfaction "
+#~ "Rate</span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">4,5</span>\n"
+#~ "                            <br/> <span class=\"h5-fs\"> "
+#~ "Klantenbeoordeling</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">40h</span>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"h5-fs\">Average project "
+#~ "timeline</span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">40u</span>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"h5-fs\">Gemiddelde duur van "
+#~ "projecten</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_number display-1-fs\">50+</span>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"h5-fs\">Satisfied clients</span>"
+#~ msgstr ""
+#~ "<span class=\"s_number display-1-fs\">50+</span>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"h5-fs\">Tevreden klanten</span>"
+
+#~ msgid ""
+#~ "<strong>\n"
+#~ "                              <font class=\"text-o-color-1\">OUR "
+#~ "APPROACH</font>\n"
+#~ "                            </strong>"
+#~ msgstr ""
+#~ "<strong>\n"
+#~ "                              <font class=\"text-o-color-1\">ONZE AANPAK</"
+#~ "font>\n"
+#~ "                            </strong>"
+
+#~ msgid "<strong>We are ArchiDesign.</strong>"
+#~ msgstr "<strong>Wij zijn ArchiDesign.</strong>"
+
+#~ msgid "Architectural Designer"
+#~ msgstr "Architectonisch ontwerper"
+
+#~ msgid "Ben Cole"
+#~ msgstr "Ben Cole"
+
+#~ msgid ""
+#~ "Contact us <i class=\"fa fa-long-arrow-right\" aria-hidden=\"true\"/>"
+#~ msgstr ""
+#~ "Neem contact met ons op <i class=\"fa fa-long-arrow-right\" aria-"
+#~ "hidden=\"true\"/>"
+
+#~ msgid "Evan Ray"
+#~ msgstr "Evan Ray"
+
+#~ msgid ""
+#~ "Get on track and explore our recommendations for your Odoo usage here!"
+#~ msgstr ""
+#~ "Kom goed op weg en bekijk hier onze aanbevelingen voor je Odoo-gebruik!"
+
+#~ msgid "Interested in our services?"
+#~ msgstr "Geïnteresseerd in onze diensten?"
+
+#~ msgid "Jane Ford"
+#~ msgstr "Jane Ford"
+
+#~ msgid "Lead Architect"
+#~ msgstr "Hoofdarchitect"
+
+#~ msgid "Let's discuss how we can bring your vision to life<br/><br/>"
+#~ msgstr ""
+#~ "Laten we eens bespreken hoe we jouw ideeën kunnen realiseren.<br/><br/>"
+
+#~ msgid ""
+#~ "Meet the masterminds behind our firm. With them, your project is in good "
+#~ "hands for sure."
+#~ msgstr ""
+#~ "Maak kennis met de mensen achter ons bedrijf. Bij hen is je project zeker "
+#~ "in goede handen."
+
+#~ msgid "Mia Lee"
+#~ msgstr "Mia Lee"
+
+#~ msgid "Our portfolio"
+#~ msgstr "Ons portfolio"
+
+#~ msgid ""
+#~ "Our story began with a passion for architecture and design. From a small "
+#~ "team, we've grown into a firm focused on creating innovative spaces and "
+#~ "building lasting client relationships."
+#~ msgstr ""
+#~ "Ons verhaal begon met een passie voor architectuur en design. Van een "
+#~ "klein team zijn we uitgegroeid tot een bedrijf dat zich richt op het "
+#~ "creëren van innovatieve ruimtes en het opbouwen van duurzame "
+#~ "klantrelaties."
+
+#~ msgid "Our talented team"
+#~ msgstr "Ons getalenteerde team"
+
+#~ msgid "Project Coordinator"
+#~ msgstr "Projectcoördinator"
+
+#~ msgid "Project Manager"
+#~ msgstr "Projectmanager"
+
+#~ msgid "Schedule a consultation"
+#~ msgstr "Afspraak maken voor een consult"
+
+#~ msgid "Some of the latest projects we had the pleasure to work on"
+#~ msgstr "Enkele van de laatste projecten waar we aan hebben mogen werken"
+
+#~ msgid "Trusted by industry leaders"
+#~ msgstr "Vertrouwd door marktleiders"
+
+#~ msgid "Welcome! Happy exploring."
+#~ msgstr "Welkom! Veel plezier met verkennen."
+
+#~ msgid ""
+#~ "Write one or two paragraphs describing your architectural services, "
+#~ "design philosophy, or a specific project.<br/> To be successful, your "
+#~ "content needs to resonate with your audience.<br/><br/>"
+#~ msgstr ""
+#~ "Schrijf een paar alinea's over je architectuurdiensten, je "
+#~ "ontwerpfilosofie of een specifiek project.<br/> Om succesvol te zijn, "
+#~ "moet je content aanslaan bij je publiek.<br/><br/>"

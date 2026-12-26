@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:09+0000\n"
+"POT-Creation-Date: 2026-12-18 18:16+0000\n"
 "PO-Revision-Date: 2025-11-17 11:11+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Danish <https://translate.odoo.com/projects/odoo-19/fast_food/"
@@ -99,12 +99,9 @@ msgstr ""
 msgid ""
 "3. If you select Max Frite as a customer for your order, you can see that "
 "there is a Loyalty Program running on your Point of Sale. Every money spent "
-"provide a loyalty point, and 200 loyalty points give access to a free Combo "
-"Menu."
+"provide a loyalty point, and 200 loyalty points give access to a free Cheese "
+"burger."
 msgstr ""
-"3. Hvis du vælger \"Max Frite\" som kunde på din ordre, kan du se, at "
-"loyalitetsprogrammet aktiveres i kassesystemet. Betalte beløb omsættes til "
-"loyalitetspoint, og 200 point giver ret til en gratis menu-kombi."
 
 #. module: fast_food
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
@@ -255,14 +252,14 @@ msgstr ""
 "det præcise kontantbeløb og bekræfte lukningen."
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_3
-msgid "Bank"
-msgstr "Bank"
-
-#. module: fast_food
 #: model:planning.role,name:fast_food.planning_role_2
 msgid "Bar"
 msgstr "Menulinje"
+
+#. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_3
+msgid "Bar Tender"
+msgstr ""
 
 #. module: fast_food
 #: model:product.template,name:fast_food.product_product_54_product_template
@@ -299,14 +296,14 @@ msgstr ""
 "produkter, en POS-konfiguration og en planlægningsskabelon."
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_4
-msgid "Cash (Restaurant)"
-msgstr ""
-
-#. module: fast_food
 #: model:product.template,name:fast_food.product_product_56_product_template
 msgid "Cheese 250gr"
 msgstr "Ost 250 g"
+
+#. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_1
+msgid "Chef"
+msgstr ""
 
 #. module: fast_food
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
@@ -356,6 +353,11 @@ msgid ""
 msgstr ""
 "Hver ordre sendes til klargøringsdisplayet, og hvis du ikke konfigurerer en "
 "betalingsterminal for hver, kan de betale direkte online."
+
+#. module: fast_food
+#: model:ir.module.module,shortdesc:base.module_fast_food
+msgid "Fast Food"
+msgstr ""
 
 #. module: fast_food
 #: model:loyalty.program,name:fast_food.loyalty_program_2
@@ -414,6 +416,11 @@ msgstr ""
 #: model:product.template,name:fast_food.product_product_57_product_template
 msgid "Ketchup 500ml"
 msgstr "Ketchup 500 ml"
+
+#. module: fast_food
+#: model:pos.config,name:fast_food.pos_config_kiosk
+msgid "Kiosk"
+msgstr ""
 
 #. module: fast_food
 #: model:planning.role,name:fast_food.planning_role_3
@@ -576,18 +583,24 @@ msgstr ""
 "barejere."
 
 #. module: fast_food
+#: model:pos.config,name:fast_food.pos_config_restaurant
+msgid "Restaurant"
+msgstr ""
+
+#. module: fast_food
 #: model:product.template,name:fast_food.product_product_58_product_template
 msgid "Sanitizer 250ml"
 msgstr "Desinfektionsmiddel 250 ml"
 
 #. module: fast_food
+#: model:hr.job,name:fast_food.hr_job_2
 #: model:planning.role,name:fast_food.planning_role_1
 msgid "Service"
 msgstr "Tjenesteydelse"
 
 #. module: fast_food
-#: model:pos.payment.method,name:fast_food.pos_payment_method_1
-msgid "Sodexo Card Payment"
+#: model:ir.actions.server,name:fast_food.soft_dependency_server_action
+msgid "Soft dependency"
 msgstr ""
 
 #. module: fast_food
@@ -815,3 +828,16 @@ msgstr ", hvis du har brug for hjælp! <br/>"
 #: model_terms:ir.ui.view,arch_db:fast_food.welcome_article_body
 msgid "request a demo"
 msgstr "anmode om en demo"
+
+#~ msgid ""
+#~ "3. If you select Max Frite as a customer for your order, you can see that "
+#~ "there is a Loyalty Program running on your Point of Sale. Every money "
+#~ "spent provide a loyalty point, and 200 loyalty points give access to a "
+#~ "free Combo Menu."
+#~ msgstr ""
+#~ "3. Hvis du vælger \"Max Frite\" som kunde på din ordre, kan du se, at "
+#~ "loyalitetsprogrammet aktiveres i kassesystemet. Betalte beløb omsættes "
+#~ "til loyalitetspoint, og 200 point giver ret til en gratis menu-kombi."
+
+#~ msgid "Bank"
+#~ msgstr "Bank"

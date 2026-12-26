@@ -9,17 +9,37 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:10+0000\n"
-"PO-Revision-Date: 2026-04-11 14:11+0000\n"
+"POT-Creation-Date: 2026-12-18 18:17+0000\n"
+"PO-Revision-Date: 2026-12-18 16:06+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s19-2/fitness/"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/fitness/"
 "nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_2
+msgid "$10 suggested donation"
+msgstr "Aanbevolen donatie van € 10"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+msgid "$15 drop-in · includes brunch"
+msgstr "€ 15 inloop · inclusief brunch"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "$90 for the full course · mats &amp; kit provided"
+msgstr "€ 90 voor de volledige cursus · matten &amp; kit inbegrepen"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid "&amp;nbsp;<br/>"
+msgstr "&amp;nbsp;<br/>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -29,25 +49,247 @@ msgid ""
 msgstr "te duiken. Je kunt ook een"
 
 #. module: fitness
+#: model:website.page,url:fitness.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: fitness
+#: model:website,contact_us_link_url:fitness.website_industry
+#: model:website.page,url:fitness.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: fitness
+#: model:website.page,url:fitness.page_courses
+msgid "/courses"
+msgstr "/courses"
+
+#. module: fitness
+#: model:website.page,url:fitness.page_eventsss
+msgid "/our-events"
+msgstr "/our-events"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "100$ per seat"
+msgstr "€ 100 per plaats"
+
+#. module: fitness
 #: model:product.template,name:fitness.product_product_14_product_template
 #: model:project.project,name:fitness.project_project_1
 msgid "20-Day Beginner Fitness Program"
 msgstr "20-daags fitnessprogramma voor beginners"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "24/7 Customer Support"
-msgstr "24/7 Klantenondersteuning"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "25$ per seat"
+msgstr "€ 25 per plaats"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "24/7 Customer Support<br/>"
-msgstr "24/7 Klantenondersteuning<br/>"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "4 weeks&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+msgstr "4 weken&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "30-day trial, satisfaction guaranteed."
-msgstr "30 dagen proberen, tevredenheid gegarandeerd."
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "412 Ironside Ave"
+msgstr "412 Ironside Ave"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "50$ per seat"
+msgstr "€ 50 per plaats"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "6 weeks&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+msgstr "6 weken&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "75$ per seat"
+msgstr "€ 75 per plaats"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "8 weeks&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+msgstr "8 weken&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "95$ lifetime access"
+msgstr "Levenslange toegang voor € 95"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:ir.ui.view,arch_db:fitness.website_sale_products_oe_structure_website_sale_products_2
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/contactus\">Book a "
+"free session</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/contactus\">Boek een "
+"gratis sessie</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-primary\">Discover "
+"the team</a>"
+msgstr ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-primary\">Ontdek "
+"het team</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment\" class=\"o_translate_inline btn btn-primary\">See "
+"all courses</a>"
+msgstr ""
+"<a href=\"/appointment\" class=\"o_translate_inline btn btn-primary\">Alle "
+"cursussen bekijken</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/201\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/201\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/202\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/202\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/203\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/203\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/204\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/204\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/appointment/204\" title=\"\" role=\"button\" "
+"class=\"o_translate_inline btn btn-primary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/204\" title=\"\" role=\"button\" "
+"class=\"o_translate_inline btn btn-primary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/205\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/205\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<a href=\"/appointment/206\" class=\"o_translate_inline btn btn-"
+"secondary\">Enroll now</a>"
+msgstr ""
+"<a href=\"/appointment/206\" class=\"o_translate_inline btn btn-"
+"secondary\">Nu inschrijven</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/appointment/206\" title=\"\" role=\"button\" "
+"class=\"o_translate_inline btn btn-primary\">Become certified</a>"
+msgstr ""
+"<a href=\"/appointment/206\" title=\"\" role=\"button\" "
+"class=\"o_translate_inline btn btn-primary\">Behaal je certificaat</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-primary\">Join us "
+"today</a>"
+msgstr ""
+"<a href=\"/contactus\" class=\"o_translate_inline btn btn-"
+"primary\">Solliciteer nu</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "<a href=\"/our-events\" class=\"o_translate_inline\">Events</a>"
+msgstr "<a href=\"/our-events\" class=\"o_translate_inline\">Evenementen</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/shop/basic-plan-206\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Join now</a>"
+msgstr ""
+"<a href=\"/shop/basic-plan-206\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Nu lid worden</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/shop/elite-plan-208\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Become elite</a>"
+msgstr ""
+"<a href=\"/shop/elite-plan-208\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Word elite</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a href=\"/shop/pro-plan-207\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Get started</a>"
+msgstr ""
+"<a href=\"/shop/pro-plan-207\" class=\"o_translate_inline w-100 btn btn-"
+"secondary\">Aan de slag</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<a href=\"mailto:hello@pulse.fit\" "
+"class=\"o_translate_inline\">hello@pulse.fit</a>"
+msgstr ""
+"<a href=\"mailto:hello@pulse.fit\" "
+"class=\"o_translate_inline\">hello@pulse.fit</a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<a href=\"tel:+15035550142\" class=\"o_translate_inline\">+1 (503) 555-0142</"
+"a>"
+msgstr ""
+"<a href=\"tel:+15035550142\" class=\"o_translate_inline\">+1 (503) 555-0142</"
+"a>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<a title=\"\" role=\"button\" class=\"o_translate_inline btn btn-primary\" "
+"href=\"/appointment/201\">Enroll now</a>"
+msgstr ""
+"<a title=\"\" role=\"button\" class=\"o_translate_inline btn btn-primary\" "
+"href=\"/appointment/201\">Nu inschrijven</a>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -101,28 +343,79 @@ msgstr ""
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
-msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+msgid ""
+"<b>Automated History:</b> If a customer replies to an email, the response is "
+"automatically logged in the chatter on the right side of the screen. All "
+"discussions regarding quotations, updates, and fine-tuning are attached, "
+"making it easy for all team members to consult the communication history."
+msgstr ""
+"<b>Geautomatiseerde geschiedenis:</b> Als een klant reageert op een e-mail, "
+"wordt het antwoord automatisch vastgelegd in de chatter aan de rechterkant "
+"van het scherm. Alle besprekingen over offertes, updates en aanpassingen "
+"worden bijgevoegd, waardoor het voor alle teamleden eenvoudig is om de "
+"communicatiegeschiedenis te raadplegen."
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
-msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+msgid ""
+"<b>Centralized Orders:</b> Once confirmed, a quotation seamlessly converts "
+"into a sales order. All quotations and sales orders are centralized within "
+"the Sales app."
+msgstr ""
+"<b>Gecentraliseerde orders:</b> Zodra een offerte is bevestigd, wordt hij "
+"meteen omgezet in een verkooporder. Alle offertes en verkooporders zijn "
+"centraal verzameld in de Verkoop-app."
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
-msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+msgid "<b>Fitness classes and personal training sessions</b>"
+msgstr "<b>Fitnesslessen en personal training</b>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "<small>/ month</small>"
-msgstr "<small>/ maand</small>"
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<b>Gain access</b> through the front desk kiosk."
+msgstr "<b>Krijg toegang</b> via de kiosk bij de receptie."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "<small>/month</small>"
-msgstr "<small>/maand</small>"
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid "<b>Membership plans with different durations and benefits</b>"
+msgstr "<b>Lidmaatschapsplannen met verschillende looptijden en voordelen</b>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<b>Scan directly at the Point of Sale (POS)</b> to automatically apply "
+"special member pricing."
+msgstr ""
+"<b>Scan direct bij de Kassa</b> om automatisch speciale ledenprijzen toe te "
+"passen."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">🚀</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Infobanner\">🚀</i>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">🎉</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Succesbanner\">🎉</i>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Waarschuwingsbanner\">⚠️</i>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -132,71 +425,773 @@ msgstr ""
 "<span class=\"display-4-fs\"><strong>Fitnesscentrum van Odoo</strong></span>"
 
 #. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"flex-grow-1\">Can I switch or cancel my membership?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Kan ik mijn lidmaatschap wijzigen of opzeggen?</"
+"span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"flex-grow-1\">Do memberships include the courses?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Zijn de cursussen inbegrepen bij het "
+"lidmaatschap?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"flex-grow-1\">How does equipment financing work?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Hoe werkt de financiering van apparatuur?</"
+"span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"flex-grow-1\">What's covered by the warranty?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Wat valt er onder de garantie?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "<span class=\"h1-fs\">Do you want to go further?</span>"
 msgstr "<span class=\"h1-fs\">Wil je nog verder gaan?</span>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
 msgid ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>125</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>$19,99 / "
+"month</strong>\n"
+"                                                    </span>"
 msgstr ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>125</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>€ 19,99 / "
+"maand</strong>\n"
+"                                                    </span>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
 msgid ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>35</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>$39,99 / "
+"month</strong>\n"
+"                                                    </span>"
 msgstr ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>35</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>€ 39,99 / "
+"maand</strong>\n"
+"                                                    </span>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
 msgid ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>65</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>$9,99 / "
+"month</strong>\n"
+"                                                    </span>"
 msgstr ""
-"<span class=\"s_comparisons_currency\">$</span>\n"
-"                                                        <span "
-"class=\"s_comparisons_price\">\n"
-"                                                            <b>65</b>\n"
-"                                                        </span>\n"
-"                                                        <span "
-"class=\"s_comparisons_decimal\">.00</span>"
+"<span class=\"h4-fs\">\n"
+"                                                        <strong>€ 9,99 / "
+"maand</strong>\n"
+"                                                    </span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"h4-fs\">Basic</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Basis</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"h4-fs\">Elite</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Elite</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"h4-fs\">Pro</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Pro</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"h5-fs\">Balance &amp;amp; Control</span>"
+msgstr "<span class=\"h5-fs\">Evenwicht &amp;amp; controle</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"h5-fs\">Cadillac Intensive</span>"
+msgstr "<span class=\"h5-fs\">Cadillac intensief</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"h5-fs\">Home Practice Kickstart</span>"
+msgstr "<span class=\"h5-fs\">Kickstart thuistraining</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"h5-fs\">Instructor Certification</span>"
+msgstr "<span class=\"h5-fs\">Certificering voor instructeurs</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"h5-fs\">Reformer Foundations</span>"
+msgstr "<span class=\"h5-fs\">Basis reformer</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"h5-fs\">Strength &amp;amp; Springs</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span class=\"h5-fs\">Kracht &amp;amp; veren</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: "
+"0.5s; color: rgba(255, 255, 255, 0.65);\">Everything we're running right "
+"now, for newcomers and future instructors alike.</span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: "
+"0.5s; color: rgba(255, 255, 255, 0.65);\">Al onze huidige activiteiten, voor "
+"nieuwkomers tot toekomstige instructeurs.</span>\n"
+"                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: "
+"0.5s; color: rgba(255, 255, 255, 0.65);\">Small-group courses and self-paced "
+"programmes taught by senior practitioners<br/>from your first time on a "
+"reformer to full instructor certification.</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: "
+"0.5s; color: rgba(255, 255, 255, 0.65);\">Cursussen in kleine groepen en "
+"plannen op maat, opgesteld door ervaren coaches<br/>Van je eerste keer op "
+"een reformer tot de volledige certificering voor instructeurs.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">COME FEEL THE&amp;nbsp;<br/>DIFFERENCE&amp;nbsp;IN PERSON</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">KOM ZELF HET&amp;nbsp;<br/>VERSCHIL&amp;nbsp;ERVAREN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">LEARN THE MACHINE,<br/>THEN FORGET IT'S THERE</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">LEER DE MACHINE KENNEN,<br/>LEER TRAINEN ONDER TE MOETEN NADENKEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">PRODUCTS <font class=\"text-o-color-1\">&amp;amp;&amp;nbsp;</font>PLANS</"
+"span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">PRODUCTEN <font class=\"text-o-color-1\">&amp;amp;&amp;nbsp;</"
+"font>PLANNEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">UPCOMING EVENTS</span>\n"
+"                                    <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 14; animation-duration: 0.5s;"
+"\">AANKOMENDE EVENEMENTEN</span>\n"
+"                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 15; animation-duration: 0.5s;"
+"\">FIND YOUR<br/><span class=\"o_text_highlight o_text_highlight_circle_1 "
+"text-o-color-1\" style=\"--text-highlight-color: #C7FF3330; --text-highlight-"
+"width: 4px;\">STRENGTH</span></span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 15; animation-duration: 0.5s;"
+"\">VIND JE<br/><span class=\"o_text_highlight o_text_highlight_circle_1 text-"
+"o-color-1\" style=\"--text-highlight-color: #C7FF3330; --text-highlight-"
+"width: 4px;\">KRACHT</span></span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 15; animation-duration: 0.5s;"
+"\">REAL COACHES,<br/>NOT CLIPBOARDS</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 15; animation-duration: 0.5s;"
+"\">ECHTE COACHES,<br/>ECHTE RESULTATEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible\">MEET YOUR "
+"<span class=\"text-o-color-1\">INSTRUCTORS</span></span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible\">ONTMOET "
+"JE <span class=\"text-o-color-1\">INSTRUCTEURS</span></span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">CONTACT</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">CONTACT</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">EXPLORE</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">ONTDEK</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">VISIT</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font class=\"text-o-"
+"color-1\">BEZOEK</font>\n"
+"                                        </span>\n"
+"                                        <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font style=\"color: rgba(255, "
+"255, 255, 0.47);\">© 2026 Pulse fitness club</font>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <font style=\"color: rgba(255, "
+"255, 255, 0.47);\">© 2026 Pulse fitnessclub</font>\n"
+"                                        </span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">ACHIEVE YOUR FITNESS GOALS</"
+"span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">BEREIK JE FITNESSDOELEN</span>\n"
+"                                    </span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "<span class=\"o_small-fs\">ABOUT OUR GYM</span>"
+msgstr "<span class=\"o_small-fs\">OVER ONZE GYM</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"o_small-fs\">COURSES</span>"
+msgstr "<span class=\"o_small-fs\">CURSUSSEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid "<span class=\"o_small-fs\">EVENTS</span>"
+msgstr "<span class=\"o_small-fs\">EVENEMENTEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">For beginners taking their first steps into "
+"fitness.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Voor beginners die hun eerste stappen zetten in "
+"fitness.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">For consistent trainers building momentum.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">Voor consistente trainers die hun momentum "
+"opbouwen.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">For good-driven athletes who want full support.</"
+"span>"
+msgstr ""
+"<span class=\"o_small-fs\">Voor gedreven atleten die volledige ondersteuning "
+"willen.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.website_sale_products_oe_structure_website_sale_products_1
+msgid "<span class=\"o_small-fs\">IMPROVE YOUR PERFORMANCES</span>"
+msgstr "<span class=\"o_small-fs\">VERBETER JE PRESTATIES</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "<span class=\"o_small-fs\">JOIN THE TEAM</span>"
+msgstr "<span class=\"o_small-fs\">VERSTERK ONS TEAM</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "<span class=\"o_small-fs\">JOIN US NOW</span>"
+msgstr "<span class=\"o_small-fs\">NU LID WORDEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "<span class=\"o_small-fs\">OUR PROMISES</span>"
+msgstr "<span class=\"o_small-fs\">ONZE BELOFTEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "<span class=\"o_small-fs\">QUESTIONS</span>"
+msgstr "<span class=\"o_small-fs\">VRAGEN</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "<span class=\"o_small-fs\">THE CLUB</span>"
+msgstr "<span class=\"o_small-fs\">DE CLUB</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">E-mail naar</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">E-mail</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Firstname</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Voornaam</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">I'm interested in</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Ik heb interesse in</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Lastname</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Achternaam</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Question</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Vraag</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">24/7</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-o-color-1\">24/7</span>\n"
+"                                            <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "<span class=\"text-o-color-1\">44</span>"
+msgstr "<span class=\"text-o-color-1\">44</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "<span class=\"text-o-color-1\">6</span>"
+msgstr "<span class=\"text-o-color-1\">6</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 14; animation-duration: 0.5s;\">There's a qualified coach on the "
+"floor every hour we're open.&amp;nbsp;<br/>Competitive lifters who actually "
+"watch your sets, not staff who watch the front desk.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 14; animation-duration: 0.5s;\">Er is tijdens de openingsuren "
+"altijd een gediplomeerde coach aanwezig.&amp;nbsp;<br/>Competitieve "
+"gewichtheffers die daadwerkelijk op je sets letten, geen personeel dat naar "
+"de receptie staart.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">Visit the club&amp;nbsp;for a "
+"private fitting, or request a virtual walkthrough.&amp;nbsp;<br/>Tell us a "
+"little about your space and practice and we'll be in touch within one "
+"business day.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">Bezoek de club&amp;nbsp;voor een "
+"privésessie, of vraag een virtuele rondleiding aan.&amp;nbsp;<br/>Vertel ons "
+"wat meer over je mogelijkheden en training en dan we nemen binnen één "
+"werkdag contact met je op.</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">A comprehensive path to "
+"teaching — anatomy, cueing, programming and supervised practicum hours.</"
+"span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Een volledig traject om "
+"les te geven — anatomie, instructies geven, programma's opstellen en "
+"begeleide praktijkuren.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">A deep dive into the "
+"trapeze table — push-through, tower and full-body suspension work.</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Een diepe duik in de "
+"trapezetafel — push-through, tower en full-body hang-oefeningen.</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:ir.ui.view,arch_db:fitness.website_sale_products_oe_structure_website_sale_products_2
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Book a free intro session "
+"and we'll build the plan with you.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Boek een gratis "
+"introductiesessie en we stellen samen met jou het plan op.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Build a confident base — "
+"alignment, breath and the core reformer repertoire, at an unhurried pace.</"
+"span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Bouw een zelfverzekerde "
+"basis — uitlijning, ademhaling en het basisrepertoire voor de reformer, in "
+"een rustig tempo.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Choose a machine, select a "
+"term at checkout (0% APR over 12 months, or up to 36 months), and a soft "
+"credit check confirms your plan. Delivery, installation and warranty are "
+"always included.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Kies een apparaat, "
+"selecteer een looptijd bij het afrekenen (0% JKP over 12 maanden, of tot 36 "
+"maanden), en een 'soft' creditcheck bevestigt je plan. Levering, installatie "
+"en garantie zijn altijd inbegrepen.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Every frame carries a 14-"
+"year workshop warranty. Springs, upholstery and moving parts are covered for "
+"three years, with servicing available through your membership.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Op elk apparaat zit 14 "
+"jaar garantie. Veren, bekleding en bewegende onderdelen zijn drie jaar "
+"gedekt, met onderhoud beschikbaar via je lidmaatschap.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Home members get the full "
+"on-demand library. Studio and Atelier members also get every live course "
+"included at no extra cost, plus priority booking.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Home-leden krijgen de "
+"volledige on-demand bibliotheek. Studio- en Atelier-leden krijgen bovendien "
+"elke live cursus inbegrepen zonder extra kosten, plus voorrang bij het "
+"boeken.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Load, tempo and control. "
+"Progress your practice with heavier spring work and standing sequences.</"
+"span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Belasting, tempo en "
+"controle. Vorder in je beoefening met zwaarder verenwerk en staande "
+"sequenties.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Stability, proprioception "
+"and mobility work drawn from the barrel and corrector repertoire.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Stabiliteit, proprioceptie "
+"en mobiliteitswerk gebaseerd op het repertoire van de barrel en corrector.</"
+"span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Twenty on-demand sessions "
+"to get the most from a home reformer — watch, follow, repeat.</span>\n"
+"                                                    <br/>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Twintig on-demand sessies "
+"om alles uit je thuisreformer te halen — kijk, volg, herhaal.</span>\n"
+"                                                    <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Yes. All memberships are "
+"billed monthly and you can upgrade, downgrade or cancel at any time from "
+"your account — changes take effect at the start of the next cycle.</span>"
+msgstr ""
+"<span style=\"color: rgba(255, 255, 255, 0.65);\">Ja. Alle lidmaatschappen "
+"worden maandelijks gefactureerd en je kunt op elk moment upgraden, "
+"downgraden of opzeggen via je account — wijzigingen gaan in aan het begin "
+"van de volgende cyclus.</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span style=\"font-size: 28px;\">Certified &amp;amp; Experienced coaches</"
+"span>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Gecertificeerde &amp;amp; ervaren coaches</"
+"span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span style=\"font-size: 28px;\">Flexible training times</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Flexibele trainingstijden</span>\n"
+"                                            <br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span style=\"font-size: 28px;\">Modern equipment &amp;amp; clean "
+"facilities</span>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Moderne apparaten &amp;amp; schone "
+"faciliteiten</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span style=\"font-size: 28px;\">Personalized programs for every level</span>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Gepersonaliseerde programma's voor elk "
+"niveau</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "<span style=\"font-size: 28px;\">Real progress, real results</span>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Echte vooruitgang, echte resultaten</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<span style=\"font-size: 28px;\">Supportive &amp;amp; friendly community</"
+"span>"
+msgstr ""
+"<span style=\"font-size: 28px;\">Ondersteunende &amp;amp; vriendelijke "
+"community</span>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<strong>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">TRAINING PLANS</span>\n"
+"                                        </strong>"
+msgstr ""
+"<strong>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">TRAININGSSCHEMA'S</span>\n"
+"                                        </strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"<strong>\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">FITNESS SHOULD BE&amp;nbsp;<br/"
+">ACCESSIBLE TO <span class=\"text-o-color-1\">EVERYONE</span><br/></span>\n"
+"                                    </strong>\n"
+"                                    <br/>"
+msgstr ""
+"<strong>\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 15; animation-duration: 0.5s;\">FITNESS MOET&amp;nbsp;<br/"
+">TOEGANKELIJK ZIJN VOOR <span class=\"text-o-color-1\">IEDEREEN</span><br/></"
+"span>\n"
+"                                    </strong>\n"
+"                                    <br/>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<strong>Appointment booking <strong>🗓️</strong></strong>"
-msgstr "<strong>Afspraak maken <strong>🗓️</strong></strong>"
+msgid "<strong>Appointment booking 🗓️</strong>"
+msgstr "<strong>Afspraken boeken 🗓️</strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -209,38 +1204,11 @@ msgstr ""
 "uitvoert."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<strong>Automate Your Reordering Process 🚀</strong>"
-msgstr "<strong>Je nabestelproces automatiseren 🚀</strong>"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<strong>Check Stock Levels</strong>:"
-msgstr "<strong>Controleer de voorraad</strong>:"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"<strong>Choose Your Vendors</strong>: Select the vendors you want to reorder "
-"from. You can also add bulk pricing options to save time and money."
-msgstr ""
-"<strong>Kies je leveranciers</strong>: Selecteer de leveranciers bij wie je "
-"wilt nabestellen. Je kunt ook bulkprijsopties toevoegen om tijd en geld te "
-"besparen."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"<strong>Confirm Orders</strong>: When an order is confirmed, a delivery is "
-"automatically created in the Inventory app. This allows you to keep track of "
-"stock levels and ensure you have enough inventory for your daily\n"
-"                        operations."
-msgstr ""
-"<strong>Orders bevestigen</strong>: Wanneer een order wordt bevestigd, wordt "
-"er automatisch een levering aangemaakt in de Inventory app. Zo kun je de "
-"voorraadniveaus bijhouden en ervoor zorgen dat je genoeg voorraad hebt voor "
-"je dagelijkse activiteiten\n"
-"                        activiteiten."
+#: model_terms:event.event,description:fitness.event_event_1
+#: model_terms:event.event,description:fitness.event_event_2
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "<strong>Cost</strong>"
+msgstr "<strong>Prijs</strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -257,21 +1225,10 @@ msgstr ""
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
-"<strong>Create Reordering Rules</strong>: Click on the Products menu and "
-"select Reordering Rules. Here, you can set minimum and maximum quantities "
-"for each product to trigger automatic reordering."
-msgstr ""
-"<strong>Regels voor nabestellen maken</strong>: Klik op het menu Producten "
-"en selecteer Nabestelregels. Hier kun je voor elk product minimum- en "
-"maximumhoeveelheden instellen om automatisch nabestellen te activeren."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"<strong>Create Tailor-Made Subscriptions and Sell Products Effortlessly 🛒</"
+"<strong>Create Tailor-Made Subscriptions and Sell Products Effortlessly</"
 "strong>"
 msgstr ""
-"<strong>Maak abonnementen op maat en verkoop moeiteloos producten 🛒</strong>"
+"<strong>Maak abonnementen op maat en verkoop moeiteloos producten </strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -320,24 +1277,11 @@ msgstr ""
 "roosters van medewerkers, voor een efficiënte toewijzing van middelen."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"<strong>Navigate to the Inventory App</strong>: Go to the Inventory app in "
-"Odoo."
-msgstr ""
-"<strong>Navigeer naar de Inventaris app</strong>: Ga naar de Inventaris app "
-"in Odoo."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"<strong>Resupply as Needed</strong>: If stock levels are low, create a "
-"purchase order from the Purchase app. Link it to the right vendor to ensure "
-"timely replenishment."
-msgstr ""
-"<strong>Herbevoorraden als dat nodig is</strong>: Als de voorraad bijna op "
-"is, maak dan een inkooporder aan vanuit de Inkoop app. Koppel deze aan de "
-"juiste leverancier voor tijdige bevoorrading."
+#: model_terms:event.event,description:fitness.event_event_1
+#: model_terms:event.event,description:fitness.event_event_2
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "<strong>Level</strong>"
+msgstr "<strong>Niveau</strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -346,8 +1290,8 @@ msgstr "<strong>Planning en toewijzing van middelen 🏋️‍♂️</strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "<strong>Set Up Automatic Reordering</strong>:"
-msgstr "<strong>Automatisch nabestellen instellen</strong>:"
+msgid "<strong>Seamless Communication &amp; Sales Management</strong>"
+msgstr "<strong>Vlotte communicatie &amp; Verkoopbeheer</strong>"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -372,6 +1316,38 @@ msgstr ""
 "tussen wal en schip valt."
 
 #. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+#: model_terms:event.event,description:fitness.event_event_2
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "<strong>When</strong>"
+msgstr "<strong>Wanneer</strong>"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+#: model_terms:event.event,description:fitness.event_event_2
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "<strong>Where</strong>"
+msgstr "<strong>Waar</strong>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"A comprehensive path to teaching — anatomy, cueing, programming and "
+"supervised practicum hours."
+msgstr ""
+"Een volledig traject om les te geven — anatomie, instructies geven, "
+"programma's opstellen en begeleide praktijkuren."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"A deep dive into the trapeze table — push-through, tower and full-body "
+"suspension work."
+msgstr ""
+"Een diepe duik in de trapeze-tafel — push-through, tower en full-body "
+"suspension-oefeningen."
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
 "A free, personalized, integrated <strong><font class=\"text-o-"
@@ -387,36 +1363,94 @@ msgstr ""
 "strong> in een paar minuten."
 
 #. module: fitness
-#: model:website.menu,name:fitness.website_menu_11
-#: model:website.page,name:fitness.website_page_5
-msgid "About Us"
-msgstr "Over ons"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "A home reformer"
+msgstr "Reformer voor thuis"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+#: model_terms:event.event,description:fitness.event_event_2
+msgid ""
+"A neighborhood 5K for every pace — jog it, walk it, or push a stroller "
+"around it."
+msgstr ""
+"5 km door de buurt, voor elk tempo — hardlopen, wandelen of een rondje met "
+"de kinderwagen."
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_3
+msgid ""
+"A six-week beginners' strength course for anyone who's never picked up a "
+"weight — or hasn't in years."
+msgstr ""
+"Een cursus krachttraining van zes weken voor beginners, voor iedereen die "
+"nog nooit een gewicht heeft vastgepakt — of dat al jaren niet meer heeft "
+"gedaan."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "About"
+msgstr "Over"
+
+#. module: fitness
+#: model:website.page,name:fitness.page_about_us
 msgid "About us"
 msgstr "Over ons"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Adaptable"
-msgstr "Aanpasbaar"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Alice Turner"
+msgstr "Alice Turner"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Aline Turner, Head Trainer"
-msgstr "Aline Turner, hoofdtrainer"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "All basic features"
+msgstr "Alle basisfuncties"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+#: model_terms:product.template,description_ecommerce:fitness.product_template_5
+msgid "All basic features"
+msgstr "Alle basisfuncties"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+msgid "All levels, gentle"
+msgstr "Alle niveaus, rustig"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_2
+msgid "All paces, all ages"
+msgstr "Alle tempo's, alle leeftijden"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_6
+msgid "All pro features"
+msgstr "Alle pro-functies"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
-"Aline is one of the iconic people in life who can say they love what they "
-"do. She mentors 100+ in-house trainers and looks after the community of "
-"fitness enthusiasts."
+"An active subscription automatically assigns a <b>partner level</b> to the "
+"customer. This partner level generates a dedicated barcode linked directly "
+"to their profile, enabling members to:"
 msgstr ""
-"Aline is een van de iconische mensen in het leven die kunnen zeggen dat ze "
-"houden van wat ze doen. Ze begeleidt meer dan 100 interne trainers en zorgt "
-"voor de gemeenschap van fitnessenthousiastelingen."
+"Een actief abonnement wijst automatisch een <b>partnerniveau</b> toe aan de "
+"klant. Dit partnerniveau genereert een specifieke barcode die direct "
+"gekoppeld is aan hun profiel, waardoor leden:"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+msgid ""
+"An unhurried, all-levels flow built around breathing and letting go, not "
+"folding yourself into knots. Stay afterward for coffee and a shared table of "
+"good food — most people do, and that's rather the point. No experience "
+"needed, no special gear, and absolutely no chanting unless you're into it."
+msgstr ""
+"Een rustige flow voor alle niveaus, opgebouwd rond ademhaling en loslaten, "
+"in plaats van jezelf in de knoop te leggen. Blijf daarna nog wat hangen voor "
+"koffie en een gedeelde tafel met lekker eten. De meeste mensen blijven, en "
+"dat is waar het om draait. Geen ervaring nodig, geen speciale uitrusting, en "
+"absoluut geen spiritueel gezang, tenzij je daarvan houdt."
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -448,42 +1482,10 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
 "At any time, create customized subscriptions for your members that clearly "
-"display pricing, discounts, and details of each:"
+"display pricing, discounts, and specific details:"
 msgstr ""
-"Je kunt op elk gewenst moment aangepaste abonnementen voor je leden maken "
-"met duidelijke prijzen, kortingen en details:"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid ""
-"At our fitness center, we believe that fitness is not just about working "
-"out. It's about creating a lifestyle that promotes health and wellness. Let "
-"us help you achieve your fitness goals and live your best life."
-msgstr ""
-"In ons fitnesscentrum geloven we dat fitness niet alleen over trainen gaat. "
-"Het gaat om het creëren van een levensstijl die gezondheid en welzijn "
-"bevordert. Laat ons je helpen je fitnessdoelen te bereiken en je beste leven "
-"te leiden."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid ""
-"At our gym club, we offer a diverse range of classes and programs tailored "
-"to meet your fitness needs. Whether you are a beginner looking to start your "
-"fitness journey or a seasoned athlete aiming to enhance your performance, we "
-"have something for everyone. Our classes include yoga, personal training "
-"sessions, and various group fitness activities designed to keep you "
-"motivated and engaged. Join us to experience a supportive community and "
-"achieve your fitness goals in a fun and effective way."
-msgstr ""
-"In onze fitnessclub bieden we een gevarieerd aanbod aan lessen en "
-"programma's die zijn afgestemd op je fitnessbehoeften. Of je nu een beginner "
-"bent die zijn fitnessreis wil beginnen of een doorgewinterde sporter die "
-"zijn prestaties wil verbeteren, we hebben voor ieder wat wils. Onze lessen "
-"omvatten yoga, persoonlijke trainingssessies en verschillende "
-"groepsfitnessactiviteiten die zijn ontworpen om je gemotiveerd en betrokken "
-"te houden. Sluit je bij ons aan om een ondersteunende gemeenschap te ervaren "
-"en je fitnessdoelen op een leuke en effectieve manier te bereiken."
+"Maak op elk gewenst moment abonnementen op maat van je leden die duidelijk "
+"prijzen, kortingen en specifieke details weergeven:"
 
 #. module: fitness
 #: model:project.task.type,name:fitness.project_task_type_1
@@ -491,54 +1493,97 @@ msgid "Backlog"
 msgstr "Backlog"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Basic fitness programs &amp;amp; training for all levels"
-msgstr "Basis fitnessprogramma's &amp;amp; training voor alle niveaus"
+#: model:appointment.type,name:fitness.appointment_type_5
+msgid "Balance & Control"
+msgstr "Evenwicht & controle"
 
 #. module: fitness
-#: model:pos.payment.method,name:fitness.pos_payment_method_1
-msgid "Cash"
-msgstr "Cash"
+#: model:product.template,name:fitness.product_template_1
+msgid "Balance & control"
+msgstr "Evenwicht & controle"
 
 #. module: fitness
-#: model:account.journal,name:fitness.cash
-msgid "Cash (Fitness Center)"
-msgstr "Contant geld (fitnesscentrum)"
+#: model:res.partner.grade,name:fitness.res_partner_grade_data_basic
+msgid "Basic"
+msgstr "Basis"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Complete Fitness Solutions for Everyone"
-msgstr "Complete fitnessoplossingen voor iedereen"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_4
+msgid "Basic gym access"
+msgstr "Basistoegang tot de gym"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_template_4
+msgid "Basic plan"
+msgstr "Abonnement Basis"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Beatrice Stark"
+msgstr "Beatrice Stark"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "Becoming a coach"
+msgstr "Coach worden"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.header_call_to_action
+msgid "Book a free session"
+msgstr "Boek een gratis sessie"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"Build a confident base — alignment, breath and the core reformer repertoire, "
+"at an unhurried pace."
+msgstr ""
+"Bouw een zelfverzekerde basis — uitlijning, ademhaling en het "
+"basisrepertoire voor de reformer, in een rustig tempo."
+
+#. module: fitness
+#: model:appointment.type,name:fitness.appointment_type_6
+#: model:product.template,name:fitness.product_template_9
+msgid "Cadillac Intensive"
+msgstr "Cadillac intensief"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Cadillac intensive"
+msgstr "Cadillac intensief"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "Complete beginners welcome"
+msgstr "Ook voor absolute beginners"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Conditioning"
+msgstr "Conditietraining"
+
+#. module: fitness
+#: model:website.page,name:fitness.page_contactus
+msgid "Contact Us"
+msgstr "Contact"
 
 #. module: fitness
 #: model:product.category,name:fitness.product_category_9
+#: model:website.page,name:fitness.page_courses
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
 msgid "Courses"
 msgstr "Cursussen"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Creative Studio"
-msgstr "Creatieve studio"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "Courses &amp;amp; Certification"
+msgstr "Cursussen &amp;amp; certificering"
 
 #. module: fitness
-#: model:pos.payment.method,name:fitness.pos_payment_method_2
-msgid "Customer Account"
-msgstr "Klant account"
-
-#. module: fitness
-#: model:product.pricelist,name:fitness.product_pricelist_1
-msgid "Default Website Pricelist"
-msgstr "Standaard prijslijst website"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Diamond"
-msgstr "Diamant"
-
-#. module: fitness
-#: model:product.template,name:fitness.product_product_9_product_template
-msgid "Diamond membership"
-msgstr "Diamanten lidmaatschap"
+#: model_terms:ir.ui.view,arch_db:fitness.appointments_card_top
+msgid "Courses Schedule"
+msgstr "Cursusrooster"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -551,9 +1596,14 @@ msgid "Done sessions"
 msgstr "Gedaan sessies"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Durable"
-msgstr "Duurzaam"
+#: model:res.partner.grade,name:fitness.res_partner_grade_data_elite
+msgid "Elite"
+msgstr "Elite"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_template_6
+msgid "Elite plan"
+msgstr "Abonnement Elite"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -577,18 +1627,41 @@ msgstr ""
 "je onderhoudsprocessen kan transformeren."
 
 #. module: fitness
+#: model:website.page,name:fitness.page_eventsss
+msgid "Events"
+msgstr "Evenementen"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"FITNESS SHOULD BE ACCESSIBLE TO <span class=\"text-o-color-1\">ANYONE</span>"
+msgstr ""
+"FITNESS MOET TOEGANKELIJK ZIJN VOOR <span class=\"text-o-color-1\">IEDEREEN</"
+"span>"
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
-"Feel free to create all the needed products you often sell, such as "
-"supplements and workout gear. This will save you time for the next "
-"subscriptions."
+"Feel free to create all the products you frequently sell—such as supplements "
+"and workout gear—to save time when building future subscriptions."
 msgstr ""
-"Maak gerust alle benodigde producten aan die je vaak verkoopt, zoals "
-"supplementen en trainingsspullen. Dit bespaart je tijd voor de volgende "
+"Maak gerust alle producten aan die je regelmatig verkoopt—zoals supplementen "
+"en sportuitrusting—om tijd te besparen bij het aanmaken van toekomstige "
 "abonnementen."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "Find your strength"
+msgstr "Vind je kracht"
+
+#. module: fitness
+#: model:event.event,name:fitness.event_event_3
+msgid "First Moves"
+msgstr "Beginnerstraining"
+
+#. module: fitness
+#: model:ir.module.module,shortdesc:base.module_fitness
+#: model:pos.config,name:fitness.pos_config
 msgid "Fitness Center"
 msgstr "Fitness Kamer"
 
@@ -598,31 +1671,46 @@ msgid "Fitness Programs <strong>🏋️‍♂️</strong>"
 msgstr "Fitnessprogramma's <strong>🏋️‍♂️</strong>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "Fitness classes and personal training sessions"
-msgstr "Fitnesslessen en persoonlijke trainingen"
-
-#. module: fitness
 #: model:pos.category,name:fitness.pos_category_7
 #: model:product.category,name:fitness.product_category_7
 msgid "Food"
 msgstr "Eten"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid ""
-"Founder and head coach, Tony is the driving force behind the fitness center. "
-"He loves to keep his hands full by participating in the development of "
-"fitness programs, marketing, and customer experience strategies."
-msgstr ""
-"Oprichter en hoofdtrainer Tony is de drijvende kracht achter het "
-"fitnesscentrum. Hij houdt graag zijn handen vol aan de ontwikkeling van "
-"fitnessprogramma's, marketing en klantervaringsstrategieën."
+#: model:product.public.category,name:fitness.product_public_category_food_drinks
+msgid "Food & Drinks"
+msgstr "Eten & drinken"
 
 #. module: fitness
-#: model:product.pricelist,name:fitness.product_pricelist_2
-msgid "Free courses"
-msgstr "Gratis cursussen"
+#: model_terms:product.template,description_ecommerce:fitness.product_template_4
+msgid "For beginners taking their first steps into fitness."
+msgstr "Voor beginners die hun eerste stappen in fitness zetten."
+
+#. module: fitness
+#: model_terms:product.template,description_ecommerce:fitness.product_template_5
+msgid "For consistent trainers building momentum."
+msgstr "Voor consistente sporters die hun momentum opbouwen."
+
+#. module: fitness
+#: model_terms:product.template,description_ecommerce:fitness.product_template_6
+msgid "For good-driven athletes who want full support."
+msgstr "Voor doelgerichte atleten die volledige ondersteuning wensen."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "For you"
+msgstr "Voor jou"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_4
+msgid "Free intro session"
+msgstr "Gratis introductiesessie"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "Free session"
+msgstr "Gratis sessie"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -636,44 +1724,28 @@ msgstr ""
 "producten en voorraadbeheer, alles komt aan bod."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Get access to all fitness programs"
-msgstr "Krijg toegang tot alle fitnessprogramma's"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "GOOD TO KNOW"
+msgstr "GOED OM TE WETEN"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Get access to all fitness programs and classes"
-msgstr "Krijg toegang tot alle fitnessprogramma's en -lessen"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
+#: model_terms:event.event,description:fitness.event_event_1
 msgid ""
-"Get fit and healthy with Company edu-test's new fitness center. Our "
-"personalized approach ensures that every member gets the attention they need "
-"to achieve their fitness goals. Join us today and start your journey to a "
-"healthier you!"
+"Gentle, restorative yoga and a proper brunch after — the calmest hour of "
+"your week."
 msgstr ""
-"Word fit en gezond met het nieuwe fitnesscentrum van Company edu-test. Onze "
-"persoonlijke aanpak zorgt ervoor dat elk lid de aandacht krijgt die het "
-"nodig heeft om zijn of haar fitnessdoelen te bereiken. Word vandaag nog lid "
-"en begin je reis naar een gezondere jij!"
+"Zachte, herstellende yoga en daarna een uitgebreide brunch — het rustigste "
+"uur van je week."
 
 #. module: fitness
-#. odoo-javascript
-#: code:addons/fitness/static/src/js/my_tour.js:0
-msgid "Get on track and explore our recommendations for your Odoo usage here!"
-msgstr ""
-"Kom goed op weg en bekijk hier onze aanbevelingen voor je Odoo-gebruik!"
+#: model:product.public.category,name:fitness.product_public_category_goods
+msgid "Goods"
+msgstr "Goederen"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Gold"
-msgstr "Goud"
-
-#. module: fitness
-#: model:product.template,name:fitness.product_product_8_product_template
-msgid "Gold Membership"
-msgstr "Goud Lidmaatschap"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Head coach"
+msgstr "Hoofdcoach"
 
 #. module: fitness
 #: model:planning.role,name:fitness.planning_role_2
@@ -687,34 +1759,36 @@ msgid "Hit Course"
 msgstr "Cursus raken"
 
 #. module: fitness
-#: model:website.page,name:fitness.website_page_4
+#: model:hr.job,name:fitness.hr_job_1
+msgid "Hit coach"
+msgstr ""
+
+#. module: fitness
+#: model:website.page,name:fitness.page_home
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
 msgid "Home"
 msgstr "Startpagina"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"If the customer replies to the email, the response is automatically logged "
-"in the chatter on the right of the screen. All discussions regarding the "
-"quotation, updates, and fine-tuning are attached, making it easy for all "
-"involved users\n"
-"            to consult the history."
-msgstr ""
-"Als de klant reageert op de e-mail, wordt de reactie automatisch bijgehouden "
-"in de chatter rechts op het scherm. Alle discussies over de offerte, updates "
-"en fine-tuning worden bijgevoegd, zodat alle betrokken gebruikers "
-"gemakkelijk\n"
-"            om de geschiedenis te raadplegen."
+#: model:appointment.type,name:fitness.appointment_type_7
+msgid "Home Practice Kickstart"
+msgstr "Kickstart thuistraining"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Intuitive"
-msgstr "Intuïtief"
+#: model:product.template,name:fitness.product_template_10
+msgid "Home practise kickstart"
+msgstr "Kickstart thuistraining"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "Inventory 📦"
-msgstr "Voorraad 📦"
+#: model:appointment.type,name:fitness.appointment_type_8
+msgid "Instructor Certification"
+msgstr "Instructeurscertificering"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_template_11
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Instructor certification"
+msgstr "Instructeurscertificering"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -722,43 +1796,24 @@ msgid "Invoicing 📈"
 msgstr "Facturatie 📈"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Iris Joe, Head of Finance"
-msgstr "Iris Joe, hoofd financiën"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "John Doe"
+msgstr "John Doe"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid ""
-"Iris, with her international experience, helps us easily understand the "
-"Fitness Center and improves our programs. She is determined to drive success "
-"and delivers her professional acumen to bring the fitness center to the next "
-"level."
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Julie Red"
+msgstr "Julie Red"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Kevin&amp;nbsp;Nik"
+msgstr "Kevin&amp;nbsp;Nik"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid "LATEST EVENTS"
 msgstr ""
-"Iris, met haar internationale ervaring, helpt ons het fitnesscentrum te "
-"begrijpen en onze programma's te verbeteren. Ze is vastbesloten om succes te "
-"stimuleren en levert haar professionele inzicht om het fitnesscentrum naar "
-"het volgende niveau te brengen."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Join Now"
-msgstr "Registreren"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Join Us Now"
-msgstr "Word nu lid"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Join the Fitness Revolution"
-msgstr "Doe mee met de fitnessrevolutie"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Learn more"
-msgstr "Meer informatie"
 
 #. module: fitness
 #: model:maintenance.equipment,name:fitness.maintenance_equipment_1
@@ -769,6 +1824,12 @@ msgstr "Hefmachine A1"
 #: model:maintenance.equipment,name:fitness.maintenance_equipment_2
 msgid "Lifting Machine A2"
 msgstr "Hefmachine A2"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_4
+msgid "Locker use"
+msgstr "Gebruik van kluisjes"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -816,14 +1877,10 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid ""
 "Manage the prices applied by your subscription on every product using the "
-"Pricelists. Assign a specific pricelist to a reccuring product "
+"Pricelists. Assign a specific pricelist to a recurring product "
 "(subscription) and edit your pricelist rule in Sales &gt; Products &gt; "
 "Pricelists."
 msgstr ""
-"Beheer de prijzen die je abonnement op elk product toepast met behulp van de "
-"Prijslijsten. Wijs een specifieke prijslijst toe aan een product "
-"(abonnement) en bewerk je prijslijstregel in Verkoop &gt; Producten &gt; "
-"Prijslijsten."
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -863,9 +1920,19 @@ msgstr ""
 "je apparatuur en de status ervan. Odoo stelt je in staat om:"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "Membership plans with different durations and benefits"
-msgstr "Lidmaatschapsplannen met verschillende looptijden en voordelen"
+#: model_terms:event.event,description:fitness.event_event_2
+msgid "Meet at the Fairview Park gates"
+msgstr "Verzamelen bij de poorten van Fairview Park"
+
+#. module: fitness
+#: model:product.pricelist,name:fitness.product_pricelist_2
+msgid "Member"
+msgstr "Lid"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "Membership"
+msgstr "Lidmaatschap"
 
 #. module: fitness
 #: model:pos.category,name:fitness.pos_category_8
@@ -874,30 +1941,28 @@ msgid "Merchandise"
 msgstr "Handelswaar"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Mich Stark, Head of Marketing"
-msgstr "Mich Stark, Hoofd Marketing"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Mobility and Rehab"
+msgstr "Mobiliteit en revalidatie"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid ""
-"Mich loves taking on fitness challenges. With his multi-year experience as a "
-"fitness trainer, Mich has helped countless clients achieve their fitness "
-"goals. Mich is among the best trainers in the industry."
-msgstr ""
-"Mich houdt ervan om fitnessuitdagingen aan te gaan. Met zijn meerjarige "
-"ervaring als fitnesstrainer heeft Mich talloze klanten geholpen hun "
-"fitnessdoelen te bereiken. Mich behoort tot de beste trainers in de sector."
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "Mon–Sun · 6am–11pm"
+msgstr "Ma–zo · 06:00–23:00"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "No Commitment"
-msgstr "Geen verbintenis"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:ir.ui.view,arch_db:fitness.website_sale_products_oe_structure_website_sale_products_2
+msgid "NOT SURE WHERE TO START?"
+msgstr "WEET JE NIET WAAR JE MOET BEGINNEN?"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "No Hidden Fees"
-msgstr "Geen verborgen kosten"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Never alone"
+msgstr "Nooit alleen"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -959,25 +2024,30 @@ msgstr ""
 "populaire artikelen komt te zitten."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Oliver&amp;nbsp;Pol"
+msgstr "Oliver&amp;nbsp;Pol"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "On demand&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+msgstr "On demand&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_2
 msgid ""
-"Once confirmed, the quotation becomes a sales order. All quotations and "
-"sales orders are centralized in the <strong><font class=\"text-o-"
-"color-1\">Sales</font></strong> app."
+"One lap of the park and the river path, marshaled and traffic-free the whole "
+"way. There's no clock and no cut-off, and the back of the pack gets the "
+"loudest cheer. Every entry goes to the local food bank, with coffee and warm "
+"pastries waiting at the finish. Bring the kids, bring the dog, bring the "
+"friend who swears they can't run."
 msgstr ""
-"Na bevestiging wordt de offerte een verkooporder. Alle offertes en "
-"verkooporders worden gecentraliseerd in de <strong><font class=\"text-o-"
-"color-1\">Verkoop</font></strong> app."
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Online Booking"
-msgstr "Online boeken rondleiding"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Order now"
-msgstr "Nu bestellen"
+"Eén rondje door het park en over het rivierpad, volledig afgezet en "
+"autovrij. Je tijd wordt niet bijgehouden en er is geen tijdslimiet, en de "
+"lopers achteraan krijgen het luidste gejuich. Elke inschrijving gaat naar de "
+"lokale voedselbank. Koffie en warme gebakjes bij de finish. Neem je kinderen "
+"mee, neem de hond mee, neem die vriend mee die zweert dat hij niet kan "
+"hardlopen."
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -989,49 +2059,15 @@ msgstr ""
 "de<strong> <font class=\"text-o-color-1\">Evenementen App</font></strong>."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Our Classes and Programs"
-msgstr "Onze lessen en programma's"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Paul Joe"
+msgstr "Paul Joe"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Our Services"
-msgstr "Onze Diensten"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "Our Testimonials"
-msgstr "Onze klantbeoordelingen"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid ""
-"Our gym club is dedicated to providing exceptional services that cater to "
-"all aspects of your fitness journey. From basic and premium gym memberships "
-"to personalized training sessions and nutritional support, we ensure that "
-"every member receives the attention and resources they need. Our facilities "
-"are equipped with state-of-the-art equipment, and our professional trainers "
-"are here to guide you every step of the way. Invest in your health and "
-"wellness with us, and see the results you've always wanted.<br/>"
-msgstr ""
-"Onze fitnessclub is toegewijd aan het leveren van uitzonderlijke diensten "
-"die tegemoetkomen aan alle aspecten van je fitnesstraject. Van basis- en "
-"premiumlidmaatschappen tot persoonlijke trainingssessies en "
-"voedingsondersteuning, we zorgen ervoor dat elk lid de aandacht en middelen "
-"krijgt die hij nodig heeft. Onze faciliteiten zijn uitgerust met de "
-"modernste apparatuur en onze professionele trainers zijn er om je bij elke "
-"stap te begeleiden. Investeer samen met ons in je gezondheid en welzijn en "
-"zie de resultaten die je altijd al wilde.<br/>"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Personal coaching with an expert<br/>"
-msgstr "Persoonlijke coaching met een expert<br/>"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Personal diet plan"
-msgstr "Persoonlijk dieetplan"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_6
+msgid "Personalized nutrition plan"
+msgstr "Gepersonaliseerd voedingsplan"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1060,11 +2096,44 @@ msgid "Point of Sale and eCommerce 📈"
 msgstr "Verkooppunt en e-commerce 📈"
 
 #. module: fitness
-#: model:website.menu,name:fitness.website_menu_12
-#: model:website.page,name:fitness.website_page_6
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Pricing"
-msgstr "Prijzen"
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "Portland, OR 97204"
+msgstr "Portland, OR 97204"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Powerlifting"
+msgstr "Powerlifting"
+
+#. module: fitness
+#: model:res.partner.grade,name:fitness.res_partner_grade_data_pro
+msgid "Pro"
+msgstr "Pro"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_template_5
+msgid "Pro plan"
+msgstr "Abonnement Pro"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "Products"
+msgstr "Producten"
+
+#. module: fitness
+#: model:product.public.category,name:fitness.product_public_category_program
+msgid "Program"
+msgstr "Prgramma"
+
+#. module: fitness
+#: model_terms:product.template,description_ecommerce:fitness.product_template_5
+msgid "Progress &amp; body tracking"
+msgstr "Tracking van voortgang &amp; lichaamsmeting"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Progress &amp;amp; body tracking"
+msgstr "Tracking van voortgang &amp;amp; lichaamsmeting"
 
 #. module: fitness
 #: model:product.template,name:fitness.product_product_11_product_template
@@ -1087,18 +2156,47 @@ msgid "Protein Shaker"
 msgstr "Eiwitshaker"
 
 #. module: fitness
+#: model:product.template,name:fitness.product_template_3
+msgid "Protein powder"
+msgstr "Eiwitpoeder"
+
+#. module: fitness
+#: model:product.template,name:fitness.product_template_2
+msgid "Protein shaker"
+msgstr "Eiwitshaker"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid ""
+"Pulse is built on coaching, so we hire carefully and pay properly. If you're "
+"a certified coach who competes, keeps learning, and genuinely cares whether "
+"a member's set went well, we'd like to meet you."
+msgstr ""
+"Pulse draait om coaching, dus we selecteren onze medewerkers zorgvuldig en "
+"betalen goed. Als je een gediplomeerde coach bent die wedstrijden doet, "
+"steeds wilt blijven leren en echt geeft om kwaliteitsvolle training voor "
+"leden, dan willen we je graag ontmoeten."
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.footer_custom
+msgid "Pulse logo"
+msgstr "Pulse-logo"
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "Reach us"
 msgstr "Contacteer ons"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid ""
-"Ready to take your fitness journey to the next level? Our team of experts is "
-"here to help you achieve your goals."
-msgstr ""
-"Klaar om je fitnessreis naar een hoger niveau te tillen? Ons team van "
-"experts is er om je te helpen je doelen te bereiken."
+#: model:appointment.type,name:fitness.appointment_type_3
+#: model:product.template,name:fitness.product_template_7
+msgid "Reformer Foundations"
+msgstr "Basis van reformer"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Reformer foundation"
+msgstr "Basis reformer"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1106,16 +2204,14 @@ msgid "Sales &amp; Subscriptions 💪"
 msgstr "Verkopen &amp; Abonnementen 💪"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid ""
-"Selling food and consumables at your fitness center? With Odoo, you can "
-"automate your reordering process, ensuring you never run out of stock. "
-"Here's how to make the most of Odoo's inventory management features:"
-msgstr ""
-"Verkoop je voeding en verbruiksartikelen in je fitnesscentrum? Met Odoo kun "
-"je het nabestellen automatiseren, zodat je nooit zonder voorraad komt te "
-"zitten. Lees hier hoe je het meeste haalt uit de voorraadbeheerfuncties van "
-"Odoo:"
+#: model_terms:event.event,description:fitness.event_event_2
+msgid "Sat April 26, 9:00am start"
+msgstr "Za 26 april, start om 9:00 uur"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_contactus
+msgid "Send request"
+msgstr "Verzoek versturen"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1157,40 +2253,70 @@ msgstr ""
 "klanten altijd wat er beschikbaar is, wat hun winkelervaring verbetert."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Silver"
-msgstr "Zilver"
-
-#. module: fitness
-#: model:product.template,name:fitness.product_product_7_product_template
-msgid "Silver Membership"
-msgstr "Zilver Lidmaatschap"
-
-#. module: fitness
 #: model:project.task.type,name:fitness.project_task_type_3
 msgid "Skipped"
 msgstr "Overgeslagen"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Start now"
-msgstr "Start nu"
+#: model:event.event,name:fitness.event_event_1
+msgid "Slow Sunday"
+msgstr "Rustige zondag"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
+#: model_terms:event.event,description:fitness.event_event_3
 msgid ""
-"Start with the customer – find out what they need and give it to them.<br/>"
-msgstr "Begin bij de klant - zoek uit wat ze nodig hebben en geef ze dat.<br/>"
+"Small groups, capped at eight, so nobody gets lost at the back. You'll learn "
+"the handful of movements that actually matter, at a pace that assumes you're "
+"starting from zero. Our coach walks with you through every session — no "
+"jumping ahead, no keeping up. Come as you are, leave a little stronger."
+msgstr ""
+"Kleine groepen van maximaal acht personen, zodat niemand achterblijft. Je "
+"leert de bewegingen die er echt toe doen, in een tempo dat ervan uitgaat dat "
+"je bij nul begint. Onze coach begeleidt je door elke sessie — niet "
+"vooruitlopen op zaken, niet hoeven bijhouden. Kom zoals je bent, ga iets "
+"sterker weg."
 
 #. module: fitness
-#: model:res.partner.grade,name:fitness.res_partner_grade_data_sub
-msgid "Subscriber"
-msgstr "Abonnee"
+#: model:ir.actions.server,name:fitness.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Strength"
+msgstr "Kracht"
+
+#. module: fitness
+#: model:appointment.type,name:fitness.appointment_type_4
+#: model:product.template,name:fitness.product_template_8
+msgid "Strength & Springs"
+msgstr "Kracht & veren"
+
+#. module: fitness
+#: model:product.public.category,name:fitness.product_public_category_subscription
+msgid "Subscription"
+msgstr "Abonnement"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+msgid "Sundays, 10:00–11:00am · brunch till noon"
+msgstr "Zondagen, 10:00–11:00 uur · brunch tot 12:00 uur"
 
 #. module: fitness
 #: model:project.project,label_tasks:fitness.project_project_1
 msgid "Tasks"
 msgstr "Taken"
+
+#. module: fitness
+#: model:event.event,name:fitness.event_event_2
+msgid "The Loop"
+msgstr "De ronde"
+
+#. module: fitness
+#: model_terms:event.event,description:fitness.event_event_1
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "The Studio, 42 Fairview Rd"
+msgstr "De Studio, Fairview Rd 42"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1208,9 +2334,14 @@ msgstr ""
 "runnen."
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.aboutus
-msgid "Tony Fred, Head Coach"
-msgstr "Tony Fred, Hoofd Coach"
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "To perform"
+msgstr "Prestatiegericht"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Tony Fred"
+msgstr "Tony Fred"
 
 #. module: fitness
 #: model:maintenance.equipment,name:fitness.maintenance_equipment_3
@@ -1233,37 +2364,49 @@ msgid "Treadmill A4"
 msgstr "Loopband A4"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.pricing
-msgid "Unlimited customization"
-msgstr "Onbeperkte personalisatie"
+#: model_terms:event.event,description:fitness.event_event_3
+msgid "Tue &amp; Thu, 6:30–7:30pm · 6 weeks, starts April 14"
+msgstr "Di &amp; do, 18:30–19:30 uur · 6 weken, start 14 april"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "We build modular solutions."
-msgstr "We bouwen modulaire oplossingen."
+#: model_terms:product.template,description_ecommerce:fitness.product_template_5
+msgid "Unlimited gym &amp; classes access"
+msgstr "Onbeperkte toegang tot de fitness &amp; lessen"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "Unlimited gym &amp;amp; classes access"
+msgstr "Onbeperkte toegang tot de fitness &amp;amp; lessen"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_courses
+msgid "WANT TO JOIN ANOTHER COURSE?"
+msgstr "WIL JE MEEDOEN AAN EEN ANDERE CURSUS?"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
 msgid ""
-"We combine smart design with rich technology to craft innovative products."
+"WE'RE ALWAYS LOOKING FOR&amp;nbsp;<br/><span class=\"text-o-color-1\">NEW "
+"COACHES</span>"
 msgstr ""
-"We combineren slim ontwerp met rijke technologie om innovatieve producten te "
-"maken."
+"WE ZIJN ALTIJD OP ZOEK NAAR&amp;nbsp;<br/><span class=\"text-o-"
+"color-1\">NIEUWE COACHES</span>"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "We craft long-lasting goods."
-msgstr "We maken duurzame artikelen."
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "WHAT WE STAND FOR AT PULSE"
+msgstr "WAAR WE BIJ PULSE VOOR STAAN"
 
 #. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.homepage
-msgid "We create easy-to-use products."
-msgstr "We maken gebruiksvriendelijke producten."
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+#: model_terms:product.template,description_ecommerce:fitness.product_template_6
+msgid "Weekly personal coaching"
+msgstr "Wekelijkse persoonlijke coaching"
 
 #. module: fitness
-#: model_terms:web_tour.tour,rainbow_man_message:fitness.knowledge_tour
-msgid "Welcome! Happy exploring."
-msgstr "Welkom! Veel plezier met verkennen."
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_about_us
+msgid "Weightlifting"
+msgstr "Gewichtheffen"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1281,6 +2424,19 @@ msgstr ""
 "            niveau te brengen!"
 
 #. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid ""
+"Whether you're a seasoned athlete or just starting out, we have the "
+"equipment and the classes to suit your needs. Cardio floors, a full free-"
+"weight room and open functional zones make for one complete training "
+"experience."
+msgstr ""
+"Of je nu een ervaren atleet bent of net begint, wij hebben de apparatuur en "
+"lessen die bij je passen. Cardio-afdelingen, een complete ruimte met losse "
+"gewichten en open functionele zones zorgen voor een complete "
+"trainingservaring."
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "Would you like to discuss your Odoo setup with us or go even further?"
 msgstr "Wil je je Odoo-configuratie met ons bespreken of nog verder uitbouwen?"
@@ -1295,6 +2451,11 @@ msgstr "Yoga beginnersles"
 #: model:product.template,name:fitness.product_product_6_product_template
 msgid "Yoga Course"
 msgstr "Yoga Cursus"
+
+#. module: fitness
+#: model:hr.job,name:fitness.hr_job_2
+msgid "Yoga coach"
+msgstr ""
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1327,6 +2488,15 @@ msgstr ""
 "selectievakje aan."
 
 #. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_eventsss
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provide enough options to retrieve its content.<br/>"
+msgstr ""
+"Je dynamische snippet wordt hier weergegeven... Dit bericht wordt getoond "
+"omdat je niet genoeg opties hebt opgegeven om de inhoud op te halen.<br/>"
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "academy"
 msgstr "academy"
@@ -1337,6 +2507,11 @@ msgid "and"
 msgstr "en"
 
 #. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "classes per week"
+msgstr "lessen per week"
+
+#. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "documentation"
 msgstr "documentatie"
@@ -1345,6 +2520,16 @@ msgstr "documentatie"
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "if you need help!<br/>"
 msgstr "als je hulp nodig hebt!<br/>"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "open every day"
+msgstr "elke dag open"
+
+#. module: fitness
+#: model_terms:ir.ui.view,arch_db:fitness.view_page_home
+msgid "personal coaches"
+msgstr "personal coaches"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
@@ -1388,11 +2573,6 @@ msgstr "🎓 Afspraken"
 
 #. module: fitness
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
-msgid "🎓Inventory"
-msgstr "🎓 Voorraad"
-
-#. module: fitness
-#: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "🎓Maintenance"
 msgstr "🎓 Onderhoud"
 
@@ -1405,3 +2585,475 @@ msgstr "🎓 Planning"
 #: model_terms:ir.ui.view,arch_db:fitness.welcome_article_body
 msgid "🎓Point of Sale"
 msgstr "🎓 Kassa"
+
+#~ msgid "24/7 Customer Support"
+#~ msgstr "24/7 Klantenondersteuning"
+
+#~ msgid "24/7 Customer Support<br/>"
+#~ msgstr "24/7 Klantenondersteuning<br/>"
+
+#~ msgid "30-day trial, satisfaction guaranteed."
+#~ msgstr "30 dagen proberen, tevredenheid gegarandeerd."
+
+#~ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+#~ msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">⚠️</i>"
+
+#~ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+#~ msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🎉</i>"
+
+#~ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+#~ msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#~ msgid "<small>/ month</small>"
+#~ msgstr "<small>/ maand</small>"
+
+#~ msgid "<small>/month</small>"
+#~ msgstr "<small>/maand</small>"
+
+#~ msgid ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>125</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+#~ msgstr ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>125</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>35</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+#~ msgstr ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>35</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>65</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+#~ msgstr ""
+#~ "<span class=\"s_comparisons_currency\">$</span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_price\">\n"
+#~ "                                                            <b>65</b>\n"
+#~ "                                                        </span>\n"
+#~ "                                                        <span "
+#~ "class=\"s_comparisons_decimal\">.00</span>"
+
+#~ msgid "<strong>Appointment booking <strong>🗓️</strong></strong>"
+#~ msgstr "<strong>Afspraak maken <strong>🗓️</strong></strong>"
+
+#~ msgid "<strong>Automate Your Reordering Process 🚀</strong>"
+#~ msgstr "<strong>Je nabestelproces automatiseren 🚀</strong>"
+
+#~ msgid "<strong>Check Stock Levels</strong>:"
+#~ msgstr "<strong>Controleer de voorraad</strong>:"
+
+#~ msgid ""
+#~ "<strong>Choose Your Vendors</strong>: Select the vendors you want to "
+#~ "reorder from. You can also add bulk pricing options to save time and "
+#~ "money."
+#~ msgstr ""
+#~ "<strong>Kies je leveranciers</strong>: Selecteer de leveranciers bij wie "
+#~ "je wilt nabestellen. Je kunt ook bulkprijsopties toevoegen om tijd en "
+#~ "geld te besparen."
+
+#~ msgid ""
+#~ "<strong>Confirm Orders</strong>: When an order is confirmed, a delivery "
+#~ "is automatically created in the Inventory app. This allows you to keep "
+#~ "track of stock levels and ensure you have enough inventory for your "
+#~ "daily\n"
+#~ "                        operations."
+#~ msgstr ""
+#~ "<strong>Orders bevestigen</strong>: Wanneer een order wordt bevestigd, "
+#~ "wordt er automatisch een levering aangemaakt in de Inventory app. Zo kun "
+#~ "je de voorraadniveaus bijhouden en ervoor zorgen dat je genoeg voorraad "
+#~ "hebt voor je dagelijkse activiteiten\n"
+#~ "                        activiteiten."
+
+#~ msgid ""
+#~ "<strong>Create Reordering Rules</strong>: Click on the Products menu and "
+#~ "select Reordering Rules. Here, you can set minimum and maximum quantities "
+#~ "for each product to trigger automatic reordering."
+#~ msgstr ""
+#~ "<strong>Regels voor nabestellen maken</strong>: Klik op het menu "
+#~ "Producten en selecteer Nabestelregels. Hier kun je voor elk product "
+#~ "minimum- en maximumhoeveelheden instellen om automatisch nabestellen te "
+#~ "activeren."
+
+#~ msgid ""
+#~ "<strong>Create Tailor-Made Subscriptions and Sell Products Effortlessly 🛒"
+#~ "</strong>"
+#~ msgstr ""
+#~ "<strong>Maak abonnementen op maat en verkoop moeiteloos producten 🛒</"
+#~ "strong>"
+
+#~ msgid ""
+#~ "<strong>Navigate to the Inventory App</strong>: Go to the Inventory app "
+#~ "in Odoo."
+#~ msgstr ""
+#~ "<strong>Navigeer naar de Inventaris app</strong>: Ga naar de Inventaris "
+#~ "app in Odoo."
+
+#~ msgid ""
+#~ "<strong>Resupply as Needed</strong>: If stock levels are low, create a "
+#~ "purchase order from the Purchase app. Link it to the right vendor to "
+#~ "ensure timely replenishment."
+#~ msgstr ""
+#~ "<strong>Herbevoorraden als dat nodig is</strong>: Als de voorraad bijna "
+#~ "op is, maak dan een inkooporder aan vanuit de Inkoop app. Koppel deze aan "
+#~ "de juiste leverancier voor tijdige bevoorrading."
+
+#~ msgid "<strong>Set Up Automatic Reordering</strong>:"
+#~ msgstr "<strong>Automatisch nabestellen instellen</strong>:"
+
+#~ msgid "About Us"
+#~ msgstr "Over ons"
+
+#~ msgid "Adaptable"
+#~ msgstr "Aanpasbaar"
+
+#~ msgid "Aline Turner, Head Trainer"
+#~ msgstr "Aline Turner, hoofdtrainer"
+
+#~ msgid ""
+#~ "Aline is one of the iconic people in life who can say they love what they "
+#~ "do. She mentors 100+ in-house trainers and looks after the community of "
+#~ "fitness enthusiasts."
+#~ msgstr ""
+#~ "Aline is een van de iconische mensen in het leven die kunnen zeggen dat "
+#~ "ze houden van wat ze doen. Ze begeleidt meer dan 100 interne trainers en "
+#~ "zorgt voor de gemeenschap van fitnessenthousiastelingen."
+
+#~ msgid ""
+#~ "At any time, create customized subscriptions for your members that "
+#~ "clearly display pricing, discounts, and details of each:"
+#~ msgstr ""
+#~ "Je kunt op elk gewenst moment aangepaste abonnementen voor je leden maken "
+#~ "met duidelijke prijzen, kortingen en details:"
+
+#~ msgid ""
+#~ "At our fitness center, we believe that fitness is not just about working "
+#~ "out. It's about creating a lifestyle that promotes health and wellness. "
+#~ "Let us help you achieve your fitness goals and live your best life."
+#~ msgstr ""
+#~ "In ons fitnesscentrum geloven we dat fitness niet alleen over trainen "
+#~ "gaat. Het gaat om het creëren van een levensstijl die gezondheid en "
+#~ "welzijn bevordert. Laat ons je helpen je fitnessdoelen te bereiken en je "
+#~ "beste leven te leiden."
+
+#~ msgid ""
+#~ "At our gym club, we offer a diverse range of classes and programs "
+#~ "tailored to meet your fitness needs. Whether you are a beginner looking "
+#~ "to start your fitness journey or a seasoned athlete aiming to enhance "
+#~ "your performance, we have something for everyone. Our classes include "
+#~ "yoga, personal training sessions, and various group fitness activities "
+#~ "designed to keep you motivated and engaged. Join us to experience a "
+#~ "supportive community and achieve your fitness goals in a fun and "
+#~ "effective way."
+#~ msgstr ""
+#~ "In onze fitnessclub bieden we een gevarieerd aanbod aan lessen en "
+#~ "programma's die zijn afgestemd op je fitnessbehoeften. Of je nu een "
+#~ "beginner bent die zijn fitnessreis wil beginnen of een doorgewinterde "
+#~ "sporter die zijn prestaties wil verbeteren, we hebben voor ieder wat "
+#~ "wils. Onze lessen omvatten yoga, persoonlijke trainingssessies en "
+#~ "verschillende groepsfitnessactiviteiten die zijn ontworpen om je "
+#~ "gemotiveerd en betrokken te houden. Sluit je bij ons aan om een "
+#~ "ondersteunende gemeenschap te ervaren en je fitnessdoelen op een leuke en "
+#~ "effectieve manier te bereiken."
+
+#~ msgid "Basic fitness programs &amp;amp; training for all levels"
+#~ msgstr "Basis fitnessprogramma's &amp;amp; training voor alle niveaus"
+
+#~ msgid "Cash"
+#~ msgstr "Cash"
+
+#~ msgid "Cash (Fitness Center)"
+#~ msgstr "Contant geld (fitnesscentrum)"
+
+#~ msgid "Complete Fitness Solutions for Everyone"
+#~ msgstr "Complete fitnessoplossingen voor iedereen"
+
+#~ msgid "Creative Studio"
+#~ msgstr "Creatieve studio"
+
+#~ msgid "Customer Account"
+#~ msgstr "Klant account"
+
+#~ msgid "Default Website Pricelist"
+#~ msgstr "Standaard prijslijst website"
+
+#~ msgid "Diamond"
+#~ msgstr "Diamant"
+
+#~ msgid "Diamond membership"
+#~ msgstr "Diamanten lidmaatschap"
+
+#~ msgid "Durable"
+#~ msgstr "Duurzaam"
+
+#~ msgid ""
+#~ "Feel free to create all the needed products you often sell, such as "
+#~ "supplements and workout gear. This will save you time for the next "
+#~ "subscriptions."
+#~ msgstr ""
+#~ "Maak gerust alle benodigde producten aan die je vaak verkoopt, zoals "
+#~ "supplementen en trainingsspullen. Dit bespaart je tijd voor de volgende "
+#~ "abonnementen."
+
+#~ msgid "Fitness classes and personal training sessions"
+#~ msgstr "Fitnesslessen en persoonlijke trainingen"
+
+#~ msgid ""
+#~ "Founder and head coach, Tony is the driving force behind the fitness "
+#~ "center. He loves to keep his hands full by participating in the "
+#~ "development of fitness programs, marketing, and customer experience "
+#~ "strategies."
+#~ msgstr ""
+#~ "Oprichter en hoofdtrainer Tony is de drijvende kracht achter het "
+#~ "fitnesscentrum. Hij houdt graag zijn handen vol aan de ontwikkeling van "
+#~ "fitnessprogramma's, marketing en klantervaringsstrategieën."
+
+#~ msgid "Free courses"
+#~ msgstr "Gratis cursussen"
+
+#~ msgid "Get access to all fitness programs"
+#~ msgstr "Krijg toegang tot alle fitnessprogramma's"
+
+#~ msgid "Get access to all fitness programs and classes"
+#~ msgstr "Krijg toegang tot alle fitnessprogramma's en -lessen"
+
+#~ msgid ""
+#~ "Get fit and healthy with Company edu-test's new fitness center. Our "
+#~ "personalized approach ensures that every member gets the attention they "
+#~ "need to achieve their fitness goals. Join us today and start your journey "
+#~ "to a healthier you!"
+#~ msgstr ""
+#~ "Word fit en gezond met het nieuwe fitnesscentrum van Company edu-test. "
+#~ "Onze persoonlijke aanpak zorgt ervoor dat elk lid de aandacht krijgt die "
+#~ "het nodig heeft om zijn of haar fitnessdoelen te bereiken. Word vandaag "
+#~ "nog lid en begin je reis naar een gezondere jij!"
+
+#~ msgid ""
+#~ "Get on track and explore our recommendations for your Odoo usage here!"
+#~ msgstr ""
+#~ "Kom goed op weg en bekijk hier onze aanbevelingen voor je Odoo-gebruik!"
+
+#~ msgid "Gold"
+#~ msgstr "Goud"
+
+#~ msgid "Gold Membership"
+#~ msgstr "Goud Lidmaatschap"
+
+#~ msgid ""
+#~ "If the customer replies to the email, the response is automatically "
+#~ "logged in the chatter on the right of the screen. All discussions "
+#~ "regarding the quotation, updates, and fine-tuning are attached, making it "
+#~ "easy for all involved users\n"
+#~ "            to consult the history."
+#~ msgstr ""
+#~ "Als de klant reageert op de e-mail, wordt de reactie automatisch "
+#~ "bijgehouden in de chatter rechts op het scherm. Alle discussies over de "
+#~ "offerte, updates en fine-tuning worden bijgevoegd, zodat alle betrokken "
+#~ "gebruikers gemakkelijk\n"
+#~ "            om de geschiedenis te raadplegen."
+
+#~ msgid "Intuitive"
+#~ msgstr "Intuïtief"
+
+#~ msgid "Inventory 📦"
+#~ msgstr "Voorraad 📦"
+
+#~ msgid "Iris Joe, Head of Finance"
+#~ msgstr "Iris Joe, hoofd financiën"
+
+#~ msgid ""
+#~ "Iris, with her international experience, helps us easily understand the "
+#~ "Fitness Center and improves our programs. She is determined to drive "
+#~ "success and delivers her professional acumen to bring the fitness center "
+#~ "to the next level."
+#~ msgstr ""
+#~ "Iris, met haar internationale ervaring, helpt ons het fitnesscentrum te "
+#~ "begrijpen en onze programma's te verbeteren. Ze is vastbesloten om succes "
+#~ "te stimuleren en levert haar professionele inzicht om het fitnesscentrum "
+#~ "naar het volgende niveau te brengen."
+
+#~ msgid "Join Now"
+#~ msgstr "Registreren"
+
+#~ msgid "Join Us Now"
+#~ msgstr "Word nu lid"
+
+#~ msgid "Join the Fitness Revolution"
+#~ msgstr "Doe mee met de fitnessrevolutie"
+
+#~ msgid "Learn more"
+#~ msgstr "Meer informatie"
+
+#~ msgid ""
+#~ "Manage the prices applied by your subscription on every product using the "
+#~ "Pricelists. Assign a specific pricelist to a reccuring product "
+#~ "(subscription) and edit your pricelist rule in Sales &gt; Products &gt; "
+#~ "Pricelists."
+#~ msgstr ""
+#~ "Beheer de prijzen die je abonnement op elk product toepast met behulp van "
+#~ "de Prijslijsten. Wijs een specifieke prijslijst toe aan een product "
+#~ "(abonnement) en bewerk je prijslijstregel in Verkoop &gt; Producten &gt; "
+#~ "Prijslijsten."
+
+#~ msgid "Membership plans with different durations and benefits"
+#~ msgstr "Lidmaatschapsplannen met verschillende looptijden en voordelen"
+
+#~ msgid "Mich Stark, Head of Marketing"
+#~ msgstr "Mich Stark, Hoofd Marketing"
+
+#~ msgid ""
+#~ "Mich loves taking on fitness challenges. With his multi-year experience "
+#~ "as a fitness trainer, Mich has helped countless clients achieve their "
+#~ "fitness goals. Mich is among the best trainers in the industry."
+#~ msgstr ""
+#~ "Mich houdt ervan om fitnessuitdagingen aan te gaan. Met zijn meerjarige "
+#~ "ervaring als fitnesstrainer heeft Mich talloze klanten geholpen hun "
+#~ "fitnessdoelen te bereiken. Mich behoort tot de beste trainers in de "
+#~ "sector."
+
+#~ msgid "No Commitment"
+#~ msgstr "Geen verbintenis"
+
+#~ msgid "No Hidden Fees"
+#~ msgstr "Geen verborgen kosten"
+
+#~ msgid ""
+#~ "Once confirmed, the quotation becomes a sales order. All quotations and "
+#~ "sales orders are centralized in the <strong><font class=\"text-o-"
+#~ "color-1\">Sales</font></strong> app."
+#~ msgstr ""
+#~ "Na bevestiging wordt de offerte een verkooporder. Alle offertes en "
+#~ "verkooporders worden gecentraliseerd in de <strong><font class=\"text-o-"
+#~ "color-1\">Verkoop</font></strong> app."
+
+#~ msgid "Online Booking"
+#~ msgstr "Online boeken rondleiding"
+
+#~ msgid "Order now"
+#~ msgstr "Nu bestellen"
+
+#~ msgid "Our Classes and Programs"
+#~ msgstr "Onze lessen en programma's"
+
+#~ msgid "Our Services"
+#~ msgstr "Onze Diensten"
+
+#~ msgid "Our Testimonials"
+#~ msgstr "Onze klantbeoordelingen"
+
+#~ msgid ""
+#~ "Our gym club is dedicated to providing exceptional services that cater to "
+#~ "all aspects of your fitness journey. From basic and premium gym "
+#~ "memberships to personalized training sessions and nutritional support, we "
+#~ "ensure that every member receives the attention and resources they need. "
+#~ "Our facilities are equipped with state-of-the-art equipment, and our "
+#~ "professional trainers are here to guide you every step of the way. Invest "
+#~ "in your health and wellness with us, and see the results you've always "
+#~ "wanted.<br/>"
+#~ msgstr ""
+#~ "Onze fitnessclub is toegewijd aan het leveren van uitzonderlijke diensten "
+#~ "die tegemoetkomen aan alle aspecten van je fitnesstraject. Van basis- en "
+#~ "premiumlidmaatschappen tot persoonlijke trainingssessies en "
+#~ "voedingsondersteuning, we zorgen ervoor dat elk lid de aandacht en "
+#~ "middelen krijgt die hij nodig heeft. Onze faciliteiten zijn uitgerust met "
+#~ "de modernste apparatuur en onze professionele trainers zijn er om je bij "
+#~ "elke stap te begeleiden. Investeer samen met ons in je gezondheid en "
+#~ "welzijn en zie de resultaten die je altijd al wilde.<br/>"
+
+#~ msgid "Personal coaching with an expert<br/>"
+#~ msgstr "Persoonlijke coaching met een expert<br/>"
+
+#~ msgid "Personal diet plan"
+#~ msgstr "Persoonlijk dieetplan"
+
+#~ msgid "Pricing"
+#~ msgstr "Prijzen"
+
+#~ msgid ""
+#~ "Ready to take your fitness journey to the next level? Our team of experts "
+#~ "is here to help you achieve your goals."
+#~ msgstr ""
+#~ "Klaar om je fitnessreis naar een hoger niveau te tillen? Ons team van "
+#~ "experts is er om je te helpen je doelen te bereiken."
+
+#~ msgid ""
+#~ "Selling food and consumables at your fitness center? With Odoo, you can "
+#~ "automate your reordering process, ensuring you never run out of stock. "
+#~ "Here's how to make the most of Odoo's inventory management features:"
+#~ msgstr ""
+#~ "Verkoop je voeding en verbruiksartikelen in je fitnesscentrum? Met Odoo "
+#~ "kun je het nabestellen automatiseren, zodat je nooit zonder voorraad komt "
+#~ "te zitten. Lees hier hoe je het meeste haalt uit de "
+#~ "voorraadbeheerfuncties van Odoo:"
+
+#~ msgid "Silver"
+#~ msgstr "Zilver"
+
+#~ msgid "Silver Membership"
+#~ msgstr "Zilver Lidmaatschap"
+
+#~ msgid "Start now"
+#~ msgstr "Start nu"
+
+#~ msgid ""
+#~ "Start with the customer – find out what they need and give it to them.<br/"
+#~ ">"
+#~ msgstr ""
+#~ "Begin bij de klant - zoek uit wat ze nodig hebben en geef ze dat.<br/>"
+
+#~ msgid "Subscriber"
+#~ msgstr "Abonnee"
+
+#~ msgid "Tony Fred, Head Coach"
+#~ msgstr "Tony Fred, Hoofd Coach"
+
+#~ msgid "Unlimited customization"
+#~ msgstr "Onbeperkte personalisatie"
+
+#~ msgid "We build modular solutions."
+#~ msgstr "We bouwen modulaire oplossingen."
+
+#~ msgid ""
+#~ "We combine smart design with rich technology to craft innovative products."
+#~ msgstr ""
+#~ "We combineren slim ontwerp met rijke technologie om innovatieve producten "
+#~ "te maken."
+
+#~ msgid "We craft long-lasting goods."
+#~ msgstr "We maken duurzame artikelen."
+
+#~ msgid "We create easy-to-use products."
+#~ msgstr "We maken gebruiksvriendelijke producten."
+
+#~ msgid "Welcome! Happy exploring."
+#~ msgstr "Welkom! Veel plezier met verkennen."
+
+#~ msgid "🎓Inventory"
+#~ msgstr "🎓 Voorraad"

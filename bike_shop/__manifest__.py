@@ -1,6 +1,6 @@
 {
     'name': 'Bike Shop',
-    'version': '2.0',
+    'version': '2.2',
     'category': 'Retail',
     'author': 'Odoo S.A.',
     'depends': [
@@ -35,6 +35,7 @@
         'data/product_pricelist_item.xml',
         'data/mail_message.xml',
         'data/knowledge_article_favorite.xml',
+        'data/product_pricelist.xml',
         'data/res_config_settings.xml',
         'data/appointment_type.xml',
         'data/helpdesk_team.xml',

@@ -12,10 +12,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 17:51+0000\n"
-"PO-Revision-Date: 2026-04-04 12:47+0000\n"
+"POT-Creation-Date: 2026-12-18 17:59+0000\n"
+"PO-Revision-Date: 2026-12-15 12:59+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s20-1/"
 "clothing_boutique/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -23,39 +23,216 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_51
-msgid "10% on your NEXT ORDER !!"
-msgstr "¡10 % en tu PRÓXIMO PEDIDO!"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ".. and toggle the <strong>Published </strong>status"
+msgstr "... y cambia el estado de <strong>Publicado </strong>"
 
 #. module: clothing_boutique
-#: model:loyalty.reward,description:clothing_boutique.loyalty_reward_4
-#: model:product.template,name:clothing_boutique.product_template_52
-msgid "15% on your order"
-msgstr "15 % en tu pedido"
+#: model:website,contact_us_link_url:clothing_boutique.website_industry
+#: model:website.page,url:clothing_boutique.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: clothing_boutique
-#: model:loyalty.reward,description:clothing_boutique.loyalty_reward_2
-#: model:product.template,name:clothing_boutique.product_template_50
-msgid "20% on your order"
-msgstr "20 % en tu pedido"
+#: model:website.page,url:clothing_boutique.page_contactus_thanks
+msgid "/contactus-thank-you"
+msgstr "/contactus-thank-you"
+
+#. module: clothing_boutique
+#: model:website.page,url:clothing_boutique.page_tradition
+msgid "/tradition"
+msgstr "/tradition"
+
+#. module: clothing_boutique
+#: model:product.ribbon,name:clothing_boutique.product_ribbon_2
+msgid "1+1 Free"
+msgstr "2x1 gratis"
+
+#. module: clothing_boutique
+#: model:loyalty.program,name:clothing_boutique.loyalty_program_2
+msgid "1+1 Free - Floral Sundresses"
+msgstr "2x1 gratis - Vestidos veraniegos estampados"
+
+#. module: clothing_boutique
+#: model:loyalty.program,name:clothing_boutique.loyalty_program_4
+msgid "10% Discount on Odoo Polos"
+msgstr "10 % de descuento en polos Odoo"
 
 #. module: clothing_boutique
 #: model:loyalty.reward,description:clothing_boutique.loyalty_reward_5
+#: model:product.template,name:clothing_boutique.product_template_52
+msgid "10% on Odoo Polo (S, Purple)"
+msgstr "10 % en polo Odoo (S, morado)"
+
+#. module: clothing_boutique
+#: model:loyalty.reward,description:clothing_boutique.loyalty_reward_3
+#: model:product.template,name:clothing_boutique.product_template_50
 msgid "5% on your order"
 msgstr "5 % en tu pedido"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_61
-msgid "5% on your order Loyalty"
-msgstr "5 % de descuento en tu pedido por tu fidelidad"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/"
+"shop\">Discover the collection</a>\n"
+"                                        <br/>\n"
+"                                        <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-lg btn-outline-secondary\">Talk to us</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-secondary\" href=\"/"
+"shop\">Descubre la colección</a>\n"
+"                                        <br/>\n"
+"                                        <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-lg btn-outline-secondary\">Habla con "
+"nosotros</a>"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_56
-msgid "5% on your order for the loyalty points earned."
-msgstr "5 % en tu pedido por los puntos de fidelidad que ha obtenido."
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<a class=\"o_translate_inline btn btn-secondary\" href=\"https://"
+"www.google.com/maps/search/?"
+"api=1&amp;query=107%2F109%20Boulevard%20Vivier%20Merle%2C%2069003%20Lyon%2C%20France\" "
+"target=\"_blank\">Get directions</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-secondary\" href=\"https://"
+"www.google.com/maps/search/?"
+"api=1&amp;query=107%2F109%20Boulevard%20Vivier%20Merle%2C%2069003%20Lyon%2C%20France\" "
+"target=\"_blank\">Cómo llegar</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<a class=\"o_translate_inline o_animate o_animate_on_scroll o_anim_fade_in "
+"btn btn-lg flat btn-primary\" href=\"/shop\" data-scroll-zone-start=\"0\" "
+"data-scroll-zone-end=\"40%\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">\n"
+"                                                    <strong>Discover our "
+"collection</strong>\n"
+"                                                </span>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline o_animate o_animate_on_scroll o_anim_fade_in "
+"btn btn-lg flat btn-primary\" href=\"/shop\" data-scroll-zone-start=\"0\" "
+"data-scroll-zone-end=\"40%\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">\n"
+"                                                    <strong>Descubre nuestra "
+"colección</strong>\n"
+"                                                </span>\n"
+"                                            </a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus_thanks
+msgid ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-lg btn-primary\">Back to "
+"Home</a>"
+msgstr ""
+"<a href=\"/\" class=\"o_translate_inline btn btn-lg btn-primary\">Volver al "
+"inicio</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid ""
+"<a href=\"/shop/category/knits-109\" class=\"o_translate_inline text-o-"
+"color-3\">Knits</a>"
+msgstr ""
+"<a href=\"/shop/category/knits-109\" class=\"o_translate_inline text-o-"
+"color-3\">Punto</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid ""
+"<a href=\"/shop/category/shoes-111\" class=\"o_translate_inline text-o-"
+"color-3\">Shoes</a>"
+msgstr ""
+"<a href=\"/shop/category/shoes-111\" class=\"o_translate_inline text-o-"
+"color-3\">Zapatos</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid ""
+"<a href=\"/shop/category/tops-110\" class=\"o_translate_inline text-o-"
+"color-3\">Tops</a>"
+msgstr ""
+"<a href=\"/shop/category/tops-110\" class=\"o_translate_inline text-o-"
+"color-3\">Blusas</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/knits-109\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Discover</span>\n"
+"                                                    </a>"
+msgstr ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/knits-109\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Descubrir</span>\n"
+"                                                    </a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/shoes-111\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Discover</span>\n"
+"                                                    </a>"
+msgstr ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/shoes-111\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Descubrir</span>\n"
+"                                                    </a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/tops-110\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Discover</span>\n"
+"                                                    </a>"
+msgstr ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/tops-110\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Descubrir</span>\n"
+"                                                    </a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<a role=\"button\" href=\"#\" class=\"js_subscribe_btn o_submit btn btn-"
+"primary o_translate_inline\">Subscribe</a>"
+msgstr ""
+"<a role=\"button\" href=\"#\" class=\"js_subscribe_btn o_submit btn btn-"
+"primary o_translate_inline\">Suscribirse</a>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"<b>E-Commerce &amp; Website App</b>: Create a stunning online storefront to "
+"sell your fashion collections\n"
+"                    globally, offering features like \"shop by look\" or "
+"dynamic filters."
+msgstr ""
+"<b>Aplicación Comercio electrónico y Sitio web</b>: crea un escaparate en "
+"línea espectacular para vender tus colecciones de moda\n"
+"                    en todo el mundo, con funciones como «comprar por look» "
+"o filtros dinámicos."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -72,17 +249,25 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
 "<b>Inventory App</b>: Manage complex product matrices (sizes, colors, fits) "
-"and use barcode/RFID scanning\n"
-"                    for rapid stock counts and transfers."
+"and use barcode/RFID\n"
+"                    scanning for rapid stock counts and transfers."
 msgstr ""
+"<b>Aplicación Inventario</b>: gestiona matrices de productos complejas "
+"(tallas, colores, cortes) y utiliza el escaneo de códigos de barras o RFID\n"
+"                    para realizar recuentos y traslados rápidos de "
+"existencias."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
 "<b>Point of Sale App</b>: Speed up checkout with an intuitive interface that "
-"handles multiple variants,\n"
-"                    returns, and customer loyalty programs seamlessly."
+"handles product variants,\n"
+"                    returns, and customer loyalty program seamlessly."
 msgstr ""
+"<b>Aplicación Punto de venta</b>: agiliza el paso por caja con una interfaz "
+"intuitiva que gestiona variantes de producto,\n"
+"                    devoluciones y programas de fidelización de clientes sin "
+"complicaciones."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -98,850 +283,2269 @@ msgstr ""
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"<b>Sales App</b>: Handle wholesale orders or B2B contracts with ease, using "
-"variant grids to quickly enter\n"
-"                    large orders for different sizes."
-msgstr ""
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
 "<b>Website App</b>: Design a visually appealing brand site that showcases "
-"your latest arrivals, lookbooks,\n"
-"                    and store locations."
+"your latest arrivals,\n"
+"                    lookbooks, and store locations."
 msgstr ""
+"<b>Aplicación Sitio web</b>: diseña un sitio de marca visualmente atractivo "
+"que muestre tus últimas novedades,\n"
+"                    lookbooks y ubicaciones de tiendas."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<br/>\n"
+"                                            Be the first to find out all the "
+"latest news, products and trends."
+msgstr ""
+"<br/>\n"
+"                                            Sé el primero en enterarte de "
+"todas las novedades, productos y tendencias."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<br/>\n"
+"                                            Experience the perfect harmony "
+"of contemporary design and French artisanal tradition. Our modern "
+"collections honor heritage craftsmanship while embracing a bold, current "
+"vision, offering sophisticated pieces tailored to celebrate your unique "
+"grace."
+msgstr ""
+"<br/>\n"
+"                                            Experimenta la armonía perfecta "
+"entre el diseño contemporáneo y la tradición artesanal francesa. Nuestras "
+"colecciones actuales rinden homenaje al oficio heredado mientras abrazan una "
+"visión actual y atrevida, ofreciendo prendas sofisticadas pensadas para "
+"realzar tu elegancia única."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<br/>\n"
+"                                            Experience the quintessence of "
+"chic with our exclusive collections, meticulously crafted in France. "
+"Discover timeless designs that blend sophisticated style with artisanal "
+"excellence, tailored to celebrate your unique grace."
+msgstr ""
+"<br/>\n"
+"                                            Experimenta la quintaesencia de "
+"lo chic con nuestras colecciones exclusivas, elaboradas meticulosamente en "
+"Francia. Descubre diseños atemporales que combinan estilo sofisticado y "
+"excelencia artesanal, pensados para realzar tu elegancia única."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid ""
+"<br/>\n"
+"                                            Shipping Worldwide"
+msgstr ""
+"<br/>\n"
+"                                            Envíos a todo el mundo"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "<em>Contact</em> us"
+msgstr "<em>Contacta</em> con nosotros"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<em>Subscribe</em> to our newsletter<br/>\n"
+"                                            and stay <em>updated</em>."
+msgstr ""
+"<em>Suscríbete</em> a nuestro boletín<br/>\n"
+"                                            y mantente <em>al día</em>."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"<b>eCommerce App</b>: Create a stunning online storefront to sell your "
-"fashion collections globally,\n"
-"                    offering features like \"shop by look\" or dynamic "
-"filters."
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
 msgstr ""
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "<br/>Basics"
-msgstr ""
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "<br/>Deliver flowers to live up to your dedication for your loved ones."
-msgstr ""
-"<br/>Queremos entregar flores que estén a la altura del compromiso y la "
-"dedicación que tiene con sus seres queridos."
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"<span class=\"carousel-control-next-icon\"/>\n"
-"                                <span class=\"visually-hidden\">Next</span>"
-msgstr ""
-"<span class=\"carousel-control-next-icon\"/>\n"
-"                                <span class=\"visually-hidden\">Siguiente</"
-"span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"<span class=\"carousel-control-prev-icon\"/>\n"
-"                                <span class=\"visually-hidden\">Previous</"
-"span>"
-msgstr ""
-"<span class=\"carousel-control-prev-icon\"/>\n"
-"                                <span class=\"visually-hidden\">Anterior</"
-"span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>Iris DOE</b> • Directora general de "
-"MiCompañía</span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>Jane DOE</b> • Directora general de "
-"MiCompañía</span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</span>"
-msgstr ""
-"<span class=\"s_blockquote_author\"><b>John DOE</b> • Director general de "
-"MiCompañía</span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "<span style=\"font-size: 36px;\">The Glam Boutique</span>"
-msgstr "<span style=\"font-size: 36px;\">The Glam Boutique</span>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "<u>Buy 1 Jeans Get 1 T-shirt Free</u>"
-msgstr "<u>Comprar 1 par de vaqueros y recibir 1 camiseta gratis</u>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "<u>Products with Barcode</u>"
-msgstr "<u>Productos con códigos de barras</u>"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"A small shop with a very large selection of roses. Nice prices and above all "
-"a very professional and friendly welcome."
-msgstr ""
-"Una tienda pequeña pero con una gran selección de rosas. Los precios son "
-"buenos, además el personal es muy profesional y amable."
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"A wide range of high quality products and a warm welcome! I recommend this "
-"shop 200%!"
-msgstr ""
-"Cuentan con una gran variedad de productos de alta calidad. ¡Recomiendo esta "
-"tienda 200 %!"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Add any “Jumpsuit” from the western wear category."
-msgstr "Añada cualquier “Mono” desde la categoría ropa occidental."
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Add the Barcode number in the Product Master and take a print to scan them "
-"during the POS session."
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">✅</i>"
 msgstr ""
-"Añada el número de código de barras en el formulario del producto y tome una "
-"impresión para escanearlos durante la sesión de TPV."
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\">✅</i>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<i class=\"oi\" data-icon=\"check_circle\" role=\"img\"/>\n"
+"                                                    Thanks for registering!"
+msgstr ""
+"<i class=\"oi\" data-icon=\"check_circle\" role=\"img\"/>\n"
+"                                                    ¡Gracias por registrarte!"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.header_text_element_mail
+msgid ""
+"<small>\n"
+"                        <i class=\"oi oi-fw oi-filled me-1\" data-"
+"icon=\"mail\"/>\n"
+"                        info@adele.example.com\n"
+"                    </small>"
+msgstr ""
+"<small>\n"
+"                        <i class=\"oi oi-fw oi-filled me-1\" data-"
+"icon=\"mail\"/>\n"
+"                        info@adele.example.com\n"
+"                    </small>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"display-1-fs\" style=\"font-weight: normal;\">\n"
+"                                                <em>Tradition</em> meets "
+"modernity\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-1-fs\" style=\"font-weight: normal;\">\n"
+"                                                <em>La tradición</em> se une "
+"a la modernidad\n"
+"                                            </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                                    <span "
+"class=\"o_animated_text o_animate o_anim_fade_in\">Latest collection</span>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                    <span "
+"class=\"o_animated_text o_animate o_anim_fade_in\">Última colección</span>\n"
+"                                                </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                                <em>Refined</em> French "
+"Elegance\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                <em>Elegancia</em> francesa "
+"refinada\n"
+"                                            </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in\">\n"
+"                                            Latest <em>collection</em>\n"
+"                                        </span>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_animate o_anim_fade_in\">\n"
+"                                            Última <em>colección</em>\n"
+"                                        </span>\n"
+"                                    </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.product_wishlist_title
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                        <em>My</em> Wishlist</span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                        <em>Mi</em> lista de deseos</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.products_title
+msgid ""
+"<span class=\"display-2-fs\">\n"
+"                        <em>All</em> products</span>"
+msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                        <em>Todos</em> los productos</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"<span class=\"display-3-fs text-800\">\n"
+"                                                <em>Tradition</em> gives our "
+"company its <em>voice</em>, and our customers their <em>trust</em>.\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-3-fs text-800\">\n"
+"                                                <em>La tradición</em> da "
+"<em>voz</em> a nuestra empresa y <em>confianza</em> a nuestros clientes.\n"
+"                                            </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"display-3-fs\">\n"
+"                                                <em>Visit</em> Us\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                                <em>Visítanos</em>\n"
+"                                            </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.option_header_brand_name
+msgid "<span class=\"display-4-fs text-o-color-1\">Adèle</span>"
+msgstr "<span class=\"display-4-fs text-o-color-1\">Adèle</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"h6-fs\">\n"
+"                                                            <u>Monday - "
+"Friday</u>\n"
+"                                                        </span>\n"
+"                                                        <br/>\n"
+"                                                        <span class=\"h6-"
+"fs\">8.00am-6.00pm</span>"
+msgstr ""
+"<span class=\"h6-fs\">\n"
+"                                                            <u>Lunes - "
+"viernes</u>\n"
+"                                                        </span>\n"
+"                                                        <br/>\n"
+"                                                        <span class=\"h6-"
+"fs\">8:00 - 18:00</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_rfs\" style=\"font-"
+"size: clamp(8px, 1em + 2.2887vw, 400px);\">\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>TIMELESS</"
+"em>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\"> PIECES</span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <br/>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">MODERN </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>STORIES</"
+"em>\n"
+"                                                        </span>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_rfs\" style=\"font-"
+"size: clamp(8px, 1em + 2.2887vw, 400px);\">\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>PRENDAS</"
+"em>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\"> ETERNAS</span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <br/>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">HISTORIAS </"
+"span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:"
+"[{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, "
+"0.5)&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}],&quot;presetHash&quot;:&quot;d4a38689&quot;}"
+"\" style=\"text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>ACTUALES</"
+"em>\n"
+"                                                        </span>\n"
+"                                                    </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">Tradition is not "
+"about standing still. It is about preserving the values that make our "
+"business meaningful: quality, consistency, respect for know-how, and the "
+"confidence that comes from doing things well, season after season.</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">La tradición no "
+"consiste en quedarse quieto. Consiste en preservar los valores que dan "
+"sentido a nuestro negocio: calidad, coherencia, respeto por el oficio y la "
+"confianza que nace de hacer las cosas bien, temporada tras temporada.</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">What tradition "
+"means here</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">Qué significa aquí "
+"la tradición</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">KNITS</span>"
+msgstr ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">PUNTO</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">SHOES</span>"
+msgstr ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">ZAPATOS</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">TOPS</span>"
+msgstr ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 4.5775vw, 400px);"
+"\">BLUSAS</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <strong>Paul Dawson</"
+"strong>\n"
+"                                                    <br/>\n"
+"                                                    <span class=\"text-"
+"muted\">Adèle's founder</span>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <strong>Paul Dawson</"
+"strong>\n"
+"                                                    <br/>\n"
+"                                                    <span class=\"text-"
+"muted\">Fundador de Adèle</span>\n"
+"                                                </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_field_description small form-text text-"
+"muted\">We typically respond within 1-2 business days.</span>"
+msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-"
+"muted\">Solemos responder en un plazo de 1 a 2 días hábiles.</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">Empresa</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">Enviar correo a</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Correo electrónico</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Mensaje</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Asunto</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"<span style=\"font-weight: normal;\">\n"
+"                                                <a href=\"/tradition\" "
+"class=\"o_translate_inline btn btn-lg flat btn-primary\">\n"
+"                                                    <span style=\"font-size: "
+"18px;\">\n"
+"                                                        <strong>LEARN MORE</"
+"strong>\n"
+"                                                    </span>\n"
+"                                                </a>\n"
+"                                            </span>"
+msgstr ""
+"<span style=\"font-weight: normal;\">\n"
+"                                                <a href=\"/tradition\" "
+"class=\"o_translate_inline btn btn-lg flat btn-primary\">\n"
+"                                                    <span style=\"font-size: "
+"18px;\">\n"
+"                                                        <strong>SABER MÁS</"
+"strong>\n"
+"                                                    </span>\n"
+"                                                </a>\n"
+"                                            </span>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "<strong><span class=\"h2-fs\">Tips for Success</span></strong>"
+msgstr "<strong><span class=\"h2-fs\">Consejos para el éxito</span></strong>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Add to cart the selected product and 20% Discount will be applied and "
-"further process checkout, set the customer with the shipping address and "
-"make the payment."
+"<strong>Centralize document handling:</strong> Use the Documents and Sign "
+"apps to manage supplier\n"
+"                    agreements."
 msgstr ""
-"Añade el producto seleccionado a la cesta y se aplicará el 20 % de "
-"descuento. Para continuar con el proceso de pago, configura el cliente con "
-"la dirección de envío y realiza el pago."
+"<strong>Centraliza la gestión documental:</strong> usa las aplicaciones "
+"Documentos y Firma electrónica para gestionar los acuerdos\n"
+"                    con proveedores."
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_9
-msgid "Aqua Blue Top and Skirt"
-msgstr "Top y falda azul"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"As we use local growers, our flowers last longer and smell better. Just like "
-"the event you want to celebrate with flowers!"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "<strong>Click or tap the three dot menu to display features</strong>"
 msgstr ""
-"Trabajamos con cultivadores locales, así que nuestras flores duran más y "
-"huelen mejor. ¡Son perfectas para esa ocasión especial que quiere celebrar!"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_32
-msgid "Assymetric kurta With Inner And Trousers"
-msgstr "Kurta asimétrica con forro y pantalones"
+"<strong>Haz clic o toca el menú de tres puntos para mostrar las funciones</"
+"strong>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"BOGO Offer (Buy one Get one Free) <br/>\n"
-"          Promotions are popular among retailers because they can increase "
-"sales of the products being promoted. Plus, it will attract attention to "
-"other items in the store, which is great when you need to move dead stock or "
-"boost sales.\n"
-"          <br/>"
+"<strong>Discounts &amp; Loyalty Programmes matter:</strong> Incentivize "
+"clients to return to your\n"
+"                    store"
 msgstr ""
-"Oferta de dos por el precio de uno<br/>\n"
-"Las promociones son muy populares entre vendedores minoristas ya que pueden "
-"incrementar las ventas de los productos que se están promocionando. Además, "
-"hará que otros artículos de la tienda llamen la atención, lo cual es genial "
-"cuando necesita mover stock muerto o aumentar las ventas.\n"
-"<br/>"
+"<strong>Los descuentos y programas de fidelización importan:</strong> "
+"incentiva a los clientes a volver a tu\n"
+"                    tienda"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_8
-msgid "Baby Pink Printed Maxi Dress"
-msgstr "Vestido maxi rosa pastel con estampado"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"<strong>Odoo</strong> helps clothing stores create a smoother, more "
+"connected retail experience from the shop\n"
+"            floor to the back office. Whether you run a store, a growing "
+"fashion brand, or a multi-location retail\n"
+"            business, Odoo brings your daily operations together so you can "
+"spend less time juggling tools and more time\n"
+"            focusing on your customers, your collections, and your growth."
+msgstr ""
+"<strong>Odoo</strong> ayuda a las tiendas de ropa a crear una experiencia de "
+"venta más fluida y conectada desde la tienda\n"
+"            hasta el back-office. Tanto si gestionas una tienda, una marca "
+"de moda en crecimiento o un comercio minorista\n"
+"            con varias ubicaciones, Odoo unifica tus operaciones diarias "
+"para que dediques menos tiempo a alternar herramientas y más tiempo\n"
+"            a centrarte en tus clientes, tus colecciones y tu crecimiento."
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Bio Flowers"
-msgstr "Flores sin pesticidas"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "<strong>Payment Terminals</strong>"
+msgstr "<strong>Terminales de pago</strong>"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_black
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"<strong>Tags </strong>can be used to categorize your products: a clothing "
+"item can be part of both the\n"
+"            summer collection, the discounts section, and the accessories "
+"section, for example."
+msgstr ""
+"<strong>Las etiquetas </strong>pueden usarse para categorizar tus productos: "
+"una prenda puede formar parte tanto de la\n"
+"            colección de verano como de la sección de rebajas o de la de "
+"accesorios, por ejemplo."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"<strong>Use automatic reordering rules:</strong> to keep stock levels where "
+"they should be"
+msgstr ""
+"<strong>Usa reglas de reposición automáticas:</strong> para mantener los "
+"niveles de existencias donde deben estar"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid ""
+"<u>Saturday &amp;amp; Sunday</u>\n"
+"                                                        <br/>\n"
+"                                                        Closed"
+msgstr ""
+"<u>Sábado y domingo</u>\n"
+"                                                        <br/>\n"
+"                                                        Cerrado"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "ACME Corp"
+msgstr "ACME Corp"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Adèle"
+msgstr "Adèle"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "All products"
+msgstr "Todos los productos"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "An address must be specified for a map to be embedded"
+msgstr "Debes especificar una dirección para insertar un mapa"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Basics"
+msgstr "Lo esencial"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_84
+msgid "Beige"
+msgstr "Beige"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_98
 msgid "Black"
 msgstr "Negro"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_10
-msgid "Black Leather Wide Leg trouser"
-msgstr "Pantalones negros anchos de cuero"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_11
-msgid "Black Top"
-msgstr "Top negro"
-
-#. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_blue
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_34
 msgid "Blue"
 msgstr "Azul"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_15
-msgid "Blue Sequin Suit (Set of 3)"
-msgstr "Traje de lentejuelas azules (conjunto de 3 piezas)"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_92
+msgid "Brown"
+msgstr "Café"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_12
-msgid "Blue Solid Pants"
-msgstr "Pantalones azules"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_108
+msgid "Camel"
+msgstr "Camel"
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_12
-#: model:product.public.category,name:clothing_boutique.product_public_category_7
-msgid "Bottom pants and Trousers"
-msgstr "Pantalones"
+#: model:product.template,name:clothing_boutique.product_template_27
+msgid "Cashmere Sweater"
+msgstr "Jersey de cachemira"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Business Flows"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_106
+msgid "Charcoal"
+msgstr "Carbón activado"
+
+#. module: clothing_boutique
+#: model:pos.config,name:clothing_boutique.pos_config
+msgid "Clothing Shop"
 msgstr ""
 
 #. module: clothing_boutique
-#: model:loyalty.program,name:clothing_boutique.loyalty_program_7
-msgid "Buy 1 jeans get 1 T-shirt Free"
-msgstr "Comprar 1 par de vaqueros y recibir 1 camiseta gratis"
+#: model:ir.module.module,shortdesc:base.module_clothing_boutique
+msgid "Clothing Stores"
+msgstr "Tiendas de ropa"
 
 #. module: clothing_boutique
-#: model:pos.payment.method,name:clothing_boutique.pos_payment_method_1
-msgid "Cash"
-msgstr "Efectivo"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Collection"
+msgstr "Colección"
 
 #. module: clothing_boutique
-#: model:account.journal,name:clothing_boutique.cash
-msgid "Cash (Clothing boutique)"
-msgstr "Efectivo (tienda de ropa)"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Contact"
+msgstr "Contacto"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_13
-msgid "Chiffon Jumpsuit"
-msgstr "Mono de chifón"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Click on the reward button and the system will display the \"Buy 1 Get 1 "
-"Free Product T-Shirt (Purple)”. You can see the free product is added along "
-"in the point of sale order."
-msgstr ""
-"Haga clic en el botón de recompensar y el sistema “Compre 1 y obtenga 1 "
-"gratis: Producto gratis - Camiseta (morada)”. Puede ver que el producto "
-"gratis se añade al pedido de TPV."
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_13
-#: model:product.public.category,name:clothing_boutique.product_public_category_11
-msgid "Co ords sets"
-msgstr "Conjuntos"
-
-#. module: clothing_boutique
-#: model:product.attribute,name:clothing_boutique.product_attribute_2
-msgid "Colour"
-msgstr "Color"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Confirm the RFQ based on the received rates by the vendor."
-msgstr ""
-"Confirme la solicitud de presupuesto según las tarifas recibidas por el "
-"proveedor."
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Contact us"
+#: model:website.page,name:clothing_boutique.page_contactus
+msgid "Contact Us"
 msgstr "Contacta con nosotros"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Continue the payment Process further with any of the payment methods and "
-"validate."
-msgstr ""
-"Continue con el proceso de pago con cualquier método de pago y valídelo."
+msgid "Contact us"
+msgstr "Contacta con nosotros"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_14
-msgid "Cream Oversized T-Shirt"
-msgstr "Camiseta oversize color crema"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Create a <font class=\"text-o-color-5\">POS order</font> through POS "
-"Application"
-msgstr ""
-"Crea un <font class=\"text-o-color-5\">pedido de TPV</font> en la aplicación "
-"Punto de venta"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Create a POS order through POS Application, select any customer"
-msgstr ""
-"Crea un pedido de TPV con la aplicación Punto de venta, selecciona a "
-"cualquier cliente"
-
-#. module: clothing_boutique
-#: model:pos.payment.method,name:clothing_boutique.pos_payment_method_2
-msgid "Customer Account"
-msgstr "Cuenta de cliente"
-
-#. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_dark_blue
-msgid "Dark Blue"
-msgstr "Azul oscuro"
-
-#. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_dark_pink
-msgid "Dark pink"
-msgstr "Rosa oscuro"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_16
-msgid "Denim Jacket"
-msgstr "Chaqueta vaquera"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_33
-msgid "Designer Ethnic wear"
-msgstr "Ropa étnica de diseñador"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_17
-msgid "Designer Kurti"
-msgstr "Kurti de diseñador"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Discover more"
-msgstr "Descubra más"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid ""
-"Don't offer pesticides to your beloved one! By choosing our flowers, we "
-"guarantee you organic flowers."
-msgstr ""
-"¡No exponga a sus seres queridos a pesticidas! Si elige nuestras flores, le "
-"garantizamos que recibirán flores orgánicas."
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Eco-Friendly Packaging"
-msgstr "Embalaje ecológico"
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_8
-#: model:product.public.category,name:clothing_boutique.product_public_category_4
-msgid "Ethnic Dresses"
-msgstr "Vestidos étnicos"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Flow 1: Purchase"
-msgstr "Flujo 1: Compra"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Flow 2: POS with Barcode and BOGO offer."
-msgstr ""
-"Flujo 2: TPV con código de barras y una oferta de comprar dos al precio de "
-"uno."
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Flow 3: POS → Loyalty points"
-msgstr "Flujo 3: TPV → Puntos de fidelidad"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Flow 4 : Website → Seasonal discount → Monsoon Discount offer."
-msgstr ""
-"Flujo 4 : Sitio web → Descuentos por temporada → Oferta de descuento Monzón"
+#: model:product.template,name:clothing_boutique.product_template_37
+msgid "Cotton Cargo Shorts"
+msgstr "Pantalones cortos cargo de algodón"
 
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_59
-msgid "Free Product - Discount"
-msgstr "Producto gratis - Descuento"
+msgid "Cotton T-Shirt"
+msgstr "Camiseta de algodón"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_58
-#: model:product.template,name:clothing_boutique.product_template_60
-msgid "Free Product - T-shirt "
-msgstr "Producto gratis - Camiseta "
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid "Crafted with care"
+msgstr "Elaborado con esmero"
 
 #. module: clothing_boutique
-#: model:loyalty.reward,description:clothing_boutique.loyalty_reward_9
-msgid "Free Product - T-shirt  (Purple)"
-msgstr "Producto gratis - Camiseta (morada)"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Create &amp; Manage your products"
+msgstr "Crea y gestiona tus productos"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_57
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Create, edit, and manage your products all in one place. Odoo's "
+"<strong>Product </strong>page is where you configure\n"
+"            availability (where the product can be sold, what quantities are "
+"on hand), pricing as well as their\n"
+"            attributes."
+msgstr ""
+"Crea, edita y gestiona todos tus productos en un mismo lugar. La página "
+"<strong>Producto </strong>de Odoo es donde configuras\n"
+"            la disponibilidad (dónde puede venderse el producto y qué "
+"cantidades hay disponibles), los precios y sus\n"
+"            atributos."
+
+#. module: clothing_boutique
+#: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_2
+msgid "Credit(s)"
+msgstr "Créditos"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Customer care: info@adele.example.com"
+msgstr "Atención al cliente: info@adele.example.com"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_45
+msgid "Denim Mini Skirt"
+msgstr "Minifalda vaquera"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "Describe your request"
+msgstr "Describe tu solicitud"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Discount &amp; Loyalty Documentation"
+msgstr "Documentación de descuentos y fidelización"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Discounts &amp; Loyalty Programmes"
+msgstr "Descuentos y programas de fidelización"
+
+#. module: clothing_boutique
+#: model_terms:product.public.category,website_description:clothing_boutique.product_public_category_1
+msgid "Discover must-have pieces for everyday comfort and style."
+msgstr ""
+"Descubre prendas imprescindibles para el día a día con comodidad y estilo."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid "Discover our highlights"
+msgstr "Descubre nuestros destacados"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Do You Want to Go Further?"
+msgstr "¿Quieres saber más?"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_34
+msgid "Down Vest"
+msgstr "Chaleco de plumón"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "E-Commerce Documentation"
+msgstr "Documentación de comercio electrónico"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"Each detail is chosen with intention, from fabrics and finishes to the "
+"overall silhouette, so the result feels refined and lasting."
+msgstr ""
+"Cada detalle se elige con intención, desde los tejidos y los acabados hasta "
+"la silueta general, para que el resultado sea refinado y duradero."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_54
+msgid ""
+"Elevate your wardrobe with our <strong>Organic Cotton Blouse</strong>, a "
+"timeless staple designed for both comfort and elegance. Crafted from high-"
+"quality, 100% organic cotton, this blouse offers a soft, breathable feel "
+"that’s gentle on your skin and the environment."
+msgstr ""
+"Eleva tu armario con nuestra <strong>blusa de algodón orgánico</strong>, un "
+"básico atemporal pensado tanto para la comodidad como para la elegancia. "
+"Confeccionada con algodón 100 % orgánico de alta calidad, esta blusa ofrece "
+"un tacto suave y transpirable que cuida tu piel y el entorno."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid "Email Address"
+msgstr "Correo electrónico"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Email Marketing Documentation"
+msgstr "Documentación de Marketing por correo electrónico"
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_61
+msgid ""
+"Embody timeless elegance with the Heritage Slingback, a centerpiece designed "
+"to elevate your everyday wardrobe. Entirely handcrafted by our master "
+"artisans, these shoes celebrate authenticity and exceptional shoemaking "
+"expertise. From the rigorous selection of supple full-grain leather to the "
+"delicacy of the finishing touches, every step of the crafting process is "
+"carried out with the strictest respect for traditional techniques. With its "
+"clean lines and delicate heel, this shoe combines Parisian chic with "
+"absolute comfort, offering you a graceful and confident stride while "
+"supporting passionate craftsmanship."
+msgstr ""
+"Encarna la elegancia atemporal con los zapatos destalonados Heritage, una "
+"pieza clave pensada para realzar tu armario diario. Fabricados íntegramente "
+"a mano por nuestros maestros artesanos, estos zapatos celebran la "
+"autenticidad y la experiencia zapatera excepcional. Desde la selección "
+"rigurosa de piel plena flor flexible hasta la delicadeza de los acabados, "
+"cada etapa del proceso de elaboración se realiza con el máximo respeto por "
+"las técnicas tradicionales. Con sus líneas limpias y su tacón delicado, este "
+"calzado combina el estilo chic parisino con una comodidad absoluta, "
+"ofreciéndote un paso elegante y seguro a la vez que apoyas la artesanía "
+"apasionada."
+
+#. module: clothing_boutique
+#: model:product.public.category,name:clothing_boutique.product_public_category_1
+msgid "Essentials"
+msgstr "Lo esencial"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Events"
+msgstr "Eventos"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_33
+msgid "Fleece Jacket"
+msgstr "Chaqueta polar"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_38
+msgid "Floral Sundress"
+msgstr "Vestido veraniego estampado"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Follow us"
+msgstr "Síguenos"
+
+#. module: clothing_boutique
+#: model:loyalty.reward,description:clothing_boutique.loyalty_reward_2
+msgid "Free Product - Floral Sundress (M, Yellow)"
+msgstr "Producto gratis - Vestido veraniego estampado (M, amarillo)"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_49
+msgid "Free Product - Floral Sundress (Yellow, M)"
+msgstr "Producto gratis - Vestido veraniego estampado (amarillo, M)"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_51
 msgid "Free shipping"
 msgstr "Envío gratuito"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid "French Tradition"
+msgstr "Tradición francesa"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_48
+msgid "Gift Card"
+msgstr "Tarjeta regalo"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Go to the <strong>eCommerce </strong>tab"
+msgstr "Ve a la pestaña <strong>Comercio electrónico </strong>"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_32
+msgid "Green"
+msgstr "Verde"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_100
+msgid "Grey"
+msgstr "Gris"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
 msgid ""
-"From your local producer to your door, discover how we deliver our multiple "
-"sorts of flowers and bring you happiness."
+"Have a question about our collections or an order? We’re here to help.\n"
+"                                            <br/>\n"
+"                                            <br/>"
 msgstr ""
-"De las manos del productor local hasta su puerta, conozca cómo entregamos "
-"nuestra variedad de flores y le enviamos felicidad."
+"¿Tienes alguna pregunta sobre nuestras colecciones o sobre un pedido? "
+"Estamos aquí para ayudarte.\n"
+"                                            <br/>\n"
+"                                            <br/>"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_21
-msgid "Full sleeve jumpsuit"
-msgstr "Mono de manga larga"
+#: model:product.template,name:clothing_boutique.product_template_26
+msgid "Heavy Parka"
+msgstr "Parka gruesa"
 
 #. module: clothing_boutique
-#. odoo-javascript
-#: code:addons/clothing_boutique/static/src/js/my_tour.js:0
-msgid "Get on track and explore our recommendations for your Odoo usage here!"
-msgstr ""
-"¡Ponte al día y explora nuestras recomendaciones para sacarle más partido a "
-"Odoo!"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Help"
+msgstr "Ayuda"
+
+#. module: clothing_boutique
+#: model:website.page,name:clothing_boutique.page_home
+msgid "Home"
+msgstr "Inicio"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Go to the Website Application and select Top from the Western wear category."
+"In addition to that, you can set <strong>Ribbons</strong>, which are useful "
+"to display extra information on\n"
+"            your product image, in both the catalog and on the product page "
+"itself."
 msgstr ""
-"Vaya a la aplicación Sitio web y seleccione un top de la categoría “Ropa "
-"occidental”."
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_22
-msgid "Heart T -shirt"
-msgstr "Camiseta con corazón"
+"Además de eso, puedes configurar <strong>cintas</strong>, que resultan "
+"útiles para mostrar información adicional en\n"
+"            la imagen de tu producto, tanto en el catálogo como en la propia "
+"página del producto."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Here Promotion Program has been used for allocating the loyalty points on "
-"order and discount while claiming."
-msgstr ""
-"Aquí se ha utilizado el programa de promoción para conceder puntos de "
-"fidelidad en el pedido y el descuento al canjearlos."
+msgid "In order to publish products on the E-Commerce:"
+msgstr "Para publicar productos en el comercio electrónico:"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Here promotion program has been used  to define the discount on a particular "
-"product category."
-msgstr ""
-"Aquí se ha utilizado el programa de promoción para definir el descuento en "
-"una categoría de producto en particular."
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Instagram"
+msgstr "Instagram"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_53
-msgid "High Waist Jeans"
-msgstr "Vaqueros de tiro alto"
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_7
-#: model:product.public.category,name:clothing_boutique.product_public_category_1
-msgid "Indian Wear"
-msgstr "Ropa india"
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_14
-#: model:product.public.category,name:clothing_boutique.product_public_category_3
-msgid "Jackets"
-msgstr "Chaquetas"
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_18
-#: model:product.public.category,name:clothing_boutique.product_public_category_12
+#: model:product.template,name:clothing_boutique.product_template_57
 msgid "Jeans"
 msgstr "Vaqueros"
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_15
-#: model:product.public.category,name:clothing_boutique.product_public_category_9
-msgid "Jumpsuits"
-msgstr "Monos"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "John Doe"
+msgstr "John Doe"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_26
-msgid "Kurta set"
-msgstr "Set de kurta"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_122
+msgid "Khaki"
+msgstr "Caqui"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_9
+#: model:product.public.category,name:clothing_boutique.product_public_category_14
+msgid "Knits"
+msgstr "Punto"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_58
+msgid "Knitted Sweater"
+msgstr "Jersey de punto"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_30
 msgid "L"
 msgstr "L"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Learn more"
-msgstr "Más información"
+#: model_terms:product.public.category,website_description:clothing_boutique.product_public_category_4
+msgid "Layer up with stylish coats and jackets for any season."
+msgstr "Crea capas con abrigos y chaquetas con estilo para cualquier estación."
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_light_blue
-msgid "Light blue"
-msgstr "Azul claro"
+#: model:product.attribute,name:clothing_boutique.product_attribute_15
+msgid "Lens"
+msgstr "Lentillas"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_23
-msgid "Linen Wide Leg Pant"
-msgstr "Pantalones de lino de pierna ancha"
+#: model:product.template,name:clothing_boutique.product_template_36
+msgid "Linen Short Sleeve Shirt"
+msgstr "Camisa de lino de manga corta"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Live life in full bloom"
-msgstr "Florece mientras disfruta la vida"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_22
+msgid "Long"
+msgstr "Largo"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Local Producers"
-msgstr "Productores locales"
+#: model:product.template,name:clothing_boutique.product_template_60
+msgid "Long Belted Coat"
+msgstr "Abrigo largo con cinturón"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_54
-msgid "Loose Jeans"
-msgstr "Vaqueros sueltos"
+#: model:loyalty.program,name:clothing_boutique.loyalty_program_3
+msgid "Loyalty Cards"
+msgstr "Tarjetas de fidelidad"
 
 #. module: clothing_boutique
-#: model:loyalty.program,name:clothing_boutique.loyalty_program_5
-msgid "Loyalty points"
+#: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_3
+msgid "Loyalty point(s)"
 msgstr "Puntos de fidelidad"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid ""
-"Loyalty points are given to customer on their purchase &amp; later on the "
-"customer can redeem discount in exchange of loyalty points"
-msgstr ""
-"Los puntos de fidelidad se otorgan al cliente en su compra. Después, el "
-"cliente puede canjear su descuento por puntos de fidelidad."
-
-#. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_8
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_29
 msgid "M"
 msgstr "M"
 
 #. module: clothing_boutique
-#: model:loyalty.program,name:clothing_boutique.loyalty_program_2
-msgid "Mega Discount Offer on Tops!!"
-msgstr "¡Descuentos increíbles en tops!"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid "Made to endure"
+msgstr "Hecho para perdurar"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_24
-msgid "Mustard yellow Kurta with Net Dupatta"
-msgstr "Kurta amarilla con dupatta"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Next"
-msgstr "Siguiente"
+#: model:product.template,name:clothing_boutique.product_template_61
+msgid "Madeleine Heritage Slingback"
+msgstr "Zapatos destalonados Madeleine Heritage"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Nowadays, it has become almost a practice for companies to offer at least "
-"one or more seasonal discounts to customers at any particular time of the "
-"year like: New Year's Eve discount, winter sale, Christmas sale, summer "
-"sale, etc."
+"Manage your <strong>Employees </strong>using the<strong> HR app suite</"
+"strong>"
 msgstr ""
-"Hoy en día, se ha convertido casi en una costumbre que las empresas ofrezcan "
-"a sus clientes al menos uno o varios descuentos estacionales en determinadas "
-"épocas del año, como los descuentos de Nochevieja, las rebajas de invierno, "
-"las rebajas de Navidad, las rebajas de verano, etc."
+"Gestiona tus <strong>empleados </strong>mediante el <strong>conjunto de "
+"aplicaciones de RR. HH.</strong>"
 
 #. module: clothing_boutique
-#: model:loyalty.program,name:clothing_boutique.loyalty_program_4
-msgid "OFFER15"
-msgstr "OFERTA15"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "Map"
+msgstr "Mapa"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Marketing"
+msgstr "Marketing"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Marketing Automation"
+msgstr "Automatización de marketing"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Mon-Fri: 8.00am-6.00pm"
+msgstr "L-V: 8:00 - 18:00"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_123
+msgid "Natural"
+msgstr "Natural"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_104
+msgid "Navy"
+msgstr "Azul marino"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_130
+msgid "OS"
+msgstr "Talla única"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_15
+msgid "Odoo Polo"
+msgstr "Polo Odoo"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Odoo for Clothing Stores"
+msgstr "Odoo para tiendas de ropa"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"On each order the customer will earn 5 points and that will be added into "
-"their balance and when the customer reaches the points up to 200 then in "
-"exchange that the customer can claim 5 % discount."
+"Odoo for Clothing Stores has been pre-configured with some common promotions "
+"that are ready for you to use.\n"
+"            These are just a few of the possibilities offered by the "
+"\"<strong>Discount &amp; Loyalty</strong>\" menu under\n"
+"            \"<strong>Products</strong>\"."
 msgstr ""
-"En cada pedido, el cliente ganará 5 puntos, que se añadirán a su saldo. "
-"Cuando el cliente alcance los 200 puntos a cambio el cliente podrá reclamar "
-"un 5 % de descuento."
+"Odoo para tiendas de ropa viene preconfigurado con algunas promociones "
+"habituales listas para que las uses.\n"
+"            Estas son solo algunas de las posibilidades que ofrece el menú "
+"«<strong>Descuentos y fidelización</strong>» en\n"
+"            «<strong>Productos</strong>»."
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Our Mission"
-msgstr "Nuestra misión"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Odoo offers even more ways to grow your clothing business:"
+msgstr "Odoo ofrece aún más formas de hacer crecer tu negocio de moda:"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_pink
-msgid "Pink"
-msgstr "Rosado"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Odoo offers multiple ways of selling your clothing products - through your "
+"Point of Sale (in-store), your\n"
+"            Webshop (online), or through the backend (Sales)."
+msgstr ""
+"Odoo ofrece varias formas de vender tus prendas: a través de tu punto de "
+"venta (en tienda), de tu\n"
+"            tienda web (en línea) o desde el back-end (Ventas)."
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_25
-msgid "Pink Floral Print Top"
-msgstr "Top rosa con estampado floral"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_114
+msgid "OneSize"
+msgstr "Talla única"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_27
-msgid "Pink Round Neck Printed T-shirt"
-msgstr "Camiseta rosa de cuello redondo con estampado"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Open a product"
+msgstr "Abre un producto"
 
 #. module: clothing_boutique
-#: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_2
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "Opening hours"
+msgstr "Horario de apertura"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Or, you can create a <strong>Purchase Order </strong>in\n"
+"            the <strong>Purchase App, </strong>and send it to a specific "
+"vendor. Once the order has been\n"
+"            confirmed, you can then <strong>Confirm the reception </"
+"strong>in the <strong>Inventory App. </strong>The quantity on hand will then "
+"be updated to reflect the newly acquired stock."
+msgstr ""
+"O bien puedes crear un <strong>pedido de compra </strong>en\n"
+"            la <strong>aplicación Compras </strong>y enviarlo a un proveedor "
+"concreto. Una vez que el pedido se haya\n"
+"            confirmado, podrás <strong>confirmar la recepción </strong>en la "
+"<strong>aplicación Inventario. </strong>La cantidad a mano se actualizará "
+"entonces para reflejar las existencias recién adquiridas."
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_102
+msgid "Orange"
+msgstr "Naranja"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_54
+msgid "Organic Cotton Blouse"
+msgstr "Blusa de algodón orgánico"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Other interesting apps:"
+msgstr "Otras aplicaciones interesantes:"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.header_call_to_action
+msgid "Our Collection"
+msgstr "Nuestra colección"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"Our work reflects a clear style language that stays true to who we are, "
+"while still feeling relevant and fresh today."
+msgstr ""
+"Nuestro trabajo refleja un lenguaje estilístico claro que se mantiene fiel a "
+"quienes somos, sin dejar de resultar actual y fresco hoy en día."
+
+#. module: clothing_boutique
+#: model:product.public.category,name:clothing_boutique.product_public_category_4
+msgid "Outerwear"
+msgstr "Prendas de abrigo"
+
+#. module: clothing_boutique
+#: model:product.template,name:clothing_boutique.product_template_53
+msgid "Oversized Wool Blazer"
+msgstr "Americana de lana oversize"
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_53
+msgid ""
+"Oversized wool blazer, available in beige and grey. Features notch lapels, a "
+"single button closure, two front flap pockets, and a chest welt pocket. Made "
+"from high-quality wool for a comfortable and stylish fit."
+msgstr ""
+"Americana de lana oversize, disponible en beige y gris. Cuenta con solapas "
+"de muesca, cierre de un botón, dos bolsillos delanteros con solapa y un "
+"bolsillo ribeteado en el pecho. Confeccionada en lana de alta calidad para "
+"un ajuste cómodo y con estilo."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Payment terminals can be set up in the settings of the Point of Sale app. "
+"Odoo Point of Sale supports\n"
+"                    all of the most common payment terminals and methods."
+msgstr ""
+"Los terminales de pago pueden configurarse en los ajustes de la aplicación "
+"Punto de venta. Odoo Punto de venta admite\n"
+"                    todos los terminales y métodos de pago más habituales."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Point of Sale Documentation"
+msgstr "Documentación sobre Punto de venta"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Product quantities can be updated in two ways. You can either just update "
+"the available quantity from the\n"
+"            Products menu, by clicking the <strong>Quantity On Hand link</"
+"strong>, then just add a new line."
+msgstr ""
+"Las cantidades de producto pueden actualizarse de dos maneras. Puedes "
+"simplemente actualizar la cantidad disponible desde el\n"
+"            menú Productos haciendo clic en el <strong>enlace Cantidad a "
+"mano</strong> y añadiendo después una nueva línea."
+
+#. module: clothing_boutique
 #: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_4
-#: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_5
-#: model:loyalty.program,portal_point_name:clothing_boutique.loyalty_program_7
-msgid "Points"
-msgstr "Puntos"
+msgid "Promo point(s)"
+msgstr "Puntos de promoción"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "Previous"
-msgstr "Anterior"
+#: model:product.ribbon,name:clothing_boutique.product_ribbon_1
+msgid "Promotion"
+msgstr "Promoción"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_5
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Purchase App Documentation"
+msgstr "Documentación de la aplicación Compras"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Purchase your products"
+msgstr "Compra tus productos"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_31
 msgid "Purple"
 msgstr "Morado"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_2
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_87
 msgid "Red"
 msgstr "Rojo"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_28
-msgid "Red Striped Jumpsuit"
-msgstr "Mono de rayas rojas"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_34
-msgid "Red Suit Set"
-msgstr "Conjunto de traje rojo"
-
-#. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_18
-msgid "Ruffle Floral Print Top"
-msgstr "Blusa de volantes con estampado floral"
-
-#. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Scan “HIGHJEAN001” Barcode number from the search bar and select the “High "
-"Waist Jeans” product and customer."
+"Rewards, special pricelists, refunds, and many other features are available. "
+"Once you know where to\n"
+"                    look, muscle memory does the rest.<br/>"
 msgstr ""
-"Escanee el número de código de barras “HIGHJEAN001” desde la barra de "
-"búsqueda y seleccione el producto “Vaqueros de tiro alto” y al cliente."
+"Hay recompensas, tarifas especiales, reembolsos y muchas otras funciones "
+"disponibles. Una vez que sabes dónde\n"
+"                    buscar, la memoria muscular hace el resto.<br/>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid "Rooted in French identity"
+msgstr "Arraigados en la identidad francesa"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_28
+msgid "S"
+msgstr "S"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
-msgid "Send RFQ to your Pre defined Vendor."
-msgstr "Envíe una solicitud de presupuesto a su proveedor predefinido."
+msgid "SMS Marketing"
+msgstr "Marketing por SMS"
 
 #. module: clothing_boutique
-#: model:product.attribute,name:clothing_boutique.product_attribute_3
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Sell your products"
+msgstr "Vende tus productos"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "Send Message"
+msgstr "Enviar mensaje"
+
+#. module: clothing_boutique
+#: model:product.public.category,name:clothing_boutique.product_public_category_16
+msgid "Shoes"
+msgstr "Zapatos"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_25
+msgid "Short"
+msgstr "Corto"
+
+#. module: clothing_boutique
+#: model:product.attribute,name:clothing_boutique.product_attribute_14
 msgid "Size"
 msgstr "Tamaño"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_55
-msgid "Skinny Jeans"
-msgstr "Vaqueros Skinny"
+#: model:product.attribute,name:clothing_boutique.product_attribute_13
+msgid "Sleeves"
+msgstr "Mangas"
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_9
-#: model:product.public.category,name:clothing_boutique.product_public_category_5
-msgid "Suit sets"
-msgstr "Conjuntos de trajes"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Social Media"
+msgstr "Redes sociales"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_20
-msgid "T-shirt "
-msgstr "Camiseta "
+#: model:ir.actions.server,name:clothing_boutique.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia flexible"
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_16
-#: model:product.public.category,name:clothing_boutique.product_public_category_6
-msgid "T-shirts"
-msgstr "Camisetas"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_138
+msgid "Standard"
+msgstr "Estándar"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "The Orchid Concept"
-msgstr "Nuestro concepto"
+#: model:product.template,description_sale:clothing_boutique.product_template_53
+msgid ""
+"Step into effortless style with our Oversized Wool Blazer. Available in "
+"beige and grey, this essential features a modern oversized silhouette, "
+"classic notch lapels, and practical flap pockets. Perfect for layering over "
+"any outfit for a polished, contemporary look."
+msgstr ""
+"Apuesta por un estilo sin esfuerzo con nuestra americana de lana oversize. "
+"Disponible en beige y gris, este básico presenta una silueta oversize "
+"actual, solapas de muesca clásicas y prácticos bolsillos con solapa. Ideal "
+"para llevar por encima de cualquier conjunto y lograr un look pulido y "
+"contemporáneo."
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "There are always flowers <br/>for those who want to see them."
-msgstr "Siempre hay flores <br/>para quienes quieren verlas."
+#: model:product.public.category,name:clothing_boutique.product_public_category_9
+msgid "Summer Collection"
+msgstr "Colección de verano"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_96
+msgid "Tan"
+msgstr "Bronceado"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "Terms"
+msgstr "Condiciones"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus_thanks
+msgid "Thank You"
+msgstr "Gracias"
+
+#. module: clothing_boutique
+#: model:website.page,name:clothing_boutique.page_contactus_thanks
+msgid "Thanks (Contact us)"
+msgstr "Gracias (Contacto)"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid "The <em>heritage</em> behind our collections"
+msgstr "El <em>legado</em> detrás de nuestras colecciones"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"There is a Promotion Program created  in which the reward for Free Product "
-"has been defined."
+"The <strong>Attributes &amp; Variants</strong> tab is where you manage "
+"things such\n"
+"            as <strong>Size</strong>, <strong>Color, Gender, and any other "
+"\"Variants\" of the main product. </strong>\n"
+"            These attributes can have multiple values (Size : S, M, L), or "
+"they can contain a single value (Material)."
 msgstr ""
-"Hay un programa de promoción creado en el que ya se definió la recompensa "
-"por Producto gratis."
+"La pestaña <strong>Atributos y variantes</strong> es donde gestionas "
+"aspectos como\n"
+"            la <strong>talla</strong>, el <strong>color, el género y "
+"cualquier otra «variante» del producto principal. </strong>\n"
+"            Estos atributos pueden tener varios valores (Talla: S, M, L) o "
+"contener un único valor (Material)."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"This setup is for Clothing and Boutique retail shops which encompasses the "
-"creation, distribution, and retail of clothing and fashion accessories to a "
-"specific segment of people."
+"The Odoo for Clothing Stores package comes with the <strong>Website App</"
+"strong>, which also includes\n"
+"            <strong>eCommerce </strong>functionality."
 msgstr ""
-"Esta configuración es para tiendas de ropa y boutiques minoristas que "
-"también incluyen la creación, distribución y venta de ropa y accesorios de "
-"moda a un segmento de personas específico."
+"El paquete Odoo para tiendas de ropa incluye la <strong>aplicación Sitio "
+"web</strong>, que también incorpora\n"
+"            funcionalidad de <strong>comercio electrónico</strong>."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"Through Purchase Application <font class=\"text-o-color-5\">create an RFQ</"
-"font> (Request for quotation) with Product “White Flared Dress”"
+"The Point of Sale is the heart of your operation. Odoo's Point of Sale app "
+"offers all the expected features -\n"
+"            they're just a tap or click away."
 msgstr ""
-"Con la aplicación Compra <font class=\"text-o-color-5\">cree una solicitud "
-"de presupuesto</font> con el producto “Vestido acampanado blanco”."
+"El punto de venta es el núcleo de tu operativa. La aplicación Punto de venta "
+"de Odoo ofrece todas las funciones esperadas:\n"
+"            están a solo un toque o clic de distancia."
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"To do so, we collaborate with local producers who care about the environment "
-"and cultivate their flowers with love."
+"The best way to handle this depends entirely on you. Most small businesses "
+"are fine with the first\n"
+"                    method. When your stock is expansive, using the "
+"inventory app makes more sense to keep things organized."
 msgstr ""
-"Para lograrlo, colaboramos con productores locales que se preocupan por el "
-"medio ambiente y cultivan sus flores con cariño."
+"La mejor forma de gestionar esto depende totalmente de ti. A la mayoría de "
+"los pequeños negocios les basta con el primer\n"
+"                    método. Cuando tus existencias son amplias, usar la "
+"aplicación Inventario tiene más sentido para mantenerlo todo organizado."
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_17
-#: model:product.public.category,name:clothing_boutique.product_public_category_10
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"These are not the only possibilities. Use Fidelity Cards, Next Coupon "
+"Orders, and Coupons to reward\n"
+"                    loyal customers."
+msgstr ""
+"Estas no son las únicas posibilidades. Usa tarjetas de fidelidad, pedidos de "
+"cupón siguientes y cupones para premiar\n"
+"                    a los clientes fieles."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_57
+msgid ""
+"These classic blue denim jeans are a versatile staple for any modern "
+"wardrobe. Featuring a high-waisted fit and a straight-leg cut, they offer "
+"both comfort and a timeless silhouette. The traditional five-pocket design "
+"and durable metal button closure ensure practicality and long-lasting wear. "
+"Crafted with subtle contrast stitching, these jeans provide a polished look "
+"that pairs easily with any top. Available in multiple sizes, they are the "
+"perfect choice for effortless everyday style."
+msgstr ""
+"Estos vaqueros clásicos de denim azul son un básico versátil para cualquier "
+"armario moderno. Con talle alto y corte recto, ofrecen comodidad y una "
+"silueta atemporal. Su diseño tradicional de cinco bolsillos y su cierre "
+"duradero con botón metálico garantizan practicidad y larga duración. "
+"Confeccionados con sutiles pespuntes en contraste, estos vaqueros aportan un "
+"aspecto cuidado que combina fácilmente con cualquier prenda superior. "
+"Disponibles en varias tallas, son la opción ideal para un estilo diario sin "
+"esfuerzo."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_55
+msgid ""
+"These sophisticated tan trousers feature a classic tailored fit that is "
+"perfect for elevating your professional wardrobe. Designed with elegant "
+"front pleats and a high-waisted silhouette, they offer a timeless look that "
+"is both flattering and comfortable. The crisp pressed creases and straight-"
+"leg cut ensure a polished appearance for any formal or business-casual "
+"occasion. Crafted for versatility, these trousers include functional belt "
+"loops and a streamlined concealed closure for a clean finish. Pair them with "
+"a blouse or blazer for a refined ensemble that transitions effortlessly from "
+"the office to dinner."
+msgstr ""
+"Estos sofisticados pantalones en tono bronceado presentan un corte entallado "
+"clásico ideal para realzar tu vestuario profesional. Diseñados con elegantes "
+"pinzas delanteras y una silueta de talle alto, ofrecen un aspecto atemporal "
+"tan favorecedor como cómodo. Sus rayas marcadas y su corte recto aseguran "
+"una presencia cuidada en cualquier ocasión formal o semiformal. Pensados "
+"para ofrecer versatilidad, estos pantalones incluyen trabillas funcionales "
+"para cinturón y un cierre oculto estilizado para un acabado limpio. "
+"Combínalos con una blusa o una americana para lograr un conjunto refinado "
+"que pasa sin esfuerzo de la oficina a la cena."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_60
+msgid ""
+"This elegant long belted coat is a timeless addition to any wardrobe, "
+"offering a sophisticated silhouette in a classic beige hue. Crafted with a "
+"clean, tailored design, it provides both warmth and structure, making it "
+"ideal for the cooler months. The adjustable waist belt allows you to cinch "
+"the coat for a flattering fit or wear it open for a more relaxed look. "
+"Featuring notched lapels and discreet side pockets, this piece seamlessly "
+"combines functional details with refined style. Whether layered over office "
+"attire or paired with casual weekend wear, this versatile coat ensures a "
+"polished appearance for any occasion."
+msgstr ""
+"Este elegante abrigo largo con cinturón es un complemento atemporal para "
+"cualquier armario, con una silueta sofisticada en un tono beige clásico. "
+"Confeccionado con un diseño limpio y estructurado, aporta calidez y "
+"presencia, lo que lo hace ideal para los meses más fríos. El cinturón "
+"ajustable en la cintura te permite ceñir el abrigo para un ajuste "
+"favorecedor o llevarlo abierto para un look más relajado. Con solapas de "
+"muesca y discretos bolsillos laterales, esta prenda combina detalles "
+"funcionales con un estilo refinado. Ya sea sobre ropa de oficina o combinado "
+"con prendas informales de fin de semana, este abrigo versátil garantiza un "
+"aspecto cuidado en cualquier ocasión."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_56
+msgid ""
+"This elegant wrap dress is a timeless wardrobe essential, crafted in a soft, "
+"neutral cream tone that radiates effortless sophistication. Featuring a "
+"flattering V-neckline and classic short sleeves, it offers a refined "
+"silhouette suitable for any occasion. The adjustable tie-waist allows for a "
+"customized fit, accentuating the waistline while providing all-day comfort. "
+"Made from a lightweight, breathable fabric, it is perfect for warm-weather "
+"styling or layered looks during transitional seasons. Available in a wide "
+"range of sizes from 32 to 46, this versatile piece is designed to complement "
+"every figure with grace and style."
+msgstr ""
+"Este elegante vestido cruzado es un básico atemporal de armario, "
+"confeccionado en un suave tono crema neutro que irradia sofisticación sin "
+"esfuerzo. Con un favorecedor escote en pico y mangas cortas clásicas, ofrece "
+"una silueta refinada adecuada para cualquier ocasión. La cintura anudada "
+"ajustable permite un ajuste a medida, realzando la cintura y brindando "
+"comodidad durante todo el día. Confeccionado en un tejido ligero y "
+"transpirable, es ideal para los días cálidos o para looks a capas en "
+"entretiempo. Disponible en una amplia variedad de tallas, de la 32 a la 46, "
+"esta prenda versátil está diseñada para favorecer a cada silueta con gracia "
+"y estilo."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_59
+msgid ""
+"This essential Cotton T-shirt is crafted from high-quality, breathable "
+"fabric to ensure maximum comfort throughout the day. Featuring a classic "
+"crew neck and a clean, minimalist design, it offers a timeless look in a "
+"sophisticated off-white shade. The versatile short-sleeved silhouette makes "
+"it a perfect foundation piece for layering or wearing on its own. Available "
+"in a comprehensive range of sizes from 32 to 46, it is designed to provide a "
+"flattering fit for every silhouette. Elevate your everyday wardrobe with "
+"this durable and stylish basic from our boutique collection."
+msgstr ""
+"Esta camiseta de algodón imprescindible está confeccionada con un tejido "
+"transpirable de alta calidad para garantizar la máxima comodidad durante "
+"todo el día. Con cuello redondo clásico y un diseño limpio y minimalista, "
+"ofrece un aspecto atemporal en un sofisticado tono blanco roto. Su silueta "
+"versátil de manga corta la convierte en una prenda base perfecta para llevar "
+"a capas o sola. Disponible en una amplia gama de tallas, de la 32 a la 46, "
+"está pensada para ofrecer un ajuste favorecedor a cada silueta. Eleva tu "
+"vestuario diario con este básico duradero y con estilo de nuestra colección "
+"boutique."
+
+#. module: clothing_boutique
+#: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_58
+msgid ""
+"This luxurious knitted sweater is crafted from high-quality cashmere, "
+"offering unparalleled warmth and a soft, premium feel. It features a classic "
+"cable-knit pattern that adds timeless texture and sophisticated depth to "
+"your seasonal wardrobe. The elegant turtleneck design and ribbed cuffs "
+"ensure a cozy, snug fit that is perfect for chilly days. Finished in a "
+"versatile beige hue, this piece effortlessly complements both casual denim "
+"and more formal trousers. With its expert construction and refined style, "
+"this sweater is an essential investment for any stylish winter collection."
+msgstr ""
+"Este lujoso jersey de punto está confeccionado en cachemira de alta calidad, "
+"ofreciendo una calidez inigualable y un tacto suave y prémium. Presenta un "
+"clásico punto de ochos que aporta textura atemporal y profundidad "
+"sofisticada a tu armario de temporada. El elegante diseño de cuello vuelto y "
+"los puños de canalé garantizan un ajuste acogedor y ceñido, ideal para los "
+"días frescos. Con un versátil tono beige, esta prenda combina sin esfuerzo "
+"tanto con vaqueros informales como con pantalones más formales. Gracias a su "
+"confección experta y estilo refinado, este jersey es una inversión "
+"imprescindible para cualquier colección de invierno con estilo."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid ""
+"Timeless clothing, curated with care for modern wardrobes. Discover pieces "
+"designed to last beyond the season."
+msgstr ""
+"Prendas atemporales, seleccionadas con esmero para armarios actuales. "
+"Descubre piezas diseñadas para perdurar más allá de la temporada."
+
+#. module: clothing_boutique
+#: model:product.public.category,name:clothing_boutique.product_public_category_15
 msgid "Tops"
 msgstr "Blusas"
 
 #. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_10
-#: model:product.public.category,name:clothing_boutique.product_public_category_8
-msgid "Tops and Tunics"
-msgstr "Tops y túnicas"
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_124
+msgid "Tortoise"
+msgstr "Carey"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_35
-msgid "Tunic Top"
-msgstr "Túnica"
+#: model:website.page,name:clothing_boutique.page_tradition
+msgid "Tradition"
+msgstr "Tradición"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
 msgid ""
-"Very nice, colourful shop with many choices in the choir of a very pretty "
-"town."
+"Tradition gives our customers something reliable to return to: pieces and "
+"values that remain meaningful over time."
 msgstr ""
-"Una tienda muy bonita y colorida con mucha variedad. Aprovechen para "
-"recorrer la ciudad, es muy pintoresca."
+"La tradición ofrece a nuestros clientes algo fiable a lo que volver: prendas "
+"y valores que conservan su sentido con el paso del tiempo."
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
+#: model:product.template,name:clothing_boutique.product_template_55
+msgid "Trousers"
+msgstr "Pantalones"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"We use 100% recycled materials. We believe the best gifts should also do "
-"good for the planet."
+"Use our <strong>marketing suite of apps </strong>to manage your presence in "
+"customer's mailboxes or their\n"
+"            social media feeds. We've taken the liberty to add <strong>Email "
+"Marketing</strong>, but feel free to also\n"
+"            add <strong>Social Marketing. </strong>You'll find an example "
+"newsletter in the Email marketing app."
 msgstr ""
-"Utilizamos materiales 100 % reciclados. Creemos que los mejores regalos "
-"también benefician al planeta."
+"Usa nuestro <strong>conjunto de aplicaciones de marketing </strong>para "
+"gestionar tu presencia en las bandejas de entrada de tus clientes o en sus\n"
+"            canales de redes sociales. Nos hemos tomado la libertad de "
+"añadir <strong>Marketing por correo electrónico</strong>, pero también "
+"puedes\n"
+"            añadir <strong>Marketing social. </strong>Encontrarás un boletín "
+"de ejemplo en la aplicación Marketing por correo electrónico."
 
 #. module: clothing_boutique
-#: model_terms:web_tour.tour,rainbow_man_message:clothing_boutique.knowledge_tour
-msgid "Welcome! Happy exploring."
-msgstr "¡Bienvenido/a! Que disfrutes explorando."
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_11
-msgid "Western Wear"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Use the <strong>Accounting app </strong>to automate all the reporting"
 msgstr ""
+"Usa la <strong>aplicación Contabilidad </strong>para automatizar todos los "
+"informes"
 
 #. module: clothing_boutique
-#: model:product.public.category,name:clothing_boutique.product_public_category_2
-msgid "Western wear"
-msgstr "Ropa occidental"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Use the <strong>Dashboards app </strong>to track metrics, sales, and gain "
+"better insights into\n"
+"                    your business performance"
+msgstr ""
+"Usa la <strong>aplicación Tableros </strong>para seguir métricas y ventas, y "
+"obtener una mejor visión del\n"
+"                    rendimiento de tu negocio"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_4
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
+msgid ""
+"We honor tradition by blending timeless craftsmanship, thoughtful details, "
+"and a sense of continuity across every piece we create.<br/>\n"
+"                                        <br/>"
+msgstr ""
+"Honramos la tradición combinando artesanía atemporal, detalles cuidados y un "
+"sentido de continuidad en cada prenda que creamos.<br/>\n"
+"                                        <br/>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"When multiple values are present, <strong>the client can choose which to "
+"purchase</strong>. When a single value\n"
+"            is present, it is <strong>purely informational. </strong>"
+msgstr ""
+"Cuando hay varios valores, <strong>el cliente puede elegir cuál comprar</"
+"strong>. Cuando hay un único valor,\n"
+"            es <strong>meramente informativo. </strong>"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_33
 msgid "White"
 msgstr "Blanco"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_29
-msgid "White Flared Dress"
-msgstr "Vestido acampanado blanco"
+#: model_terms:product.template,out_of_stock_message:clothing_boutique.product_template_15
+msgid "Will be back soon"
+msgstr "Volverá pronto"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_30
-msgid "White Kurta set with Heavy Thread Work Dupatta (Set Of 3)"
-msgstr "Kurta blanca con dupatta de hilo grueso (conjunto de 3)"
+#: model:product.public.category,name:clothing_boutique.product_public_category_11
+msgid "Winter Collection"
+msgstr "Colección de invierno"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_1
-msgid "Wine Red"
-msgstr "Rojo vino"
+#: model:product.template,name:clothing_boutique.product_template_35
+msgid "Wool Coat"
+msgstr "Abrigo de lana"
 
 #. module: clothing_boutique
-#: model:product.template,name:clothing_boutique.product_template_31
-msgid "Women Solid Black Casual Jacket"
-msgstr "Chaqueta negra ligera para mujer"
-
-#. module: clothing_boutique
-#: model:product.category,name:clothing_boutique.product_category_6
-msgid "Women's Wear"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid ""
+"Would you like to discuss your Odoo setup with us or explore more features?"
 msgstr ""
+"¿Quieres hablar con nosotros sobre tu configuración de Odoo o quieres que te "
+"ayudemos a explorar otras funcionalidades?"
 
 #. module: clothing_boutique
-#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_yellow
+#: model:product.template,name:clothing_boutique.product_template_56
+msgid "Wrap Dress"
+msgstr "Vestido cruzado"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "Write down your message"
+msgstr "Escribe tu mensaje"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_120
+msgid "XL"
+msgstr "XL"
+
+#. module: clothing_boutique
+#: model:product.attribute.value,name:clothing_boutique.product_attribute_value_88
 msgid "Yellow"
 msgstr "Amarillo"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
 msgid ""
-"You can also search the Barcode number of that product from the POS session "
-"to recognise that product."
+"You can access your list of products through the <strong>Sales app, the "
+"Point of Sale, or your Ecommerce. </strong>Edit once, update everywhere!"
 msgstr ""
-"También puede buscar el número del código de barras de ese producto desde la "
-"sesión de TPV para reconocer al producto."
+"Puedes acceder a tu lista de productos desde la <strong>aplicación Ventas, "
+"el punto de venta o tu comercio electrónico. </strong>¡Edita una vez y "
+"actualiza en todas partes!"
 
 #. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "assorted-color hanged clothes during daytime"
-msgstr "ropa colgada de colores durante el día"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "white and brown floral long sleeve shirt"
-msgstr "camisa de manga larga floral blanca y marrón"
-
-#. module: clothing_boutique
-#: model_terms:ir.ui.view,arch_db:clothing_boutique.homepage
-msgid "woman in black and white dress holding happy birthday signage"
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provide enough options to retrieve its content."
 msgstr ""
-"una mujer en vestido blanco y negro sosteniendo un cartel de feliz cumpleaños"
+"Tu snippet dinámico se mostrará aquí... Este mensaje aparece porque no has "
+"proporcionado suficientes opciones para recuperar su contenido."
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Your Point of Sale"
+msgstr "Tu punto de venta"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
+msgid "Your Webshop"
+msgstr "Tu tienda web"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus_thanks
+msgid ""
+"Your message has been sent.<br/>\n"
+"                                            We will get back to you shortly."
+"<br/>\n"
+"                                            <br/>"
+msgstr ""
+"Tu mensaje se ha enviado.<br/>\n"
+"                                            Te responderemos en breve.<br/>\n"
+"                                            <br/>"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
+msgid "example@mail.com"
+msgstr "ejemplo@correo.com"
+
+#. module: clothing_boutique
+#: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
+msgid "© Adèle. All rights reserved."
+msgstr "© Adèle. Todos los derechos reservados."
+
+#~ msgid "10% on your NEXT ORDER !!"
+#~ msgstr "¡10 % en tu PRÓXIMO PEDIDO!"
+
+#~ msgid "15% on your order"
+#~ msgstr "15 % en tu pedido"
+
+#~ msgid "20% on your order"
+#~ msgstr "20 % en tu pedido"
+
+#~ msgid "5% on your order Loyalty"
+#~ msgstr "5 % de descuento en tu pedido por tu fidelidad"
+
+#~ msgid "5% on your order for the loyalty points earned."
+#~ msgstr "5 % en tu pedido por los puntos de fidelidad que ha obtenido."
+
+#~ msgid ""
+#~ "<br/>Deliver flowers to live up to your dedication for your loved ones."
+#~ msgstr ""
+#~ "<br/>Queremos entregar flores que estén a la altura del compromiso y la "
+#~ "dedicación que tiene con sus seres queridos."
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-next-icon\"/>\n"
+#~ "                                <span class=\"visually-hidden\">Next</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-next-icon\"/>\n"
+#~ "                                <span class=\"visually-"
+#~ "hidden\">Siguiente</span>"
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-prev-icon\"/>\n"
+#~ "                                <span class=\"visually-hidden\">Previous</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-prev-icon\"/>\n"
+#~ "                                <span class=\"visually-hidden\">Anterior</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>Iris DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>Iris DOE</b> • Directora general "
+#~ "de MiCompañía</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>Jane DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>Jane DOE</b> • Directora general "
+#~ "de MiCompañía</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_blockquote_author\"><b>John DOE</b> • CEO of MyCompany</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_blockquote_author\"><b>John DOE</b> • Director general de "
+#~ "MiCompañía</span>"
+
+#~ msgid "<span style=\"font-size: 36px;\">The Glam Boutique</span>"
+#~ msgstr "<span style=\"font-size: 36px;\">The Glam Boutique</span>"
+
+#~ msgid "<u>Buy 1 Jeans Get 1 T-shirt Free</u>"
+#~ msgstr "<u>Comprar 1 par de vaqueros y recibir 1 camiseta gratis</u>"
+
+#~ msgid "<u>Products with Barcode</u>"
+#~ msgstr "<u>Productos con códigos de barras</u>"
+
+#~ msgid ""
+#~ "A small shop with a very large selection of roses. Nice prices and above "
+#~ "all a very professional and friendly welcome."
+#~ msgstr ""
+#~ "Una tienda pequeña pero con una gran selección de rosas. Los precios son "
+#~ "buenos, además el personal es muy profesional y amable."
+
+#~ msgid ""
+#~ "A wide range of high quality products and a warm welcome! I recommend "
+#~ "this shop 200%!"
+#~ msgstr ""
+#~ "Cuentan con una gran variedad de productos de alta calidad. ¡Recomiendo "
+#~ "esta tienda 200 %!"
+
+#~ msgid "Add any “Jumpsuit” from the western wear category."
+#~ msgstr "Añada cualquier “Mono” desde la categoría ropa occidental."
+
+#~ msgid ""
+#~ "Add the Barcode number in the Product Master and take a print to scan "
+#~ "them during the POS session."
+#~ msgstr ""
+#~ "Añada el número de código de barras en el formulario del producto y tome "
+#~ "una impresión para escanearlos durante la sesión de TPV."
+
+#~ msgid ""
+#~ "Add to cart the selected product and 20% Discount will be applied and "
+#~ "further process checkout, set the customer with the shipping address and "
+#~ "make the payment."
+#~ msgstr ""
+#~ "Añade el producto seleccionado a la cesta y se aplicará el 20 % de "
+#~ "descuento. Para continuar con el proceso de pago, configura el cliente "
+#~ "con la dirección de envío y realiza el pago."
+
+#~ msgid "Aqua Blue Top and Skirt"
+#~ msgstr "Top y falda azul"
+
+#~ msgid ""
+#~ "As we use local growers, our flowers last longer and smell better. Just "
+#~ "like the event you want to celebrate with flowers!"
+#~ msgstr ""
+#~ "Trabajamos con cultivadores locales, así que nuestras flores duran más y "
+#~ "huelen mejor. ¡Son perfectas para esa ocasión especial que quiere "
+#~ "celebrar!"
+
+#~ msgid "Assymetric kurta With Inner And Trousers"
+#~ msgstr "Kurta asimétrica con forro y pantalones"
+
+#~ msgid ""
+#~ "BOGO Offer (Buy one Get one Free) <br/>\n"
+#~ "          Promotions are popular among retailers because they can "
+#~ "increase sales of the products being promoted. Plus, it will attract "
+#~ "attention to other items in the store, which is great when you need to "
+#~ "move dead stock or boost sales.\n"
+#~ "          <br/>"
+#~ msgstr ""
+#~ "Oferta de dos por el precio de uno<br/>\n"
+#~ "Las promociones son muy populares entre vendedores minoristas ya que "
+#~ "pueden incrementar las ventas de los productos que se están "
+#~ "promocionando. Además, hará que otros artículos de la tienda llamen la "
+#~ "atención, lo cual es genial cuando necesita mover stock muerto o aumentar "
+#~ "las ventas.\n"
+#~ "<br/>"
+
+#~ msgid "Baby Pink Printed Maxi Dress"
+#~ msgstr "Vestido maxi rosa pastel con estampado"
+
+#~ msgid "Bio Flowers"
+#~ msgstr "Flores sin pesticidas"
+
+#~ msgid "Black Leather Wide Leg trouser"
+#~ msgstr "Pantalones negros anchos de cuero"
+
+#~ msgid "Black Top"
+#~ msgstr "Top negro"
+
+#~ msgid "Blue Sequin Suit (Set of 3)"
+#~ msgstr "Traje de lentejuelas azules (conjunto de 3 piezas)"
+
+#~ msgid "Blue Solid Pants"
+#~ msgstr "Pantalones azules"
+
+#~ msgid "Bottom pants and Trousers"
+#~ msgstr "Pantalones"
+
+#~ msgid "Buy 1 jeans get 1 T-shirt Free"
+#~ msgstr "Comprar 1 par de vaqueros y recibir 1 camiseta gratis"
+
+#~ msgid "Cash"
+#~ msgstr "Efectivo"
+
+#~ msgid "Cash (Clothing boutique)"
+#~ msgstr "Efectivo (tienda de ropa)"
+
+#~ msgid "Chiffon Jumpsuit"
+#~ msgstr "Mono de chifón"
+
+#~ msgid ""
+#~ "Click on the reward button and the system will display the \"Buy 1 Get 1 "
+#~ "Free Product T-Shirt (Purple)”. You can see the free product is added "
+#~ "along in the point of sale order."
+#~ msgstr ""
+#~ "Haga clic en el botón de recompensar y el sistema “Compre 1 y obtenga 1 "
+#~ "gratis: Producto gratis - Camiseta (morada)”. Puede ver que el producto "
+#~ "gratis se añade al pedido de TPV."
+
+#~ msgid "Co ords sets"
+#~ msgstr "Conjuntos"
+
+#~ msgid "Colour"
+#~ msgstr "Color"
+
+#~ msgid "Confirm the RFQ based on the received rates by the vendor."
+#~ msgstr ""
+#~ "Confirme la solicitud de presupuesto según las tarifas recibidas por el "
+#~ "proveedor."
+
+#~ msgid ""
+#~ "Continue the payment Process further with any of the payment methods and "
+#~ "validate."
+#~ msgstr ""
+#~ "Continue con el proceso de pago con cualquier método de pago y valídelo."
+
+#~ msgid "Cream Oversized T-Shirt"
+#~ msgstr "Camiseta oversize color crema"
+
+#~ msgid ""
+#~ "Create a <font class=\"text-o-color-5\">POS order</font> through POS "
+#~ "Application"
+#~ msgstr ""
+#~ "Crea un <font class=\"text-o-color-5\">pedido de TPV</font> en la "
+#~ "aplicación Punto de venta"
+
+#~ msgid "Create a POS order through POS Application, select any customer"
+#~ msgstr ""
+#~ "Crea un pedido de TPV con la aplicación Punto de venta, selecciona a "
+#~ "cualquier cliente"
+
+#~ msgid "Customer Account"
+#~ msgstr "Cuenta de cliente"
+
+#~ msgid "Dark Blue"
+#~ msgstr "Azul oscuro"
+
+#~ msgid "Dark pink"
+#~ msgstr "Rosa oscuro"
+
+#~ msgid "Denim Jacket"
+#~ msgstr "Chaqueta vaquera"
+
+#~ msgid "Designer Ethnic wear"
+#~ msgstr "Ropa étnica de diseñador"
+
+#~ msgid "Designer Kurti"
+#~ msgstr "Kurti de diseñador"
+
+#~ msgid "Discover more"
+#~ msgstr "Descubra más"
+
+#~ msgid ""
+#~ "Don't offer pesticides to your beloved one! By choosing our flowers, we "
+#~ "guarantee you organic flowers."
+#~ msgstr ""
+#~ "¡No exponga a sus seres queridos a pesticidas! Si elige nuestras flores, "
+#~ "le garantizamos que recibirán flores orgánicas."
+
+#~ msgid "Eco-Friendly Packaging"
+#~ msgstr "Embalaje ecológico"
+
+#~ msgid "Ethnic Dresses"
+#~ msgstr "Vestidos étnicos"
+
+#~ msgid "Flow 1: Purchase"
+#~ msgstr "Flujo 1: Compra"
+
+#~ msgid "Flow 2: POS with Barcode and BOGO offer."
+#~ msgstr ""
+#~ "Flujo 2: TPV con código de barras y una oferta de comprar dos al precio "
+#~ "de uno."
+
+#~ msgid "Flow 3: POS → Loyalty points"
+#~ msgstr "Flujo 3: TPV → Puntos de fidelidad"
+
+#~ msgid "Flow 4 : Website → Seasonal discount → Monsoon Discount offer."
+#~ msgstr ""
+#~ "Flujo 4 : Sitio web → Descuentos por temporada → Oferta de descuento "
+#~ "Monzón"
+
+#~ msgid "Free Product - Discount"
+#~ msgstr "Producto gratis - Descuento"
+
+#~ msgid "Free Product - T-shirt "
+#~ msgstr "Producto gratis - Camiseta "
+
+#~ msgid "Free Product - T-shirt  (Purple)"
+#~ msgstr "Producto gratis - Camiseta (morada)"
+
+#~ msgid ""
+#~ "From your local producer to your door, discover how we deliver our "
+#~ "multiple sorts of flowers and bring you happiness."
+#~ msgstr ""
+#~ "De las manos del productor local hasta su puerta, conozca cómo entregamos "
+#~ "nuestra variedad de flores y le enviamos felicidad."
+
+#~ msgid "Full sleeve jumpsuit"
+#~ msgstr "Mono de manga larga"
+
+#~ msgid ""
+#~ "Get on track and explore our recommendations for your Odoo usage here!"
+#~ msgstr ""
+#~ "¡Ponte al día y explora nuestras recomendaciones para sacarle más partido "
+#~ "a Odoo!"
+
+#~ msgid ""
+#~ "Go to the Website Application and select Top from the Western wear "
+#~ "category."
+#~ msgstr ""
+#~ "Vaya a la aplicación Sitio web y seleccione un top de la categoría “Ropa "
+#~ "occidental”."
+
+#~ msgid "Heart T -shirt"
+#~ msgstr "Camiseta con corazón"
+
+#~ msgid ""
+#~ "Here Promotion Program has been used for allocating the loyalty points on "
+#~ "order and discount while claiming."
+#~ msgstr ""
+#~ "Aquí se ha utilizado el programa de promoción para conceder puntos de "
+#~ "fidelidad en el pedido y el descuento al canjearlos."
+
+#~ msgid ""
+#~ "Here promotion program has been used  to define the discount on a "
+#~ "particular product category."
+#~ msgstr ""
+#~ "Aquí se ha utilizado el programa de promoción para definir el descuento "
+#~ "en una categoría de producto en particular."
+
+#~ msgid "High Waist Jeans"
+#~ msgstr "Vaqueros de tiro alto"
+
+#~ msgid "Indian Wear"
+#~ msgstr "Ropa india"
+
+#~ msgid "Jackets"
+#~ msgstr "Chaquetas"
+
+#~ msgid "Jumpsuits"
+#~ msgstr "Monos"
+
+#~ msgid "Kurta set"
+#~ msgstr "Set de kurta"
+
+#~ msgid "Learn more"
+#~ msgstr "Más información"
+
+#~ msgid "Light blue"
+#~ msgstr "Azul claro"
+
+#~ msgid "Linen Wide Leg Pant"
+#~ msgstr "Pantalones de lino de pierna ancha"
+
+#~ msgid "Live life in full bloom"
+#~ msgstr "Florece mientras disfruta la vida"
+
+#~ msgid "Local Producers"
+#~ msgstr "Productores locales"
+
+#~ msgid "Loose Jeans"
+#~ msgstr "Vaqueros sueltos"
+
+#~ msgid "Loyalty points"
+#~ msgstr "Puntos de fidelidad"
+
+#~ msgid ""
+#~ "Loyalty points are given to customer on their purchase &amp; later on the "
+#~ "customer can redeem discount in exchange of loyalty points"
+#~ msgstr ""
+#~ "Los puntos de fidelidad se otorgan al cliente en su compra. Después, el "
+#~ "cliente puede canjear su descuento por puntos de fidelidad."
+
+#~ msgid "Mega Discount Offer on Tops!!"
+#~ msgstr "¡Descuentos increíbles en tops!"
+
+#~ msgid "Mustard yellow Kurta with Net Dupatta"
+#~ msgstr "Kurta amarilla con dupatta"
+
+#~ msgid "Next"
+#~ msgstr "Siguiente"
+
+#~ msgid ""
+#~ "Nowadays, it has become almost a practice for companies to offer at least "
+#~ "one or more seasonal discounts to customers at any particular time of the "
+#~ "year like: New Year's Eve discount, winter sale, Christmas sale, summer "
+#~ "sale, etc."
+#~ msgstr ""
+#~ "Hoy en día, se ha convertido casi en una costumbre que las empresas "
+#~ "ofrezcan a sus clientes al menos uno o varios descuentos estacionales en "
+#~ "determinadas épocas del año, como los descuentos de Nochevieja, las "
+#~ "rebajas de invierno, las rebajas de Navidad, las rebajas de verano, etc."
+
+#~ msgid "OFFER15"
+#~ msgstr "OFERTA15"
+
+#~ msgid ""
+#~ "On each order the customer will earn 5 points and that will be added into "
+#~ "their balance and when the customer reaches the points up to 200 then in "
+#~ "exchange that the customer can claim 5 % discount."
+#~ msgstr ""
+#~ "En cada pedido, el cliente ganará 5 puntos, que se añadirán a su saldo. "
+#~ "Cuando el cliente alcance los 200 puntos a cambio el cliente podrá "
+#~ "reclamar un 5 % de descuento."
+
+#~ msgid "Our Mission"
+#~ msgstr "Nuestra misión"
+
+#~ msgid "Pink"
+#~ msgstr "Rosado"
+
+#~ msgid "Pink Floral Print Top"
+#~ msgstr "Top rosa con estampado floral"
+
+#~ msgid "Pink Round Neck Printed T-shirt"
+#~ msgstr "Camiseta rosa de cuello redondo con estampado"
+
+#~ msgid "Points"
+#~ msgstr "Puntos"
+
+#~ msgid "Previous"
+#~ msgstr "Anterior"
+
+#~ msgid "Red Striped Jumpsuit"
+#~ msgstr "Mono de rayas rojas"
+
+#~ msgid "Red Suit Set"
+#~ msgstr "Conjunto de traje rojo"
+
+#~ msgid "Ruffle Floral Print Top"
+#~ msgstr "Blusa de volantes con estampado floral"
+
+#~ msgid ""
+#~ "Scan “HIGHJEAN001” Barcode number from the search bar and select the "
+#~ "“High Waist Jeans” product and customer."
+#~ msgstr ""
+#~ "Escanee el número de código de barras “HIGHJEAN001” desde la barra de "
+#~ "búsqueda y seleccione el producto “Vaqueros de tiro alto” y al cliente."
+
+#~ msgid "Send RFQ to your Pre defined Vendor."
+#~ msgstr "Envíe una solicitud de presupuesto a su proveedor predefinido."
+
+#~ msgid "Skinny Jeans"
+#~ msgstr "Vaqueros Skinny"
+
+#~ msgid "Suit sets"
+#~ msgstr "Conjuntos de trajes"
+
+#~ msgid "T-shirt "
+#~ msgstr "Camiseta "
+
+#~ msgid "T-shirts"
+#~ msgstr "Camisetas"
+
+#~ msgid "The Orchid Concept"
+#~ msgstr "Nuestro concepto"
+
+#~ msgid "There are always flowers <br/>for those who want to see them."
+#~ msgstr "Siempre hay flores <br/>para quienes quieren verlas."
+
+#~ msgid ""
+#~ "There is a Promotion Program created  in which the reward for Free "
+#~ "Product has been defined."
+#~ msgstr ""
+#~ "Hay un programa de promoción creado en el que ya se definió la recompensa "
+#~ "por Producto gratis."
+
+#~ msgid ""
+#~ "This setup is for Clothing and Boutique retail shops which encompasses "
+#~ "the creation, distribution, and retail of clothing and fashion "
+#~ "accessories to a specific segment of people."
+#~ msgstr ""
+#~ "Esta configuración es para tiendas de ropa y boutiques minoristas que "
+#~ "también incluyen la creación, distribución y venta de ropa y accesorios "
+#~ "de moda a un segmento de personas específico."
+
+#~ msgid ""
+#~ "Through Purchase Application <font class=\"text-o-color-5\">create an "
+#~ "RFQ</font> (Request for quotation) with Product “White Flared Dress”"
+#~ msgstr ""
+#~ "Con la aplicación Compra <font class=\"text-o-color-5\">cree una "
+#~ "solicitud de presupuesto</font> con el producto “Vestido acampanado "
+#~ "blanco”."
+
+#~ msgid ""
+#~ "To do so, we collaborate with local producers who care about the "
+#~ "environment and cultivate their flowers with love."
+#~ msgstr ""
+#~ "Para lograrlo, colaboramos con productores locales que se preocupan por "
+#~ "el medio ambiente y cultivan sus flores con cariño."
+
+#~ msgid "Tops and Tunics"
+#~ msgstr "Tops y túnicas"
+
+#~ msgid "Tunic Top"
+#~ msgstr "Túnica"
+
+#~ msgid ""
+#~ "Very nice, colourful shop with many choices in the choir of a very pretty "
+#~ "town."
+#~ msgstr ""
+#~ "Una tienda muy bonita y colorida con mucha variedad. Aprovechen para "
+#~ "recorrer la ciudad, es muy pintoresca."
+
+#~ msgid ""
+#~ "We use 100% recycled materials. We believe the best gifts should also do "
+#~ "good for the planet."
+#~ msgstr ""
+#~ "Utilizamos materiales 100 % reciclados. Creemos que los mejores regalos "
+#~ "también benefician al planeta."
+
+#~ msgid "Welcome! Happy exploring."
+#~ msgstr "¡Bienvenido/a! Que disfrutes explorando."
+
+#~ msgid "Western wear"
+#~ msgstr "Ropa occidental"
+
+#~ msgid "White Flared Dress"
+#~ msgstr "Vestido acampanado blanco"
+
+#~ msgid "White Kurta set with Heavy Thread Work Dupatta (Set Of 3)"
+#~ msgstr "Kurta blanca con dupatta de hilo grueso (conjunto de 3)"
+
+#~ msgid "Wine Red"
+#~ msgstr "Rojo vino"
+
+#~ msgid "Women Solid Black Casual Jacket"
+#~ msgstr "Chaqueta negra ligera para mujer"
+
+#~ msgid ""
+#~ "You can also search the Barcode number of that product from the POS "
+#~ "session to recognise that product."
+#~ msgstr ""
+#~ "También puede buscar el número del código de barras de ese producto desde "
+#~ "la sesión de TPV para reconocer al producto."
+
+#~ msgid "assorted-color hanged clothes during daytime"
+#~ msgstr "ropa colgada de colores durante el día"
+
+#~ msgid "white and brown floral long sleeve shirt"
+#~ msgstr "camisa de manga larga floral blanca y marrón"
+
+#~ msgid "woman in black and white dress holding happy birthday signage"
+#~ msgstr ""
+#~ "una mujer en vestido blanco y negro sosteniendo un cartel de feliz "
+#~ "cumpleaños"

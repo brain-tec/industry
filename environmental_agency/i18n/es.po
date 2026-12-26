@@ -9,31 +9,69 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:58+0000\n"
-"PO-Revision-Date: 2026-03-27 14:53+0000\n"
+"POT-Creation-Date: 2026-12-10 18:10+0000\n"
+"PO-Revision-Date: 2026-12-15 14:36+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s20-1/"
 "environmental_agency/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid ""
-"&amp;nbsp;Let us simplify your sustainability reporting and ensure you're "
-"fully compliant.<br/><br/>"
-msgstr ""
-"&amp;nbsp;Simplificamos su informe de sostenibilidad y nos aseguramos de que "
-"cumpla con todas las normativas.<br/><br/>"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid ", and feel free to"
-msgstr "¡y no dude en"
+msgstr "¡y no dudes en"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"/ Carbon Intelligence / Fleet Emission Strategy / Resource Optimization / "
+"Audit-Ready ESG Reporting"
+msgstr ""
+"/ Inteligencia de carbono / Estrategia de emisiones de flotas / Optimización "
+"de recursos / Informes ASG listos para auditoría"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "/ faq /"
+msgstr "/ preguntas frecuentes /"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "/ features /"
+msgstr "/ funciones /"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "/ get in touch /"
+msgstr "/ contacto /"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "/ metrics /"
+msgstr "/ métricas /"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "/ services /"
+msgstr "/ servicios /"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "/ why us /"
+msgstr "/ por qué elegirnos /"
+
+#. module: environmental_agency
+#: model:website,contact_us_link_url:environmental_agency.website_industry
+#: model:website.page,url:environmental_agency.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: environmental_agency
 #: model:documents.document,name:environmental_agency.document_2
@@ -41,18 +79,18 @@ msgid "06_Calculating Emissions (updated) (3).pptx"
 msgstr "06_Cálculo de emisiones (actualizado) (3).pptx"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
-msgid "<b>Designed</b> for companies"
-msgstr "<b>Diseñado</b> para empresas"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"<b>Environmental Agency</b><br/>Rue des Bourlottes, 9&amp;nbsp;<br/> 1367 "
-"Ramillies&amp;nbsp;<br/>Belgium"
+"<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/contactus\">\n"
+"                                                <span class=\"o_small-"
+"fs\">Contact us</span> <span class=\"oi\" data-icon=\"arrow_forward\"/>\n"
+"                                            </a>"
 msgstr ""
-"<b>Agencia de protección del medio ambiente</b><br/>Rue des Bourlottes, "
-"9&amp;nbsp;<br/> 1367 Ramillies&amp;nbsp;<br/>Bélgica"
+"<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/contactus\">\n"
+"                                                <span class=\"o_small-fs\">"
+"Contacta con nosotros</span> <span class=\"oi\" data-icon=\"arrow_forward\"/>"
+"\n"
+"                                            </a>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -60,58 +98,44 @@ msgid "<br/>Do you want to go further?"
 msgstr "<br/>¿Quieres saber más?"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
-msgid "<font class=\"text-o-color-2\">hello@environmentalagency.be</font>"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.template_footer_descriptive
+msgid ""
+"<font class=\"text-o-color-4\">\n"
+"                                            <a href=\"/\" "
+"class=\"o_translate_inline\">Home</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/appointment\" "
+"class=\"o_translate_inline\">Book a Call</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline\">Contact us</a>\n"
+"                                        </font>"
 msgstr ""
-"<font class=\"text-o-color-2\">hola@agenciadeprotecciondelmedioambiente.es</"
-"font>"
+"<font class=\"text-o-color-4\">\n"
+"                                            <a href=\"/\" "
+"class=\"o_translate_inline\">Inicio</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/appointment\" "
+"class=\"o_translate_inline\">Reservar una llamada</a>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"o_translate_inline\">Contacta con nosotros</a>\n"
+"                                        </font>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
+#: model_terms:ir.ui.view,arch_db:environmental_agency.template_footer_descriptive
 msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@environmentalagency.be"
+"<font class=\"text-o-color-4\">\n"
+"                                            Rue des Bourlottes 9<br/>\n"
+"                                            1367 Ramillies<br/>\n"
+"                                            Belgium\n"
+"                                        </font>"
 msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
-">info@agenciadeprotecciondelmedioambiente.es"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">Rue des Bourlottes 9</"
-"span>"
-msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">Rue des Bourlottes 9</"
-"span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">\n"
-"                          <span class=\"o_force_ltr\">\n"
-"                            <font class=\"text-o-color-2\">+1 650-691-3277</"
-"font>\n"
-"                          </span>\n"
-"                        </span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">\n"
-"                          <span class=\"o_force_ltr\">\n"
-"                            <font class=\"text-o-color-2\">+1 650-691-3277</"
-"font>\n"
-"                          </span>\n"
-"                        </span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 650-691-3277</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 650-691-3277</span>"
+"<font class=\"text-o-color-4\">\n"
+"                                            Rue des Bourlottes 9<br/>\n"
+"                                            1367 Ramillies<br/>\n"
+"                                            Bélgica\n"
+"                                        </font>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -143,85 +167,564 @@ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
 msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "<span class=\"display-3-fs text-o-color-1\">1</span>"
-msgstr "<span class=\"display-3-fs text-o-color-1\">1</span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "<span class=\"display-3-fs text-o-color-1\">2</span>"
-msgstr "<span class=\"display-3-fs text-o-color-1\">2</span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "<span class=\"display-3-fs text-o-color-1\">3</span>"
-msgstr "<span class=\"display-3-fs text-o-color-1\">3</span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
-msgstr "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%);"
+"\" class=\"text-gradient\">1.2M</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Tons CO₂ "
+"Managed</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Asunto</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%)"
+";\" class=\"text-gradient\">1,2 M</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Toneladas "
+"de CO₂ gestionadas</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%);"
+"\" class=\"text-gradient\">500+</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Enterprise "
+"Audits</span>"
+msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%)"
+";\" class=\"text-gradient\">+500</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Auditorías "
+"empresariales</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%);"
+"\" class=\"text-gradient\">98%</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Compliance "
+"Rate</span>"
+msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                                                <font style=\"background-"
+"image: linear-gradient(84deg, rgb(129, 199, 132) 0%, rgb(77, 182, 172) 78%)"
+";\" class=\"text-gradient\">98 %</font>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"h3-fs\">Tasa de "
+"cumplimiento</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"display-4-fs\">Built for Environmental Precision</span>"
+msgstr ""
+"<span class=\"display-4-fs\">Diseñado para la precisión medioambiental</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.template_footer_descriptive
+msgid ""
+"<span class=\"h1-fs\">\n"
+"                                            <font style=\"background-image: "
+"linear-gradient(135deg, rgb(129, 199, 132) 0%, rgb(0, 179, 204) 100%);\" "
+"class=\"text-gradient\">Accelerate Your Transition to Net Zero</font>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"h1-fs\">\n"
+"                                            <font style=\"background-image: "
+"linear-gradient(135deg, rgb(129, 199, 132) 0%, rgb(0, 179, 204) 100%);\" "
+"class=\"text-gradient\">Acelera tu transición hacia las cero emisiones "
+"netas</font>\n"
+"                                        </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h1-fs\">Let’s Engineer Your Sustainability Strategy.</span>"
+msgstr "<span class=\"h1-fs\">Diseñemos tu estrategia de sostenibilidad.</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h1-fs\">Turn Environmental Standards into a <font "
+"style=\"background-image: linear-gradient(276deg, rgb(129, 199, 132) 0%, "
+"rgb(0, 179, 204) 100%);\" class=\"text-gradient\">Competitive Advantage</"
+"font>.</span>"
+msgstr ""
+"<span class=\"h1-fs\">Convierte los estándares medioambientales en una <font "
+"style=\"background-image: linear-gradient(276deg, rgb(129, 199, 132) 0%, rgb"
+"(0, 179, 204) 100%);\" class=\"text-gradient\">ventaja competitiva</font>.</"
 "span>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Company</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"h3-fs\">At E.C.O. Agency, we bridge the gap between regulatory "
+"requirements and sustainable innovation. Whether you are scaling an "
+"industrial enterprise or modernizing commercial operations, our team of "
+"environmental scientists, regulatory experts, and sustainability strategists "
+"delivers tailored solutions that drive measurable ROI and ecological impact."
+"</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su empresa</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"h3-fs\">En E.C.O. Agency tendemos un puente entre los "
+"requisitos normativos y la innovación sostenible. Tanto si estás haciendo "
+"crecer una empresa industrial como si estás modernizando operaciones "
+"comerciales, nuestro equipo de científicos medioambientales, especialistas "
+"normativos y estrategas de sostenibilidad ofrece soluciones a medida que "
+"impulsan un ROI medible y un impacto ecológico.</span>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid ""
-"<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
-msgstr ""
-"<span class=\"s_website_form_label_content\">Su correo electrónico</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h4-fs\">Audit-Ready Governance Vault</span>"
+msgstr "<span class=\"h4-fs\">Archivo de gobernanza listo para auditoría</span>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid ""
-"<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
-msgstr ""
-"<span class=\"s_website_form_label_content\">Su nombre</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h4-fs\">Automated Regulatory Tracking</span>"
+msgstr "<span class=\"h4-fs\">Seguimiento normativo automatizado</span>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
+#: model_terms:ir.ui.view,arch_db:environmental_agency.website_calendar_index_topbar
+msgid "<span class=\"h4-fs\">Choose your appointment</span>"
+msgstr "<span class=\"h4-fs\">Elige tu cita</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h4-fs\">Precision Scope 1–3 Telemetry</span>"
+msgstr "<span class=\"h4-fs\">Telemetría de precisión de alcance 1–3</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h4-fs\">Predictive Decarbonization Modeling</span>"
+msgstr "<span class=\"h4-fs\">Modelado predictivo de descarbonización</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Question</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Carbon Intelligence</"
+"strong>\n"
+"                                            </span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Inteligencia de "
+"carbono</strong>\n"
+"                                            </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>ESG Reporting</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Informes ASG</strong>"
+"\n"
+"                                            </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Environmental "
+"Compliance</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Cumplimiento "
+"medioambiental</strong>\n"
+"                                            </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Our Location</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Nuestra ubicación</"
+"strong>\n"
+"                                            </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Resource "
+"Optimization</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <strong>Optimización de "
+"recursos</strong>\n"
+"                                            </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.template_footer_descriptive
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                            <font class=\"text-o-color-4\">\n"
+"                                                <strong>Company</strong>\n"
+"                                            </font>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                            <font class=\"text-o-color-4\">\n"
+"                                                <strong>Empresa</strong>\n"
+"                                            </font>\n"
+"                                        </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.template_footer_descriptive
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                            <font class=\"text-o-color-4\">\n"
+"                                                <strong>E.C.O. Agency</"
+"strong>\n"
+"                                            </font>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                            <font class=\"text-o-color-4\">\n"
+"                                                <strong>E.C.O. Agency</"
+"strong>\n"
+"                                            </font>\n"
+"                                        </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                            <strong>Our Location</strong>\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                            <strong>Nuestra ubicación</"
+"strong>\n"
+"                                        </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                        <strong>Email</strong>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                        <strong>Correo electrónico</strong>\n"
+"                                    </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                        <strong>Social Networks</strong>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                        <strong>Redes sociales</strong>\n"
+"                                    </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"h5-fs\"><strong>Call center</strong>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"h5-fs\"><strong>Centralita</strong>\n"
+"                                    </span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h5-fs\"><strong>Call center</strong></span>"
+msgstr "<span class=\"h5-fs\"><strong>Centralita</strong></span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h5-fs\"><strong>Email</strong></span>"
+msgstr "<span class=\"h5-fs\"><strong>Correo electrónico</strong></span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "<span class=\"h5-fs\"><strong>Social Networks</strong></span>"
+msgstr "<span class=\"h5-fs\"><strong>Redes sociales</strong></span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">E.C.O. Agency empowers organizations to navigate "
+"complex environmental regulations, reduce carbon footprints, and implement "
+"actionable sustainability strategies.</span>"
+msgstr ""
+"<span class=\"o_small-fs\">E.C.O. Agency ayuda a las organizaciones a "
+"navegar por normativas medioambientales complejas, reducir la huella de "
+"carbono e implantar estrategias de sostenibilidad aplicables.</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Full Name</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Nombre completo</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Full Name</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Nombre completo</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Subject</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Asunto</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Subject</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Asunto</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Your Email</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Tu correo electrónico</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Your Email</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Tu correo electrónico</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Your Question</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Tu pregunta</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Your Question</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                    <font "
+"style=\"color: rgb(156, 156, 148);\">Tu pregunta</font>\n"
+"                                                                </span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">    *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Full Name</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Nombre completo</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Subject</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Asunto</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Your Email</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Tu correo electrónico</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Your Question</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">\n"
+"                                                                <font "
+"style=\"color: rgb(156, 156, 148);\">Tu pregunta</font>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"s_website_form_mark\">     *</span>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"s_website_form_send o_translate_inline btn btn-"
+"custom bg-o-color-5 text-o-color-4\" style=\"border: 0px solid rgb(236, 228, "
+"223);\">Send a message</a>"
+msgstr ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"s_website_form_send o_translate_inline btn btn-"
+"custom bg-o-color-5 text-o-color-4\" style=\"border: 0px solid rgb(236, 228, "
+"223);\">Enviar un mensaje</a>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                        <a href=\"#\" "
+"role=\"button\" class=\"s_website_form_send o_translate_inline btn btn-"
+"custom bg-o-color-5 text-o-color-4\" style=\"border: 0px solid rgb(236, 228, "
+"223);\">Send a message</a>"
+msgstr ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                        <a href=\"#\" "
+"role=\"button\" class=\"s_website_form_send o_translate_inline btn btn-"
+"custom bg-o-color-5 text-o-color-4\" style=\"border: 0px solid rgb(236, 228, "
+"223);\">Enviar un mensaje</a>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "<strong><br/>Allow clients to book demos online</strong>"
 msgstr ""
-"<strong><br/>Los clientes pueden reservar demostraciones en línea</strong>"
+"<strong><br/>Permite que los clientes reserven demostraciones en línea</"
+"strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -231,26 +734,31 @@ msgid ""
 "Data, Evaluate Resource Consumption, Prepare Initial Report</em>"
 msgstr ""
 "<strong><em>Ejemplo:<br/><br/>Hito:</em></strong><em> Análisis de la huella "
-"de carbono <br/></em><strong><em>Tareas:</em></strong><em> Recopilar datos "
-"de emisiones, evaluar el consumo de recursos y preparar un informe inicial</"
+"de carbono <br/></em><strong><em>Tareas:</em></strong><em> recopilar datos "
+"de emisiones, evaluar el consumo de recursos y preparar el informe inicial</"
 "em>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "<strong>CSRD Compliance&amp;nbsp;</strong>"
-msgstr "<strong>Cumplimiento de la CSRD&amp;nbsp;</strong>"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_top
+msgid "<strong>Appointment</strong>"
+msgstr "<strong>Cita</strong>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid "<strong>Contact us</strong>"
+msgstr "<strong>Contacta con nosotros</strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "<strong>Manage Your ESG Impacts with the ESG App</strong>"
-msgstr ""
+msgstr "<strong>Gestiona tus impactos ASG con la aplicación ASG</strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "<strong>Manage leads and client relationships with CRM</strong>"
 msgstr ""
-"<strong>Gestión de leads y relaciones con los clientes con la aplicación "
-"CRM</strong>"
+"<strong>Gestiona leads y relaciones con los clientes con la aplicación CRM</"
+"strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -259,23 +767,20 @@ msgid ""
 "Do,' 'In Progress,' and 'Done,' <strong>while collaborating with the team</"
 "strong> by assigning deadlines and responsibilities."
 msgstr ""
-"<strong>Gestione las tareas </strong> y organícelas en etapas como "
-"“Actividad pendiente”, “En proceso“ y “Hecho”. <strong>Colabore con el "
-"equipo</strong> y asigne plazos y responsabilidades."
+"<strong>Gestiona las tareas </strong>organizándolas en etapas como «Por hacer"
+"», «En proceso» y «Hecho», <strong>mientras colaboras con el equipo</strong> "
+"asignando plazos y responsabilidades."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "<strong>Structure and track impactful projects</strong>"
-msgstr ""
-"<strong>Estructurar y realizar un seguimiento de proyectos impactantes</"
-"strong>"
+msgstr "<strong>Estructura y haz seguimiento de proyectos con impacto</strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "<strong>Track billable hours for consulting services</strong>"
 msgstr ""
-"<strong>Hacer seguimiento de las horas facturables por servicios de "
-"consultoría</strong>"
+"<strong>Haz seguimiento de las horas facturables de consultoría</strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -284,19 +789,34 @@ msgid ""
 "guidelines, directly into the dedicated project folder, accessible via the "
 "smart button on the project page or in the <strong>Document App</strong>."
 msgstr ""
-"<strong>Suba documentos importantes</strong>, como informes de clientes y "
-"normativas, directamente en la carpeta de proyecto específica, accesible a "
-"través del botón inteligente en la página del proyecto o en la aplicación "
-"<strong>Documentos</strong>."
+"<strong>Sube documentos clave</strong>, como informes de clientes y "
+"directrices normativas, directamente en la carpeta específica del proyecto, "
+"accesible mediante el botón inteligente en la página del proyecto o en la "
+"aplicación <strong>Documentos</strong>."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
 msgid ""
-"Access specialized knowledge and innovative practices that enhance your "
-"understanding and effectiveness in environmental stewardship"
+"A Discovery Call is a broad, 30-minute introductory consultation where we "
+"assess your overall compliance needs, audit readiness (such as ISO 14001), "
+"and Scope 1–3 reporting goals."
 msgstr ""
-"Acceda a conocimiento especializado y prácticas innovadoras que mejorarán su "
-"entiendo y eficacia en la gestión medioambiental."
+"Una llamada de descubrimiento es una consulta introductoria amplia de 30 "
+"minutos en la que evaluamos tus necesidades generales de cumplimiento, la "
+"preparación para auditorías (como ISO 14001) y tus objetivos de informes de "
+"alcance 1–3."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"A Fleet Emissions Strategy Planning session is a specialized 45–60 minute "
+"deep dive dedicated to logistics, fleet decarbonization, fuel-switch "
+"roadmaps, and commercial transport emissions reduction."
+msgstr ""
+"Una sesión de planificación de estrategia de emisiones de flotas es un "
+"análisis en profundidad de 45–60 minutos dedicado a la logística, la "
+"descarbonización de flotas, las hojas de ruta de cambio de combustible y la "
+"reducción de emisiones del transporte comercial."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -304,19 +824,24 @@ msgid ""
 "Access the Timesheet app via the <strong>smart button</strong> on the "
 "project page to view timesheets related to the project or a specific task."
 msgstr ""
-"Acceda a la aplicación Partes de horas a través del <strong>botón "
+"Accede a la aplicación Partes de horas a través del <strong>botón "
 "inteligente</strong> en la página del proyecto para ver los partes de horas "
-"relacionados con el proyecto o una tarea específica."
+"asociados al proyecto o a una tarea concreta."
 
 #. module: environmental_agency
 #: model:sale.order.template.line,name:environmental_agency.sale_order_template_line_5
 msgid "Act"
-msgstr "Tomar medidas"
+msgstr "Actuar"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Act on Your Data"
-msgstr ""
+msgstr "Actúa sobre tus datos"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid "An address must be specified for a map to be embedded"
+msgstr "Debes indicar una dirección para incrustar un mapa"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -324,6 +849,13 @@ msgid ""
 "Analyze <strong>pay gaps, gender parity, across leadership levels, "
 "departments, contract types,...</strong>"
 msgstr ""
+"Analiza <strong>las brechas salariales y la paridad de género en distintos "
+"niveles de liderazgo, departamentos, tipos de contrato, etc.</strong>"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "Answers &amp;amp; Clarifications"
+msgstr "Respuestas &amp;amp; aclaraciones"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -331,11 +863,30 @@ msgid ""
 "Assign factors to your <strong>bill lines</strong> to get emitted emissions "
 "linked to each purchase."
 msgstr ""
+"Asigna factores a las <strong>líneas de factura</strong> para obtener las "
+"emisiones generadas vinculadas a cada compra."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Assign tasks and monitor progress to improve impacts."
+msgstr "Asigna tareas y supervisa el progreso para mejorar los impactos."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Audit-ready frameworks aligned with global investor and legislative "
+"standards."
 msgstr ""
+"Marcos listos para auditoría alineados con los estándares legislativos y de "
+"inversores globales."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Automated site audits and ISO 14001 readiness built for modern industry."
+msgstr ""
+"Auditorías de planta automatizadas y preparación para ISO 14001 pensadas "
+"para la industria moderna."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -343,19 +894,9 @@ msgid "Basics"
 msgstr "Básicos"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3088
-msgid "Book a Demo"
-msgstr "Reservar una demostración"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Book a demo"
-msgstr "Reservar una demostración"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Build&amp;nbsp;"
-msgstr "Construya&amp;nbsp;"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.header_call_to_action
+msgid "Book a Call"
+msgstr "Reservar una llamada"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -369,6 +910,7 @@ msgstr ""
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_6_product_template
 #: model:project.project,name:environmental_agency.project_project_2
+#: model:sale.order.template,name:environmental_agency.sale_order_template_1
 msgid "Carbon Footprint"
 msgstr "Huella de carbono"
 
@@ -378,29 +920,52 @@ msgid "Carbon Footprint Structure Template.docx"
 msgstr "Plantilla de estructura de huella de carbono.docx"
 
 #. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Centralized storage of historical assessments, raw calculation "
+"methodologies, and chain-of-custody logs ready for immediate third-party "
+"verification."
+msgstr ""
+"Almacenamiento centralizado de evaluaciones históricas, metodologías de "
+"cálculo en bruto y registros de cadena de custodia listos para verificación "
+"inmediata por terceros."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Circular economy models designed to lower waste and boost operational ROI."
+msgstr ""
+"Modelos de economía circular diseñados para reducir residuos e impulsar el "
+"ROI operativo."
+
+#. module: environmental_agency
 #: model:crm.tag,name:environmental_agency.crm_tag_5
 msgid "City"
 msgstr "Ciudad"
 
 #. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Client facilities passing regulatory inspections and ISO 14001 certification "
+"audits on the first attempt."
+msgstr ""
+"Instalaciones de clientes que superan las inspecciones reglamentarias y las "
+"auditorías de certificación ISO 14001 en el primer intento."
+
+#. module: environmental_agency
 #: model:sale.order.template.line,name:environmental_agency.sale_order_template_line_4
 msgid "Collect & Measure"
-msgstr "Recopilar y evaluar"
+msgstr "Recopilar y medir"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Collect <strong>Carbon Footprint</strong>"
-msgstr ""
+msgstr "Recopila tu <strong>huella de carbono</strong>"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Committed to a Greener Future"
-msgstr "Comprometidos con un futuro más verde"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Community Engagement"
-msgstr "Participación de la comunidad"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Comprehensive<br/>Environmental Solutions"
+msgstr "Soluciones medioambientales<br/>integrales"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -408,6 +973,8 @@ msgid ""
 "Configure employee data (gender, wage, department, contract type, "
 "location,...)"
 msgstr ""
+"Configura los datos de los empleados (sexo, salario, departamento, tipo de "
+"contrato, ubicación, etc.)"
 
 #. module: environmental_agency
 #: model:crm.tag,name:environmental_agency.crm_tag_1
@@ -415,21 +982,20 @@ msgid "Construction"
 msgstr "Construcción"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid "Contact us"
-msgstr "Contáctenos"
+#: model:website.page,name:environmental_agency.page_contactus
+msgid "Contact Us"
+msgstr "Contacta con nosotros"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"Contact us about anything related to our company or services.<br/>\n"
-"                                    We'll do our best to get back to you as "
-"soon as possible."
+"Continuous scanning of regional environmental legislation, ISO framework "
+"revisions, and permitting updates to prevent regulatory blind spots before "
+"audits occur."
 msgstr ""
-"Contáctenos sobre cualquier cosa relacionada con nuestra empresa o servicios."
-"<br/>\n"
-"                                    Haremos todo lo posible por responderle "
-"a la brevedad."
+"Supervisión continua de la legislación medioambiental regional, las "
+"revisiones de marcos ISO y las actualizaciones de permisos para evitar "
+"puntos ciegos normativos antes de que se produzcan las auditorías."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -438,16 +1004,18 @@ msgid ""
 "the<strong>Project App </strong>or open the existing one linked to the "
 "confirmed quotation."
 msgstr ""
-"Crea un nuevo proyecto (por ejemplo, «Cliente X - Informes ASG») en la "
-"aplicación <strong>Proyectos</strong> o abre el proyecto existente vinculado "
-"al presupuesto confirmado."
+"Crea un nuevo proyecto (p. ej., «Cliente X – Informes ASG») en la aplicación "
+"<strong>Proyectos</strong> o abre el proyecto existente vinculado al "
+"presupuesto confirmado."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid ""
-"Create assignation rule on Emisison fcator to automate the emisison factor "
+"Create assignation rule on Emission factor to automate the emission factor "
 "assignation."
 msgstr ""
+"Crea una regla de asignación en el factor de emisión para automatizar la "
+"asignación del factor de emisión."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -464,12 +1032,12 @@ msgstr ""
 #. module: environmental_agency
 #: model:hr.job,name:environmental_agency.hr_job_2
 msgid "Customer Success Manager"
-msgstr ""
+msgstr "Gestor/a de éxito del cliente"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Customized Solutions"
-msgstr "Soluciones personalizadas"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Data-First Approach"
+msgstr "Enfoque basado en los datos"
 
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_7_product_template
@@ -484,25 +1052,35 @@ msgid ""
 "sustainability standards and environmental principles using the "
 "<strong><font style=\"color: rgb(113, 75, 103);\">Sign App</font></strong>."
 msgstr ""
-"Registre digitalmente los acuerdos de los clientes y socios de cumplir con "
-"los estándares de sostenibilidad y los principios medioambientales con la "
-"ayuda de la aplicación <strong><font style=\"color: rgb(113, 75, 103);"
-"\">Firma electrónica</font></strong>."
+"Registra digitalmente los compromisos de clientes y socios para cumplir con "
+"los estándares de sostenibilidad y los principios medioambientales usando la "
+"aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Firma "
+"electrónica</font></strong>."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Direct integration with fleet telematics, facility energy feeds, and vendor "
+"ERP pipelines to eliminate estimation errors in carbon accounting."
+msgstr ""
+"Integración directa con telemática de flotas, fuentes energéticas de las "
+"instalaciones y flujos ERP de proveedores para eliminar errores de "
+"estimación en la contabilidad de carbono."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Discover more about Odoo by diving into our"
-msgstr "Descubra más sobre Odoo en nuestra"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Discover our<br/>main three benefits"
-msgstr "Descubra<br/>nuestros tres beneficios principales"
+msgstr "Descubre más sobre Odoo en nuestra"
 
 #. module: environmental_agency
 #: model:appointment.type,name:environmental_agency.appointment_type_2
 msgid "Discovery Call"
-msgstr "Llamada de preparación"
+msgstr "Llamada de descubrimiento"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "Do you handle urgent compliance notices?"
+msgstr "¿Gestionas avisos urgentes de cumplimiento?"
 
 #. module: environmental_agency
 #: model:project.task.type,name:environmental_agency.project_task_type_11
@@ -515,17 +1093,14 @@ msgid ""
 "Download the relevant <strong>Emission Factors Database</strong> (e.g., "
 "ADEME for companies in France)."
 msgstr ""
+"Descarga la <strong>base de datos de factores de emisión</strong> "
+"correspondiente (p. ej., ADEME para empresas en Francia)."
 
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_5_product_template
 #: model:project.project,name:environmental_agency.project_project_5
 msgid "ESG Reporting"
 msgstr "Informes ASG"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Eco-Friendly Materials"
-msgstr "Materiales ecológicos"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_231
@@ -535,7 +1110,7 @@ msgstr "Electricidad"
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_232
 msgid "Electricity power mix"
-msgstr ""
+msgstr "Mix energético eléctrico"
 
 #. module: environmental_agency
 #: model:hr.department,name:environmental_agency.hr_department_2
@@ -543,23 +1118,11 @@ msgid "Employees"
 msgstr "Empleados"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid ""
-"Empower your business with tailored solutions for sustainability. Simplify "
-"compliance and eco-friendly practices, creating impact while securing a "
-"greener future.<br/>"
-msgstr ""
-"Potencie su empresa con soluciones de sostenibilidad a medida. Simplifique "
-"el cumplimiento de las normativas y las prácticas respetuosas con el medio "
-"ambiente, tenga un impacto positivo en el medio ambiente y asegure al mismo "
-"tiempo un futuro más ecológico.<br/>"
-
-#. module: environmental_agency
 #: model_terms:product.template,description:environmental_agency.product_product_3_product_template
 msgid ""
 "Enabling you to create your own sustainable energy strategies and roadmaps"
 msgstr ""
-"Permite crear sus propias estrategias y planes de acción de energía "
+"Te permite crear tus propias estrategias y hojas de ruta de energía "
 "sostenible"
 
 #. module: environmental_agency
@@ -567,23 +1130,34 @@ msgstr ""
 msgid ""
 "Enabling you to take action on climate change and the energy transition."
 msgstr ""
-"Permite tomar medidas sobre el cambio climático y la transición energética."
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Energy Efficiency"
-msgstr "Eficiencia energética"
+"Te permite actuar frente al cambio climático y la transición energética."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Ensure accurate invoicing and productivity tracking."
-msgstr ""
-"Garantice una facturación precisa y un seguimiento de la productividad."
+msgstr "Garantiza una facturación precisa y un seguimiento de la productividad."
 
 #. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Enterprise-Grade<br/>Environmental Governance"
+msgstr "Gobernanza medioambiental<br/>de nivel empresarial"
+
+#. module: environmental_agency
+#: model:ir.module.module,shortdesc:base.module_environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Environmental Agency"
 msgstr "Agencia de protección del medio ambiente"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Every recommendation we make is grounded in verifiable environmental data "
+"and rigorous testing—ensuring your reports stand up to investor and "
+"regulatory scrutiny."
+msgstr ""
+"Cada recomendación que hacemos se basa en datos medioambientales "
+"verificables y pruebas rigurosas, garantizando que tus informes resistan el "
+"escrutinio normativo y de los inversores."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -592,51 +1166,71 @@ msgid ""
 "product, every time you buy an office chair, the correct emissions will be "
 "calculated automatically."
 msgstr ""
+"Ejemplo: si asignas el factor de emisión «Silla de madera» al producto «"
+"Silla de oficina», cada vez que compres una silla de oficina se calcularán "
+"automáticamente las emisiones correspondientes."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Exclusive Insights"
-msgstr "Ideas exclusivas"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Financial and ecological impact forecasting to simulate capital upgrades, "
+"fleet fuel shifts, and efficiency investments before capital deployment."
+msgstr ""
+"Previsión de impacto financiero y ecológico para simular mejoras de capital, "
+"cambios de combustible en la flota e inversiones en eficiencia antes de "
+"comprometer capital."
 
 #. module: environmental_agency
 #: model:appointment.type,name:environmental_agency.appointment_type_3
 msgid "Fleet Emissions Strategy Planning"
-msgstr "Planificación de la estrategia de emisiones de la flota"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
-msgid "Follow us"
-msgstr "Síguenos"
+msgstr "Planificación de la estrategia de emisiones de flotas"
 
 #. module: environmental_agency
 #: model:crm.tag,name:environmental_agency.crm_tag_2
 msgid "Food"
-msgstr "Alimentos"
+msgstr "Alimentación"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_55
 msgid "Fuels"
-msgstr ""
+msgstr "Combustibles"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_82
 msgid "Furniture"
-msgstr "Muebles"
+msgstr "Mobiliario"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Generate your <strong>annual carbon footprint</strong> report."
-msgstr ""
+msgstr "Genera tu informe de <strong>huella de carbono anual</strong>."
 
 #. module: environmental_agency
 #: model_terms:product.template,description:environmental_agency.product_product_5_product_template
 msgid "Guide you throughout your ESG reporting journey."
-msgstr "Guía para crear y analizar los informes ASG."
+msgstr "Te guía a lo largo de todo el proceso de informes ASG."
+
+#. module: environmental_agency
+#: model:website.page,name:environmental_agency.page_home
+msgid "Home"
+msgstr "Inicio"
 
 #. module: environmental_agency
 #: model:crm.tag,name:environmental_agency.crm_tag_4
 msgid "Hotel"
 msgstr "Hotel"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "How fast do audits start?"
+msgstr "¿Qué rapidez tienen los inicios de auditoría?"
 
 #. module: environmental_agency
 #: model:project.task.type,name:environmental_agency.project_task_type_10
@@ -662,23 +1256,23 @@ msgid ""
 "good for the planet—it’s a smart business move. <strong>Book your free "
 "consultation today and start driving toward a cleaner future!</strong>"
 msgstr ""
-"¿Su flota consume <strong>demasiado combustible y produce muchas emisiones</"
-"strong>? ¡Podemos cambiarlo! En nuestra <strong>reunión para planificar las "
-"emisiones de la flota</strong>, analizaremos estrategias para "
-"<strong>reducir los costes de combustible, reducir las emisiones de CO2 y "
-"cambiar a alternativas más ecológicas</strong>, todo ello sin interrumpir "
-"sus operaciones. Ya sea para <strong>optimizar sus rutas, integrar vehículos "
-"eléctricos u obtener certificaciones de sostenibilidad</strong>, nuestro "
-"equipo de expertos elaborará un plan estratégico <strong>práctico y "
-"rentable</strong> para su flota. La sostenibilidad no solo es buena para el "
-"planeta, sino que también es una decisión empresarial inteligente. "
-"<strong>Reserve hoy mismo su consulta gratuita y emprenda el camino hacia un "
-"futuro más limpio.</strong>"
+"¿Tu flota te <strong>cuesta más de lo que debería</strong> en combustible y "
+"emisiones? ¡Cambiémoslo! En nuestra <strong>reunión de planificación de "
+"emisiones de flotas</strong>, exploraremos estrategias para <strong>reducir "
+"los costes de combustible, disminuir las emisiones de carbono y avanzar "
+"hacia alternativas más verdes</strong>, todo ello manteniendo tus "
+"operaciones sin interrupciones. Tanto si buscas <strong>optimizar rutas, "
+"integrar vehículos eléctricos u obtener certificaciones de sostenibilidad</"
+"strong>, nuestro equipo experto diseñará una hoja de ruta <strong>práctica y "
+"rentable</strong> para tu flota. La sostenibilidad no solo es buena para el "
+"planeta, sino que es una decisión de negocio inteligente. <strong>Reserva "
+"hoy tu consulta gratuita y empieza a conducir hacia un futuro más limpio.</"
+"strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Let's get started to see the change you want to see in the world! 🌍"
-msgstr "¡Empecemos a ser el cambio que queremos ver en el mundo! 🌍"
+msgstr "¡Empecemos a impulsar el cambio que quieres ver en el mundo! 🌍"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -686,14 +1280,20 @@ msgid ""
 "Link timesheets to invoices in the <strong>Sales App</strong>, generate the "
 "invoice based on recorded time, and send it to the client."
 msgstr ""
-"Vincule los partes de horas con las facturas en la aplicación "
-"<strong>Ventas</strong>, cree la factura según el tiempo registrado y "
-"envíela al cliente."
+"Vincula los partes de horas a las facturas en la aplicación <strong>Ventas</"
+"strong>, genera la factura según el tiempo registrado y envíala al cliente."
 
 #. module: environmental_agency
-#: model:ir.actions.server,name:environmental_agency.ir_cron_load_ademe_data_ir_actions_server
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: environmental_agency
+#: model:ir.actions.server,name:environmental_agency.load_ademe_data_server_action
 msgid "Load ADEME Data"
-msgstr ""
+msgstr "Cargar datos de ADEME"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -702,15 +1302,15 @@ msgid ""
 "to<strong> track the progress of each lead</strong> (e.g., New → Internal "
 "Analysis → Qualified → Proposal → Won)."
 msgstr ""
-"Registre las reuniones, llamadas y correos electrónicos directamente en el "
-"CRM. Utilice el flujo para <strong>hacer seguimiento del progreso de cada "
-"lead</strong> (por ejemplo, Nuevo → Análisis interno → Cualificado → Oferta "
-"→ Ganado)."
+"Registra reuniones, llamadas y correos electrónicos directamente en el CRM. "
+"Usa el flujo para <strong>hacer seguimiento del progreso de cada lead</"
+"strong> (p. ej., Nuevo → Análisis interno → Cualificado → Propuesta → Ganado)"
+"."
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_233
 msgid "Mainland France"
-msgstr ""
+msgstr "Francia metropolitana"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -719,42 +1319,58 @@ msgid ""
 "reports using the <strong><font style=\"color: rgb(113, 75, 103);"
 "\">Accounting App</font></strong> for seamless financial management."
 msgstr ""
-"Gestione los honorarios de consultoría, realice un seguimiento de los gastos "
-"de los proyectos y elabore informes financieros con la aplicación "
-"<strong><font style=\"color: rgb(113, 75, 103);\">Contabilidad</font></"
-"strong> para una gestión financiera perfecta."
+"Gestiona los honorarios de consultoría, haz seguimiento de los gastos del "
+"proyecto y genera informes financieros con la aplicación <strong><font "
+"style=\"color: rgb(113, 75, 103);\">Contabilidad</font></strong> para lograr "
+"una gestión financiera fluida."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Manually add a new line to register time on specific tasks if needed."
 msgstr ""
-"Añada manualmente una nueva línea para registrar el tiempo en tareas "
-"específicas si es necesario."
+"Añade manualmente una línea nueva para registrar el tiempo en tareas "
+"concretas si hace falta."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+msgid "Map"
+msgstr "Mapa"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_234
 msgid "Mean"
-msgstr ""
+msgstr "Media"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Measurable Ecological Progress"
+msgstr "Progreso ecológico medible"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Measure <strong>Social Impacts</strong>"
-msgstr ""
+msgstr "Mide los <strong>impactos sociales</strong>"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Measure the impact of each project and prioritize effectively. 🌳"
-msgstr "Evalúe la sostenibilidad de cada proyecto y establezca prioridades. 🌳"
+msgstr "Mide el impacto de cada proyecto y prioriza con eficacia. 🌳"
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid "My Company"
-msgstr "Mi Compañía"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"No generic templates. We build custom sustainability and carbon-reduction "
+"roadmaps aligned specifically with your industry, budget, and growth "
+"timeline."
+msgstr ""
+"Sin plantillas genéricas. Creamos hojas de ruta de sostenibilidad y "
+"reducción de carbono a medida, alineadas específicamente con tu sector, "
+"presupuesto y calendario de crecimiento."
 
 #. module: environmental_agency
 #: model:crm.stage,name:environmental_agency.crm_stage_6
 msgid "Not enough climate impact"
-msgstr "Impacto medioambiental insuficiente"
+msgstr "Impacto climático insuficiente"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -762,8 +1378,8 @@ msgid ""
 "Odoo is entirely integrated into an App. Download it to turn your phone into "
 "a tool to manage your entire workflow."
 msgstr ""
-"Odoo está totalmente integrado en una aplicación. Descárguela y gestione "
-"todo su flujo de trabajo desde su móvil."
+"Odoo está totalmente integrado en una aplicación. Descárgala y convierte tu "
+"teléfono en una herramienta para gestionar todo tu flujo de trabajo."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -771,7 +1387,7 @@ msgid ""
 "Odoo offers endless customization possibilities for your environmental "
 "agency:"
 msgstr ""
-"Odoo ofrece infinitas posibilidades de personalización para su agencia de "
+"Odoo ofrece infinitas posibilidades de personalización para tu agencia de "
 "protección del medio ambiente:"
 
 #. module: environmental_agency
@@ -781,14 +1397,14 @@ msgid ""
 "package. Feel free to add new apps, delete/modify demo data, and test "
 "everything around!"
 msgstr ""
-"Este solo es un resumen de las funciones incluidas en este paquete. Añada "
-"nuevas aplicaciones, elimine o modifique los datos de demostración y pruebe "
-"todas las funciones."
+"Esto es solo un resumen de las funcionalidades incluidas en este paquete. "
+"Añade nuevas aplicaciones, elimina o modifica los datos de demostración y "
+"prueba todas las funcionalidades."
 
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_8_product_template
 msgid "Office Chairs"
-msgstr ""
+msgstr "Sillas de oficina"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -797,14 +1413,23 @@ msgid ""
 "strong> offering services like strategy consulting, carbon footprint "
 "assessments, or ESG reporting."
 msgstr ""
-"En cuanto un lead muestre interés, crea <strong>un presupuesto en la "
-"aplicación Ventas</strong> y ofrece servicios como consultoría estratégica, "
-"evaluaciones de la huella de carbono o informes ASG."
+"En cuanto un lead muestre interés, genera <strong>un presupuesto en la "
+"aplicación Ventas</strong> ofreciendo servicios como consultoría "
+"estratégica, evaluaciones de huella de carbono o informes ASG."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Ongoing Support"
-msgstr "Soporte continuo"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"Once an initial Discovery Call is completed and facility data is reviewed, "
+"preliminary audit scoping begins within 48 to 72 hours. Full on-site "
+"assessments are typically scheduled within 1 to 2 weeks, depending on the "
+"scale and location of your facilities."
+msgstr ""
+"Una vez completada una llamada de descubrimiento inicial y revisados los "
+"datos de las instalaciones, la definición del alcance preliminar de la "
+"auditoría comienza en un plazo de 48 a 72 horas. Las evaluaciones in situ "
+"completas suelen programarse en un plazo de 1 a 2 semanas, según la escala y "
+"la ubicación de tus instalaciones."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -812,7 +1437,7 @@ msgid ""
 "Open the <strong>Appointment App</strong> and configure available slots for "
 "demos."
 msgstr ""
-"Abra la aplicación <strong>Citas</strong> y configure los espacios "
+"Abre la aplicación <strong>Citas</strong> y configura las franjas "
 "disponibles para las demostraciones."
 
 #. module: environmental_agency
@@ -821,19 +1446,19 @@ msgid ""
 "Open the <strong>CRM App</strong>, create a new lead for an organization "
 "interested in sustainability services, and assign the lead to a team member."
 msgstr ""
-"Abra la aplicación <strong>CRM</strong>, cree un nuevo lead para una "
-"organización interesada en servicios de sostenibilidad y asígnelo a un "
+"Abre la aplicación <strong>CRM</strong>, crea un nuevo lead para una "
+"organización interesada en servicios de sostenibilidad y asígnaselo a un "
 "miembro del equipo."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Open the <strong>Timesheet app.</strong>"
-msgstr "Abra la aplicación <strong>Partes de horas.</strong>"
+msgstr "Abre la aplicación <strong>Partes de horas.</strong>"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_148
 msgid "Organiques"
-msgstr ""
+msgstr "Orgánicos"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -842,10 +1467,10 @@ msgid ""
 "through the <strong><font style=\"color: rgb(113, 75, 103);\">Event App</"
 "font></strong> to raise awareness and promote environmental initiatives."
 msgstr ""
-"Organice talleres, conferencias y cursos de formación sobre sostenibilidad a "
-"través de la aplicación <strong><font style=\"color: rgb(113, 75, 103);"
-"\">Eventos</font></strong> generar conciencia sobre el medio ambiente y para "
-"promover iniciativas."
+"Organiza talleres, conferencias y sesiones formativas sobre sostenibilidad a "
+"través de la aplicación <strong><font style=\"color: rgb(113, 75, 103);\">"
+"Eventos</font></strong> para concienciar y promover iniciativas "
+"medioambientales."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -853,39 +1478,29 @@ msgid ""
 "Organize tasks by Milestones and assign specific dates to key stages in the "
 "case."
 msgstr ""
-"Organice las tareas por hitos y asigne fechas específicas a las etapas clave "
+"Organiza las tareas por hitos y asigna fechas concretas a las etapas clave "
 "del caso."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"Our commitment to the environment includes using eco-friendly materials in "
-"our products and services, ensuring minimal impact on the planet while "
-"maintaining high quality."
+"Our team of specialists is ready to help your enterprise navigate complex "
+"regulations and reach your sustainability goals."
 msgstr ""
-"Nuestro compromiso con el ambiente incluye el uso de materiales amigables "
-"con el medio ambiente en nuestros productos y servicios, para asegurarnos "
-"que el impacto en el planeta será mínimo sin perder de vista la calidad."
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid ""
-"Our team provides continuous assistance and expertise, ensuring you receive "
-"guidance and support throughout your environmental initiatives."
-msgstr ""
-"Nuestro equipo proporciona asistencia y experiencia continuas, garantizando "
-"que reciba orientación y apoyo a lo largo de sus iniciativas "
-"medioambientales."
+"Nuestro equipo de especialistas está listo para ayudar a tu empresa a "
+"navegar por normativas complejas y alcanzar tus objetivos de sostenibilidad."
 
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_9_product_template
 msgid "Paper"
-msgstr ""
+msgstr "Papel"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_181
 msgid "Paper, cardboard"
-msgstr ""
+msgstr "Papel, cartón"
 
 #. module: environmental_agency
 #: model:sale.order.template.line,name:environmental_agency.sale_order_template_line_3
@@ -893,9 +1508,14 @@ msgid ""
 "Please note that these amounts are indicative and that the actual time spent "
 "will be strictly monitored, reported and invoiced if necessary."
 msgstr ""
-"Tenga en cuenta que estas cantidades son indicativas y que el tiempo "
-"realmente dedicado se supervisa, se notifica y, en su caso, se factura de "
-"forma estricta."
+"Ten en cuenta que estos importes son orientativos y que el tiempo realmente "
+"dedicado se supervisará, se notificará y, si procede, se facturará de forma "
+"estricta."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Proactive Risk Mitigation"
+msgstr "Mitigación proactiva de riesgos"
 
 #. module: environmental_agency
 #: model:project.project.stage,name:environmental_agency.project_project_stage_5
@@ -906,12 +1526,12 @@ msgstr "Plantillas de proyectos"
 #: model:product.template,name:environmental_agency.product_product_3_product_template
 #: model:project.project,name:environmental_agency.project_project_3
 msgid "Prospective Studies"
-msgstr "Investigación prospectiva"
+msgstr "Estudios prospectivos"
 
 #. module: environmental_agency
 #: model:esg.emission.source,name:environmental_agency.esg_emission_source_23
 msgid "Purchase of goods"
-msgstr ""
+msgstr "Compra de bienes"
 
 #. module: environmental_agency
 #: model_terms:appointment.type,message_intro:environmental_agency.appointment_type_2
@@ -926,24 +1546,70 @@ msgid ""
 "sustainability <strong>simple, practical, and profitable</strong>. Let’s "
 "explore how we can help your business thrive while protecting the planet."
 msgstr ""
-"¿Está preparado para hacer que su empresa sea más ecológica, eficiente y "
-"sostenible? ¡Reserve una <strong>llamada preliminar</strong> con nuestra "
-"agencia de protección del medio ambiente! Ayudamos a las empresas a "
-"<strong>reducir costes, disminuir residuos y alcanzar objetivos de "
-"sostenibilidad</strong>, ya sea mediante la <strong>neutralidad climática, "
-"por recudir el consumo de plástico u obtener certificaciones "
-"medioambientales</strong>. Los consumidores y las autoridades exigen "
-"procesos operativos más respetuosos con el medio ambiente. "
-"<strong>Anticípese al futuro</strong> y mejore al mismo tiempo su imagen de "
-"marca y sus beneficios. Nuestras estrategias a medida hacen que la "
+"¿Listo para hacer que tu empresa sea más ecológica, eficiente y sostenible? ¡"
+"Reserva una <strong>llamada de descubrimiento</strong> con nuestra agencia "
+"de protección del medio ambiente! Ayudamos a las empresas a <strong>reducir "
+"costes, disminuir residuos y alcanzar objetivos de sostenibilidad</strong>, "
+"ya sea logrando la <strong>neutralidad de carbono, minimizando el uso de "
+"plástico u obteniendo certificaciones ecológicas</strong>. Los consumidores "
+"y los reguladores exigen operaciones más respetuosas con el medio ambiente: "
+"<strong>mantente a la vanguardia</strong> mientras mejoras tu imagen de "
+"marca y tu rentabilidad. Nuestras estrategias a medida hacen que la "
 "sostenibilidad sea <strong>sencilla, práctica y rentable</strong>. "
-"Permítanos descubrir cómo podemos ayudar a su empresa a alcanzar el éxito y, "
-"al mismo tiempo, proteger el planeta."
+"Descubramos cómo podemos ayudar a tu negocio a prosperar protegiendo el "
+"planeta."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Real-time Scope 1, 2, and 3 emissions accounting across your entire business."
+msgstr ""
+"Contabilidad de emisiones de alcance 1, 2 y 3 en tiempo real en toda tu "
+"empresa."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Request a Consultation"
+msgstr "Solicitar una consulta"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Rigorous site evaluations conducted across energy, manufacturing, and "
+"municipal sectors."
+msgstr ""
+"Evaluaciones rigurosas de instalaciones realizadas en los sectores "
+"energético, manufacturero y municipal."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Rue des Bourlottes 9<br/>\n"
+"                                            1367 Ramillies<br/>\n"
+"                                            Belgium"
+msgstr ""
+"Rue des Bourlottes 9<br/>\n"
+"                                            1367 Ramillies<br/>\n"
+"                                            Bélgica"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"Rue des Bourlottes 9<br/>\n"
+"                                        1367 Ramillies<br/>\n"
+"                                        Belgium"
+msgstr ""
+"Rue des Bourlottes 9<br/>\n"
+"                                        1367 Ramillies<br/>\n"
+"                                        Bélgica"
 
 #. module: environmental_agency
 #: model:hr.job,name:environmental_agency.hr_job_1
 msgid "Sales Manager"
-msgstr "Gerente de ventas"
+msgstr "Responsable de ventas"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -956,9 +1622,9 @@ msgid ""
 "Set up automated <strong>email confirmations and reminders</strong> to "
 "ensure clients are notified of their booked demo and any changes."
 msgstr ""
-"Configure <strong>confirmaciones por correo electrónico y recordatorios "
-"automatizados</strong> para asegurarse de que los clientes estén al tanto de "
-"las demostraciones reservadas y de cualquier cambio."
+"Configura <strong>confirmaciones y recordatorios por correo electrónico "
+"automatizados</strong> para asegurarte de que los clientes reciban aviso de "
+"la demostración reservada y de cualquier cambio."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -966,9 +1632,9 @@ msgid ""
 "Set up different appointment types (e.g., \"Discovery Call\" and \"Advanced "
 "ESG Strategy Demo\") to meet the specific needs of your clients."
 msgstr ""
-"Establezca diferentes tipos de citas (por ejemplo, “Llamada preliminar” y "
-"“Demostración de una estrategia ESG ampliada”) para satisfacer las "
-"necesidades específicas de sus clientes."
+"Configura distintos tipos de citas (p. ej., «Llamada de descubrimiento» y «"
+"Demostración avanzada de estrategia ASG») para adaptarte a las necesidades "
+"concretas de tus clientes."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -976,25 +1642,33 @@ msgid ""
 "Share a booking link on your website (via the <strong>Website App</strong>) "
 "so clients can schedule a demo at their convenience."
 msgstr ""
-"Comparte un enlace de reserva en su sitio web (a través de la aplicación "
-"<strong>Sitio web</strong>) para que los clientes puedan reservar una "
-"demostración cuando lo deseen."
+"Comparte un enlace de reserva en tu sitio web (a través de la aplicación "
+"<strong>Sitio web</strong>) para que los clientes puedan programar una "
+"demostración cuando les convenga."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Simplify client engagement with the Appointment App."
-msgstr "Facilite la fidelización de clientes con la aplicación Citas."
+msgstr ""
+"Simplifica la interacción con los clientes mediante la aplicación Citas."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Start Acting"
-msgstr "Empezar tomar medidas"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Social Media"
+msgstr "Redes sociales"
+
+#. module: environmental_agency
+#: model:ir.actions.server,name:environmental_agency.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia blanda"
 
 #. module: environmental_agency
 #: model:product.template,name:environmental_agency.product_product_4_product_template
 #: model:project.project,name:environmental_agency.project_project_4
 msgid "Strategy Consulting"
-msgstr "Consultoría de estrategia"
+msgstr "Consultoría estratégica"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1002,18 +1676,13 @@ msgid ""
 "Structure your work efficiently with <strong>Project &amp; Documents Apps</"
 "strong>."
 msgstr ""
-"Estructure su trabajo de forma eficiente con las aplicaciones "
-"<strong>Proyectos y Documentos</strong>."
+"Estructura tu trabajo de forma eficiente con las aplicaciones <strong>"
+"Proyecto y Documentos</strong>."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3085
-msgid "Submit"
-msgstr "Enviar"
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Sustainable Practices"
-msgstr "Prácticas sostenibles"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "Tailored Strategic Roadmaps"
+msgstr "Hojas de ruta estratégicas a medida"
 
 #. module: environmental_agency
 #: model:project.project,label_tasks:environmental_agency.project_project_2
@@ -1040,8 +1709,8 @@ msgid ""
 "strong> helps you manage client interactions and track potential leads."
 msgstr ""
 "La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">CRM</font></"
-"strong> le ayuda a gestionar las interacciones con los clientes y a hacer "
-"seguimiento de los clientes potenciales."
+"strong> te ayuda a gestionar las interacciones con los clientes y a hacer "
+"seguimiento de los leads potenciales."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1049,6 +1718,9 @@ msgid ""
 "The <strong><font style=\"color: rgb(113, 75, 103);\">ESG App</font></"
 "strong> tracks Environment, Social and Governance company's impacts."
 msgstr ""
+"La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">ASG</font></"
+"strong> realiza el seguimiento de los impactos medioambientales, sociales y "
+"de gobernanza de la empresa."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1057,9 +1729,9 @@ msgid ""
 "Documents App</font></strong> organizes your projects and centralizes key "
 "documents."
 msgstr ""
-"En las aplicaciones <strong><font style=\"color: rgb(113, 75, 103);"
-"\">Proyectos y Documentos</font></strong>, se organizan sus proyectos y se "
-"centralizan documentos importantes."
+"La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Proyecto y "
+"Documentos</font></strong> organiza tus proyectos y centraliza los "
+"documentos clave."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1067,8 +1739,8 @@ msgid ""
 "The <strong><font style=\"color: rgb(113, 75, 103);\">Sales App</font></"
 "strong> streamlines quotations and contract management."
 msgstr ""
-"En la aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Ventas</"
-"font></strong> se organiza la gestión de presupuestos y contratos."
+"La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Ventas</font>"
+"</strong> agiliza la gestión de presupuestos y contratos."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1076,9 +1748,9 @@ msgid ""
 "The <strong><font style=\"color: rgb(113, 75, 103);\">Timesheet App</font></"
 "strong> tracks time spent on impactful projects and billable hours."
 msgstr ""
-"En la aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Partes de "
-"horas</font></strong> se registra el tiempo dedicado a proyectos sostenibles "
-"y las horas facturables."
+"La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Partes de "
+"horas</font></strong> registra el tiempo dedicado a proyectos con impacto y "
+"las horas facturables."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1086,24 +1758,8 @@ msgid ""
 "The <strong><font style=\"color: rgb(113, 75, 103);\">Website App</font></"
 "strong> showcases your environmental services and expertise."
 msgstr ""
-"En la aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Sitio "
-"web</font></strong> se presentan sus servicios medioambientales y sus "
-"conocimientos especializados."
-
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid ""
-"The Corporate Sustainability Reporting Directive (CSRD) has been adopted "
-"into EU law, making sustainability reporting mandatory for certain "
-"companies. Stay ahead by preparing your environmental impact reports now. "
-"Contact us to ensure your compliance with ease!"
-msgstr ""
-"La Directiva sobre sobre información corporativa en materia de "
-"sostenibilidad (Corporate Sustainability Reporting Directive, CSRD) ha sido "
-"incorporada al derecho de la UE y hace obligatoria la presentación de "
-"informes de sostenibilidad para determinadas empresas. Elabore ahora sus "
-"informes sobre el impacto medioambiental. Póngase en contacto con nosotros "
-"para asegurarse de que cumple con las normas sin problemas."
+"La aplicación <strong><font style=\"color: rgb(113, 75, 103);\">Sitio web</"
+"font></strong> muestra tus servicios medioambientales y tu experiencia."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1115,25 +1771,24 @@ msgid ""
 "organizations in reducing their environmental impact, it enhances overall "
 "efficiency and decision-making."
 msgstr ""
-"Se ha concebido este paquete para ayudar a las agencia de protección del "
-"medio ambiente y a las empresas de consultoría a optimizar sus procesos "
-"operativos, gestionar proyectos y evaluar el impacto medioambiental de forma "
-"clara y fiable. Ya sea para realizar análisis de la huella de carbono, "
-"desarrollar estrategias de sostenibilidad o ayudar a las organizaciones a "
-"reducir su impacto medioambiental, mejora la eficiencia general y la toma de "
-"decisiones."
+"Este paquete está diseñado para ayudar a las agencias de protección del "
+"medio ambiente y a las empresas de consultoría a optimizar sus operaciones, "
+"gestionar proyectos y evaluar el impacto medioambiental con claridad y "
+"credibilidad. Ya sea realizando análisis de huella de carbono, elaborando "
+"estrategias de sostenibilidad o guiando a las organizaciones para reducir su "
+"impacto medioambiental, mejora la eficiencia general y la toma de decisiones."
 
 #. module: environmental_agency
 #: model:project.task.type,name:environmental_agency.project_task_type_9
 msgid "To Do"
-msgstr "Pendiente"
+msgstr "Por hacer"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Track potential clients and manage interactions effectively."
 msgstr ""
-"Haga seguimiento de clientes potenciales y gestione las interacciones de "
-"manera eficaz."
+"Haz seguimiento de los clientes potenciales y gestiona las interacciones con "
+"eficacia."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1141,6 +1796,8 @@ msgid ""
 "Track, measure, and act on your company’s Environmental, Social, and "
 "Governance impacts efficiently."
 msgstr ""
+"Registra, mide y actúa sobre los impactos medioambientales, sociales y de "
+"gobernanza de tu empresa de forma eficiente."
 
 #. module: environmental_agency
 #: model:crm.tag,name:environmental_agency.crm_tag_3
@@ -1158,9 +1815,8 @@ msgid ""
 "Use automated follow-ups and plan activities to stay engaged with prospects "
 "and improve conversion rates."
 msgstr ""
-"Utilice acciones de seguimiento automáticas y planifique actividades para "
-"mantenerse en contacto con los clientes potenciales y mejorar las tasas de "
-"conversión."
+"Usa seguimientos automáticos y planifica actividades para mantener el "
+"contacto con los clientes potenciales y mejorar las tasas de conversión."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1168,14 +1824,15 @@ msgid ""
 "Use reporting to analyse time spent on different service categories (e.g., "
 "strategy consulting, carbon footprint calculations)."
 msgstr ""
-"Utilice los informes para analizar el tiempo dedicado a las diferentes "
-"categorías de servicios (por ejemplo, consultoría estratégica, cálculo de la "
-"huella de carbono)."
+"Usa los informes para analizar el tiempo dedicado a las distintas categorías "
+"de servicios (p. ej., consultoría estratégica, cálculos de huella de carbono)"
+"."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Use the <strong>Projects app</strong> to create ESG initiatives."
 msgstr ""
+"Usa la aplicación <strong>Proyectos</strong> para crear iniciativas ASG."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1183,71 +1840,85 @@ msgid ""
 "Use the<strong> timer functionality </strong>to track time spent on a "
 "specific client case."
 msgstr ""
-"Utilice el <strong>temporizador</strong> para registrar el tiempo que ha "
-"dedicado a un proyecto específico."
+"Usa la función de <strong>temporizador</strong> para registrar el tiempo "
+"dedicado a un caso de cliente concreto."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"We actively engage with our community to promote environmental awareness and "
-"participate in local green initiatives, fostering a collective effort toward "
-"a more sustainable future."
+"Verifiable Scope 1, 2, and 3 emissions tracked, reduced, or offset through "
+"active strategy."
 msgstr ""
-"Nos comprometemos activamente con nuestra comunidad para promover la "
-"conciencia del medio ambiente y participamos en iniciativas ecológicas "
-"locales. Así fomentamos un esfuerzo colectivo que nos llevará a un futuro "
-"más sostenible."
+"Emisiones verificables de alcance 1, 2 y 3 registradas, reducidas o "
+"compensadas mediante una estrategia activa."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3082
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"We are a team of passionate people whose goal is to improve everyone's life "
-"through disruptive products. We build great products to solve your business "
-"problems. Our products are designed for small to medium size companies "
-"willing to optimize their performance."
+"We combine deep scientific expertise with practical operational strategy to "
+"solve your biggest sustainability challenges."
 msgstr ""
-"Somos un equipo de personas apasionadas cuyo objetivo es mejorar la vida de "
-"todos a través de productos disruptivos. Construimos grandes productos para "
-"resolver sus problemas de negocio. Nuestros productos están diseñados para "
-"pequeñas y medianas empresas dispuestas a optimizar su rendimiento."
+"Combinamos una profunda experiencia científica con una estrategia operativa "
+"práctica para resolver tus mayores retos de sostenibilidad."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
 msgid ""
-"We develop tailored strategies and solutions to address your unique "
-"environmental challenges and goals, promoting sustainability and impact."
+"We identify potential compliance bottlenecks, supply chain vulnerabilities, "
+"and environmental risks before they result in fines or operational downtime."
 msgstr ""
-"Desarrollamos estrategias y soluciones personalizadas para abordar sus retos "
-"y metas medioambientales específicas para así promover la sostenibilidad y "
-"el impacto."
+"Identificamos posibles cuellos de botella de cumplimiento, vulnerabilidades "
+"de la cadena de suministro y riesgos medioambientales antes de que deriven "
+"en multas o paradas operativas."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
 msgid ""
-"We implement sustainable practices across all aspects of our operations, "
-"from reducing waste and conserving resources to supporting eco-friendly "
-"initiatives."
+"We support major global and regional standards, including ISO 14001, the GHG "
+"Protocol (Scope 1, 2, and 3), CSRD (Corporate Sustainability Reporting "
+"Directive), and regional environmental agency permitting requirements across "
+"manufacturing, energy, and transport sectors."
 msgstr ""
-"Implementamos prácticas sostenibles en todos los aspectos de nuestras "
-"operaciones, desde la reducción de residuos y conservación de recursos hasta "
-"el apoyo a iniciativas verdes."
+"Ofrecemos soporte para los principales estándares globales y regionales, "
+"incluidos ISO 14001, el protocolo GHG (alcances 1, 2 y 3), la CSRD "
+"(Directiva sobre información corporativa en materia de sostenibilidad) y los "
+"requisitos de permisos de las agencias de protección del medio ambiente "
+"regionales en los sectores manufacturero, energético y de transporte."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid ""
-"We prioritize energy efficiency in our operations, adopting practices and "
-"technologies that reduce energy consumption and lower our carbon footprint."
-msgstr ""
-"La prioridad en nuestras operaciones es la eficiencia energética. Usamos "
-"prácticas y tecnologías que reducen el consumo de energía y disminuyen "
-"nuestra huella de carbono."
+#: model:crm.team,name:environmental_agency.crm_team_1
+msgid "Website Inquiries"
+msgstr "Consultas del sitio web"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "Welcome to the <strong>Odoo Environmental Agency Package</strong>!"
 msgstr ""
-"¡Le damos la bienvenida al <strong><font class=\"text-o-color-1\">paquete de "
-"Odoo para agencias de protección del medio ambiente</font></strong>!"
+"¡Te damos la bienvenida al <strong>paquete de Odoo para agencias de "
+"protección del medio ambiente</strong>!"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid ""
+"Whether you are looking to prepare for an upcoming ISO audit or establish a "
+"full-scope ESG framework, connect directly with our engineering and policy "
+"teams."
+msgstr ""
+"Tanto si buscas prepararte para una próxima auditoría ISO como establecer un "
+"marco ASG de alcance completo, conecta directamente con nuestros equipos de "
+"ingeniería y normativa."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "Which call should I book?"
+msgstr "¿Qué llamada debería reservar?"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid "Which regulatory standards and reporting frameworks do you support?"
+msgstr "¿Qué estándares normativos y marcos de informes admitís?"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1257,11 +1928,11 @@ msgid ""
 "CRM, Project, and Timesheet simplify daily tasks, while Appointment allows "
 "clients to book demos with ease."
 msgstr ""
-"Con este módulo, puede gestionar oportunidades, estructurar proyectos de "
-"sostenibilidad, hacer un seguimiento de las horas de consultoría y organizar "
-"informes clave. Las aplicaciones CRM, Proyecto y Partes de horas simplifican "
-"las tareas cotidianas, mientras que las aplicación Citas permite a los "
-"clientes reservar demostraciones con facilidad."
+"Con este módulo puedes gestionar oportunidades, estructurar proyectos de "
+"sostenibilidad, registrar horas de consultoría y organizar informes clave. "
+"Funciones como CRM, Proyecto y Partes de horas simplifican las tareas "
+"diarias, mientras que Citas permite a los clientes reservar demostraciones "
+"con facilidad."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1271,13 +1942,32 @@ msgstr ""
 "posibilidades?"
 
 #. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "X"
+msgstr "X"
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+msgid ""
+"Yes. We offer priority remediation support for organizations facing imminent "
+"regulatory deadlines, permit renewals, or non-conformity corrective action "
+"notices. Mention it in the subject when sending us a message below."
+msgstr ""
+"Sí. Ofrecemos soporte prioritario de remediación para organizaciones que "
+"afrontan plazos normativos inminentes, renovaciones de permisos o avisos de "
+"acciones correctivas por no conformidad. Indícalo en el asunto al enviarnos "
+"un mensaje aquí abajo."
+
+#. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid ""
 "You can access every installed App in your Odoo database on your main "
 "dashboard."
 msgstr ""
-"Puede acceder a todas las aplicaciones instaladas en su base de datos de "
-"Odoo desde el tablero principal."
+"Puedes acceder a cada aplicación instalada en tu base de datos de Odoo desde "
+"tu tablero principal."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1294,10 +1984,9 @@ msgid ""
 "You didn't import demo data? You can still do it. Go to Apps &gt; Industries "
 "&gt; Upgrade your Environmental Agency package and check the related box."
 msgstr ""
-"¿No has importado los datos de demostración? Todavía puedes hacerlo. "
-"Dirígete a Aplicaciones &gt; Sectores &gt; Actualiza el paquete para "
-"agencias de protección del medio ambiente y selecciona la casilla "
-"correspondiente."
+"¿No has importado los datos de demostración? Todavía puedes hacerlo. Ve a "
+"Aplicaciones &gt; Sectores &gt; Actualiza tu paquete de Agencia de "
+"protección del medio ambiente y marca la casilla correspondiente."
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1305,14 +1994,15 @@ msgid ""
 "You should be able to execute the following flows to have an overview of "
 "various flows you can quickly execute with this package using Odoo."
 msgstr ""
-"Deberías poder realizar los siguientes procesos para tener una vista "
-"detallada de varios flujos que puedes ejecutar rápidamente con este paquete "
-"de Odoo."
+"Los siguientes ejemplos te ayudarán a entender los principales flujos de "
+"trabajo disponibles en este paquete de Odoo."
 
 #. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "Your&amp;nbsp;<br/>Future.&amp;nbsp;"
-msgstr "su&amp;nbsp;<br/>futuro.&amp;nbsp;"
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "YouTube"
+msgstr "YouTube"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
@@ -1332,19 +2022,306 @@ msgstr "documentación"
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "if you need help!"
-msgstr "si necesita ayuda."
+msgstr "si necesitas ayuda."
+
+#. module: environmental_agency
+#: model_terms:ir.ui.view,arch_db:environmental_agency.appointments_selection_layout_oe_structure_appointments_card_bottom
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:environmental_agency.view_page_home
+msgid "info@ecoagency.example.com"
+msgstr "info@ecoagency.example.com"
 
 #. module: environmental_agency
 #: model:uom.uom,name:environmental_agency.uom_uom_35
 msgid "kWh"
-msgstr ""
+msgstr "kWh"
 
 #. module: environmental_agency
 #: model_terms:ir.ui.view,arch_db:environmental_agency.welcome_article_body
 msgid "request a demo"
 msgstr "solicitar una demostración"
 
-#. module: environmental_agency
-#: model_terms:ir.ui.view,arch_db:environmental_agency.ir_ui_view_3007
-msgid "✽&amp;nbsp;&amp;nbsp;What We Offer"
-msgstr "✽&amp;nbsp;&amp;nbsp;Lo que ofrecemos"
+#~ msgid ""
+#~ "&amp;nbsp;Let us simplify your sustainability reporting and ensure you're "
+#~ "fully compliant.<br/><br/>"
+#~ msgstr ""
+#~ "&amp;nbsp;Simplificamos su informe de sostenibilidad y nos aseguramos de "
+#~ "que cumpla con todas las normativas.<br/><br/>"
+
+#~ msgid "<b>Designed</b> for companies"
+#~ msgstr "<b>Diseñado</b> para empresas"
+
+#~ msgid ""
+#~ "<b>Environmental Agency</b><br/>Rue des Bourlottes, 9&amp;nbsp;<br/> 1367 "
+#~ "Ramillies&amp;nbsp;<br/>Belgium"
+#~ msgstr ""
+#~ "<b>Agencia de protección del medio ambiente</b><br/>Rue des Bourlottes, "
+#~ "9&amp;nbsp;<br/> 1367 Ramillies&amp;nbsp;<br/>Bélgica"
+
+#~ msgid "<font class=\"text-o-color-2\">hello@environmentalagency.be</font>"
+#~ msgstr ""
+#~ "<font class=\"text-o-"
+#~ "color-2\">hola@agenciadeprotecciondelmedioambiente.es</font>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@environmentalagency.be"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
+#~ ">info@agenciadeprotecciondelmedioambiente.es"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">Rue des Bourlottes 9</"
+#~ "span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">Rue des Bourlottes 9</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">\n"
+#~ "                          <span class=\"o_force_ltr\">\n"
+#~ "                            <font class=\"text-o-color-2\">+1 "
+#~ "650-691-3277</font>\n"
+#~ "                          </span>\n"
+#~ "                        </span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">\n"
+#~ "                          <span class=\"o_force_ltr\">\n"
+#~ "                            <font class=\"text-o-color-2\">+1 "
+#~ "650-691-3277</font>\n"
+#~ "                          </span>\n"
+#~ "                        </span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 650-691-3277</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 650-691-3277</span>"
+
+#~ msgid "<span class=\"display-3-fs text-o-color-1\">1</span>"
+#~ msgstr "<span class=\"display-3-fs text-o-color-1\">1</span>"
+
+#~ msgid "<span class=\"display-3-fs text-o-color-1\">2</span>"
+#~ msgstr "<span class=\"display-3-fs text-o-color-1\">2</span>"
+
+#~ msgid "<span class=\"display-3-fs text-o-color-1\">3</span>"
+#~ msgstr "<span class=\"display-3-fs text-o-color-1\">3</span>"
+
+#~ msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Asunto</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Company</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su empresa</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su correo electrónico</"
+#~ "span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su nombre</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Question</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid "<strong>CSRD Compliance&amp;nbsp;</strong>"
+#~ msgstr "<strong>Cumplimiento de la CSRD&amp;nbsp;</strong>"
+
+#~ msgid ""
+#~ "Access specialized knowledge and innovative practices that enhance your "
+#~ "understanding and effectiveness in environmental stewardship"
+#~ msgstr ""
+#~ "Acceda a conocimiento especializado y prácticas innovadoras que mejorarán "
+#~ "su entiendo y eficacia en la gestión medioambiental."
+
+#~ msgid "Book a Demo"
+#~ msgstr "Reservar una demostración"
+
+#~ msgid "Book a demo"
+#~ msgstr "Reservar una demostración"
+
+#~ msgid "Build&amp;nbsp;"
+#~ msgstr "Construya&amp;nbsp;"
+
+#~ msgid "Committed to a Greener Future"
+#~ msgstr "Comprometidos con un futuro más verde"
+
+#~ msgid "Community Engagement"
+#~ msgstr "Participación de la comunidad"
+
+#~ msgid "Contact us"
+#~ msgstr "Contáctenos"
+
+#~ msgid ""
+#~ "Contact us about anything related to our company or services.<br/>\n"
+#~ "                                    We'll do our best to get back to you "
+#~ "as soon as possible."
+#~ msgstr ""
+#~ "Contáctenos sobre cualquier cosa relacionada con nuestra empresa o "
+#~ "servicios.<br/>\n"
+#~ "                                    Haremos todo lo posible por "
+#~ "responderle a la brevedad."
+
+#~ msgid "Customized Solutions"
+#~ msgstr "Soluciones personalizadas"
+
+#~ msgid "Discover our<br/>main three benefits"
+#~ msgstr "Descubra<br/>nuestros tres beneficios principales"
+
+#~ msgid "Eco-Friendly Materials"
+#~ msgstr "Materiales ecológicos"
+
+#~ msgid ""
+#~ "Empower your business with tailored solutions for sustainability. "
+#~ "Simplify compliance and eco-friendly practices, creating impact while "
+#~ "securing a greener future.<br/>"
+#~ msgstr ""
+#~ "Potencie su empresa con soluciones de sostenibilidad a medida. "
+#~ "Simplifique el cumplimiento de las normativas y las prácticas respetuosas "
+#~ "con el medio ambiente, tenga un impacto positivo en el medio ambiente y "
+#~ "asegure al mismo tiempo un futuro más ecológico.<br/>"
+
+#~ msgid "Energy Efficiency"
+#~ msgstr "Eficiencia energética"
+
+#~ msgid "Exclusive Insights"
+#~ msgstr "Ideas exclusivas"
+
+#~ msgid "Follow us"
+#~ msgstr "Síguenos"
+
+#~ msgid "My Company"
+#~ msgstr "Mi Compañía"
+
+#~ msgid "Ongoing Support"
+#~ msgstr "Soporte continuo"
+
+#~ msgid ""
+#~ "Our commitment to the environment includes using eco-friendly materials "
+#~ "in our products and services, ensuring minimal impact on the planet while "
+#~ "maintaining high quality."
+#~ msgstr ""
+#~ "Nuestro compromiso con el ambiente incluye el uso de materiales amigables "
+#~ "con el medio ambiente en nuestros productos y servicios, para asegurarnos "
+#~ "que el impacto en el planeta será mínimo sin perder de vista la calidad."
+
+#~ msgid ""
+#~ "Our team provides continuous assistance and expertise, ensuring you "
+#~ "receive guidance and support throughout your environmental initiatives."
+#~ msgstr ""
+#~ "Nuestro equipo proporciona asistencia y experiencia continuas, "
+#~ "garantizando que reciba orientación y apoyo a lo largo de sus iniciativas "
+#~ "medioambientales."
+
+#~ msgid "Start Acting"
+#~ msgstr "Empezar tomar medidas"
+
+#~ msgid "Submit"
+#~ msgstr "Enviar"
+
+#~ msgid "Sustainable Practices"
+#~ msgstr "Prácticas sostenibles"
+
+#~ msgid ""
+#~ "The Corporate Sustainability Reporting Directive (CSRD) has been adopted "
+#~ "into EU law, making sustainability reporting mandatory for certain "
+#~ "companies. Stay ahead by preparing your environmental impact reports now. "
+#~ "Contact us to ensure your compliance with ease!"
+#~ msgstr ""
+#~ "La Directiva sobre sobre información corporativa en materia de "
+#~ "sostenibilidad (Corporate Sustainability Reporting Directive, CSRD) ha "
+#~ "sido incorporada al derecho de la UE y hace obligatoria la presentación "
+#~ "de informes de sostenibilidad para determinadas empresas. Elabore ahora "
+#~ "sus informes sobre el impacto medioambiental. Póngase en contacto con "
+#~ "nosotros para asegurarse de que cumple con las normas sin problemas."
+
+#~ msgid ""
+#~ "We actively engage with our community to promote environmental awareness "
+#~ "and participate in local green initiatives, fostering a collective effort "
+#~ "toward a more sustainable future."
+#~ msgstr ""
+#~ "Nos comprometemos activamente con nuestra comunidad para promover la "
+#~ "conciencia del medio ambiente y participamos en iniciativas ecológicas "
+#~ "locales. Así fomentamos un esfuerzo colectivo que nos llevará a un futuro "
+#~ "más sostenible."
+
+#~ msgid ""
+#~ "We are a team of passionate people whose goal is to improve everyone's "
+#~ "life through disruptive products. We build great products to solve your "
+#~ "business problems. Our products are designed for small to medium size "
+#~ "companies willing to optimize their performance."
+#~ msgstr ""
+#~ "Somos un equipo de personas apasionadas cuyo objetivo es mejorar la vida "
+#~ "de todos a través de productos disruptivos. Construimos grandes productos "
+#~ "para resolver sus problemas de negocio. Nuestros productos están "
+#~ "diseñados para pequeñas y medianas empresas dispuestas a optimizar su "
+#~ "rendimiento."
+
+#~ msgid ""
+#~ "We develop tailored strategies and solutions to address your unique "
+#~ "environmental challenges and goals, promoting sustainability and impact."
+#~ msgstr ""
+#~ "Desarrollamos estrategias y soluciones personalizadas para abordar sus "
+#~ "retos y metas medioambientales específicas para así promover la "
+#~ "sostenibilidad y el impacto."
+
+#~ msgid ""
+#~ "We implement sustainable practices across all aspects of our operations, "
+#~ "from reducing waste and conserving resources to supporting eco-friendly "
+#~ "initiatives."
+#~ msgstr ""
+#~ "Implementamos prácticas sostenibles en todos los aspectos de nuestras "
+#~ "operaciones, desde la reducción de residuos y conservación de recursos "
+#~ "hasta el apoyo a iniciativas verdes."
+
+#~ msgid ""
+#~ "We prioritize energy efficiency in our operations, adopting practices and "
+#~ "technologies that reduce energy consumption and lower our carbon "
+#~ "footprint."
+#~ msgstr ""
+#~ "La prioridad en nuestras operaciones es la eficiencia energética. Usamos "
+#~ "prácticas y tecnologías que reducen el consumo de energía y disminuyen "
+#~ "nuestra huella de carbono."
+
+#~ msgid "Your&amp;nbsp;<br/>Future.&amp;nbsp;"
+#~ msgstr "su&amp;nbsp;<br/>futuro.&amp;nbsp;"
+
+#~ msgid "✽&amp;nbsp;&amp;nbsp;What We Offer"
+#~ msgstr "✽&amp;nbsp;&amp;nbsp;Lo que ofrecemos"
