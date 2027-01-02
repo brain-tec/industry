@@ -8,75 +8,23 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:53+0000\n"
-"PO-Revision-Date: 2026-03-27 14:55+0000\n"
+"POT-Creation-Date: 2026-12-18 18:56+0000\n"
+"PO-Revision-Date: 2026-12-15 13:01+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
-"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Spanish <https://translate.odoo.com/projects/odoo-s20-1/"
 "wine_merchant/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid "&amp;nbsp;Our Selection<br/>"
-msgstr "&amp;nbsp;Nuestra selección<br/>"
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid "**Course Highlights:**"
-msgstr "**Aspectos destacados del curso:**"
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid ""
-"**Expert Instructors:** Learn from seasoned professionals in the field, "
-"including winemakers, sommeliers, and viticulturists, who will share their "
-"knowledge and passion for wine."
-msgstr ""
-"**Instructores expertos:** aprenda de profesionales con experiencia en el "
-"sector, incluidos enólogos, sumilleres y viticultores, que compartirán su "
-"conocimiento y su pasión por el vino."
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid ""
-"**Hands-On Experience:** Participate in practical workshops, vineyard "
-"visits, and tastings that will enhance your sensory skills and deepen your "
-"appreciation for different wine styles and regions."
-msgstr ""
-"**Experiencia práctica:** participe en talleres prácticos, visitas a viñedos "
-"y catas que mejorarán sus habilidades sensoriales y profundizarán su "
-"apreciación de los distintos estilos y regiones vinícolas."
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid ""
-"**In-Depth Curriculum:** Explore the science of viticulture, fermentation "
-"processes, and the art of blending. Each module is crafted to provide a "
-"thorough understanding of the wine-making journey from grape to glass."
-msgstr ""
-"**Programa:** explora la ciencia de la viticultura, los procesos de "
-"fermentación y el arte de coupage. Cada módulo está diseñado para ofrecerle "
-"información completa acerca de la elaboración del vino, de la uva a la copa."
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid ""
-"**Networking Opportunities:** Connect with fellow wine lovers and industry "
-"professionals, expanding your network and enhancing your learning experience."
-msgstr ""
-"**Oportunidades de networking:** conéctese con otros amantes del vino y "
-"profesionales del sector, amplíe su red de contactos y enriquezca su "
-"experiencia de aprendizaje."
-
-#. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid "**Who Should Enroll:**"
-msgstr "**¿Para quién es este curso?**"
+#: model:website,contact_us_link_url:wine_merchant.website_industry
+#: model:website.page,url:wine_merchant.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -88,21 +36,159 @@ msgstr ""
 "<strong>método de entrega</strong> preferidos"
 
 #. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_8
+msgid "30+ wines · Winemakers · Food pairing · Free-flow tasting"
+msgstr "+30 vinos · Enólogos · Maridaje · Cata libre"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_4
+msgid "5 wines · 6 cheeses · Interactive tasting"
+msgstr "5 vinos · 6 quesos · Cata interactiva"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_7
+msgid "5-course dinner · 5 wines · Guided pairings"
+msgstr "Cena de 5 tiempos · 5 vinos · Maridajes guiados"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_3
+msgid "6 wines · Guided tasting · 12 guests"
+msgstr "6 vinos · Cata guiada · 12 invitados"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_6
+msgid "6 wines · Tasting notes · Beginners welcome"
+msgstr "6 vinos · Notas de cata · Principiantes bienvenidos"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a class=\"btn btn-primary o_translate_inline\" href=\"/contactus\">Get "
+"directions</a>"
+msgstr ""
+"<a class=\"btn btn-primary o_translate_inline\" href=\"/contactus\">Cómo "
+"llegar</a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/event\" class=\"o_translate_inline btn btn-lg btn-primary\">\n"
+"                                                            <span class=\"h6-"
+"fs\">See all our events</span>\n"
+"                                                        </a>"
+msgstr ""
+"<a href=\"/event\" class=\"o_translate_inline btn btn-lg btn-primary\">\n"
+"                                                            <span class=\"h6-"
+"fs\">Consulta todos nuestros eventos</span>\n"
+"                                                        </a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/event\" class=\"o_translate_inline btn btn-primary\">See all</a>"
+msgstr ""
+"<a href=\"/event\" class=\"o_translate_inline btn btn-primary\">Ver todos</a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/event\" class=\"o_translate_inline\">See All <i class=\"oi ms-2\" "
+"data-icon=\"east\" role=\"img\"/></a>"
+msgstr ""
+"<a href=\"/event\" class=\"o_translate_inline\">Ver todo <i class=\"oi "
+"ms-2\" data-icon=\"east\" role=\"img\"/></a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-lg btn-primary\">\n"
+"                                                            <span class=\"h6-"
+"fs\">Explore our range</span>\n"
+"                                                        </a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-lg btn-primary\">\n"
+"                                                            <span class=\"h6-"
+"fs\">Explora nuestra selección</span>\n"
+"                                                        </a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-primary\"><span "
+"class=\"oi\" data-icon=\"shopping_cart\"/> Shop all</a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-primary\"><span "
+"class=\"oi\" data-icon=\"shopping_cart\"/> Comprar todo</a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-primary\">Shop all</a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-primary\">Comprar todo</"
+"a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<a href=\"/shop\" class=\"o_translate_inline\">See All <i class=\"oi ms-2\" "
+"data-icon=\"east\" role=\"img\"/></a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline\">Ver todo <i class=\"oi ms-2\" "
+"data-icon=\"east\" role=\"img\"/></a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Auto-BoM (Product Breakdown):</b> Automatically manage the inventory "
+"\"breakdown\" of bulk items (e.g., a crate of wine) into sub-products "
+"(individual bottles) and empty packaging assets."
+msgstr ""
+"<b>Lista de materiales (desglose de productos):</b> gestiona automáticamente "
+"el «desglose» en el inventario de artículos a granel (por ejemplo, una caja "
+"de vino) en subproductos (botellas individuales) y envases vacíos."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Automate Compliance:</b> Generate weekly excise reports by license and "
+"track legal document statuses."
+msgstr ""
+"<b>Automatiza el cumplimiento:</b> genera informes semanales de impuestos "
+"especiales por licencia y haz seguimiento del estado de los documentos "
+"legales."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Automate Deposit Surcharges:</b> Automatically link deposit products (and "
+"their associated taxes) to sellable items, ensuring the correct deposit "
+"amount is charged without manual entry."
+msgstr ""
+"<b>Automatiza los recargos por envases retornables:</b> vincula "
+"automáticamente los productos de depósito (y sus impuestos asociados) a los "
+"artículos vendibles para garantizar que se cobre el importe de depósito "
+"correcto sin introducirlo manualmente."
+
+#. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
 "<b>CRM App</b>: Cultivate lasting relationships with wine lovers by managing "
 "interactions and tracking potential\n"
 "            leads for private sales or memberships."
 msgstr ""
-"<b>Aplicación CRM</b>: construye relaciones duraderas con los amantes del "
-"vino al gestionar las interacciones y dar seguimiento a los posibles "
-"clientes potenciales\n"
-"            para ventas privadas o membresías."
+"<b>Aplicación CRM</b>: cultiva relaciones duraderas con los amantes del vino "
+"gestionando interacciones y haciendo seguimiento de posibles\n"
+"            leads para ventas privadas o membresías."
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3281
-msgid "<b>Designed</b> for companies"
-msgstr "<b>Diseñado</b> para empresas"
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Define &amp; Assign:</b> Create excise categories and link them to "
+"products with specific reporting units."
+msgstr ""
+"<b>Define y asigna:</b> crea categorías de impuestos especiales y vincúlalas "
+"a productos con unidades de declaración específicas."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -111,8 +197,8 @@ msgid ""
 "registrations for wine tastings, workshops, and\n"
 "            exclusive release parties."
 msgstr ""
-"<b>Aplicación Eventos</b>: fomenta la participación de tu comunidad al "
-"organizar y gestionar inscripciones para catas de vino, talleres y\n"
+"<b>Aplicación Eventos</b>: involucra a tu comunidad organizando y "
+"gestionando inscripciones para catas de vino, talleres y\n"
 "            fiestas de lanzamiento exclusivas."
 
 #. module: wine_merchant
@@ -122,18 +208,19 @@ msgid ""
 "and clarity for thousands of bottles,\n"
 "            vintages, and locations."
 msgstr ""
-"<b>Aplicación Inventario</b>: gestiona tu bodega con precisión y mantén una "
-"organización clara y estructurada de miles de botellas,\n"
+"<b>Aplicación Inventario</b>: gestiona tu bodega con precisión, manteniendo "
+"el orden y la claridad para miles de botellas,\n"
 "            añadas y ubicaciones."
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3281
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
-"<b>My Company</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San "
-"Francisco CA 94134 <br/>United States"
+"<b>Manage Fiscal Deposits:</b> Monitor stock movements (Entry/Exit) "
+"specifically for warehouses designated as fiscal deposits."
 msgstr ""
-"<b>My Company</b>250 Executive Park Blvd, Suite 3400 <br/> San Francisco CA "
-"94134 <br/>Estados Unidos"
+"<b>Gestiona los depósitos fiscales:</b> supervisa los movimientos de "
+"existencias (entrada/salida) específicamente en los almacenes designados "
+"como depósitos fiscales."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -143,8 +230,18 @@ msgid ""
 "            case sales seamlessly."
 msgstr ""
 "<b>Aplicación Punto de venta</b>: ofrece una experiencia fluida en tienda "
-"gracias a una interfaz intuitiva que gestiona las ventas por botella y\n"
-"por caja a la perfección."
+"con una interfaz intuitiva que gestiona las ventas por botella y\n"
+"            por caja sin complicaciones."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Protect Margins:</b> Calculate customer discounts independently of excise "
+"taxes to ensure tax liabilities don't eat into your profit."
+msgstr ""
+"<b>Protege tus márgenes:</b> calcula los descuentos de los clientes con "
+"independencia de los impuestos especiales para evitar que las obligaciones "
+"fiscales reduzcan tu beneficio."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -154,8 +251,9 @@ msgid ""
 "            relationships effectively."
 msgstr ""
 "<b>Aplicación Compras</b>: automatiza la reposición de tus existencias "
-"mediante el seguimiento de los pedidos de compra y la gestión eficaz\n"
-"            de las relaciones con los proveedores."
+"haciendo seguimiento de los pedidos de compra y gestionando las relaciones "
+"con los proveedores\n"
+"            de forma eficaz."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -164,9 +262,50 @@ msgid ""
 "professional quotations and sales orders\n"
 "            efficiently."
 msgstr ""
-"<b>Aplicación Ventas</b>: optimiza tus transacciones B2B y B2C al crear "
+"<b>Aplicación Ventas</b>: agiliza tus transacciones B2B y B2C creando "
 "presupuestos y pedidos de venta profesionales\n"
-"de forma eficiente."
+"            de forma eficiente."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Smart Fiscal Positions:</b> Automatically include or exclude excise taxes "
+"based on whether a partner holds their own fiscal deposit."
+msgstr ""
+"<b>Posiciones fiscales inteligentes:</b> incluye o excluye automáticamente "
+"los impuestos especiales según si un contacto cuenta con su propio depósito "
+"fiscal."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Smart Replenishment:</b> Trigger automated rules to replenish sub-"
+"products from bulk stock as soon as they are needed for sale."
+msgstr ""
+"<b>Reposición inteligente:</b> activa reglas automatizadas para reponer los "
+"subproductos desde las existencias a granel en cuanto se necesiten para la "
+"venta."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Streamline Returns:</b> Capture returned bottles or crates during the "
+"delivery process or directly at the Point of Sale to credit customers "
+"instantly."
+msgstr ""
+"<b>Agiliza las devoluciones:</b> registra las botellas o cajas devueltas "
+"durante el proceso de entrega o directamente en el punto de venta para "
+"abonar el saldo a los clientes al instante."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<b>Transparent Accounting:</b> Clearly expose deposit totals on sales orders "
+"and invoices through dedicated tax groups for better customer clarity."
+msgstr ""
+"<b>Contabilidad transparente:</b> muestra claramente los totales de envases "
+"retornables en los pedidos de venta y en las facturas mediante grupos de "
+"impuestos específicos para mayor claridad del cliente."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -176,36 +315,17 @@ msgid ""
 "            online purchases."
 msgstr ""
 "<b>Aplicación Comercio electrónico</b>: amplía tu alcance más allá de la "
-"tienda física al mostrar tu selección de vinos y proporcionar\n"
-"            la opción de compra online segura."
+"tienda mostrando tu selección de vinos y permitiendo\n"
+"            compras en línea seguras."
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@yourcompany.example.com"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\" aria-label=\"Banner Info\">💡</i>"
 msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
-"><span>info@sucompañía.ejemplo.com</span>"
-
-#. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-
-#. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\" aria-label=\"Banner Info\">💡</i>"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -223,9 +343,117 @@ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
 msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
 
 #. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                                <span class=\"visually-"
+"hidden\">Next slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                                <span class=\"visually-"
+"hidden\">Siguiente diapositiva</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Next "
+"slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-"
+"hidden\">Siguiente diapositiva</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                                <span class=\"visually-"
+"hidden\">Previous slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                                <span class=\"visually-"
+"hidden\">Diapositiva anterior</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">Previous "
+"slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-"
+"hidden\">Diapositiva anterior</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"display-2-fs\">\n"
+"                                                BEST <span class=\"text-o-"
+"color-5\">SALES</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                                                LOS MÁS <span class=\"text-o-"
+"color-5\">VENDIDOS</span>\n"
+"                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"display-2-fs\">\n"
+"                                                OUR<br/>\n"
+"                                                <span class=\"text-o-"
+"color-5\">PHILOSOPHY</span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                                                NUESTRA<br/>\n"
+"                                                <span class=\"text-o-"
+"color-5\">FILOSOFÍA</span>\n"
+"                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"display-2-fs\">VISIT <span class=\"text-o-color-5\">US</span></"
+"span>"
+msgstr ""
+"<span class=\"display-2-fs\">VISITA <span class=\"text-o-color-5\">NUESTRA "
+"BODEGA</span></span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "<span class=\"display-3-fs\">ROSÉ. DID YOU JUST SAID \"ROSÉ\" ?</span>"
+msgstr "<span class=\"display-3-fs\">ROSADO. ¿HAS DICHO ROSADO?</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"display-3-fs\">WHY</span>\n"
+"                                                    <br/>\n"
+"                                                    <span class=\"display-3-"
+"fs text-o-color-5\">VINUM POPULI ?</span>"
+msgstr ""
+"<span class=\"display-3-fs\">¿POR QUÉ ELEGIR</span>\n"
+"                                                    <br/>\n"
+"                                                    <span class=\"display-3-"
+"fs text-o-color-5\">VINUM POPULI?</span>"
+
+#. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "<span class=\"display-4-fs\"><strong>🍷Wine Shop</strong></span><br/>"
-msgstr "<span class=\"display-4-fs\"><strong>🍷Bodega</strong></span><br/>"
+msgstr "<span class=\"display-4-fs\"><strong>🍷Vinoteca</strong></span><br/>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"<span class=\"h1-fs\">Addons</span>\n"
+"        <br/>"
+msgstr ""
+"<span class=\"h1-fs\">Módulos complementarios</span>\n"
+"        <br/>"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -239,92 +467,576 @@ msgstr "<span class=\"h1-fs\">Flujos</span>"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
-#, fuzzy
 msgid "<span class=\"h1-fs\">Use Case</span>"
 msgstr "<span class=\"h1-fs\">Caso de uso</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h2-fs text-o-color-5\">“Matteo sees wine as a meeting point "
+"between people, land and time. His Barbera comes from old vines cultivated "
+"without synthetic treatments, producing a lively, generous wine with bright "
+"acidity and ripe fruit.”</span>"
+msgstr ""
+"<span class=\"h2-fs text-o-color-5\">«Matteo ve el vino como un punto de "
+"encuentro entre las personas, la tierra y el tiempo. Su Barbera procede de "
+"viñas viejas cultivadas sin tratamientos sintéticos, lo que da como "
+"resultado un vino vivo y generoso con acidez vibrante y fruta madura.»</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h2-fs text-o-color-5\">“On the volcanic soils of Greece, Nikos "
+"farms his vines with patience and precision. His Assyrtiko combines bright "
+"citrus, mineral freshness and a subtle saline character.”</span>"
+msgstr ""
+"<span class=\"h2-fs text-o-color-5\">«En los suelos volcánicos de Grecia, "
+"Nikos cultiva sus viñas con paciencia y precisión. Su Assyrtiko combina "
+"cítricos brillantes, frescura mineral y un sutil carácter salino.»</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h2-fs\"><span class=\"text-o-color-5\">“For Elena, wine begins "
+"in the vineyard. Her Sangiovese is made from organically grown grapes, "
+"harvested by hand and fermented with minimal intervention.”</span></span>"
+msgstr ""
+"<span class=\"h2-fs\"><span class=\"text-o-color-5\">«Para Elena, el vino "
+"empieza en el viñedo. Su Sangiovese se elabora con uvas ecológicas, "
+"vendimiadas a mano y fermentadas con la mínima intervención.»</span></span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h3-fs\">Opening <span class=\"text-o-color-5\">hours</span></"
+"span>"
+msgstr ""
+"<span class=\"h3-fs\">Horario de <span class=\"text-o-color-5\">apertura</"
+"span></span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                            <strong>It's "
+"still summer time !</strong>\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                            <strong>¡Aún es "
+"verano!</strong>\n"
+"                                                        </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.option_header_brand_name
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                        <strong>VINUM <span class=\"text-o-color-5\">POPULI</"
+"span></strong>\n"
+"                    </span>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                        <strong>VINUM <span class=\"text-o-color-5\">POPULI</"
+"span></strong>\n"
+"                    </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                            <span class=\"h6-"
+"fs\">\n"
+"                                                                <a href=\"/"
+"shop/category/115\" class=\"o_translate_inline btn btn-lg btn-"
+"primary\">Discover our selection</a>\n"
+"                                                            </span>\n"
+"                                                        </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                            <span class=\"h6-"
+"fs\">\n"
+"                                                                <a href=\"/"
+"shop/category/115\" class=\"o_translate_inline btn btn-lg btn-"
+"primary\">Descubre nuestra selección</a>\n"
+"                                                            </span>\n"
+"                                                        </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                            Discover "
+"exceptional wines from passionate winemakers and distinctive regions.\n"
+"                                                        </span>\n"
+"                                                        <br/>\n"
+"                                                        <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                            Descubre vinos "
+"excepcionales de bodegueros apasionados y regiones con personalidad.\n"
+"                                                        </span>\n"
+"                                                        <br/>\n"
+"                                                        <br/>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h5-fs\">Experience the ultimate summer refreshment with our "
+"curated selection of crisp and elegant and crisp chilled rosés.</span>"
+msgstr ""
+"<span class=\"h5-fs\">Disfruta del frescor definitivo del verano con nuestra "
+"cuidada selección de rosados fríos, elegantes y crujientes.</span>"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_5
+msgid "<span class=\"h5-fs\">Meet the person behind the bottle.</span>"
+msgstr "<span class=\"h5-fs\">Conoce a quien está detrás de la botella.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h5-fs\">Wine is better when it is shared. Join us for "
+"tastings, masterclasses, food &amp;amp; wine evenings and intimate "
+"encounters with winemakers.</span>"
+msgstr ""
+"<span class=\"h5-fs\">El vino sabe mejor cuando se comparte. Acompáñanos en "
+"catas, clases magistrales, veladas de gastronomía y vino y encuentros "
+"cercanos con bodegueros.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h6-fs text-o-color-1\"><strong>Elena Rossi</strong></span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Tenuta Rossi</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"h6-fs text-o-color-1\"><strong>Elena Rossi</strong></span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Tenuta Rossi</span>\n"
+"                                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h6-fs\">\n"
+"                                                                <strong>\n"
+"                                                                    <span "
+"class=\"text-o-color-1\">Claire Martin</span>\n"
+"                                                                </strong>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Domaine des Collines</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"h6-fs\">\n"
+"                                                                <strong>\n"
+"                                                                    <span "
+"class=\"text-o-color-1\">Claire Martin</span>\n"
+"                                                                </strong>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Domaine des Collines</span>\n"
+"                                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"h6-fs\">\n"
+"                                                                <strong>\n"
+"                                                                    <span "
+"class=\"text-o-color-1\">Nikos Papadakis</span>\n"
+"                                                                </strong>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Domaine Papadakis</span>\n"
+"                                                            </span>"
+msgstr ""
+"<span class=\"h6-fs\">\n"
+"                                                                <strong>\n"
+"                                                                    <span "
+"class=\"text-o-color-1\">Nikos Papadakis</span>\n"
+"                                                                </strong>\n"
+"                                                            </span>\n"
+"                                                            <span "
+"class=\"o_small-fs\">\n"
+"                                                                <br/>\n"
+"                                                                <span "
+"class=\"text-o-color-5\">Domaine Papadakis</span>\n"
+"                                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Número de teléfono</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Asunto</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Company</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su empresa</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content\">Tu empresa</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su correo electrónico</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content\">Tu correo electrónico</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su nombre</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content\">Tu nombre</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Question</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content\">Tu pregunta</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <br/>\n"
+"                                                <strong>Monday-Tuesday</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-color-5\">8 "
+"h - 18 h</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <br/>\n"
+"                                                <strong>Lunes y martes</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">8:00 h - 18:00 h</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Sunday</strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">Closed</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Domingo</strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">Cerrado</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Thursday-Saturday</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-color-5\">8 "
+"h - 18 h</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Jueves y sábado</"
+"strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">8:00 h - 18:00 h</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Wednesday</strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">08:00 - 12:00</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">\n"
+"                                                <strong>Miércoles</strong>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">8:00 h - 12:00 h</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-5\">At Vinum Populi, we believe great wine should "
+"be part of everyday life, not reserved for a privileged few. We carefully "
+"select <strong>Local producers</strong> who respect their land and craft "
+"wines with character. We offer <strong>Accessible prices</strong> without "
+"compromising quality, while championing <strong>Organic &amp;amp; natural</"
+"strong> approaches that respect the vineyard, the people, and the future of "
+"our soils.</span>"
+msgstr ""
+"<span class=\"text-o-color-5\">En Vinum Populi creemos que el gran vino debe "
+"formar parte de la vida cotidiana, no reservarse para unos pocos "
+"privilegiados. Seleccionamos con cuidado a <strong>productores locales</"
+"strong> que respetan su tierra y elaboran vinos con carácter. Ofrecemos "
+"<strong>precios accesibles</strong> sin renunciar a la calidad, apostando "
+"por enfoques <strong>ecológicos y naturales</strong> que respetan el viñedo, "
+"a las personas y el futuro de nuestros suelos.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-5\">Great wine should be enjoyed by everyone, "
+"without unnecessary markups.</span>"
+msgstr ""
+"<span class=\"text-o-color-5\">Todos deberían poder disfrutar de un gran "
+"vino, sin sobreprecios innecesarios.</span>"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid "<span class=\"text-o-color-5\">Join us for this brand new class!</span>"
+msgstr "<span class=\"text-o-color-5\">¡Únete a esta nueva clase!</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-5\">Respect for the soil, the vines, and "
+"winemaking with as little intervention as possible.</span>"
+msgstr ""
+"<span class=\"text-o-color-5\">Respeto por el suelo, las cepas y una "
+"vinificación con la mínima intervención posible.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-5\">We insure you a free delivery for 30 € order."
+"</span>"
+msgstr ""
+"<span class=\"text-o-color-5\">Te garantizamos envío gratuito a partir de un "
+"pedido de 30 €.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span class=\"text-o-color-5\">Wines made with care, not mass-produced for "
+"the sake of volume.</span>"
+msgstr ""
+"<span class=\"text-o-color-5\">Vinos elaborados con esmero, no producidos en "
+"masa por volumen.</span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"<span>\n"
+"                                                UNCORK THE<br/>\n"
+"                                                <span class=\"text-o-"
+"color-5\">SECRETS OF WINE</span>\n"
+"                                            </span>"
+msgstr ""
+"<span>\n"
+"                                                DESCORCHA LOS<br/>\n"
+"                                                <span class=\"text-o-"
+"color-5\">SECRETOS DEL VINO</span>\n"
+"                                            </span>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Address<br/></span>\n"
+"                                            </strong>\n"
+"                                            Chaussée de Namur, 40<br/>\n"
+"                                            1367 Ramilies"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Dirección<br/></span>\n"
+"                                            </strong>\n"
+"                                            Chaussée de Namur, 40<br/>\n"
+"                                            1367 Ramilies"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Email<br/></span>\n"
+"                                            </strong>\n"
+"                                            <a "
+"href=\"mailto:info@vinumpopuli.example.com\" "
+"class=\"o_translate_inline\">info@vinumpopuli.example.com</a>"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Correo electrónico<br/></span>\n"
+"                                            </strong>\n"
+"                                            <a "
+"href=\"mailto:info@vinumpopuli.example.com\" "
+"class=\"o_translate_inline\">info@vinumpopuli.example.com</a>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Open hours<br/></span>\n"
+"                                            </strong>\n"
+"                                            MO-SA: 10h - 18h"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Horario de apertura<br/></span>\n"
+"                                            </strong>\n"
+"                                            L-S: 10 h - 18 h"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Phone<br/></span>\n"
+"                                            </strong>\n"
+"                                            +1 650-555-0102"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-5\">Teléfono<br/></span>\n"
+"                                            </strong>\n"
+"                                            +1 650-555-0102"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "<strong>Authentic wines</strong>"
+msgstr "<strong>Vinos auténticos</strong>"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid ""
+"<strong>Expert Instructors:</strong> Learn from seasoned professionals in "
+"the field, including winemakers, sommeliers, and viticulturists, who will "
+"share their knowledge and passion for wine."
+msgstr ""
+"<strong>Instructores expertos:</strong> aprende de profesionales con amplia "
+"experiencia en el sector, como bodegueros, sumilleres y viticultores, que "
+"compartirán su conocimiento y pasión por el vino."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "<strong>Fair &amp;amp; Accessible Prices</strong>"
+msgstr "<strong>Precios justos y accesibles</strong>"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "<strong>Free delivery</strong>"
+msgstr "<strong>Envío gratuito</strong>"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid ""
+"<strong>Hands-On Experience:</strong> Participate in practical workshops, "
+"vineyard visits, and tastings that will enhance your sensory skills and "
+"deepen your appreciation for different wine styles and regions."
+msgstr ""
+"<strong>Experiencia práctica:</strong> participa en talleres prácticos, "
+"visitas a viñedos y catas que potenciarán tus sentidos y profundizarán tu "
+"aprecio por distintos estilos y regiones vinícolas."
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid ""
+"<strong>In-Depth Curriculum:</strong> Explore the science of viticulture, "
+"fermentation processes, and the art of blending. Each module is crafted to "
+"provide a thorough understanding of the wine-making journey from grape to "
+"glass."
+msgstr ""
+"<strong>Programa en profundidad:</strong> explora la ciencia de la "
+"viticultura, los procesos de fermentación y el arte del coupage. Cada módulo "
+"está diseñado para ofrecer una comprensión completa del recorrido del vino, "
+"de la uva a la copa."
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid ""
+"<strong>Networking Opportunities:</strong> Connect with fellow wine lovers "
+"and industry professionals, expanding your network and enhancing your "
+"learning experience."
+msgstr ""
+"<strong>Oportunidades de networking:</strong> conecta con otros amantes del "
+"vino y profesionales del sector para ampliar tu red y enriquecer tu "
+"aprendizaje."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "<strong>Organic &amp;amp; Natural</strong>"
+msgstr "<strong>Ecológico y natural</strong>"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid ""
 "A chance to mingle with fellow wine lovers and share your own experiences."
 msgstr ""
-"Una oportunidad para relacionarse con otros amantes del vino y compartir sus "
+"Una oportunidad para charlar con otros amantes del vino y compartir tus "
 "propias experiencias."
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid ""
-"A tasting of [insert number] exquisite Bordeaux wines, including iconic "
-"châteaux and hidden gems."
+"A tasting of eight exquisite Bordeaux wines, including iconic châteaux and "
+"hidden gems."
 msgstr ""
-"Una cata de [inserte un número] exquisitos vinos de Burdeos, incluyendo "
-"emblemáticos châteaux y joyas ocultas."
-
-#. module: wine_merchant
-#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
-#, fuzzy
-msgid "ALL PRODUCTS"
-msgstr "TODOS LOS PRODUCTOS"
+"Una cata de ocho exquisitos vinos de Burdeos, con châteaux emblemáticos y "
+"joyas ocultas."
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_4
@@ -338,7 +1050,7 @@ msgstr "Accesorios"
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Activate payment and delivery methods."
-msgstr "Active los métodos de pago y de entrega."
+msgstr "Activa los métodos de pago y de entrega."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -349,13 +1061,49 @@ msgstr "Añade los productos a la cesta"
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Add the products to the quotation and send it by email to your customer"
 msgstr ""
-"Añada los productos al presupuesto y envíeselo por correo electrónico a su "
+"Añade los productos al presupuesto y envíaselo por correo electrónico a tu "
 "cliente"
 
 #. module: wine_merchant
-#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
-msgid "All"
-msgstr "Todos"
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_59
+msgid "Alsace"
+msgstr "Alsacia"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "An address must be specified for a map to be embedded"
+msgstr "Debes especificar una dirección para insertar un mapa"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_7
+msgid "An evening dedicated to the art of pairing wine and food."
+msgstr "Una velada dedicada al arte del maridaje entre vino y gastronomía."
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_3
+msgid ""
+"An evening to discover Burgundy from a different angle. Chardonnay, Pinot "
+"Noir, village appellations and winemakers' cuvées: our team offers a "
+"selection of bottles chosen for their personality and their connection to "
+"the terroir. A friendly tasting, open to curious beginners and seasoned wine "
+"lovers alike."
+msgstr ""
+"Una velada para descubrir Borgoña desde otro ángulo. Chardonnay, Pinot Noir, "
+"denominaciones de pueblo y cuvées de bodeguero: nuestro equipo ofrece una "
+"selección de botellas elegidas por su personalidad y su vínculo con el "
+"terruño. Una cata cercana, abierta tanto a principiantes curiosos como a "
+"amantes del vino con experiencia."
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_568
+msgid "Arcadia Botanica Premium Artisanal Gin"
+msgstr "Arcadia Botanica Premium Artisanal Gin"
+
+#. module: wine_merchant
+#: model:event.event,name:wine_merchant.event_event_6
+msgid "Around the world in six glasses"
+msgstr "La vuelta al mundo en seis copas"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
@@ -367,11 +1115,11 @@ msgid ""
 "art of blending, and the influence of terroir that make Bordeaux wines so "
 "exceptional."
 msgstr ""
-"Mientras disfruta de una selección cuidadosamente elaborada de vinos de "
+"Mientras disfrutas de una selección cuidadosamente elaborada de vinos de "
 "Burdeos, desde los robustos tintos de la margen izquierda hasta los "
-"elegantes blancos de la margen derecha, nuestro sumiller experto le "
+"elegantes blancos de la margen derecha, nuestro sumiller experto te "
 "acompañará para descubrir las características únicas y las historias detrás "
-"de cada botella. Aprenderá sobre las variedades de uva más reconocidas, el "
+"de cada botella. Aprenderás sobre las variedades de uva más reconocidas, el "
 "arte del coupage y la influencia del terruño que hacen que los vinos de "
 "Burdeos sean tan excepcionales."
 
@@ -379,12 +1127,32 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Assign <strong>attributes and attribute values</strong> to this product"
 msgstr ""
-"Asígnele <strong>atributos y valores de atributo</strong> a este producto"
+"Asigna <strong>atributos y valores de atributo</strong> a este producto"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid "Awaken your senses:"
-msgstr "Despierte sus sentidos:"
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_78
+msgid "Atelier Vigneron"
+msgstr "Atelier Vigneron"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_73
+msgid "Aube Rosée"
+msgstr "Aube Rosée"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_540
+msgid "Aube Rosée Vin de Provence"
+msgstr "Aube Rosée Vin de Provence"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_24
+msgid "Aube d'Été Coteaux de Provence 2022"
+msgstr "Aube d'Été Coteaux de Provence 2022"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_564
+msgid "Azure Astra Premium Artisanal Gin"
+msgstr "Azure Astra Premium Artisanal Gin"
 
 #. module: wine_merchant
 #: model:product.pricelist,name:wine_merchant.product_pricelist_2
@@ -402,10 +1170,30 @@ msgid "Baujolais"
 msgstr "Beaujolais"
 
 #. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_28
+msgid "Beaujolais"
+msgstr "Beaujolais"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_76
+msgid "Bodega del Sol"
+msgstr "Bodega del Sol"
+
+#. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_13
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_5
 msgid "Bordeaux"
 msgstr "Burdeos"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_566
+msgid "Botanist's Bower Premium Craft Gin"
+msgstr "Botanist's Bower Premium Craft Gin"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_25
+msgid "Bourgogne"
+msgstr "Borgoña"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -413,18 +1201,28 @@ msgid ""
 "By uploading this module's demo data, your database has been filled with a "
 "few demo data."
 msgstr ""
-"Su base de datos incluirá algunos datos de prueba al subir los datos de "
-"demostración de este módulo."
+"Al subir los datos de demostración de este módulo, tu base de datos se ha "
+"rellenado con algunos datos de demostración."
 
 #. module: wine_merchant
-#: model:pos.payment.method,name:wine_merchant.pos_payment_method_2
-msgid "Card"
-msgstr "Tarjeta"
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid "CONTACT US"
+msgstr "CONTACTA CON NOSOTROS"
 
 #. module: wine_merchant
-#: model:pos.payment.method,name:wine_merchant.pos_payment_method_1
-msgid "Cash"
-msgstr "Efectivo"
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_33
+msgid "Cabernet Sauvignon"
+msgstr "Cabernet Sauvignon"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_31
+msgid "California"
+msgstr "California"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_74
+msgid "Catalonia"
+msgstr "Cataluña"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_16
@@ -432,10 +1230,45 @@ msgid "Celestial Vineyard"
 msgstr "Celestial Vineyard"
 
 #. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_40
 #: model:product.public.category,name:wine_merchant.product_public_category_5
 #: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
 msgid "Champagne"
 msgstr "Champán"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_39
+msgid "Champagne de Mont-Blanc"
+msgstr "Champagne de Mont-Blanc"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_23
+msgid "Champagne de Mont-Blanc Brut Sélection"
+msgstr "Champagne de Mont-Blanc Brut Sélection"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_83
+msgid "Champagne du Soleil"
+msgstr "Champagne du Soleil"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_554
+msgid "Champagne du Soleil Brut Rosé"
+msgstr "Champagne du Soleil Brut Rosé"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_26
+msgid "Chardonnay"
+msgstr "Chardonnay"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid ""
+"Chaussée de Namur, 40<br/>\n"
+"                                        1367 Ramilies"
+msgstr ""
+"Chaussée de Namur, 40<br/>\n"
+"                                        1367 Ramilies"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -443,13 +1276,51 @@ msgid ""
 "Choose the right<strong> Unit of Measure</strong> (bottle) and create "
 "different<strong> packagings</strong> (case)"
 msgstr ""
-"Elija la <strong>unidad de medida</strong> correcta (botella) y cree "
+"Elige la <strong>unidad de medida</strong> correcta (botella) y crea "
 "distintos <strong>embalajes</strong> (caja)"
 
 #. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_55
+msgid "Château Doré"
+msgstr "Château Doré"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_527
+msgid "Château Doré Chablis Premier Cru 2020"
+msgstr "Château Doré Chablis Premier Cru 2020"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_46
+msgid "Château Noir"
+msgstr "Château Noir"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_519
+msgid "Château Noir Saint-Émilion 2019"
+msgstr "Château Noir Saint-Émilion 2019"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_37
+msgid "Château Solstice"
+msgstr "Château Solstice"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_20
+msgid "Château Solstice Graves 2019"
+msgstr "Château Solstice Graves 2019"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_66
+msgid "Clos des Cigales"
+msgstr "Clos des Cigales"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_534
+msgid "Clos des Cigales Sauvignon Blanc 2022"
+msgstr "Clos des Cigales Sauvignon Blanc 2022"
+
+#. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_12
-#: model:product.public.category,name:wine_merchant.product_public_category_8
-#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
 msgid "Cognac"
 msgstr "Coñac"
 
@@ -476,36 +1347,29 @@ msgstr "Configurar las plantillas de presupuesto"
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
-"Configure your next event. Wheter it's an oenology class, a wine tasting or "
+"Configure your next event. Whether it's an oenology class, a wine tasting or "
 "a special event, configure the <strong>tickets, pricing, communication</"
 "strong> around it,..."
 msgstr ""
-"Organice su próximo evento. Ya sea una clase de enología, una cata de vinos "
-"o un evento especial, configure los <strong>tickets, precios y comunicación</"
-"strong> relacionados con el mismo."
+"Configura tu próximo evento. Tanto si es una clase de enología, una cata de "
+"vinos o un evento especial, configura las <strong>entradas, los precios y la "
+"comunicación</strong> en torno a él..."
 
 #. module: wine_merchant
-#: model:website.page,name:wine_merchant.website_page_8
+#: model:website.page,name:wine_merchant.page_contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.header_call_to_action
 msgid "Contact Us"
 msgstr "Contacta con nosotros"
 
 #. module: wine_merchant
-#: model:website.menu,name:wine_merchant.website_menu_6
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid "Contact us"
-msgstr "Contáctenos"
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid "Copyrights 2026 © Vinum Populi"
+msgstr "Copyrights 2026 © Vinum Populi"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid ""
-"Contact us about anything related to our company or services.<br/>\n"
-"                                    We'll do our best to get back to you as "
-"soon as possible."
-msgstr ""
-"Contáctenos sobre cualquier cosa relacionada con nuestra empresa o servicios."
-"<br/>\n"
-"                                    Haremos todo lo posible por responderle "
-"a la brevedad."
+#: model:product.template,name:wine_merchant.product_template_535
+msgid "Corail Marin Côtes de Provence 2023"
+msgstr "Corail Marin Côtes de Provence 2023"
 
 #. module: wine_merchant
 #: model:product.public.category,name:wine_merchant.product_public_category_13
@@ -519,9 +1383,19 @@ msgid "Corskcrew"
 msgstr "Sacacorcho"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3796
-msgid "Cover"
-msgstr "Portada"
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid "Course Highlights"
+msgstr "Aspectos destacados del curso"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Crafting Beautiful Spaces"
+msgstr "Creamos espacios bonitos"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_581
+msgid "Craighoyle 18 Years Old Speyside Single Malt"
+msgstr "Craighoyle 18 Years Old Speyside Single Malt"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -529,13 +1403,38 @@ msgid ""
 "Create your products and use <strong>attributes and attribute values</"
 "strong> to structure and classify them"
 msgstr ""
-"Cree sus productos y utilice <strong>atributos y valores de atributo</"
-"strong> para clasificarlos."
+"Crea tus productos y usa <strong>atributos y valores de atributo</strong> "
+"para estructurarlos y clasificarlos"
 
 #. module: wine_merchant
-#: model:pos.payment.method,name:wine_merchant.pos_payment_method_3
-msgid "Customer Account"
-msgstr "Cuenta de cliente"
+#: model:product.template,name:wine_merchant.product_template_525
+msgid "Crimson Peak Cabernet Sauvignon 2021"
+msgstr "Crimson Peak Cabernet Sauvignon 2021"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_18
+msgid "Cuvée Botanique Domaine de l'Éclat 2021"
+msgstr "Cuvée Botanique Domaine de l'Éclat 2021"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_86
+msgid "Cuvée Royale"
+msgstr "Cuvée Royale"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_558
+msgid "Cuvée Royale Blanc de Blancs 2018"
+msgstr "Cuvée Royale Blanc de Blancs 2018"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_84
+msgid "Cuvée des Ambassadeurs"
+msgstr "Cuvée des Ambassadeurs"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_556
+msgid "Cuvée des Ambassadeurs Rosé Prestige"
+msgstr "Cuvée des Ambassadeurs Rosé Prestige"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -543,28 +1442,129 @@ msgid ""
 "Demo attributes and attribute values have been added but feel free to add as "
 "many attributes and attribute values as you would like!"
 msgstr ""
-"Se han añadido atributos y valores de atributos de ejemplo, pero puede "
-"añadir tantos atributos y valores como desee."
+"Se han añadido atributos y valores de atributo de demostración, ¡pero añade "
+"tantos atributos y valores como quieras!"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid ""
-"Discover our selection of artisanal wines, carefully chosen to convey the "
-"richness, elegance, and authenticity of the terroirs."
-msgstr ""
-"Descubra nuestra cuidadosa selección de vinos artesanales que transmiten "
-"riqueza, elegancia y autenticidad."
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid "Deposit management"
+msgstr "Gestión de envases retornables"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Designing elegant, inviting environments that inspire and delight."
+msgstr "Diseñando entornos elegantes y acogedores que inspiren y deleiten."
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_3
+msgid "Discover Burgundy beyond the famous names."
+msgstr "Descubre Borgoña más allá de los nombres más conocidos."
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_65
+msgid "Domaine de l'Orphée"
+msgstr "Domaine de l'Orphée"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_533
+msgid "Domaine de l'Orphée Bourgogne Blanc 2021"
+msgstr "Domaine de l'Orphée Bourgogne Blanc 2021"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_30
+msgid "Domaine de l'Éclat"
+msgstr "Domaine de l'Éclat"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_54
+msgid "Domaine de la Chouette"
+msgstr "Domaine de la Chouette"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_526
+msgid "Domaine de la Chouette Pinot Noir 2021"
+msgstr "Domaine de la Chouette Pinot Noir 2021"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_67
+msgid "Domaine de la Côte"
+msgstr "Domaine de la Côte"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_47
+msgid "Domaine de la Vallée"
+msgstr "Domaine de la Vallée"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_72
+msgid "Domaine des Lavandes Profondes"
+msgstr "Domaine des Lavandes Profondes"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_539
+msgid "Domaine des Lavandes Profondes Côtes de Provence 2023"
+msgstr "Domaine des Lavandes Profondes Côtes de Provence 2023"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_71
+msgid "Domaine des Rêves"
+msgstr "Domaine des Rêves"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_27
+msgid "Domaine du Chat Botté"
+msgstr "Domaine du Chat Botté"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_17
+msgid "Domaine du Chat Botté Petit Chablis 2023"
+msgstr "Domaine du Chat Botté Petit Chablis 2023"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_51
+msgid "Domaine du Château Vieux"
+msgstr "Domaine du Château Vieux"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_50
+msgid "Domaine du Soleil"
+msgstr "Domaine du Soleil"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_41
+msgid "Domaine du Soleil Levant"
+msgstr "Domaine du Soleil Levant"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_522
+msgid "Domaine du Soleil Marsannay 2021"
+msgstr "Domaine du Soleil Marsannay 2021"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_80
+msgid "Domaine du Vieux Moulin"
+msgstr "Domaine du Vieux Moulin"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_2
 msgid ""
 "Don’t miss this opportunity to elevate your wine knowledge and skills! "
 "Secure your spot today and embark on a flavorful journey through the world "
-"of oenology. For more information and to register, please visit [Insert "
-"Website] or contact us at [Insert Contact Information]. Cheers to your wine "
-"education!artners' case studies, methodology or developments. Be there and "
-"see directly from the source the features of the new version!"
+"of oenology. Cheers to your wine education!"
 msgstr ""
+"¡No dejes pasar esta oportunidad de ampliar tus conocimientos y habilidades "
+"sobre el vino! Reserva tu plaza hoy mismo y embárcate en un viaje lleno de "
+"sabor por el mundo de la enología. ¡Salud por tu formación vinícola!"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_523
+msgid "Duc de Bourgogne Gevrey-Chambertin 2019"
+msgstr "Duc de Bourgogne Gevrey-Chambertin 2019"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.website_event_index_topbar
+msgid "EVENTS"
+msgstr "EVENTOS"
 
 #. module: wine_merchant
 #: model:hr.department,name:wine_merchant.hr_department_2
@@ -582,35 +1582,67 @@ msgid ""
 "Engaging discussions and insights into the history and culture of Bordeaux "
 "winemaking."
 msgstr ""
-"Participe en conversaciones e ideas sobre la historia y la cultura de la "
+"Conversaciones y apuntes interesantes sobre la historia y la cultura de la "
 "elaboración del vino de Burdeos."
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
+#: model_terms:event.event,description:wine_merchant.event_event_7
 msgid ""
-"Enhance your meals with our selections of exquisite wines and our pairing "
-"advice. We offer a variety of options that bring warmth and richness of "
-"flavors to your table."
+"Enjoy a five-course dinner accompanied by five carefully selected wines. "
+"Throughout the evening, our wine experts will explain what makes each "
+"pairing work — from acidity and texture to aromas and balance."
 msgstr ""
-"Enriquezca sus comidas con nuestra selección de vinos selectos y nuestras "
-"recomendaciones de maridaje. Le ofrecemos una amplia variedad de opciones "
-"que aportan calidez y una gran diversidad de sabores a su mesa."
+"Disfruta de una cena de cinco platos acompañada de cinco vinos seleccionados "
+"con esmero. A lo largo de la velada, nuestros expertos en vino explicarán "
+"qué hace que cada maridaje funcione, desde la acidez y la textura hasta los "
+"aromas y el equilibrio."
 
 #. module: wine_merchant
-#: model:website.menu,name:wine_merchant.website_menu_11
-msgid "Events"
-msgstr "Eventos"
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid "Excise management"
+msgstr "Gestión de impuestos especiales"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Explore what’s happening next and join the moments that matter."
+msgstr ""
+"Descubre lo que viene a continuación y súmate a los momentos que importan."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "FINE WINES • CRAFTED TERROIRS • FINE WINES"
+msgstr "GRANDES VINOS • TERROIRS CON ALMA • GRANDES VINOS"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_70
+msgid "Famille Bernard"
+msgstr "Famille Bernard"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_34
+msgid "Fictitious Winery"
+msgstr "Fictitious Winery"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Find here documentation about product packagings:"
-msgstr "Aquí encontrará la documentación sobre el embalaje de los productos:"
+msgstr "Aquí encontrarás la documentación sobre el embalaje de los productos:"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_530
+msgid "Fleur de Sureau Cuvée d'Élégance 2022"
+msgstr "Fleur de Sureau Cuvée d'Élégance 2022"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Flow 1: Create your products database in a clear and structured way"
 msgstr ""
-"Flujo 1: Crear su base de datos de productos de forma clara y estructurada"
+"Flujo 1: Crea tu base de datos de productos de forma clara y estructurada"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -618,26 +1650,24 @@ msgid ""
 "Flow 2: Manage leads and client relationship with the CRM App and create "
 "your first sale order with the Sales App"
 msgstr ""
-"Flujo 2: Gestionar los leads y las relaciones con los clientes a través de "
-"la aplicación CRM y crear el primer pedido de venta con la aplicación Ventas"
+"Flujo 2: Gestiona los leads y la relación con los clientes con la aplicación "
+"CRM y crea tu primer pedido de venta con la aplicación Ventas"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Flow 3: Sell your products online..."
-msgstr "Flujo 3: Vender productos en línea..."
+msgstr "Flujo 3: Vende tus productos en línea..."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Flow 4: ... or in your shop with the Point of Sale App"
-msgstr ""
-"Flujo 4: Vender productos en la tienda con la aplicación Punto de venta"
+msgstr "Flujo 4: ... o en tu tienda con la aplicación Punto de venta"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Flow 5: Organize events around wine with our Events App"
 msgstr ""
-"Flujo 5: Organizar eventos relacionados con el vino desde la aplicación "
-"Eventos"
+"Flujo 5: Organiza eventos en torno al vino con nuestra aplicación Eventos"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -645,11 +1675,11 @@ msgid ""
 "Flow 6: Manage the replenishment of your products with the Purchase App and "
 "your stock levels with the Inventory App"
 msgstr ""
-"Flujo 6: Gestionar la reposición de productos con la aplicación Compras y "
-"los niveles de inventario con la aplicación Inventario"
+"Flujo 6: Gestiona la reposición de tus productos con la aplicación Compras y "
+"tus niveles de existencias con la aplicación Inventario"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3281
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
 msgid "Follow us"
 msgstr "Síguenos"
 
@@ -659,9 +1689,46 @@ msgid ""
 "For a more structured point of sale catalog, create different Point of Sale "
 "categories. These can be defined on your product forms."
 msgstr ""
-"Cree diferentes categorías de punto de venta para que su catálogo esté más "
-"estructurado. Podrá definir estas categorías en los formularios de sus "
+"Para tener un catálogo de punto de venta más estructurado, crea distintas "
+"categorías de punto de venta. Puedes definirlas en las fichas de tus "
 "productos."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"For beverage businesses handling returnable packaging like glass bottles or "
+"crates, the <b>Deposit Management Module</b> automates the financial and "
+"logistical tracking of these assets."
+msgstr ""
+"Para las empresas de bebidas que trabajan con envases retornables, como "
+"botellas de vidrio o cajas, el <b>módulo de gestión de depósitos</b> "
+"automatiza el seguimiento financiero y logístico de estos activos."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"For businesses operating as an <b>Fiscal Deposit</b>, managing complex tax "
+"requirements is a critical operational need. Our <b>Excises Module</b>, "
+"available on the App Store, streamlines this process directly within your "
+"Odoo environment."
+msgstr ""
+"Para las empresas que operan como un <b>depósito fiscal</b>, la gestión de "
+"requisitos fiscales complejos es una necesidad operativa fundamental. "
+"Nuestro <b>módulo de gestión de impuestos especiales</b>, disponible en la "
+"tienda de aplicaciones, optimiza este proceso directamente dentro de tu "
+"entorno de Odoo."
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_1
+msgid ""
+"From 3:30 pm, we invite wine enthusiasts and novices alike to gather at our "
+"winery for a delightful experience that will transport you straight to the "
+"sun-drenched vineyards of Bordeaux, France."
+msgstr ""
+"A partir de las 15:30 h, invitamos tanto a aficionados al vino como a "
+"quienes se inician a reunirse en nuestra bodega para disfrutar de una "
+"experiencia que te transportará directo a los soleados viñedos de Burdeos, "
+"Francia."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -688,7 +1755,17 @@ msgstr "Ginebra"
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Give it a <strong>sales price </strong>"
-msgstr "Asígnele un <strong>precio de venta </strong>"
+msgstr "Asígnale un <strong>precio de venta </strong>"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_578
+msgid "Glencurra Peated Irish Single Malt"
+msgstr "Glencurra Peated Irish Single Malt"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_579
+msgid "Glenkirnie 12 Years Old Single Malt Scotch"
+msgstr "Glenkirnie 12 Years Old Single Malt Scotch"
 
 #. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_10
@@ -696,41 +1773,146 @@ msgid "Golden Dragon - Legendary Vineyards - 2023"
 msgstr "Golden Dragon - Legendary Vineyards - 2023"
 
 #. module: wine_merchant
+#: model:product.attribute,name:wine_merchant.product_attribute_grape_variety
+msgid "Grape Variety"
+msgstr "Variedad de uva"
+
+#. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_13
 msgid "Grenache"
 msgstr "Garnacha"
 
 #. module: wine_merchant
-#: model:website.menu,name:wine_merchant.website_menu_5
-#: model:website.page,name:wine_merchant.website_page_4
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_69
+msgid "Grenache, Cinsault, Syrah"
+msgstr "Garnacha, Cinsault, Syrah"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid ""
+"HOW CAN YOU<br/>\n"
+"                                            FIND US ?"
+msgstr ""
+"¿CÓMO PUEDES<br/>\n"
+"                                            ENCONTRARNOS?"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_563
+msgid "Heritage Botanica Apothecary Style Gin"
+msgstr "Heritage Botanica Apothecary Style Gin"
+
+#. module: wine_merchant
+#: model:product.tag,name:wine_merchant.product_tag_1
+msgid "Highlighted"
+msgstr "Destacado"
+
+#. module: wine_merchant
+#: model:website.page,name:wine_merchant.page_home
 msgid "Home"
 msgstr "Inicio"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid ""
-"Join us for an enchanting evening of wine exploration at our Bordeaux Bliss "
-"wine tasting event! Immerse yourself in the rich heritage and exquisite "
+"Join us for an enchanting afternoon of wine exploration at our Wine Tasting "
+"- Bordeaux event! Immerse yourself in the rich heritage and exquisite "
 "flavors of one of the world’s most celebrated wine regions."
 msgstr ""
-"Acompáñenos a una velada encantadora llena de experiencias vinícolas en "
-"nuestra cata de vinos Bordeaux Bliss. Sumérjase en el rico legado y los "
-"exquisitos aromas de una de las regiones vinícolas más famosas del mundo."
+"¡Acompáñanos en una tarde fascinante de exploración vinícola en nuestro "
+"evento Cata de vino - Burdeos! Sumérgete en la rica tradición y los sabores "
+"exquisitos de una de las regiones vinícolas más célebres del mundo."
 
 #. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_2
-msgid "Join us for this brand new class!"
-msgstr "¡Inscríbase en nuestro nuevo curso!"
+#: model_terms:event.event,description:wine_merchant.event_event_5
+msgid ""
+"Join us for an intimate evening with a passionate winemaker who will share "
+"the story of their estate, their vineyards and their approach to winemaking. "
+"The evening will finish with a tasting of six wines from the estate."
+msgstr ""
+"Acompáñanos en una velada íntima con un bodeguero apasionado que compartirá "
+"la historia de su finca, sus viñedos y su forma de entender la vinificación. "
+"La velada terminará con una cata de seis vinos de la finca."
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid "Join us for this exclusive event"
-msgstr "Participe en este evento exclusivo."
+msgstr "Únete a este evento exclusivo"
 
 #. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_13
 msgid "Juniper's Enigma - 2024"
 msgstr "El Enigma de Juniper - 2024"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_575
+msgid "Kanrin Rhum Japonais 12 ans"
+msgstr "Kanrin Rhum Japonais 12 ans"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_580
+msgid "L'Aventurier de la Sève Whisky à l'Érable"
+msgstr "L'Aventurier de la Sève Whisky à l'Érable"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_544
+msgid "L'Esprit Orange Vin Orange Avant-Garde 2023"
+msgstr "L'Esprit Orange Vin Orange Avant-Garde 2023"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"LATEST<br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">ARRIVALS</span>"
+msgstr ""
+"ÚLTIMAS<br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">NOVEDADES</span>"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_61
+msgid "La Dame du Lac"
+msgstr "La Dame du Lac"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_529
+msgid "La Dame du Lac Riesling 2022"
+msgstr "La Dame du Lac Riesling 2022"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_570
+msgid "La Fleur de Canne Rhum Vieux 7 ans"
+msgstr "La Fleur de Canne Rhum Vieux 7 ans"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_88
+msgid "La Grande Réserve du Soleil"
+msgstr "La Grande Réserve du Soleil"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_559
+msgid "La Grande Réserve du Soleil Blanc de Noirs 2010"
+msgstr "La Grande Réserve du Soleil Blanc de Noirs 2010"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_64
+msgid "La Source d'Opale"
+msgstr "La Source d'Opale"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_532
+msgid "La Source d'Opale Pinot Gris 2022"
+msgstr "La Source d'Opale Pinot Gris 2022"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_52
+msgid "La Vigne Perdue"
+msgstr "La Vigne Perdue"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_524
+msgid "La Vigne Perdue 2019"
+msgstr "La Vigne Perdue 2019"
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_7
@@ -739,9 +1921,34 @@ msgid "Languedoc"
 msgstr "Languedoc"
 
 #. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_45
+msgid "Le Jardin Secret"
+msgstr "Le Jardin Secret"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_27
+msgid "Le Jardin Secret Pétale de Rose 2022"
+msgstr "Le Jardin Secret Pétale de Rose 2022"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_44
+msgid "Le Relais de l'Abbaye"
+msgstr "Le Relais de l'Abbaye"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_26
+msgid "Le Relais de l'Abbaye Castillon 2020"
+msgstr "Le Relais de l'Abbaye Castillon 2020"
+
+#. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_17
 msgid "Legendary Vineyard"
 msgstr "Legendary Vineyard"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid "LinkedIn"
+msgstr "LinkedIn"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -750,9 +1957,14 @@ msgid ""
 "to<strong> track the progress of each lead</strong> (e.g., New → Qualified → "
 "Proposition → Won)"
 msgstr ""
-"Registre reuniones, llamadas y correos electrónicos directamente en el CRM. "
-"Utilice el flujo para <strong>seguir el progreso de cada lead</strong> (p. "
-"ej.: Nuevo → Cualificado → Presupuesto → Ganado)."
+"Registra reuniones, llamadas y correos electrónicos directamente en el CRM. "
+"Usa el flujo para <strong>seguir el progreso de cada lead</strong> (p. ej., "
+"Nuevo → Cualificado → Propuesta → Ganado)"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_56
+msgid "Loire"
+msgstr "Loira"
 
 #. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_12
@@ -760,14 +1972,108 @@ msgid "Lost Secrets Cuvée - Mystery Château - 2024"
 msgstr "Cuvée de los secretos perdidos - Château Misterio - 2024"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid "My Company"
-msgstr "Mi Compañía"
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_42
+msgid "Lueur Solaire"
+msgstr "Lueur Solaire"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_25
+msgid "Lueur Solaire Rosé d'Exception 2023"
+msgstr "Lueur Solaire Rosé d'Exception 2023"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_537
+msgid "Lueur de Provence Rosé d'Été 2023"
+msgstr "Lueur de Provence Rosé d'Été 2023"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_58
+msgid "Lumière Pure"
+msgstr "Lumière Pure"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_528
+msgid "Lumière Pure Sauvignon Blanc 2023"
+msgstr "Lumière Pure Sauvignon Blanc 2023"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_75
+msgid "Maccabeo, Charello"
+msgstr "Macabeo, Xarel·lo"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_90
+msgid "Maison Alienor"
+msgstr "Maison Alienor"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_562
+msgid "Maison Alienor Cuvée Zéphyr Brut Nature 2019"
+msgstr "Maison Alienor Cuvée Zéphyr Brut Nature 2019"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Map"
+msgstr "Mapa"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_82
+msgid "Marquis de Rochefort"
+msgstr "Marquis de Rochefort"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_553
+msgid "Marquis de Rochefort Grand Cru Blanc de Blancs 2015"
+msgstr "Marquis de Rochefort Grand Cru Blanc de Blancs 2015"
+
+#. module: wine_merchant
+#: model:event.event,name:wine_merchant.event_event_5
+msgid "Meet a Winemaker"
+msgstr "Encuentro con un bodeguero"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_8
+msgid ""
+"Meet passionate winemakers, discover more than 30 wines, taste rare bottles "
+"and explore new favorites in a relaxed and festive atmosphere. Enjoy great "
+"wine, small bites and plenty of opportunities to talk with producers and "
+"fellow wine lovers."
+msgstr ""
+"Conoce a bodegueros apasionados, descubre +30 vinos, prueba botellas "
+"singulares y encuentra nuevos favoritos en un ambiente distendido y festivo. "
+"Disfruta de buen vino, pequeños bocados y muchas oportunidades de charlar "
+"con los productores y con otros amantes del vino."
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_36
+msgid "Merlot"
+msgstr "Merlot"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_23
 msgid "Mystery Chateau"
 msgstr "Château Misterio"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_545
+msgid "Nectar d'Octobre Vin Orange Épuré 2022"
+msgstr "Nectar d'Octobre Vin Orange Épuré 2022"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Next slide"
+msgstr "Siguiente diapositiva"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_48
+msgid "Nuit Profonde"
+msgstr "Nuit Profonde"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_521
+msgid "Nuit Profonde Côtes-du-Rhône 2021"
+msgstr "Nuit Profonde Côtes-du-Rhône 2021"
 
 #. module: wine_merchant
 #: model:event.event,name:wine_merchant.event_event_2
@@ -781,21 +2087,19 @@ msgid ""
 "package. Feel free to add new apps, delete/modify demo data, and test "
 "everything around!"
 msgstr ""
-"Este solo es un resumen de las funciones incluidas en este paquete. Añada "
-"nuevas aplicaciones, elimine o modifique los datos de demostración y pruebe "
-"todas las funciones."
+"Esto es solo un resumen de las funcionalidades incluidas en este paquete. "
+"Añade nuevas aplicaciones, elimina o modifica los datos de demostración y "
+"prueba todas las funcionalidades."
 
 #. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_1
-msgid ""
-"On April 8, from 17:30pm, we invite wine enthusiasts and novices alike to "
-"gather at our winery for a delightful experience that will transport you "
-"straight to the sun-drenched vineyards of Bordeaux, France."
-msgstr ""
-"El 8 de abril, a partir de las 17:30, invitamos a todos los entusiastas y "
-"expertos en vino a reunirse en nuestra bodega para que nos acompañen en una "
-"deliciosa experiencia que les transportará directamente a los soleados "
-"viñedos de Burdeos, Francia."
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_68
+msgid "Ombre d'un Rêve"
+msgstr "Ombre d'un Rêve"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_536
+msgid "Ombre d'un Rêve Côtes de Provence 2023"
+msgstr "Ombre d'un Rêve Côtes de Provence 2023"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -804,9 +2108,8 @@ msgid ""
 "different events and you will be able to manage the participants from the "
 "Events App"
 msgstr ""
-"En su sitio web, sus clientes podrán comprar entradas para sus diferentes "
-"eventos y usted podrá gestionar a los participantes desde la aplicación "
-"Eventos."
+"En tu sitio web, tus clientes podrán comprar entradas para tus distintos "
+"eventos y tú podrás gestionar a los participantes desde la aplicación Eventos"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -814,17 +2117,17 @@ msgid ""
 "Once you have received your products <strong>store</strong> them in your "
 "shop or warehouse"
 msgstr ""
-"Cuando haya recibido sus productos <strong>guárdalos</strong> en su tienda o "
-"almacén"
+"Cuando hayas recibido tus productos, <strong>guárdalos</strong> en tu tienda "
+"o almacén"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
-"Once your customer confirmed the quotation, you can transfor it into a sale "
+"Once your customer confirmed the quotation, you can transform it into a sale "
 "order and...voila!"
 msgstr ""
-"Cuando el cliente confirme el presupuesto, podrá transferirlo a un pedido de "
-"venta y listo."
+"Una vez que tu cliente haya confirmado el presupuesto, puedes convertirlo en "
+"un pedido de venta y... ¡listo!"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -832,8 +2135,8 @@ msgid ""
 "Once your lead has shown interest, generate a <strong>quotation in the Sales "
 "App</strong> offering your different wines"
 msgstr ""
-"Cuando el lead se haya mostrado interesado, genere un <strong>presupuesto en "
-"la aplicación Ventas</strong> para ofrecer diferentes vinos."
+"Cuando tu lead haya mostrado interés, genera un <strong>presupuesto en la "
+"aplicación Ventas</strong> ofreciendo tus distintos vinos"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -842,14 +2145,14 @@ msgid ""
 "wishing to order a large quantity of different wines and assign the lead to "
 "a team member"
 msgstr ""
-"Abra la <strong>aplicación CRM</strong> para crear un nuevo lead para un "
-"cliente interesado en pedir una gran cantidad de diferentes vinos y asigne "
-"el lead a un miembro del equipo."
+"Abre la <strong>aplicación CRM</strong>, crea un nuevo lead para un "
+"particular que quiera pedir una gran cantidad de distintos vinos y asigna el "
+"lead a un miembro del equipo"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Open the Events App"
-msgstr "Abra la aplicación Eventos"
+msgstr "Abre la aplicación Eventos"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -858,10 +2161,9 @@ msgid ""
 "a new product. Choose well your name to keep a good structure among all "
 "products; Ex: name of the bottle - domain - vintage"
 msgstr ""
-"Abra el menú de productos (desde la aplicación Ventas o Inventario) y cree "
-"un nuevo producto. Elija bien el nombre para mantener una buena estructura "
-"entre todos los productos. Ejemplo: nombre de la botella, propiedad vinícola "
-"y añada."
+"Abre el menú de productos (desde la aplicación Ventas o Inventario) y crea "
+"un nuevo producto. Elige bien el nombre para mantener una buena estructura "
+"entre todos los productos; ej.: nombre de la botella - bodega - añada"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -869,9 +2171,9 @@ msgid ""
 "Open your website, add different blocks to build the perfect website. Get "
 "your clients to know you, your offer and the events you organize"
 msgstr ""
-"Abra su sitio web, añada diferentes bloques para crear el sitio web "
-"perfecto. Permita que sus clientes le conozcan, descubran su oferta y los "
-"eventos que organiza."
+"Abre tu sitio web y añade distintos bloques para crear el sitio web "
+"perfecto. Haz que tus clientes te conozcan a ti, a tu oferta y a los eventos "
+"que organizas"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_22
@@ -881,9 +2183,24 @@ msgid "Orange"
 msgstr "Naranja"
 
 #. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_565
+msgid "Orchard Harvest Premium Artisanal Gin"
+msgstr "Orchard Harvest Premium Artisanal Gin"
+
+#. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Organize sparkling events in your shop!"
-msgstr "Organice increíbles eventos en nuestra tienda"
+msgstr "¡Organiza eventos increíbles en tu tienda!"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_4
+msgid "Our Tasting Room"
+msgstr "Nuestra sala de catas"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_8
+msgid "Our biggest wine evening of the year."
+msgstr "Nuestra mayor velada del año dedicada al vino."
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
@@ -891,13 +2208,64 @@ msgid ""
 "Pairing of artisanal cheeses and gourmet bites that complement the wines "
 "perfectly."
 msgstr ""
-"Se servirán quesos artesanales y aperitivos gourmet que maridan a la "
-"perfección con los vinos."
+"Maridaje de quesos artesanales y bocados gourmet que complementan los vinos "
+"a la perfección."
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_53
+msgid "Peak Cellars"
+msgstr "Peak Cellars"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_63
+msgid "Pinot Gris"
+msgstr "Pinot Gris"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_79
+msgid "Pinot Gris, Gewurztraminer"
+msgstr "Pinot Gris, Gewurztraminer"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_49
+msgid "Pinot Noir"
+msgstr "Pinot Noir"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_12
 msgid "Pinot Noir, Chardonnay"
 msgstr "Pinot Noir, Chardonnay"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid ""
+"Please note that because this module utilizes Odoo Studio and custom Python "
+"logic, installing it will increase your subscription cost based on the added "
+"lines of code."
+msgstr ""
+"Ten en cuenta que, dado que este módulo utiliza Odoo Studio y lógica Python "
+"personalizada, su instalación aumentará el coste de tu suscripción en "
+"función de las líneas de código añadidas."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Previous slide"
+msgstr "Diapositiva anterior"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_38
+msgid "Prisme Blanc"
+msgstr "Prisme Blanc"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_21
+msgid "Prisme Blanc Chardonnay 2022"
+msgstr "Prisme Blanc Chardonnay 2022"
+
+#. module: wine_merchant
+#: model:product.attribute,name:wine_merchant.product_attribute_category
+msgid "Product Category"
+msgstr "Categoría de producto"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_8
@@ -907,7 +2275,17 @@ msgstr "Provenza"
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Publish it on your website"
-msgstr "Publíquelo en su sitio web"
+msgstr "Publícalo en tu sitio web"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_538
+msgid "Pétale de Glace Domaine des Rêves 2023"
+msgstr "Pétale de Glace Domaine des Rêves 2023"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_542
+msgid "Pétales d'Ambre Macération Brute 2021"
+msgstr "Pétales d'Ambre Macération Brute 2021"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -919,7 +2297,7 @@ msgstr "Contacto"
 msgid ""
 "Ready to embark on this wine journey? Let’s raise a glass to success! 🥂"
 msgstr ""
-"¿Está listo para comenzar este viaje de vino? ¡Brindemos por el éxito! 🥂"
+"¿Listo para embarcarte en este viaje vinícola? ¡Brindemos por el éxito! 🥂"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_19
@@ -929,9 +2307,9 @@ msgid "Red"
 msgstr "Rojo"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid "Refined wines delivered to your home!"
-msgstr "¡Vinos refinados a la puerta de su casa!"
+#: model:product.attribute,name:wine_merchant.product_attribute_region
+msgid "Region"
+msgstr "Región"
 
 #. module: wine_merchant
 #: model:event.event.ticket,name:wine_merchant.event_event_ticket_2
@@ -941,7 +2319,7 @@ msgstr "Inscripción al curso de enología"
 #. module: wine_merchant
 #: model:event.event.ticket,name:wine_merchant.event_event_ticket_1
 msgid "Registration for Wine Tasting - Bordeaux"
-msgstr "Inscripción al curso de enología - Burdeos"
+msgstr "Inscripción a Cata de vino - Burdeos"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -954,7 +2332,7 @@ msgid ""
 "Reserve your spot today and raise a glass to the timeless elegance of "
 "Bordeaux!"
 msgstr ""
-"¡Reserve su plaza hoy mismo y brinde por la elegancia atemporal de Burdeos!"
+"¡Reserva tu plaza hoy mismo y brinda por la elegancia atemporal de Burdeos!"
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_9
@@ -962,15 +2340,24 @@ msgid "Rhone"
 msgstr "Ródano"
 
 #. module: wine_merchant
-#: model:product.public.category,name:wine_merchant.product_public_category_7
-#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
-msgid "Rhum"
-msgstr "Ron"
+#: model:product.template,name:wine_merchant.product_template_573
+msgid "Rhum des Îles sous le Vent Vieux Agricole 5 ans"
+msgstr "Rhum des Îles sous le Vent Vieux Agricole 5 ans"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_7
 msgid "Rhône"
 msgstr "Ródano"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_60
+msgid "Riesling"
+msgstr "Riesling"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_541
+msgid "Roche Solaire Vin Orange Minéral 2020"
+msgstr "Roche Solaire Vin Orange Minéral 2020"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_21
@@ -980,9 +2367,26 @@ msgid "Rosé"
 msgstr "Rosado"
 
 #. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_19
+msgid "Ruby Red Cabernet Sauvignon 2022"
+msgstr "Ruby Red Cabernet Sauvignon 2022"
+
+#. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_11
+#: model:product.public.category,name:wine_merchant.product_public_category_7
+#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
 msgid "Rum"
 msgstr "Ron"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_57
+msgid "Sauvignon"
+msgstr "Sauvignon"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_77
+msgid "Sauvignon, Chenin"
+msgstr "Sauvignon, Chenin"
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_8
@@ -990,25 +2394,54 @@ msgid "Savoie"
 msgstr "Saboya"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid "See all <i class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "Ver todo <i class=\"fa fa-long-arrow-right ms-2\"/>"
+#: model:product.template,name:wine_merchant.product_template_582
+msgid "Seiren Japanese Single Malt 15 ans"
+msgstr "Seiren Japanese Single Malt 15 ans"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Select any of the payment methods and proceed to payment"
-msgstr ""
-"Seleccione cualquier método de pago y después siga con el proceso de pago."
+msgstr "Selecciona cualquiera de los métodos de pago y continúa con el pago"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Select the customer"
-msgstr "Seleccione el cliente."
+msgstr "Selecciona el cliente"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid "Send"
+msgstr "Enviar"
 
 #. module: wine_merchant
 #: model:website.menu,name:wine_merchant.website_menu_15
 msgid "Shop"
 msgstr "Tienda"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_6
+msgid "Six wines. Six countries. One unforgettable journey."
+msgstr "Seis vinos. Seis países. Un viaje inolvidable."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Slide 1 of 3"
+msgstr "Diapositiva 1 de 3"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Slide 2 of 3"
+msgstr "Diapositiva 2 de 3"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Slide 3 of 3"
+msgstr "Diapositiva 3 de 3"
+
+#. module: wine_merchant
+#: model:ir.actions.server,name:wine_merchant.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia flexible"
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_5
@@ -1017,7 +2450,7 @@ msgstr "Tienda"
 #: model:sale.order.template.line,name:wine_merchant.sale_order_template_line_4
 #: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
 msgid "Sparkling"
-msgstr "Espumante"
+msgstr "Espumoso"
 
 #. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_3
@@ -1029,14 +2462,14 @@ msgid "Spirits"
 msgstr "Licores"
 
 #. module: wine_merchant
+#: model:sale.order.template,name:wine_merchant.sale_order_template_1
+msgid "Standard Templates"
+msgstr "Plantillas estándar"
+
+#. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_9
 msgid "Starlight - Celestial Vineyard - 2023"
 msgstr "Starlight - Celestial Vineyard - 2023"
-
-#. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.contactus
-msgid "Submit"
-msgstr "Enviar"
 
 #. module: wine_merchant
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_14
@@ -1044,14 +2477,53 @@ msgid "Syrah"
 msgstr "Syrah"
 
 #. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_4
+msgid ""
+"Taste your way through a selection of wines and cheeses and discover how "
+"acidity, tannins, texture and salt influence the perfect pairing."
+msgstr ""
+"Recorre una selección de vinos y quesos y descubre cómo influyen la acidez, "
+"los taninos, la textura y la sal en el maridaje perfecto."
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_62
+msgid "Terre de Silex"
+msgstr "Terre de Silex"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_531
+msgid "Terre de Silex Pouilly-Fumé 2022"
+msgstr "Terre de Silex Pouilly-Fumé 2022"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_520
+msgid "Terroir Authentique Côtes du Rhône 2019"
+msgstr "Terroir Authentique Côtes du Rhône 2019"
+
+#. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid ""
 "The Ecommerce categories will help you structure and organize your online "
 "catalog making it easier for customers to browse and find what they need."
 msgstr ""
-"Con las categorías de comercio electrónico podrá estructurar y organizar su "
-"catálogo en línea para que la nevegación de sus clientes sea más sencilla y "
-"puedan encontrar lo que necesitan."
+"Las categorías de comercio electrónico te ayudarán a estructurar y organizar "
+"tu catálogo en línea para que a los clientes les resulte más fácil explorar "
+"y encontrar lo que necesitan."
+
+#. module: wine_merchant
+#: model:event.event,name:wine_merchant.event_event_3
+msgid "The Hidden gems of Burgundy"
+msgstr "Las joyas ocultas de Borgoña"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_1
+msgid "The afternoon will feature:"
+msgstr "Durante la tarde habrá:"
+
+#. module: wine_merchant
+#: model:event.event,name:wine_merchant.event_event_7
+msgid "The art of food & wine pairing"
+msgstr "El arte del maridaje entre gastronomía y vino"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1059,19 +2531,34 @@ msgid ""
 "The attributes defined on the products will allow your customers to filter "
 "on different attribute values to refine their search."
 msgstr ""
-"Los atributos definidos en los productos permitirán a sus clientes filtrar "
-"por diferentes valores de atributos para refinar su búsqueda."
+"Los atributos definidos en los productos permitirán a tus clientes filtrar "
+"por distintos valores de atributo para afinar su búsqueda."
 
 #. module: wine_merchant
-#: model_terms:event.event,description:wine_merchant.event_event_1
-msgid "The evening will feature:"
-msgstr "La velada incluye:"
+#: model:event.event,name:wine_merchant.event_event_8
+msgid "The great wine night"
+msgstr "La gran noche del vino"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid "The module enables you to:"
+msgstr "El módulo te permite:"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "The shop page will automatically showcase your different products"
 msgstr ""
-"La página de la tienda mostrará automáticamente sus diferentes productos."
+"La página de la tienda mostrará automáticamente tus distintos productos"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_2
+msgid ""
+"The workshops take place in the evening, on weekdays, in our premises "
+"specially dedicated to active learning around vines and wine."
+msgstr ""
+"Los talleres se celebran por la tarde, entre semana, en nuestras "
+"instalaciones dedicadas especialmente al aprendizaje activo en torno a las "
+"viñas y el vino."
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_2
@@ -1082,8 +2569,8 @@ msgid ""
 msgstr ""
 "Esta clase es perfecta para cualquier persona interesada en el vino, ya sea "
 "un principiante que quiera aprender los conceptos básicos o un aficionado "
-"experimentado que desee profundizar sus conocimientos. No se requiere "
-"experiencia previa."
+"experimentado que desee profundizar sus conocimientos. ¡No se requiere "
+"experiencia previa!"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1096,12 +2583,11 @@ msgid ""
 "effortlessly."
 msgstr ""
 "Este paquete está diseñado para ayudar a los propietarios de tiendas de vino "
-"a estructurar su oferta de productos, optimizar las ventas y mejorar la "
+"a estructurar su oferta de productos, agilizar las ventas y mejorar la "
 "interacción con los clientes, todo dentro de una plataforma única e "
-"intuitiva.\n"
-"        Con Odoo, su catálogo será claro y estará bien organizado, "
-"facilitando la gestión de vinos, espirituosos y selecciones exclusivas sin "
-"complicaciones."
+"intuitiva. Con Odoo, tu catálogo será claro y estará bien organizado,\n"
+"        lo que facilita gestionar vinos, licores y selecciones exclusivas "
+"sin esfuerzo."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1109,32 +2595,48 @@ msgid ""
 "This will allow you to<strong> plan your receptions</strong> and know when "
 "your stock will be replenished with your novelties or best sellers"
 msgstr ""
-"Esto le permitirá <strong>planificar sus recepciones</strong> y saber cuándo "
-"se repondrá su stock con sus novedades o los productos más vendidos."
+"Esto te permitirá <strong>planificar tus recepciones</strong> y saber cuándo "
+"se repondrán tus existencias con tus novedades o superventas"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "To speed up the creation of the quotation use a quotation template."
 msgstr ""
-"Para acelerar el proceso de creación de un presupuesto, utilice la plantilla "
-"de presupuesto."
-
-#. module: wine_merchant
-#: model:website.menu,name:wine_merchant.website_menu_4
-msgid "Top Menu for Website 1"
-msgstr "Menú superior para el sitio web 1"
+"Para acelerar la creación del presupuesto, usa una plantilla de presupuesto."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Track potential clients and manage interactions effectively."
 msgstr ""
-"Haga seguimiento de clientes potenciales y gestione las interacciones de "
-"manera eficaz."
+"Haz seguimiento de clientes potenciales y gestiona las interacciones de "
+"forma eficaz."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Track your purchases and manage your stock levels"
-msgstr "Controle sus compras y gestione sus niveles de stock."
+msgstr "Haz seguimiento de tus compras y gestiona tus niveles de existencias"
+
+#. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_6
+msgid ""
+"Travel from France to Italy, Spain, Portugal, South Africa and Argentina "
+"through a selection of distinctive wines. A fun and accessible tasting for "
+"curious beginners and experienced wine lovers alike."
+msgstr ""
+"Viaja desde Francia hasta Italia, España, Portugal, Sudáfrica y Argentina a "
+"través de una selección de vinos con personalidad. Una cata amena y "
+"accesible tanto para principiantes curiosos como para amantes del vino con "
+"experiencia."
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_571
+msgid "Trésor des Abysses Rhum Vieux Agricole 10 ans"
+msgstr "Trésor des Abysses Rhum Vieux Agricole 10 ans"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "UPCOMING EVENTS"
+msgstr "PRÓXIMOS EVENTOS"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_2
@@ -1144,10 +2646,44 @@ msgid ""
 "take you on a journey through the fascinating world of wine production, "
 "tasting, and appreciation."
 msgstr ""
-"¡Descubra los secretos del vino con nuestro completo curso de enología de 6 "
+"¡Descubre los secretos del vino con nuestro completo curso de enología de 6 "
 "meses! Diseñado tanto para principiantes como para aficionados, este "
-"programa inmersivo le llevará en un viaje por el fascinante mundo de la "
-"producción, cata y apreciación del vino."
+"programa inmersivo te llevará en un viaje por el fascinante mundo de la "
+"producción, la cata y la apreciación del vino."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "Upcoming Events"
+msgstr "Próximos eventos"
+
+#. module: wine_merchant
+#: model:product.attribute.value,name:wine_merchant.product_attribute_value_89
+msgid "Vicomte de Bellechasse"
+msgstr "Vicomte de Bellechasse"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_560
+msgid "Vicomte de Bellechasse Blanc de Blancs Vieilles Vignes 2018"
+msgstr "Vicomte de Bellechasse Blanc de Blancs Vieilles Vignes 2018"
+
+#. module: wine_merchant
+#: model:product.attribute,name:wine_merchant.product_attribute_vineyard
+msgid "Vineyard"
+msgstr "Viñedo"
+
+#. module: wine_merchant
+#: model:product.attribute,name:wine_merchant.product_attribute_vintage
+msgid "Vintage"
+msgstr "Añada"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid ""
+"WINE, CHOSEN<br/>\n"
+"                                                        WITH PASSION"
+msgstr ""
+"VINO ELEGIDO<br/>\n"
+"                                                        CON PASIÓN"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1155,60 +2691,39 @@ msgid ""
 "Want to make sure you never run out of stock? Check our different "
 "replenishment strategies"
 msgstr ""
-"¿Quiere asegurarse de no quedarse nunca sin stock? Descubra nuestras "
-"diferentes estrategias de reposición."
-
-#. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3281
-msgid ""
-"We are a team of passionate people whose goal is to improve everyone's life "
-"through disruptive products. We build great products to solve your business "
-"problems. Our products are designed for small to medium size companies "
-"willing to optimize their performance."
-msgstr ""
-"Somos un equipo de personas apasionadas cuyo objetivo es mejorar la vida de "
-"todos a través de productos disruptivos. Construimos grandes productos para "
-"resolver sus problemas de negocio. Nuestros productos están diseñados para "
-"pequeñas y medianas empresas dispuestas a optimizar su rendimiento."
-
-#. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
-msgid "We bring the art of winemaking to your glass"
-msgstr "Llevamos el arte de la elaboración del vino hasta su copa."
+"¿Quieres asegurarte de no quedarte nunca sin existencias? Consulta nuestras "
+"distintas estrategias de reposición"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid "We look forward to sharing this exquisite experience with you! Cheers!"
-msgstr "Esperamos compartir esta exquisita experiencia con usted. ¡Salud!"
+msgstr "¡Nos encantará compartir esta exquisita experiencia contigo! ¡Salud!"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
+#: model_terms:event.event,description:wine_merchant.event_event_4
 msgid ""
-"Welcome to MyWineVendor, where every bottle tells a story of tradition, "
-"passion, and terroir. From sun-drenched vineyards to your table, our "
-"handcrafted wines capture the essence of each harvest. Whether you're a "
-"seasoned connoisseur or just beginning your wine journey, explore our "
-"curated selection and experience the taste of excellence in every pour. "
-"Cheers to unforgettable moments—one glass at a time."
+"What should you drink with Comté? Which wine works best with goat cheese? "
+"And why does blue cheese love sweet wines?"
 msgstr ""
-"Bienvenido a MyWineVendor, donde cada botella cuenta una historia de "
-"tradición, pasión y terroir. Desde viñedos bañados por el sol hasta su mesa, "
-"nuestros vinos artesanales capturan la esencia de cada cosecha. Tanto si es "
-"un conocedor experimentado como si está comenzando su viaje en el mundo del "
-"vino, explore nuestra selección cuidadosamente elegida y disfrute del sabor "
-"de la excelencia en cada copa. Brindemos por momentos inolvidables, una copa "
-"a la vez."
+"¿Qué conviene tomar con un Comté? ¿Qué vino marida mejor con el queso de "
+"cabra? ¿Y por qué el queso azul combina tan bien con los vinos dulces?"
 
 #. module: wine_merchant
 #: model_terms:event.event,description:wine_merchant.event_event_1
 msgid ""
 "Whether you’re a seasoned connoisseur or just beginning your wine journey, "
-"Bordeaux Bliss promises to be an unforgettable evening filled with flavor, "
-"knowledge, and camaraderie."
+"Wine Tasting - Bordeaux promises to be an unforgettable afternoon filled "
+"with flavor, knowledge, and camaraderie."
 msgstr ""
-"Ya sea que sea un conocedor experimentado o que esté comenzando su aventura "
-"en el mundo del vino, Bordeaux Bliss promete ser una velada inolvidable "
-"llena de sabor, conocimiento y buena compañía."
+"Tanto si eres un buen conocedor como si estás empezando tu aventura en el "
+"mundo del vino, Cata de vino - Burdeos promete ser una tarde inolvidable "
+"llena de sabor, conocimiento y compañerismo."
+
+#. module: wine_merchant
+#: model:product.public.category,name:wine_merchant.product_public_category_8
+#: model_terms:website.menu,mega_menu_content:wine_merchant.website_menu_15
+msgid "Whisky"
+msgstr "Whisky"
 
 #. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_11
@@ -1223,6 +2738,16 @@ msgid "White"
 msgstr "Blanco"
 
 #. module: wine_merchant
+#: model_terms:event.event,description:wine_merchant.event_event_2
+msgid "Who Should Enroll"
+msgstr "A quién va dirigido"
+
+#. module: wine_merchant
+#: model:product.template,name:wine_merchant.product_template_567
+msgid "Wildwood Premium Distilled Gin"
+msgstr "Wildwood Premium Distilled Gin"
+
+#. module: wine_merchant
 #: model:pos.category,name:wine_merchant.pos_category_2
 #: model:product.attribute.value,name:wine_merchant.product_attribute_value_1
 #: model:product.public.category,name:wine_merchant.product_public_category_1
@@ -1231,9 +2756,25 @@ msgid "Wine"
 msgstr "Vino"
 
 #. module: wine_merchant
+#: model:event.event,name:wine_merchant.event_event_4
+msgid "Wine & Cheese: the perfect match"
+msgstr "Vino y queso: la combinación perfecta"
+
+#. module: wine_merchant
+#: model:ir.module.module,shortdesc:base.module_wine_merchant
+#: model:pos.config,name:wine_merchant.pos_config
+msgid "Wine Shop"
+msgstr "Vinotecas"
+
+#. module: wine_merchant
 #: model:event.event,name:wine_merchant.event_event_1
 msgid "Wine Tasting - Bordeaux"
 msgstr "Cata de vino - Burdeos"
+
+#. module: wine_merchant
+#: model:event.event,subtitle:wine_merchant.event_event_5
+msgid "Winemaker encounter · Estate presentation · 6 wines"
+msgstr "Encuentro con bodeguero · Presentación de la finca · 6 vinos"
 
 #. module: wine_merchant
 #: model:sale.order.template.line,name:wine_merchant.sale_order_template_line_1
@@ -1247,9 +2788,9 @@ msgid ""
 "opportunities, sell in your shop and online, organize engaging events and "
 "have a clear overview of your purchase as well as your stock levels."
 msgstr ""
-"Con este módulo puede estructurar los productos que ofrece, gestionar sus "
-"oportunidades, vender en su tienda y en línea, organizar increíbles eventos "
-"y tener una visión clave de sus compras y niveles de stock."
+"Con este módulo puedes estructurar tu oferta de productos, gestionar "
+"oportunidades, vender en tu tienda y en línea, organizar eventos atractivos "
+"y tener una visión clara de tus compras y de tus niveles de existencias."
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1262,7 +2803,17 @@ msgstr ""
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
 msgid "Write an attracting <strong>description</strong>"
-msgstr "Escriba una <strong>descripción</strong> llamativa"
+msgstr "Escribe una <strong>descripción</strong> atractiva"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid "Write us a message and we will get back to you as soon as possible."
+msgstr "Escríbenos un mensaje y te responderemos lo antes posible."
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid "X"
+msgstr "X"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1281,9 +2832,9 @@ msgid ""
 "to keep a trace of your recent purchases? Record them in the<strong> "
 "purchase app</strong>"
 msgstr ""
-"¿Ha realizado recientemente un tour por los viñedos de Francia o Italia y "
-"desea conservar un registro de sus últimas compras? Regístrelas en la "
-"<strong>aplicación Compras</strong>."
+"¿Hace poco hiciste un recorrido por los viñedos de Francia o de Italia y "
+"quieres conservar un registro de tus compras recientes? Regístralas en "
+"la<strong> aplicación Compras</strong>"
 
 #. module: wine_merchant
 #: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
@@ -1291,17 +2842,17 @@ msgid ""
 "You should be able to execute the following flows to have an overview of "
 "various flows you can quickly execute with this package using Odoo."
 msgstr ""
-"Debería poder ejecutar los siguientes flujos para obtener una visión general "
-"de varios flujos que puede ejecutar rápidamente con este paquete de Odoo."
+"Los siguientes ejemplos te ayudarán a entender los principales flujos de "
+"trabajo disponibles en este paquete de Odoo."
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.homepage
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
 msgid ""
 "Your Dynamic Snippet will be displayed here... This message is displayed "
-"because you did not provide both a filter and a template to use.<br/>"
+"because you did not provide enough options to retrieve its content.<br/>"
 msgstr ""
-"Su fragmento dinámico aparecerá aquí... Este mensaje aparece porque no "
-"proporcionó ni el filtro ni la plantilla a usar.<br/>"
+"Tu snippet dinámico se mostrará aquí... Este mensaje aparece porque no has "
+"proporcionado suficientes opciones para recuperar su contenido.<br/>"
 
 #. module: wine_merchant
 #: model:product.template,name:wine_merchant.product_template_15
@@ -1314,6 +2865,325 @@ msgid "and"
 msgstr "y"
 
 #. module: wine_merchant
-#: model_terms:ir.ui.view,arch_db:wine_merchant.ir_ui_view_3281
-msgid "hello@mycompany.com"
-msgstr "hello@micompania.com"
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "carousel"
+msgstr "carrusel"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.template_footer_centered
+msgid "info@vinumpopuli.example.com"
+msgstr "info@vinumpopuli.example.com"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_home
+msgid "slide"
+msgstr "diapositiva"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.view_page_contactus
+msgid "• CONTACT INFORMATIONS"
+msgstr "• INFORMACIÓN DE CONTACTO"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid "﻿Deposit Module﻿"
+msgstr "﻿Módulo de depósitos﻿"
+
+#. module: wine_merchant
+#: model_terms:ir.ui.view,arch_db:wine_merchant.welcome_article_body
+msgid "﻿Excise Module﻿"
+msgstr "﻿Módulo de impuestos especiales﻿"
+
+#~ msgid "&amp;nbsp;Our Selection<br/>"
+#~ msgstr "&amp;nbsp;Nuestra selección<br/>"
+
+#~ msgid "**Course Highlights:**"
+#~ msgstr "**Aspectos destacados del curso:**"
+
+#~ msgid ""
+#~ "**Expert Instructors:** Learn from seasoned professionals in the field, "
+#~ "including winemakers, sommeliers, and viticulturists, who will share "
+#~ "their knowledge and passion for wine."
+#~ msgstr ""
+#~ "**Instructores expertos:** aprenda de profesionales con experiencia en el "
+#~ "sector, incluidos enólogos, sumilleres y viticultores, que compartirán su "
+#~ "conocimiento y su pasión por el vino."
+
+#~ msgid ""
+#~ "**Hands-On Experience:** Participate in practical workshops, vineyard "
+#~ "visits, and tastings that will enhance your sensory skills and deepen "
+#~ "your appreciation for different wine styles and regions."
+#~ msgstr ""
+#~ "**Experiencia práctica:** participe en talleres prácticos, visitas a "
+#~ "viñedos y catas que mejorarán sus habilidades sensoriales y profundizarán "
+#~ "su apreciación de los distintos estilos y regiones vinícolas."
+
+#~ msgid ""
+#~ "**In-Depth Curriculum:** Explore the science of viticulture, fermentation "
+#~ "processes, and the art of blending. Each module is crafted to provide a "
+#~ "thorough understanding of the wine-making journey from grape to glass."
+#~ msgstr ""
+#~ "**Programa:** explora la ciencia de la viticultura, los procesos de "
+#~ "fermentación y el arte de coupage. Cada módulo está diseñado para "
+#~ "ofrecerle información completa acerca de la elaboración del vino, de la "
+#~ "uva a la copa."
+
+#~ msgid ""
+#~ "**Networking Opportunities:** Connect with fellow wine lovers and "
+#~ "industry professionals, expanding your network and enhancing your "
+#~ "learning experience."
+#~ msgstr ""
+#~ "**Oportunidades de networking:** conéctese con otros amantes del vino y "
+#~ "profesionales del sector, amplíe su red de contactos y enriquezca su "
+#~ "experiencia de aprendizaje."
+
+#~ msgid "**Who Should Enroll:**"
+#~ msgstr "**¿Para quién es este curso?**"
+
+#~ msgid "<b>Designed</b> for companies"
+#~ msgstr "<b>Diseñado</b> para empresas"
+
+#~ msgid ""
+#~ "<b>My Company</b><br/>250 Executive Park Blvd, Suite 3400 <br/> San "
+#~ "Francisco CA 94134 <br/>United States"
+#~ msgstr ""
+#~ "<b>My Company</b>250 Executive Park Blvd, Suite 3400 <br/> San Francisco "
+#~ "CA 94134 <br/>Estados Unidos"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@yourcompany.example.com"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
+#~ "><span>info@sucompañía.ejemplo.com</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Asunto</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Company</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su empresa</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su correo electrónico</"
+#~ "span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su nombre</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Question</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Su solicitud</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "A tasting of [insert number] exquisite Bordeaux wines, including iconic "
+#~ "châteaux and hidden gems."
+#~ msgstr ""
+#~ "Una cata de [inserte un número] exquisitos vinos de Burdeos, incluyendo "
+#~ "emblemáticos châteaux y joyas ocultas."
+
+#, fuzzy
+#~ msgid "ALL PRODUCTS"
+#~ msgstr "TODOS LOS PRODUCTOS"
+
+#~ msgid "All"
+#~ msgstr "Todos"
+
+#~ msgid "Awaken your senses:"
+#~ msgstr "Despierte sus sentidos:"
+
+#~ msgid "Card"
+#~ msgstr "Tarjeta"
+
+#~ msgid "Cash"
+#~ msgstr "Efectivo"
+
+#~ msgid ""
+#~ "Configure your next event. Wheter it's an oenology class, a wine tasting "
+#~ "or a special event, configure the <strong>tickets, pricing, "
+#~ "communication</strong> around it,..."
+#~ msgstr ""
+#~ "Organice su próximo evento. Ya sea una clase de enología, una cata de "
+#~ "vinos o un evento especial, configure los <strong>tickets, precios y "
+#~ "comunicación</strong> relacionados con el mismo."
+
+#~ msgid "Contact us"
+#~ msgstr "Contáctenos"
+
+#~ msgid ""
+#~ "Contact us about anything related to our company or services.<br/>\n"
+#~ "                                    We'll do our best to get back to you "
+#~ "as soon as possible."
+#~ msgstr ""
+#~ "Contáctenos sobre cualquier cosa relacionada con nuestra empresa o "
+#~ "servicios.<br/>\n"
+#~ "                                    Haremos todo lo posible por "
+#~ "responderle a la brevedad."
+
+#~ msgid "Cover"
+#~ msgstr "Portada"
+
+#~ msgid "Customer Account"
+#~ msgstr "Cuenta de cliente"
+
+#~ msgid ""
+#~ "Discover our selection of artisanal wines, carefully chosen to convey the "
+#~ "richness, elegance, and authenticity of the terroirs."
+#~ msgstr ""
+#~ "Descubra nuestra cuidadosa selección de vinos artesanales que transmiten "
+#~ "riqueza, elegancia y autenticidad."
+
+#~ msgid ""
+#~ "Enhance your meals with our selections of exquisite wines and our pairing "
+#~ "advice. We offer a variety of options that bring warmth and richness of "
+#~ "flavors to your table."
+#~ msgstr ""
+#~ "Enriquezca sus comidas con nuestra selección de vinos selectos y nuestras "
+#~ "recomendaciones de maridaje. Le ofrecemos una amplia variedad de opciones "
+#~ "que aportan calidez y una gran diversidad de sabores a su mesa."
+
+#~ msgid "Events"
+#~ msgstr "Eventos"
+
+#~ msgid ""
+#~ "Join us for an enchanting evening of wine exploration at our Bordeaux "
+#~ "Bliss wine tasting event! Immerse yourself in the rich heritage and "
+#~ "exquisite flavors of one of the world’s most celebrated wine regions."
+#~ msgstr ""
+#~ "Acompáñenos a una velada encantadora llena de experiencias vinícolas en "
+#~ "nuestra cata de vinos Bordeaux Bliss. Sumérjase en el rico legado y los "
+#~ "exquisitos aromas de una de las regiones vinícolas más famosas del mundo."
+
+#~ msgid "Join us for this brand new class!"
+#~ msgstr "¡Inscríbase en nuestro nuevo curso!"
+
+#~ msgid "My Company"
+#~ msgstr "Mi Compañía"
+
+#~ msgid ""
+#~ "On April 8, from 17:30pm, we invite wine enthusiasts and novices alike to "
+#~ "gather at our winery for a delightful experience that will transport you "
+#~ "straight to the sun-drenched vineyards of Bordeaux, France."
+#~ msgstr ""
+#~ "El 8 de abril, a partir de las 17:30, invitamos a todos los entusiastas y "
+#~ "expertos en vino a reunirse en nuestra bodega para que nos acompañen en "
+#~ "una deliciosa experiencia que les transportará directamente a los "
+#~ "soleados viñedos de Burdeos, Francia."
+
+#~ msgid ""
+#~ "Once your customer confirmed the quotation, you can transfor it into a "
+#~ "sale order and...voila!"
+#~ msgstr ""
+#~ "Cuando el cliente confirme el presupuesto, podrá transferirlo a un pedido "
+#~ "de venta y listo."
+
+#~ msgid "Refined wines delivered to your home!"
+#~ msgstr "¡Vinos refinados a la puerta de su casa!"
+
+#~ msgid "Rhum"
+#~ msgstr "Ron"
+
+#~ msgid "See all <i class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "Ver todo <i class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid "Submit"
+#~ msgstr "Enviar"
+
+#~ msgid "The evening will feature:"
+#~ msgstr "La velada incluye:"
+
+#~ msgid "Top Menu for Website 1"
+#~ msgstr "Menú superior para el sitio web 1"
+
+#~ msgid ""
+#~ "We are a team of passionate people whose goal is to improve everyone's "
+#~ "life through disruptive products. We build great products to solve your "
+#~ "business problems. Our products are designed for small to medium size "
+#~ "companies willing to optimize their performance."
+#~ msgstr ""
+#~ "Somos un equipo de personas apasionadas cuyo objetivo es mejorar la vida "
+#~ "de todos a través de productos disruptivos. Construimos grandes productos "
+#~ "para resolver sus problemas de negocio. Nuestros productos están "
+#~ "diseñados para pequeñas y medianas empresas dispuestas a optimizar su "
+#~ "rendimiento."
+
+#~ msgid "We bring the art of winemaking to your glass"
+#~ msgstr "Llevamos el arte de la elaboración del vino hasta su copa."
+
+#~ msgid ""
+#~ "Welcome to MyWineVendor, where every bottle tells a story of tradition, "
+#~ "passion, and terroir. From sun-drenched vineyards to your table, our "
+#~ "handcrafted wines capture the essence of each harvest. Whether you're a "
+#~ "seasoned connoisseur or just beginning your wine journey, explore our "
+#~ "curated selection and experience the taste of excellence in every pour. "
+#~ "Cheers to unforgettable moments—one glass at a time."
+#~ msgstr ""
+#~ "Bienvenido a MyWineVendor, donde cada botella cuenta una historia de "
+#~ "tradición, pasión y terroir. Desde viñedos bañados por el sol hasta su "
+#~ "mesa, nuestros vinos artesanales capturan la esencia de cada cosecha. "
+#~ "Tanto si es un conocedor experimentado como si está comenzando su viaje "
+#~ "en el mundo del vino, explore nuestra selección cuidadosamente elegida y "
+#~ "disfrute del sabor de la excelencia en cada copa. Brindemos por momentos "
+#~ "inolvidables, una copa a la vez."
+
+#~ msgid ""
+#~ "Whether you’re a seasoned connoisseur or just beginning your wine "
+#~ "journey, Bordeaux Bliss promises to be an unforgettable evening filled "
+#~ "with flavor, knowledge, and camaraderie."
+#~ msgstr ""
+#~ "Ya sea que sea un conocedor experimentado o que esté comenzando su "
+#~ "aventura en el mundo del vino, Bordeaux Bliss promete ser una velada "
+#~ "inolvidable llena de sabor, conocimiento y buena compañía."
+
+#~ msgid ""
+#~ "Your Dynamic Snippet will be displayed here... This message is displayed "
+#~ "because you did not provide both a filter and a template to use.<br/>"
+#~ msgstr ""
+#~ "Su fragmento dinámico aparecerá aquí... Este mensaje aparece porque no "
+#~ "proporcionó ni el filtro ni la plantilla a usar.<br/>"
+
+#~ msgid "hello@mycompany.com"
+#~ msgstr "hello@micompania.com"

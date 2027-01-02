@@ -1,6 +1,6 @@
 {
     'name': 'Property Management',
-    'version': '3.9',
+    'version': '3.11',
     'category': 'Services',
     'depends': [
         'base_automation',
@@ -12,6 +12,7 @@
     'data': [
         'data/ir_module_module_dependency.xml',
         'data/ir_model_fields.xml',
+        'data/ir_default.xml',
         'data/res_config_setting.xml',
         'data/ir_attachment_pre.xml',
         'data/product_product.xml',

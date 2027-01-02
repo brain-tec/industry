@@ -8,17 +8,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.5a1+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-04 09:57+0000\n"
-"PO-Revision-Date: 2026-05-09 11:34+0000\n"
+"POT-Creation-Date: 2026-12-10 18:23+0000\n"
+"PO-Revision-Date: 2026-12-17 16:36+0000\n"
 "Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
-"odoo-s19-3/holiday_house/es_419/>\n"
+"odoo-s20-1/holiday_house/es_419/>\n"
 "Language: es_419\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -26,13 +26,148 @@ msgid ", and feel free to"
 msgstr "y siéntete libre de"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model:website.page,url:holiday_house.page_activities
+msgid "/activities"
+msgstr "/activities"
+
+#. module: holiday_house
+#: model:website,contact_us_link_url:holiday_house.website_industry
+#: model:website.page,url:holiday_house.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: holiday_house
+#: model:website.page,url:holiday_house.page_restaurant
+msgid "/restaurant"
+msgstr "/restaurant"
+
+#. module: holiday_house
+#: model:website.page,url:holiday_house.page_wellness
+msgid "/wellness"
+msgstr "/wellness"
+
+#. module: holiday_house
+#: model:product.attribute.value,name:holiday_house.product_attribute_guest10
+msgid "10 pers."
+msgstr "10 pers."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "3 out of 5 stars"
+msgstr "3 de 5 estrellas"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "3:00am - 10:00pm"
+msgstr "3:00 am - 10:00 pm"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "7:00am - 12:00am"
+msgstr "7:00 am - 12:00 am"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "7:00am - 3:00pm"
+msgstr "7:00 am - 3:00 pm"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "8:00am - 6:00pm"
+msgstr "8:00 am - 6:00 pm"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "9:00am - 6:00pm"
+msgstr "9:00 am - 6:00 pm"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
 msgid ""
-"<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/shop\">Find "
-"Your Stay</a>"
+"<a class=\"mb-2 o_translate_inline btn btn-lg btn-secondary o_animate "
+"o_anim_fade_in o_visible o_anim_from_bottom\" href=\"/shop\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.4s; animation-duration: 0.8s; animation-"
+"name: dummy;\">Book your stay</a>"
 msgstr ""
-"<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/"
-"shop\">Encuentra tu alojamiento</a>"
+"<a class=\"mb-2 o_translate_inline btn btn-lg btn-secondary o_animate "
+"o_anim_fade_in o_visible o_anim_from_bottom\" href=\"/shop\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.4s; animation-duration: 0.8s; animation-"
+"name: dummy;\">Reserva tu estancia</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/shop\">Explore the "
+"cabins</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/shop\">Explora las "
+"cabañas</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<a class=\"o_translate_inline mb-2 btn btn-lg btn-primary\" href=\"/"
+"restaurant\">Dine with us</a>"
+msgstr ""
+"<a class=\"o_translate_inline mb-2 btn btn-lg btn-primary\" href=\"/"
+"restaurant\">Ven a comer con nosotros</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid "<a href=\"#\" class=\"o_translate_inline\">Privacy Policy</a>"
+msgstr "<a href=\"#\" class=\"o_translate_inline\">Política de privacidad</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<a href=\"/activities\" class=\"o_translate_inline btn btn-primary\">Play "
+"with us</a>"
+msgstr ""
+"<a href=\"/activities\" class=\"o_translate_inline btn btn-primary\">"
+"Diviértete con nosotros</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<a href=\"/web/content/holiday_house.attachment_bar_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\" target=\"_blank\">Drink "
+"menu</a>"
+msgstr ""
+"<a href=\"/web/content/holiday_house.attachment_bar_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\" target=\"_blank\">Menú de "
+"bebidas</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<a href=\"/web/content/holiday_house.attachment_restaurant_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\" target=\"_blank\">Dinner "
+"menu</a>"
+msgstr ""
+"<a href=\"/web/content/holiday_house.attachment_restaurant_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-primary\" target=\"_blank\">Menú de "
+"la cena</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<a href=\"/wellness\" class=\"o_translate_inline btn btn-primary\">Relax "
+"with us</a>"
+msgstr ""
+"<a href=\"/wellness\" class=\"o_translate_inline btn btn-primary\">Relájate "
+"con nosotros</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"<em>Don't forget to check the results from time to time to make your guests "
+"happier!</em>"
+msgstr ""
+"<em>¡No olvides revisar los resultados de vez en cuando para que tus "
+"huéspedes estén más satisfechos!</em>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -40,15 +175,6 @@ msgid "<em>Don't forget to thank your guests with a warm goodbye!</em>"
 msgstr "<em>Agradece a tus invitados con una cálida despedida.</em>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid ""
-"<font class=\"text-o-color-2\">HOLIDAY RENTALS ®</font><br/>One house per "
-"holiday"
-msgstr ""
-"<font class=\"text-o-color-2\">ALQUILERES VACACIONALES ®</font><br/>Una casa "
-"por vacación"
-
-#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
@@ -56,6 +182,15 @@ msgid ""
 msgstr ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
 "label=\"Banner Info\" aria-label=\"Banner Info\">💡</i>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">💡</i>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -83,6 +218,15 @@ msgid ""
 msgstr ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
 "label=\"Banner Warning\" aria-label=\"Banner Warning\">⚠️</i>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Warning\">⚠️</i>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -130,22 +274,34 @@ msgstr ""
 "fst-normal\">⚠️</i>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
 msgid ""
-"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-"                  <span class=\"visually-hidden\">Next</span>"
+"<span class=\"display-4-fs\">\n"
+"                                                <em>Experience True Freedom "
+"and Disconnection in the Infinite Forest</em>\n"
+"                                            </span>\n"
+"                                            <br/>"
 msgstr ""
-"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-"                  <span class=\"visually-hidden\">Siguiente</span>"
+"<span class=\"display-4-fs\">\n"
+"                                                <em>Disfruta de la verdadera "
+"libertad y relájate en la inmensidad del bosque</em>\n"
+"                                            </span>\n"
+"                                            <br/>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
 msgid ""
-"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-"                  <span class=\"visually-hidden\">Previous</span>"
+"<span class=\"display-4-fs\">\n"
+"                                                <em>Taste your way through "
+"the Canadian wilderness' most exclusive wine collection</em>\n"
+"                                            </span>\n"
+"                                            <br/>"
 msgstr ""
-"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-"                  <span class=\"visually-hidden\">Anterior</span>"
+"<span class=\"display-4-fs\">\n"
+"                                                <em>Descubre la exclusiva "
+"colección de vinos de la naturaleza canadiense</em>\n"
+"                                            </span>\n"
+"                                            <br/>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -159,55 +315,849 @@ msgstr ""
 "            </span>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
 msgid ""
-"<span class=\"o_small\">\n"
-"                            <strong>Jane BUCK</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Customer, enjoyed a "
-"wonderful stay at the beach house</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">\n"
+"                                                Tucked within The Wood Haven "
+"lush desert oasis, The Wood Haven Spa is an intimate retreat where "
+"relaxation unfolds at its own pace. With just six private, sun-washed "
+"treatment rooms, every experience feels personal, unhurried, and "
+"thoughtfully tailored to restore balance. Here, calming rituals, restorative "
+"treatments, and moments of quiet escape invite you to slow down, reconnect, "
+"and embrace the art of well-being.\n"
+"                                            </span>\n"
+"                                            <br/>"
 msgstr ""
-"<span class=\"o_small\">\n"
-"                            <strong>Jane BUCK</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Cliente, disfrutó de "
-"una maravillosa estancia en la casa de la playa</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">\n"
+"                                                Ubicado en el exuberante "
+"oasis desértico de The Wood Haven, The Wood Haven Spa es un refugio íntimo "
+"donde la relajación sigue su propio ritmo. Con solo seis salas de "
+"tratamiento privadas, bañadas por la luz del sol, cada experiencia es "
+"personal, tranquila y está diseñada para recuperar tu equilibrio. Aquí, los "
+"rituales relajantes, los tratamientos reparadores y los momentos de "
+"desconexión te invitan a bajar el ritmo, reconectar contigo y disfrutar del "
+"arte del bienestar.\n"
+"                                            </span>\n"
+"                                            <br/>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
 msgid ""
-"<span class=\"o_small\">\n"
-"                            <strong>Jane DOE</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Customer, rented a "
-"vacation at the hobbit house</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">Age Requirements</span>\n"
+"                                                            <br/>"
 msgstr ""
-"<span class=\"o_small\">\n"
-"                            <strong>Jane DOE</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Cliente, alquiló una "
-"casa hobbit para vacacionar</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">Requisitos de edad</span>\n"
+"                                                            <br/>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
 msgid ""
-"<span class=\"o_small\">\n"
-"                            <strong>Mark DOE</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Customer, booked a "
-"holiday at the beach house</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">Arrival Time</span>\n"
+"                                                            <br/>"
 msgstr ""
-"<span class=\"o_small\">\n"
-"                            <strong>Mark DOE</strong>\n"
-"                            <br/>\n"
-"                            <span class=\"text-muted\"> Cliente, reservó "
-"unas vacaciones en la casa de la playa</span>\n"
-"                          </span>"
+"<span class=\"h4-fs\">Hora de llegada</span>\n"
+"                                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"h4-fs\">Bar hours</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Horario del bar</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"h4-fs\">Cancellation Policy</span>\n"
+"                                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Política de cancelación</span>\n"
+"                                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "<span class=\"h4-fs\">Cashless Payments</span>"
+msgstr "<span class=\"h4-fs\">Pagos sin efectivo</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "<span class=\"h4-fs\">Daily</span>"
+msgstr "<span class=\"h4-fs\">Diario</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"h4-fs\">From carefully selected vintage wines to the authentic "
+"treasures of our surrounding terroir, dining at Wood Haven is about more "
+"than just food. It’s about creating the right atmosphere for the right "
+"moment. You might desire a refined gastronomic evening by the crackling "
+"fire, or prefer a relaxed drink on the terrace while watching the sun set "
+"over the calm waters of the lake.</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Desde vinos añejos seleccionados con cuidado hasta los "
+"tesoros auténticos de nuestro entorno, comer en Wood Haven es mucho más que "
+"disfrutar de la comida. Se trata de crear el ambiente perfecto para cada "
+"ocasión. Tal vez quieras disfrutar de una velada gastronómica refinada junto "
+"al fuego crepitante o prefieras una bebida relajada en la terraza mientras "
+"contemplas la puesta de sol sobre las tranquilas aguas del lago.</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"h4-fs\">Leave the everyday behind and dive into action. Wood "
+"Haven offers a complete immersion between lake and forest through exclusive "
+"outdoor experiences. Whether you seek the adrenaline of motorsports, the "
+"thrill of high-altitude challenges, or the tranquility of a twilight paddle, "
+"every activity is an invitation to reconnect with the wild.</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Deja atrás la rutina y sumérgete en la acción. Wood "
+"Haven te ofrece una experiencia completa entre el lago y el bosque con "
+"actividades exclusivas al aire libre. Tanto si buscas la adrenalina de los "
+"deportes de motor como la emoción de los desafíos en las alturas o la "
+"tranquilidad de remar al atardecer, cada actividad te invita a reconectar "
+"con la naturaleza.</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"h4-fs\">Preferences &amp;amp; Disclosures</span>\n"
+"                                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Preferencias y declaraciones</span>\n"
+"                                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"h4-fs\">Quiet Enjoyment</span>\n"
+"                                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Disfruta de un ambiente tranquilo</span>\n"
+"                                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "<span class=\"h4-fs\">Reservations</span>"
+msgstr "<span class=\"h4-fs\">Reservaciones</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"h4-fs\">Service Charge</span>\n"
+"                                                            <br/>"
+msgstr ""
+"<span class=\"h4-fs\">Cargo por servicio</span>\n"
+"                                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                300 Chemin du Lac-Tremblant-"
+"Nord<br/>\n"
+"                                                Mont-Tremblant, QC J8E "
+"1A5<br/>\n"
+"                                                Canada\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                300 Chemin du Lac-Tremblant-"
+"Nord<br/>\n"
+"                                                Mont-Tremblant, QC J8E "
+"1A5<br/>\n"
+"                                                Canadá\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Facebook</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Facebook</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Facebook</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Facebook</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Instagram</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Instagram</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Youtube</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">YouTube</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">Youtube</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"#\" "
+"class=\"o_translate_inline\">YouTube</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/activities\" "
+"class=\"o_translate_inline\">Activities</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/activities\" "
+"class=\"o_translate_inline\">Actividades</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline\">Contact</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline\">Contacto</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline\">info@woodhaven.ca</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline\">info@woodhaven.ca</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/restaurant\" "
+"class=\"o_translate_inline\">Eat &amp;amp; Drink</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/restaurant\" "
+"class=\"o_translate_inline\">Alimentos y bebidas</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/shop\" "
+"class=\"o_translate_inline\">Stay</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/shop\" "
+"class=\"o_translate_inline\">Alojamiento</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/wellness\" "
+"class=\"o_translate_inline\">Spa &amp;amp; Wellness</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"/wellness\" "
+"class=\"o_translate_inline\">Spa y bienestar</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@woodhaven.ca\" "
+"class=\"o_translate_inline\">info@woodhaven.ca</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@woodhaven.ca\" class=\"o_translate_inline\">"
+"info@woodhaven.ca</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"tel:"
+"+1(555)010-0147\" class=\"o_translate_inline\">+1 (555) 010-0147</a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                <a href=\"tel:+1(555)010-"
+"0147\" class=\"o_translate_inline\">+1 (555) 010-0147</a>\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "<span class=\"h6-fs\">ADDRESS</span>"
+msgstr "<span class=\"h6-fs\">DIRECCIÓN</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "<span class=\"h6-fs\">CONTACT</span>"
+msgstr "<span class=\"h6-fs\">CONTACTO</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"h6-fs\">Our menu is a true love letter to the surrounding "
+"nature. Evolving with the rhythm of the seasons, it highlights the finest "
+"local produce, from wild-caught lake fish to wild mushrooms and herbs "
+"foraged in the nearby woods. Crafted with passion by Chef Aurèle Vanhove, "
+"each dish celebrates the authenticity of our terroir through a generous, "
+"rustic, and resolutely modern gastronomic approach.</span>"
+msgstr ""
+"<span class=\"h6-fs\">Nuestro menú es una auténtica declaración de amor a la "
+"naturaleza que nos rodea. Evoluciona al ritmo de las estaciones y destaca "
+"los mejores productos locales, desde pescado del lago capturado en su "
+"entorno natural hasta setas silvestres y hierbas recolectadas en los bosques "
+"cercanos. Cada plato, creado con pasión por el chef Aurèle Vanhove, celebra "
+"la autenticidad de nuestra tierra con una propuesta gastronómica generosa, "
+"rústica y decididamente moderna.</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "<span class=\"h6-fs\">SOCIALS</span>"
+msgstr "<span class=\"h6-fs\">REDES SOCIALES</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid ""
+"<span class=\"h6-fs\">© Copyright 2026 Wood Haven Resort &amp;amp; Spa</span>"
+msgstr ""
+"<span class=\"h6-fs\">© Derechos de autor 2026 Wood Haven Resort &amp;amp; "
+"Spa</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible h4-fs\" "
+"style=\"animation-duration: 0.8s; animation-delay: 0.2s;\">The Wood Haven "
+"Resort &amp;amp; Spa is an ode to discovery,</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible h4-fs\" style=\"animation-duration: 0.8s; "
+"animation-delay: 0.4s;\">\n"
+"                                                a love letter to life lived "
+"on the borderlands.\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible h4-fs\" "
+"style=\"animation-duration: 0.8s; animation-delay: 0.2s;\">The Wood Haven "
+"Resort &amp;amp; Spa es un homenaje al descubrimiento,</span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible h4-fs\" style=\"animation-duration: 0.8s; "
+"animation-delay: 0.4s;\">\n"
+"                                                una carta de amor a la vida "
+"en tierras fronterizas.\n"
+"                                            </span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Activities</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Actividades</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Contact</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Contacto</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Dining</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Restaurante</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Spa &amp;amp; Wellness</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Spa y bienestar</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">The cabins</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom text-o-color-1\" style=\"--wanim-intensity: 15; animation-"
+"duration: 0.8s;\">Las cabañas</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Get in touch</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Contáctanos</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Into the Wilderness</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">En plena naturaleza</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Plan your day</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Planifica tu día</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Spa offers</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Ofertas del spa</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Stay with us</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">Alójate con nosotros</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">The Wood Haven Spa</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">El spa de Wood Haven</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">The Wood Haven restaurant</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">El restaurante de Wood Haven</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">The bar</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">El bar</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">The menu</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: 0.2s; "
+"animation-duration: 0.8s;\">El menú</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Book your activities</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Agenda tus actividades</a>"
+"\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Book your table</a> <a "
+"href=\"/web/content/holiday_house.attachment_restaurant_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-secondary\" target=\"_blank\">The "
+"menu</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Reserva tu mesa</a> <a "
+"href=\"/web/content/holiday_house.attachment_restaurant_menu\" "
+"class=\"o_translate_inline mb-2 btn btn-secondary\" target=\"_blank\">El "
+"menú</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Book your treatment</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">\n"
+"                                                <a href=\"/contactus\" "
+"class=\"o_translate_inline btn btn-primary mb-2\">Agenda tu tratamiento</a>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">Days you’ll want to live again, made for any version of you</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\" data-oe-zws-"
+"empty-inline=\"\">​</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">Días que querrás volver a vivir, pensados para cada versión de ti</"
+"span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\" data-oe-zws-"
+"empty-inline=\"\">​</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">The pause you've been needing,</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\">now within "
+"reach</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">La pausa que tanto necesitabas</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\">ahora a tu "
+"alcance</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">Warmth in the air</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\">&amp;amp; in "
+"every detail</span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_visible "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">Calidez en el ambiente</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"animation-"
+"duration: 0.8s; --wanim-intensity: 10; animation-delay: 0.2s;\">&amp;amp; y "
+"en cada detalle</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"<span class=\"o_animated_text o_animate o_visible o_anim_fade_in "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: 0.8s;"
+"\">Luxury cabins,</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.2s; animation-duration: 0.8s;\">deep in "
+"the</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.4s; animation-duration: 0.8s;\">nature</"
+"span>"
+msgstr ""
+"<span class=\"o_animated_text o_animate o_visible o_anim_fade_in "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-duration: "
+"0.8s;\">Cabañas de lujo</span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.2s; animation-duration: 0.8s;\">en plena</"
+"span>\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in o_visible o_anim_from_bottom\" style=\"--wanim-"
+"intensity: 10; animation-delay: 0.4s; animation-duration: 0.8s;\">"
+"naturaleza</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Correo electrónico</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">First name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Last name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Apellido</span>\n"
+"                                    <span class=\"s_website_form_mark\"> *</"
+"span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Mensaje</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone</span>"
+msgstr "<span class=\"s_website_form_label_content\">Teléfono</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Asunto</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "<span class=\"text-o-color-1\">Chef Aurèle Vanhove</span>"
+msgstr "<span class=\"text-o-color-1\">Chef Aurèle Vanhove</span>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"text-o-color-2\">From the Canopy to Rugged Trails</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-o-color-2\">De las copas de los árboles a los senderos </"
+"span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"<span class=\"text-o-color-2\">The great lake of Wood Haven is your endless "
+"playground. Glide across the calm morning waters on a kayak or paddleboard, "
+"or get your adrenaline pumping at the helm of a jet ski carving through the "
+"waves. From an invigorating swim off our natural beach to boat rides under "
+"the golden evening light, experience the vastness of the lake in all its "
+"forms.</span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"text-o-color-2\">El gran lago de Wood Haven es tu espacio de "
+"recreación sin límites. Navega por sus tranquilas aguas matutinas en kayak o "
+"en una tabla de paddle surf, o siente la adrenalina al tomar el control de "
+"una moto acuática y surcar las olas. Desde un refrescante baño en nuestra "
+"playa natural hasta paseos en barco bajo la luz dorada del atardecer, "
+"descubre el lago en todas sus facetas.</span>\n"
+"                                            <br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"btn btn-primary s_website_form_send "
+"o_translate_inline\">Send</a>"
+msgstr ""
+"<span id=\"s_website_form_result\"/>\n"
+"                                                            <a href=\"#\" "
+"role=\"button\" class=\"btn btn-primary s_website_form_send "
+"o_translate_inline\">Enviar</a>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "<strong class=\"s_rating_title\">Rating</strong>"
+msgstr "<strong class=\"s_rating_title\">Calificación</strong>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -259,6 +1209,27 @@ msgid "<strong>Use case</strong>"
 msgstr "<strong>Caso de uso</strong>"
 
 #. module: holiday_house
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_20
+msgid ""
+"A luxury cabin raised several meters off the ground, built directly into the "
+"trunks of century-old cedars. A unique architectural experience that brings "
+"back childhood wonder with the standing of a 5-star hotel."
+msgstr ""
+"Una cabaña de lujo elevada varios metros sobre el suelo y construida "
+"directamente sobre los troncos de cedros centenarios. Una experiencia "
+"arquitectónica única que despierta de nuevo la ilusión de la infancia con el "
+"confort de un hotel de 5 estrellas."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"A price at 0 combined with the setting \"Hide Add To Cart\" prevents "
+"bookings from your website!"
+msgstr ""
+"Un precio de 0 combinado con la opción \"Ocultar Agregar al carrito\" impide "
+"generar reservaciones desde tu sitio web."
+
+#. module: holiday_house
 #: model:product.template,name:holiday_house.product_template_13
 msgid "A-frame Cabin"
 msgstr "Cabaña con techo en A"
@@ -273,13 +1244,19 @@ msgstr ""
 "de precios durante el año."
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid ""
-"Accommodation were exactly what we needed for a family moment.<br/>Many "
-"thanks agan."
-msgstr ""
-"El alojamiento era exactamente lo que necesitábamos para nuestro momento "
-"familiar. <br/>Muchas gracias."
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Access to more details clicking the slot."
+msgstr "Haz clic en el espacio para acceder a más detalles."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Activities Reservations"
+msgstr "Reservación de actividades"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Activities •"
+msgstr "Actividades •"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -310,6 +1287,40 @@ msgid "Adjusting your offers in consequence"
 msgstr "Adaptar tus ofertas según corresponda"
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"Advance reservations are highly recommended to ensure your preferred time, "
+"treatment type and therapist. To make an appointment, please call <a "
+"href=\"tel:+1(555)010-0147\" class=\"o_translate_inline\">+1 (555) 010-0147</"
+"a> or book online. Couples experiences must be booked via phone. All spa "
+"services must be guaranteed with a credit card."
+msgstr ""
+"Te recomendamos reservar con anticipación para asegurar el horario, el tipo "
+"de tratamiento y el terapeuta que prefieras. Para concertar una cita, llama "
+"al <a href=\"tel:+1(555)010-0147\" class=\"o_translate_inline\">+1 (555) 010-"
+"0147</a> o agenda en línea. Las experiencias para parejas deben reservarse "
+"por teléfono. Todos los servicios del spa requieren una tarjeta de crédito "
+"como garantía."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Adventures await at every turn"
+msgstr "La aventura te espera a cada paso"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"After years in starred kitchens across Europe, I found my place among the "
+"trees at Wood Haven. Here, every dish I create begins with the forest around "
+"us, and is a quiet invitation to slow down and taste what this place means "
+"to me.<br/><br/>"
+msgstr ""
+"Después de años trabajando en cocinas con estrellas Michelin por toda "
+"Europa, encontré mi lugar entre los árboles de Wood Haven. Aquí, cada plato "
+"que preparo nace del bosque que nos rodea y es una invitación discreta a "
+"bajar el ritmo y saborear lo que este lugar significa para mí.<br/><br/>"
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "Again, the <strong>Holiday House App </strong>helps you manage the end of "
@@ -317,11 +1328,6 @@ msgid ""
 msgstr ""
 "Una vez más, la aplicación <strong>Casa vacacional </strong> te ayuda a "
 "gestionar la finalización de la estancia."
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.custom_product_name
-msgid "All Houses"
-msgstr "Todas las casas"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -360,17 +1366,7 @@ msgstr ""
 "planificación:"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid ""
-"Amazing stay at the heart of a pine tree forest. Resourcing and peaceful. "
-"<br/>Lovely furnished with all the necessary, even including games such as "
-"Mölkky. <br/>I can only recommend!"
-msgstr ""
-"Una estancia increíble, revitalizante y pacífica, en el corazón de un pinar."
-"<br/>Cuenta con todo lo necesario, incluso juegos como Mölkky. <br/>¡La "
-"recomiendo totalmente!"
-
-#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
 #: model_terms:product.template,website_description:holiday_house.product_template_12
 #: model_terms:product.template,website_description:holiday_house.product_template_13
 #: model_terms:product.template,website_description:holiday_house.product_template_14
@@ -411,9 +1407,49 @@ msgstr ""
 "del huésped."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Awaken Your Senses"
+msgstr "Despierta tus sentidos"
+
+#. module: holiday_house
 #: model:product.template,name:holiday_house.product_template_14
 msgid "Beach House"
 msgstr "Casa de playa"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Because keeping an eye on your business performance matter, the module comes "
+"with a dedicated dashboard."
+msgstr ""
+"Como es importante dar seguimiento al rendimiento de tu empresa, este módulo "
+"incluye un tablero específico."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Beyond daily operations, the Steering menu serves as the \"Captain’s "
+"Bridge\" of your holiday houses. It provides a 500-day horizon to anticipate "
+"market trends, manage risks, and optimize your revenue."
+msgstr ""
+"Más allá de las operaciones diarias, el menú de gestión es como el \"puente "
+"de mando\" de tu casa vacacional. Te ofrece una vista de 500 días para "
+"anticipar las tendencias del mercado, gestionar riesgos y optimizar tus "
+"ganancias."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"Beyond the garden pathways, a world of discovery unfolds. Wander forest "
+"trails at sunrise, glide across still waters by kayak, or lose yourself in "
+"the quiet thrill of the borderlands. Every day at Wood Haven offers a new "
+"way to explore, play, and feel wonderfully alive."
+msgstr ""
+"Más allá de los senderos del jardín, te espera todo un mundo por descubrir. "
+"Recorre los senderos del bosque al amanecer, navega en kayak sobre aguas "
+"tranquilas o déjate envolver por la emoción serena de las zonas fronterizas. "
+"Cada día en Wood Haven te ofrece una nueva forma de explorar, jugar y "
+"sentirte lleno de vida."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -426,6 +1462,25 @@ msgid "Booking a house"
 msgstr "Reservar una casa"
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "Brunch"
+msgstr "Brunch"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"By default, Odoo brings taxes and fiscal positions into your database "
+"depending on your location. These are pre-configured to ease your selling "
+"abroad, but they may require a small configuration if you need to apply the "
+"local tax rate even to foreign customers."
+msgstr ""
+"De forma predeterminada, Odoo agrega impuestos y posiciones fiscales a tu "
+"base de datos según tu ubicación. Estos están preconfigurados para facilitar "
+"tus ventas en el extranjero, pero es posible que necesites realizar una "
+"pequeña configuración si quieres aplicar la tasa de impuesto local incluso a "
+"clientes extranjeros."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "By uploading this module's demo data, your database has been filled with a "
@@ -433,6 +1488,11 @@ msgid ""
 msgstr ""
 "Al subir los datos de demostración de este módulo, tu base de datos incluirá "
 "algunos productos, órdenes de venta y más."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Cabins Reservations"
+msgstr "Reservaciones de cabañas"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -528,6 +1588,38 @@ msgstr ""
 "fecha solicitada."
 
 #. module: holiday_house
+#: model:website.page,name:holiday_house.page_contactus
+msgid "Contact Us"
+msgstr "Contáctanos"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_description:holiday_house.view_page_contactus
+msgid ""
+"Contact Wood Haven to plan your ideal stay in Canada. Ask us your questions "
+"by phone or email and book the relaxing break you deserve in our holiday "
+"cabins. We are at your disposal to make your stay unforgettable."
+msgstr ""
+"Contacta a Wood Haven para planificar tu estancia ideal en Canadá. Haznos "
+"tus preguntas por teléfono o correo electrónico y reserva el descanso que "
+"mereces en nuestras cabañas vacacionales. Estamos a tu disposición para que "
+"disfrutes de una estancia inolvidable."
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_title:holiday_house.view_page_contactus
+msgid "Contact Wood Haven | Your Holiday House in Canada"
+msgstr "Contacta con Wood Haven | Tu casa de vacaciones en Canadá"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Contact form"
+msgstr "Formulario de contacto"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Couples and group experiences"
+msgstr "Experiencias para parejas y grupos"
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "Create a new leave selecting the appropriate working schedule, the one from "
@@ -557,9 +1649,77 @@ msgstr ""
 "todas las empresas y sucursales, así como para sus respectivos sitios web."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "Daily"
+msgstr "Diario"
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Define start and end date time and save your leave."
 msgstr "Define la fecha y hora de inicio y fin y guarda la pausa."
+
+#. module: holiday_house
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_18
+msgid ""
+"Designed for couples seeking romance, this intimate cabin faces due east to "
+"capture the first rays of the sun. The decor favors light tones, wool, "
+"linen, and driftwood."
+msgstr ""
+"Diseñada para parejas que buscan romanticismo, esta cabaña íntima está "
+"orientada al este para recibir los primeros rayos del sol. La decoración "
+"apuesta por tonos claros, lana, lino y madera arrastrada por el agua."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "Diner"
+msgstr "Cena"
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_19
+msgid ""
+"Discover The Bear's Den, the most spacious of the Wood Haven cabins. A "
+"private lodge with cathedral ceilings, combining luxury and conviviality for "
+"families and groups."
+msgstr ""
+"Descubre The Bear's Den, la cabaña más espaciosa de Wood Haven. Un refugio "
+"privado con techos de doble altura que combina lujo y convivencia para "
+"familias y grupos."
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_18
+msgid ""
+"Discover The Dawn Hideaway at Wood Haven: an intimate cabin designed for "
+"couples, facing due east to capture the first rays of the sun. Enjoy a "
+"natural decor of wool, linen and driftwood for a romantic and soothing stay."
+msgstr ""
+"Descubre The Dawn Hideaway en Wood Haven: una acogedora cabaña diseñada para "
+"parejas y orientada hacia el este para recibir los primeros rayos del sol. "
+"Disfruta de una decoración natural con lana, lino y madera para vivir una "
+"estancia romántica y relajante."
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_17
+msgid ""
+"Discover The Horizon Cabin at Wood Haven. This modern-rustic cabin offers a "
+"breathtaking panoramic view across the estate. Blending corten steel, glass "
+"and torrefied wood, it is the perfect luxury retreat for an exceptional "
+"escape in nature."
+msgstr ""
+"Descubre The Horizon Cabin en Wood Haven. Esta cabaña de estilo rústico y "
+"moderno ofrece unas vistas panorámicas impresionantes de toda la propiedad. "
+"Combina acero corten, vidrio y madera termotratada para crear el refugio de "
+"lujo perfecto para una escapada excepcional en plena naturaleza."
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_description:holiday_house.view_page_wellness
+msgid ""
+"Discover The Wood Haven Spa. Enjoy a unique spa and wellness experience for "
+"total relaxation. Call us at +1 (555) 010-0147 for your bookings and "
+"personalized treatments."
+msgstr ""
+"Descubre el spa de Wood Haven. Disfruta de una experiencia única de spa y "
+"bienestar para alcanzar una relajación total. Llámanos al +1 (555) 010-0147 "
+"para reservar y solicitar tratamientos personalizados."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -576,9 +1736,42 @@ msgstr ""
 "posibilidades que te ofrece Odoo para mejorar tu experiencia."
 
 #. module: holiday_house
+#: model:ir.ui.view,website_meta_description:holiday_house.view_page_activities
+msgid ""
+"Discover total freedom in the heart of our vast pine forest. Enjoy outdoor "
+"activities, restorative hikes and disconnect from everyday life at Wood "
+"Haven. Book your stay and your activities now."
+msgstr ""
+"Descubre la libertad total en el corazón de nuestro inmenso bosque de pinos. "
+"Disfruta de actividades al aire libre, caminatas reparadoras y desconecta de "
+"la rutina en Wood Haven. Agenda tu estancia y tus actividades ahora mismo."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Don't forget to replicate the Booking Blocker rule on all your pricelists "
+"and to specify the website this applies to.<br/>On a regular basis postpone "
+"this booking blocker start date season after season to unlock your calendar."
+msgstr ""
+"No olvides replicar la regla de bloqueo de reservaciones en todas tus listas "
+"de precios y especificar el sitio web al que aplica.<br/>De forma periódica, "
+"pospón la fecha de inicio de este bloqueo de reservaciones de una temporada "
+"a otra para desbloquear tu calendario."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Don't forget to save your setting changes."
 msgstr "No olvides guardar los cambios en los ajustes."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Duplicate the sales tax that applies to your stay offer and rename the "
+"duplicate to indicate that it applies locally, e.g. 15% (stay)."
+msgstr ""
+"Duplica el impuesto de venta que se aplica a tu oferta de estancia y cambia "
+"el nombre del duplicado para indicar que se aplica de forma local, por "
+"ejemplo, 15% (estancia)."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -588,6 +1781,19 @@ msgid ""
 msgstr ""
 "Durante un periodo disponible, haz clic, arrastra y suelta en la línea de "
 "una casa para crear un espacio."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"During your reservation, please state a preference for a male or female "
+"therapist, and advise us of any medical conditions or if you are pregnant. "
+"During your treatment, please communicate any preferences regarding "
+"pressure, focus areas or discomfort to your therapist."
+msgstr ""
+"Al agendar, indica si prefieres un terapeuta o una terapeuta y comunícanos "
+"si tienes alguna condición médica o estás embarazada. Durante el "
+"tratamiento, informa a tu terapeuta sobre tus preferencias en cuanto a la "
+"presión, las zonas que quieres tratar o cualquier molestia que sientas."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -602,11 +1808,16 @@ msgstr "Asignaciones de empleados"
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
-"Employee would open the tasks from their hand and update the status until "
-"Clean."
+"Employee would open the tasks from their portal access and update the task "
+"stage."
 msgstr ""
-"El empleado abriría las tareas que le correspondieran y actualizaría el "
-"estado hasta que estuvieran completadas."
+"El empleado abrirá las tareas desde su acceso al portal y actualizará la "
+"etapa de la tarea."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Enforce local tax rate"
+msgstr "Aplicar la tasa de impuesto local"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -625,26 +1836,16 @@ msgstr ""
 "entonces, huéspedes x noche es 2x3+1x1=7."
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Explore our vacation rentals"
-msgstr "Explora nuestros alquileres vacacionales"
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Explore stunning properties to discover your next holiday spot."
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"For your convenience, The Meritage Resort and Spa operates as a cashless "
+"property. We gladly accept all major credit or debit cards for onsite spa "
+"services, dining and shopping onsite."
 msgstr ""
-"Explora propiedades increíbles para descubrir tu próximo destino vacacional."
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Find you next holiday house in just a few clicks<br/><br/>"
-msgstr ""
-"Encuentra tu próxima casa de vacaciones en unos cuantos clics<br/><br/>"
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Find your dream home"
-msgstr "Encuentra la casa de tus sueños"
+"Para tu comodidad, The Meritage Resort and Spa funciona sin efectivo. "
+"Aceptamos con gusto las principales tarjetas de crédito y débito para pagar "
+"los servicios del spa, el restaurante y las compras en nuestras "
+"instalaciones."
 
 #. module: holiday_house
 #: model:product.template,name:holiday_house.product_template_11
@@ -658,6 +1859,16 @@ msgid ""
 msgstr ""
 "Cancelación gratuita hasta 48 horas antes de tu estadía.<br>Reembolso del "
 "50% dentro de esas 48 horas."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid "Freedom and Thrills on the Water"
+msgstr "Libertad y emociones en el agua"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Friday - Sunday"
+msgstr "De viernes a domingo"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -697,9 +1908,59 @@ msgid "From there you can add new companies."
 msgstr "Desde ahí puedes agregar nuevas empresas."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"Guests have all-day access to the spa, but please arrive at least 20 minutes "
+"prior to your treatment. Services start and end at the time reserved. To "
+"accommodate all guests and therapists as scheduled, late arrivals will "
+"receive an abbreviated treatment in the time remaining, charged at full "
+"price."
+msgstr ""
+"Los huéspedes tienen acceso al spa durante todo el día, pero te pedimos que "
+"llegues al menos 20 minutos antes de tu tratamiento. Los servicios comienzan "
+"y terminan a la hora reservada. Para respetar los horarios de todos los "
+"huéspedes y terapeutas, si llegas tarde recibirás un tratamiento más corto, "
+"que ocupará el tiempo restante, pero pagarás el precio completo."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Hello there!"
 msgstr "¡Hola!"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Here you can monitor past and future performance in the books, with overall "
+"occupancy, average daily rate, revenue per available room and pickups!"
+msgstr ""
+"Aquí puedes consultar el rendimiento pasado y futuro con la ocupación "
+"general, la tarifa diaria promedio, los ingresos por habitación disponible y "
+"las recolecciones."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"Hidden beneath the lodge's natural stone foundations lies our exceptional "
+"private wine cellar. It is our pleasure to invite you inside, for anything "
+"from first discoveries to deep explorations of exceptional French Grand Crus "
+"and rare international labels."
+msgstr ""
+"Bajo los cimientos de piedra natural del alojamiento se encuentra nuestra "
+"excepcional bodega privada. Nos complace invitarte a descubrirla, tanto si "
+"quieres conocer nuevos vinos como si deseas explorar a fondo los "
+"excepcionales grandes crus franceses y las etiquetas internacionales más "
+"exclusivas."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"Hike through our immense pine forest and breathe the fresh air. This "
+"boundless natural playground is your ultimate escape to leave the everyday "
+"behind and experience absolute freedom."
+msgstr ""
+"Recorre nuestro inmenso bosque de pinos y respira aire puro. Este vasto "
+"paraíso natural al aire libre es el lugar ideal para dejar atrás la rutina y "
+"disfrutar de una libertad absoluta."
 
 #. module: holiday_house
 #: model:product.template,name:holiday_house.product_template_12
@@ -707,9 +1968,15 @@ msgid "Hobbit House"
 msgstr "Casa hobbit"
 
 #. module: holiday_house
+#: model:ir.module.module,shortdesc:base.module_holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.res_config_settings_form_view_inherited
 msgid "Holiday House"
 msgstr "Casa vacacional"
+
+#. module: holiday_house
+#: model:website.page,name:holiday_house.page_home
+msgid "Home"
+msgstr "Inicio"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -740,11 +2007,6 @@ msgstr ""
 "Si quieres realizar un recorrido práctico guiado de este módulo deberás "
 "importar datos de demostración. Inténtalo con Demo - Caso de uso (en el "
 "próximo artículo de Artículos)"
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Image slider"
-msgstr "Carrusel de imágenes"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -781,6 +2043,23 @@ msgstr ""
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Keep your guests satisfied"
+msgstr "Mantén satisfechos a tus huéspedes"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Know Before You Go"
+msgstr "Información antes de tu visita"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Lastly, replace the tax applied to your stay offers with this new tax."
+msgstr ""
+"Por último, reemplaza el impuesto aplicado a tus ofertas de estancia por "
+"este nuevo impuesto."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Leaving a review"
 msgstr "Dejar una reseña"
 
@@ -788,6 +2067,20 @@ msgstr "Dejar una reseña"
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Let's book a house!"
 msgstr "¡Reservemos una casa!"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_description:holiday_house.view_page_home
+msgid ""
+"Live a unique experience at Wood Haven. Our luxury cabins nestled in the "
+"heart of nature offer calm and serenity. Enjoy unique stays with spa and "
+"private hot tub for unforgettable romantic getaways. Book your peaceful "
+"retreat at the Wood Haven Resort & Spa now."
+msgstr ""
+"Disfruta de una experiencia única en Wood Haven. Nuestras cabañas de lujo, "
+"ubicadas en plena naturaleza, te ofrecen calma y serenidad. Vive una "
+"estancia especial con spa y jacuzzi privado, ideal para una escapada "
+"romántica inolvidable. Agenda ahora tu refugio de paz en Wood Haven Resort & "
+"Spa."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -814,15 +2107,48 @@ msgstr "Gestiona a tus clientes desde la aplicación <strong>Contactos</strong>"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Managing scarcity with availability"
+msgstr "Gestionamos la escasez con la disponibilidad"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Managing your businesses"
 msgstr "Gestionar tus empresas"
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
 #: model_terms:product.template,website_description:holiday_house.product_template_12
 #: model_terms:product.template,website_description:holiday_house.product_template_13
 #: model_terms:product.template,website_description:holiday_house.product_template_14
 msgid "Map"
 msgstr "Mapa"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Massages, body treatments and facials"
+msgstr "Masajes, tratamientos corporales y faciales"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Monday - Thursday"
+msgstr "De lunes a jueves"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Monitoring performance"
+msgstr "Supervisión del rendimiento"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Monitoring success with occupancy"
+msgstr "Demostramos el éxito con la ocupación"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_title:holiday_house.view_page_activities
+msgid "Nature Activities and Forest Hikes | Wood Haven - Your Wild Escape"
+msgstr ""
+"Actividades en la naturaleza y caminatas por el bosque | Wood Haven - Tu "
+"refugio en plena naturaleza"
 
 #. module: holiday_house
 #: model_terms:product.template,description_ecommerce:holiday_house.product_template_12
@@ -838,9 +2164,16 @@ msgstr ""
 "buscan paz, sencillez y un poco de fantasía."
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Next"
-msgstr "Siguiente"
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_16
+msgid ""
+"Nestled in the heart of a dense fir forest, this cabin is the ultimate "
+"sanctuary of privacy. Built with raw timber logs and a slate roof, it "
+"invites total disconnection to the sound of the wind in the pine needles."
+msgstr ""
+"En el corazón de un denso bosque de abetos se encuentra esta cabaña, que es "
+"un refugio perfecto para disfrutar de total privacidad. Construida con "
+"troncos de madera natural y un techo de pizarra, te invita a desconectar por "
+"completo al ritmo del viento entre las hojas de los pinos."
 
 #. module: holiday_house
 #: model_terms:product.template,description_ecommerce:holiday_house.product_template_11
@@ -877,11 +2210,11 @@ msgstr ""
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
-"On a daily basis, house keeping tasks are created depending\n"
-"                    the current stays."
+"On a daily basis, house keeping tasks are created depending on the current "
+"stays and assigned to employees that have house keeping shifts."
 msgstr ""
-"El sistema crea tareas de limpieza a diario\n"
-"                    según las estancias actuales."
+"Todos los días, el sistema crea tareas de limpieza según las estancias "
+"actuales y las asigna al personal que tiene turnos de limpieza."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -944,13 +2277,6 @@ msgstr ""
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
-"Open one, assign it to an employee to plan the house keeping of the day."
-msgstr ""
-"Abre una y asígnasela a un empleado para planificar la limpieza del día."
-
-#. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
-msgid ""
 "Open the <strong>Settings App</strong> and reach the companies from the menu "
 "Users &amp; Companies."
 msgstr ""
@@ -981,6 +2307,11 @@ msgstr ""
 "Abre el tablero desde el menú Limpieza de la aplicación de alojamiento.<br/"
 ">Aquí podrás consultar una\n"
 "                vista general del estado de limpieza de tus recursos."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Open the Default pricelist from the configuration menu."
+msgstr "Abre la lista de precios predeterminada desde el menú de configuración."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1017,6 +2348,17 @@ msgstr ""
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
+"Open the Planning from the accommodation app, House Keeping menu.<br/>\n"
+"                There you can create shifts for house keeping duties and "
+"assign employees."
+msgstr ""
+"Abre Planificación desde la aplicación Alojamiento, menú Limpieza.<br/>\n"
+"            Ahí puedes crear turnos para las tareas de limpieza y asignar "
+"empleados."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
 "Open the Pricelists from the <strong>Holiday House App</strong>, "
 "Configuration / Pricelists menu."
 msgstr ""
@@ -1031,6 +2373,32 @@ msgid ""
 msgstr ""
 "Abre la aplicación Ajustes y ve a la sección Alquiler o busca \"Días sin "
 "disponibilidad\"."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Open the Steering menu and select Availability."
+msgstr "Abre el menú de gestión y selecciona Disponibilidad."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Open the Steering menu and select Occupancy."
+msgstr "Abre el menú de gestión y selecciona Ocupación."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Open the Survey App to find the customer satisfaction survey."
+msgstr ""
+"Abre la aplicación Encuestas para buscar la encuesta de satisfacción del "
+"cliente."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Open the Taxes from the <strong>Invoicing App</strong>, under the "
+"Configuration / Accounting menu."
+msgstr ""
+"Abre los impuestos desde la <strong>aplicación Facturación</strong>, en el "
+"menú Configuración / Contabilidad."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1071,6 +2439,28 @@ msgstr ""
 "calendario."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Other"
+msgstr "Otro"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Our cabins •"
+msgstr "Nuestras cabañas •"
+
+#. module: holiday_house
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_17
+msgid ""
+"Perched on a rocky ridge, this modern-rustic cabin overlooks the canopy and "
+"offers an infinite panoramic view across the estate. Its architecture blends "
+"corten steel, glass, and torrefied wood for a striking, luxurious contrast."
+msgstr ""
+"Ubicada sobre una cresta rocosa, esta cabaña de estilo rústico moderno "
+"ofrece vistas a las copas de los árboles y una panorámica infinita de toda "
+"la propiedad. Su arquitectura combina acero corten, vidrio y madera tostada "
+"para crear un contraste llamativo y lujoso."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "Plan, check in and and check out bookings with the <strong>Holiday House "
@@ -1080,9 +2470,25 @@ msgstr ""
 "<strong>aplicación Casa de verano</strong>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "Previous"
-msgstr "Anterior"
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"Please provide 24-hour notice should you need to cancel an appointment. The "
+"full cost of services will be charged for cancellations within 24 hours or "
+"no-show appointments."
+msgstr ""
+"Si necesitas cancelar una cita, avísanos con al menos 24 horas de "
+"anticipación. Si cancelas con menos de 24 horas de anticipación o no te "
+"presentas a la cita, te cobraremos el costo total de los servicios."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "Portrait of Chef Aurèle Vanhove"
+msgstr "Retrato del chef Aurèle Vanhove"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Prevent bookings year in advance"
+msgstr "Impedir reservaciones con un año de anticipación"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1091,13 +2497,13 @@ msgstr ""
 "Dale promoción a tus ofertas con la <strong>aplicación Sitio web</strong>"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
 msgid ""
-"Quiet and relaxing atmosphere, warm and cosy house, what a wonderful stay in "
-"the hobbit house! I highly recommend!"
+"Rare cabins and unusual stays set on the hillside. Open all year, never more "
+"than one party at a time."
 msgstr ""
-"Una atmósfera silenciosa y relajante, una casa cálida y reconfortante, ¡el "
-"tiempo que estuvimos en la casa del hobbit fue genial! ¡La recomiendo mucho!"
+"Cabañas excepcionales y alojamientos fuera de lo común en la ladera de una "
+"colina. Abiertas todo el año y con un solo grupo de huéspedes a la vez."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1116,14 +2522,29 @@ msgstr ""
 "En muchos países es obligatorio registrar la asistencia de los huéspedes."
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "See All"
-msgstr "Ver todo"
+#: model:website.page,name:holiday_house.page_restaurant
+msgid "Restaurant"
+msgstr "Restaurante"
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
-msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "Ver todo<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Restaurant Reservations"
+msgstr "Reservaciones del restaurante"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Restaurant •"
+msgstr "Restaurante •"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.footer_custom
+msgid "SITEMAP"
+msgstr "MAPA DEL SITIO"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Seasonal specials"
+msgstr "Especialidades de temporada"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1133,6 +2554,18 @@ msgid ""
 msgstr ""
 "Para fines de demostración, configuramos reglas típicas de aumento y "
 "descuento para ajustar tus precios durante periodos clave."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "See that it contains a rule booking blocker setting price to 0."
+msgstr ""
+"Comprueba que contiene una regla de bloqueo de reservaciones que define el "
+"precio en 0."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Select a subject"
+msgstr "Selecciona un asunto"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1154,6 +2587,36 @@ msgstr ""
 "para facilitar tus operaciones."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_activities
+msgid ""
+"Set out to conquer our immense pine forest. Take to the skies on our "
+"dizzying treetop adventure course, race down wild trails on an electric "
+"mountain bike, or rev your engines during an off-road SSV buggy exploration. "
+"For moments of intense connection, challenge your loved ones on our unique "
+"padel court, nestled right at the edge of the woods."
+msgstr ""
+"Prepárate para conquistar nuestro inmenso bosque de pinos. Surca los cielos "
+"en nuestro vertiginoso circuito de aventura entre las copas de los árboles, "
+"recorre senderos en una bicicleta de montaña eléctrica o acelera en una "
+"emocionante excursión todoterreno en buggy SSV. Si buscas una experiencia "
+"para compartir, desafía a tus seres queridos en nuestra exclusiva cancha de "
+"pádel, ubicada justo al borde del bosque."
+
+#. module: holiday_house
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_15
+msgid ""
+"Set right at the water's edge, this single-story cabin offers direct contact "
+"with the great lake. Its solid cedar construction and vast picture windows "
+"erase the boundary between the warm interior and the surrounding nature, "
+"ideal for those who love the reflections of dawn on the water."
+msgstr ""
+"Esta cabaña de una sola planta, ubicada a orillas del lago, te ofrece "
+"contacto directo con sus aguas. Su sólida estructura de cedro y sus amplios "
+"ventanales panorámicos borran los límites entre el cálido interior y la "
+"naturaleza que la rodea. Es el lugar ideal para quienes disfrutan de los "
+"reflejos del amanecer sobre el agua."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Setup company or branch specific offers when relevant."
 msgstr ""
@@ -1167,6 +2630,58 @@ msgid ""
 msgstr ""
 "Comparte tus ofertas de estancia entre tus empresas y sucursales "
 "(comportamiento predeterminado)."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "Simply open the Dashboard App to land on the Performance dashboard."
+msgstr ""
+"Solo abre la aplicación Tableros para acceder al tablero de rendimiento."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"Sip craft cocktails in your own personal cabana, or settle in at one of our "
+"intimate dining tables for a multi-course journey. With a nod toward "
+"Hemingway’s Havana, The Canal Club serves up Caribbean-inspired classics "
+"with a contemporary twist."
+msgstr ""
+"Disfruta de cócteles artesanales en tu propia cabaña privada o elige una de "
+"nuestras acogedoras mesas para disfrutar de un menú de varios platos. Con un "
+"guiño a la Habana de Hemingway, The Canal Club ofrece clásicos de "
+"inspiración caribeña con un toque contemporáneo."
+
+#. module: holiday_house
+#: model:ir.actions.server,name:holiday_house.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia indirecta"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_contactus
+msgid "Spa Reservations"
+msgstr "Reservaciones del spa"
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_15
+msgid ""
+"Stay at The Shoreline Lodge, a beautiful solid cedar cabin set right at the "
+"water's edge. Enjoy panoramic views over the great lake and a warm interior "
+"that blends into the surrounding nature at Wood Haven."
+msgstr ""
+"Alójate en The Shoreline Lodge, una hermosa cabaña de cedro macizo a orillas "
+"del agua. Disfruta de vistas panorámicas al gran lago y de un interior "
+"acogedor que se integra con la naturaleza que rodea Wood Haven."
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_16
+msgid ""
+"Stay at The Timber Retreat, an authentic raw timber cabin nestled in the "
+"heart of a fir forest. Enjoy total disconnection and exceptional privacy in "
+"this natural sanctuary at Wood Haven."
+msgstr ""
+"Alójate en The Timber Retreat, una auténtica cabaña de madera sin tratar, "
+"escondida en el corazón de un bosque de abetos. Desconéctate por completo y "
+"disfruta de una privacidad excepcional en este santuario natural de Wood "
+"Haven."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1187,6 +2702,128 @@ msgstr ""
 "naturaleza se siente cerca, poderosa y siempre presente."
 
 #. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_19
+msgid "The Bear's Den"
+msgstr "The Bear's Den"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_19
+msgid "The Bear's Den - Large Luxury Lodge | Wood Haven"
+msgstr "The Bear's Den - Alojamiento de lujo espacioso | Wood Haven"
+
+#. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_20
+msgid "The Canopy Treehouse"
+msgstr "The Canopy Treehouse"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_20
+msgid ""
+"The Canopy Treehouse - Luxury Treehouse in the Heart of Nature | Wood Haven"
+msgstr ""
+"The Canopy Treehouse - Casa del árbol de lujo en plena naturaleza | Wood "
+"Haven"
+
+#. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_18
+msgid "The Dawn Hideaway"
+msgstr "The Dawn Hideaway"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_18
+msgid "The Dawn Hideaway - Romantic Cabin for Couples | Wood Haven"
+msgstr "The Dawn Hideaway - Cabaña romántica para parejas | Wood Haven"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"The Gantt chart is color-coded to reflect on the availability for you to "
+"work on filling in."
+msgstr ""
+"El diagrama de Gantt usa colores para mostrar la disponibilidad para que "
+"puedas trabajar en completarla."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"The Gantt chart is color-coded to reflect on the occupancy, the higher the "
+"better."
+msgstr ""
+"El diagrama de Gantt usa colores para mostrar la ocupación. Cuanto más alta, "
+"mejor."
+
+#. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_17
+msgid "The Horizon Cabin"
+msgstr "The Horizon Cabin"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_17
+msgid "The Horizon Cabin - Luxury Cabin with Panoramic View | Wood Haven"
+msgstr "The Horizon Cabin - Cabaña de lujo con vistas panorámicas | Wood Haven"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"The Occupancy view allows you to visualize your \"Sales Success\". It "
+"answers one simple question: <i>How well am I filling my holiday houses?</i>"
+msgstr ""
+"La vista de ocupación te permite visualizar qué tan bien vendes. Responde "
+"una pregunta simple: <i>¿Qué nivel de ocupación tienen las casas "
+"vacacionales?</i>"
+
+#. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_15
+msgid "The Shoreline Lodge"
+msgstr "The Shoreline Lodge"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_15
+msgid "The Shoreline Lodge - Luxury Lakeside Cabin | Wood Haven"
+msgstr "The Shoreline Lodge - Cabaña de lujo junto al lago | Wood Haven"
+
+#. module: holiday_house
+#: model:product.template,name:holiday_house.product_template_16
+msgid "The Timber Retreat"
+msgstr "The Timber Retreat"
+
+#. module: holiday_house
+#: model:product.template,website_meta_title:holiday_house.product_template_16
+msgid "The Timber Retreat - Charming Forest Cabin | Wood Haven"
+msgstr "The Timber Retreat - Encantadora cabaña en el bosque | Wood Haven"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_title:holiday_house.view_page_restaurant
+msgid "The Wood Haven Restaurant | Fine Dining and Exclusive Wine Cellar"
+msgstr "El restaurante de Wood Haven | Alta cocina y bodega exclusiva"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_title:holiday_house.view_page_wellness
+msgid "The Wood Haven Spa | Your Wellness and Relaxation Space"
+msgstr "El spa de Wood Haven | Tu espacio de bienestar y relajación"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.custom_product_name
+msgid "The cabins"
+msgstr "Las cabañas"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid "The chef"
+msgstr "El chef"
+
+#. module: holiday_house
+#: model_terms:product.template,description_ecommerce:holiday_house.product_template_19
+msgid ""
+"The most spacious of the Wood Haven cabins, designed for families or groups "
+"of friends. With its cathedral ceilings and majestic volumes, it's a true "
+"private lodge combining conviviality and great luxury."
+msgstr ""
+"La más espaciosa de las cabañas de Wood Haven, diseñada para familias o "
+"grupos de amigos. Con sus techos de doble altura y sus amplios espacios, es "
+"un auténtico refugio privado que combina la convivencia y el máximo lujo."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "The strength of Odoo is to separate the accounting and many other aspects "
@@ -1194,6 +2831,43 @@ msgid ""
 msgstr ""
 "Una de las ventajas de Odoo es separar la contabilidad y muchos otros "
 "aspectos que dependen de cada empresa."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"The tasks are assigned to balance cleaning points from the stay offers "
+"within employees assigned to the associated house keeping role."
+msgstr ""
+"El sistema asigna las tareas para equilibrar los puntos de limpieza de las "
+"ofertas de estancia entre los empleados asignados al rol de limpieza "
+"correspondiente."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_restaurant
+msgid ""
+"The true beating heart of the estate, our bar welcomes you into an intimate "
+"setting where natural stone meets solid wood. Take a seat at the counter or "
+"sink into our cozy lounge chairs by the lake to discover a creative mixology "
+"menu inspired by the scents of the forest. Let our sommelier guide you "
+"through our impressive, warmly lit wine cave, featuring rare and exceptional "
+"bottles perfect for extending the magic of the evening."
+msgstr ""
+"El verdadero corazón de la propiedad es nuestro bar, que te recibe en un "
+"ambiente íntimo donde la piedra natural se combina con la madera maciza. "
+"Siéntate en la barra o relájate en nuestros cómodos sillones junto al lago y "
+"descubre una carta creativa de coctelería inspirada en los aromas del "
+"bosque. Deja que nuestro sommelier te guíe por nuestra impresionante bodega "
+"de vinos, con una iluminación cálida y botellas excepcionales y difíciles de "
+"encontrar, perfectas para prolongar la magia de la velada."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"Then empty the fiscal position so that the tax applies regardless of your "
+"customer's fiscal position."
+msgstr ""
+"Después, elimina la posición fiscal para aplicar el impuesto sin importar la "
+"posición fiscal de tu cliente."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1229,11 +2903,32 @@ msgstr "Disfrutaron mucho su estadía, pídeles que dejen una reseña."
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
-"This blocks simulataneously all resources related to this working schedule "
+"This blocks simultaneously all resources related to this working schedule "
 "during the prescribed period."
 msgstr ""
-"Esto bloqueará, de forma simultánea, todos los recursos relacionados a este "
-"horario laboral durante el periodo indicado."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "This capability is enabled by a setting you can set/unset."
+msgstr "Puedes activar o desactivar esta función desde la configuración."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"This configuration step may be required to avoid any tax collection "
+"inconsistency."
+msgstr ""
+"Este paso de configuración puede ser necesario para evitar que haya "
+"inconsistencias en la recaudación de impuestos."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"This setup can be used for all products that must keep local tax rates (e.g. "
+"late check-in)."
+msgstr ""
+"Puedes usar esta configuración para todos los productos que deban mantener "
+"las tasas de impuestos locales (por ejemplo, entrada tardía)."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1255,9 +2950,72 @@ msgstr ""
 "guarda el horario."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Three Michelin star restaurant"
+msgstr "Restaurante con tres estrellas Michelin"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "To benefit from this capability, activate the corresponding setting."
+msgstr "Para aprovechar esta función, activa el ajuste correspondiente."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"To preserve the relaxation and privacy of all our guests, please turn off "
+"your cell phones, cameras, and all other electronic devices upon entering "
+"the spa."
+msgstr ""
+"Para preservar la tranquilidad y la privacidad de todos nuestros huéspedes, "
+"apaga tu celular, cámara y cualquier otro dispositivo electrónico al entrar "
+"al spa."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "Trace guest attendance"
 msgstr "Monitorea la asistencia de los huéspedes"
+
+#. module: holiday_house
+#: model:product.template,website_meta_description:holiday_house.product_template_20
+msgid ""
+"Treat yourself to an unforgettable stay in The Canopy Treehouse, a luxury "
+"cabin perched in century-old cedars. Enjoy a unique architecture and 5-star "
+"comfort for a total escape at Wood Haven."
+msgstr ""
+"Regálate una estancia inolvidable en The Canopy Treehouse, una cabaña de "
+"lujo elevada entre cedros centenarios. Disfruta de una arquitectura única y "
+"del confort de un hotel de 5 estrellas para desconectarte por completo en "
+"Wood Haven."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"Treatment prices include a 22% service charge, of which 15% is allocated to "
+"your service provider, 2% is allocated to support staff and 5% is retained "
+"by the spa. Additional gratuities are optional but always appreciated. A 24% "
+"service charge is added to all spa services for groups of 10 or more."
+msgstr ""
+"Los precios de los tratamientos incluyen un cargo por servicio del 22%: el "
+"15% se destina a tu proveedor de servicios, el 2% al personal de apoyo y el "
+"5% lo retiene el spa. Las propinas son opcionales, pero siempre se "
+"agradecen. Para los grupos de 10 personas o más, se agrega un cargo por "
+"servicio del 24% a todos los servicios del spa."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid ""
+"Tucked among swaying palms and garden pathways, La Vidorra Spa invites you "
+"to slow down and reconnect. Settle into serenity with bespoke massages, "
+"nourishing facials, and restorative treatments designed to soothe body and "
+"mind. Here, every detail is crafted for relaxation, renewal, and a deeper "
+"sense of well-being."
+msgstr ""
+"Escondido entre palmeras que se mecen con la brisa y senderos de jardín, La "
+"Vidorra Spa te invita a bajar el ritmo y reconectar contigo. Disfruta de la "
+"tranquilidad con masajes personalizados, tratamientos faciales nutritivos y "
+"terapias reparadoras que relajan el cuerpo y la mente. Cada detalle está "
+"pensado para que disfrutes de la relajación, la renovación y una profunda "
+"sensación de bienestar."
 
 #. module: holiday_house
 #: model_terms:product.template,description_ecommerce:holiday_house.product_template_13
@@ -1289,12 +3047,48 @@ msgstr ""
 "por cliente."
 
 #. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Unique wine cave setting"
+msgstr "Entorno único en una bodega"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "Vineyard view adult pool"
+msgstr "Piscina para adultos con vistas a los viñedos"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid "We welcome guests 18 years or older."
+msgstr "Recibimos a huéspedes a partir de los 18 años."
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_description:holiday_house.view_page_restaurant
+msgid ""
+"Welcome to the Wood Haven restaurant. Savor exceptional dishes and rare "
+"vintages from our private wine cellar in a luxurious setting by the lake. "
+"Book your table or your stay today."
+msgstr ""
+"Te damos la bienvenida al restaurante de Wood Haven. Disfruta de platos "
+"excepcionales y vinos de cosechas poco comunes de nuestra bodega privada, en "
+"un entorno de lujo junto al lago. Reserva tu mesa o tu estancia hoy mismo."
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "Welcome your guests as well from the Holiday<strong> House App</strong>."
 msgstr ""
 "También dale la bienvenida a tus huéspedes desde la aplicación <strong>Casa "
 "de verano</strong>."
+
+#. module: holiday_house
+#: model:website.page,name:holiday_house.page_wellness
+msgid "Wellness"
+msgstr "Bienestar"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Wellness •"
+msgstr "Bienestar •"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1310,6 +3104,17 @@ msgstr ""
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
+"While Occupancy focuses on what is full, the Availability view focuses on "
+"what is left to sell. It is your primary tool for operational safety and "
+"\"Scarcity Pricing.\""
+msgstr ""
+"Mientras la ocupación se enfoca en lo que ya no está disponible, la vista de "
+"disponibilidad se enfoca en lo que queda por vender. Es tu herramienta "
+"principal para la seguridad operativa y el \"precio por escasez\"."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
 "With the create slot for this resource, no overlapping booking slot would be "
 "created.<br/>Care about the start and end time or this blockage to make to "
 "re-open when suited."
@@ -1317,6 +3122,44 @@ msgstr ""
 "Con el espacio creado para este recurso, no se deberían crear dos "
 "reservaciones al mismo tiempo. <br/>Ten en cuenta la hora de inicio y fin de "
 "este bloqueo para volver a abrirlo cuando corresponda."
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_keywords:holiday_house.view_page_contactus
+msgid ""
+"Wood Haven contact,holiday house Canada,holiday rental,book a stay in "
+"Canada,relaxing holidays,vacation rental"
+msgstr ""
+"Wood Haven, contacto, casa de vacaciones en Canadá, alquiler vacacional, "
+"reserva una estancia en Canadá, vacaciones relajantes, alojamiento vacacional"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
+msgid "Wood Haven logo"
+msgstr "Logotipo de Wood Haven"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_keywords:holiday_house.view_page_restaurant
+msgid ""
+"Wood Haven restaurant,fine dining,private wine cellar,gastronomy,exclusive "
+"wines,table reservation,luxury stay"
+msgstr ""
+"Restaurante Wood Haven, alta cocina, bodega privada, gastronomía, vinos "
+"exclusivos, reserva de mesa, estancia de lujo"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_title:holiday_house.view_page_home
+msgid "Wood Haven | Luxury Cabins and Unique Stays in the Heart of Nature"
+msgstr "Wood Haven | Cabañas de lujo y alojamientos únicos en plena naturaleza"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_keywords:holiday_house.view_page_activities
+msgid ""
+"Wood Haven,nature activities,forest hike,holiday house,wild escape,outdoor "
+"activities,pine forest,digital detox"
+msgstr ""
+"Wood Haven, actividades en la naturaleza, caminatas por el bosque, casa de "
+"vacaciones, refugio en plena naturaleza, actividades al aire libre, bosque "
+"de pinos, desconexión digital"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1350,6 +3193,18 @@ msgid ""
 msgstr ""
 "También puedes seleccionar tu empresa y definir sucursales en la pestaña "
 "Sucursales."
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid ""
+"You can create an alternative customer satisfaction survey and select it "
+"from the Automated Survey settings, as well as configure the email delay as "
+"you wish the email to be sent after the guest checkout."
+msgstr ""
+"Puedes crear una encuesta alternativa de satisfacción del cliente y "
+"seleccionarla desde los ajustes de Encuestas automatizadas, así como "
+"configurar el retraso del correo para determinar cuándo quieres que se envíe "
+"después de la salida del huésped."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1399,8 +3254,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid ""
 "You just installed the Odoo for Holiday House package. By doing so, we have "
-"installed a bunch of necessary apps to run your bar efficiently."
+"installed a bunch of necessary apps to run your business efficiently."
 msgstr ""
+"Instalaste el paquete de Odoo para casas vacacionales. Al hacerlo, "
+"instalamos las aplicaciones necesarias para gestionar tu empresa de manera "
+"eficiente."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1458,13 +3316,25 @@ msgid "You're now waiting for your guest to arrive."
 msgstr "Ahora estás esperando que llegue tu huésped."
 
 #. module: holiday_house
-#: model_terms:ir.ui.view,arch_db:holiday_house.homepage
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_home
 msgid ""
 "Your Dynamic Snippet will be displayed here... This message is displayed "
-"because you did not provide both a filter and a template to use.<br/>"
+"because you did not provide enough options to retrieve its content.<br/>"
 msgstr ""
 "Tu snippet dinámico aparecerá aquí... Este mensaje aparece porque no "
-"proporcionaste ni el filtro ni la plantilla que se debe usar.<br/>"
+"proporcionaste suficientes opciones para recuperar su contenido.<br/>"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.view_page_wellness
+msgid ""
+"Your Spa Terra journey goes far beyond the treatment room. Begin with a "
+"guided yoga class and steam room session before your service. Afterward, "
+"unwind at our adult pool sanctuary with lunch and a soak in the hot tub."
+msgstr ""
+"Tu experiencia en Spa Terra va mucho más allá de la sala de tratamientos. "
+"Antes de tu tratamiento, disfruta de una clase de yoga guiada y una sesión "
+"en el baño de vapor. Después, relájate en nuestra exclusiva piscina para "
+"adultos, disfruta de un almuerzo y sumérgete en el jacuzzi."
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1475,6 +3345,11 @@ msgstr "¿Tu huésped quiere quedarse más tiempo?"
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "academy"
 msgstr "academia"
+
+#. module: holiday_house
+#: model:website.page,name:holiday_house.page_activities
+msgid "activities"
+msgstr "actividades"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1492,9 +3367,30 @@ msgid "if you need help!"
 msgstr "si necesitas ayuda"
 
 #. module: holiday_house
+#: model:ir.ui.view,website_meta_keywords:holiday_house.view_page_home
+msgid ""
+"luxury cabin,unique stay,spa and wellness,romantic getaway,nature,Wood Haven "
+"Resort,private hot tub,peaceful retreat"
+msgstr ""
+"cabaña de lujo, alojamiento único, spa y bienestar, escapada romántica, "
+"naturaleza, Wood Haven Resort, jacuzzi privado, refugio tranquilo"
+
+#. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "request a demo"
 msgstr "solicita una demostración"
+
+#. module: holiday_house
+#: model:ir.ui.view,website_meta_keywords:holiday_house.view_page_wellness
+msgid "spa,wellness,The Wood Haven Spa,relaxation,treatments,spa booking"
+msgstr ""
+"spa, bienestar, El spa de Wood Haven, relajación, tratamientos, reserva de "
+"spa"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "﻿🎓 Fiscal Positions﻿"
+msgstr "🎓 Posiciones fiscales"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
@@ -1561,6 +3457,11 @@ msgstr "🎓 Alquiler"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "🎓Surveys"
+msgstr "🎓 Encuestas"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "👋 Wave your guests"
 msgstr "👋 Saluda a tus huéspedes"
 
@@ -1581,5 +3482,173 @@ msgstr "😎 Dale la bienvenida a tus huéspedes"
 
 #. module: holiday_house
 #: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
+msgid "🚀 Strategic Oversight"
+msgstr "🚀 Supervisión estratégica"
+
+#. module: holiday_house
+#: model_terms:ir.ui.view,arch_db:holiday_house.welcome_article_body
 msgid "🧽 Managing house keeping"
 msgstr "🧽 Gestión de la limpieza"
+
+#~ msgid ""
+#~ "<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/"
+#~ "shop\">Find Your Stay</a>"
+#~ msgstr ""
+#~ "<a class=\"mb-2 o_translate_inline btn btn-secondary\" href=\"/"
+#~ "shop\">Encuentra tu alojamiento</a>"
+
+#~ msgid ""
+#~ "<font class=\"text-o-color-2\">HOLIDAY RENTALS ®</font><br/>One house per "
+#~ "holiday"
+#~ msgstr ""
+#~ "<font class=\"text-o-color-2\">ALQUILERES VACACIONALES ®</font><br/>Una "
+#~ "casa por vacación"
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+#~ "                  <span class=\"visually-hidden\">Next</span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+#~ "                  <span class=\"visually-hidden\">Siguiente</span>"
+
+#~ msgid ""
+#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+#~ "                  <span class=\"visually-hidden\">Previous</span>"
+#~ msgstr ""
+#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+#~ "                  <span class=\"visually-hidden\">Anterior</span>"
+
+#~ msgid ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Jane BUCK</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Customer, enjoyed "
+#~ "a wonderful stay at the beach house</span>\n"
+#~ "                          </span>"
+#~ msgstr ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Jane BUCK</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Cliente, disfrutó "
+#~ "de una maravillosa estancia en la casa de la playa</span>\n"
+#~ "                          </span>"
+
+#~ msgid ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Jane DOE</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Customer, rented "
+#~ "a vacation at the hobbit house</span>\n"
+#~ "                          </span>"
+#~ msgstr ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Jane DOE</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Cliente, alquiló "
+#~ "una casa hobbit para vacacionar</span>\n"
+#~ "                          </span>"
+
+#~ msgid ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Mark DOE</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Customer, booked "
+#~ "a holiday at the beach house</span>\n"
+#~ "                          </span>"
+#~ msgstr ""
+#~ "<span class=\"o_small\">\n"
+#~ "                            <strong>Mark DOE</strong>\n"
+#~ "                            <br/>\n"
+#~ "                            <span class=\"text-muted\"> Cliente, reservó "
+#~ "unas vacaciones en la casa de la playa</span>\n"
+#~ "                          </span>"
+
+#~ msgid ""
+#~ "Accommodation were exactly what we needed for a family moment.<br/>Many "
+#~ "thanks agan."
+#~ msgstr ""
+#~ "El alojamiento era exactamente lo que necesitábamos para nuestro momento "
+#~ "familiar. <br/>Muchas gracias."
+
+#~ msgid "All Houses"
+#~ msgstr "Todas las casas"
+
+#~ msgid ""
+#~ "Amazing stay at the heart of a pine tree forest. Resourcing and peaceful. "
+#~ "<br/>Lovely furnished with all the necessary, even including games such "
+#~ "as Mölkky. <br/>I can only recommend!"
+#~ msgstr ""
+#~ "Una estancia increíble, revitalizante y pacífica, en el corazón de un "
+#~ "pinar.<br/>Cuenta con todo lo necesario, incluso juegos como Mölkky. <br/"
+#~ ">¡La recomiendo totalmente!"
+
+#~ msgid ""
+#~ "Employee would open the tasks from their hand and update the status until "
+#~ "Clean."
+#~ msgstr ""
+#~ "El empleado abriría las tareas que le correspondieran y actualizaría el "
+#~ "estado hasta que estuvieran completadas."
+
+#~ msgid "Explore our vacation rentals"
+#~ msgstr "Explora nuestros alquileres vacacionales"
+
+#~ msgid "Explore stunning properties to discover your next holiday spot."
+#~ msgstr ""
+#~ "Explora propiedades increíbles para descubrir tu próximo destino "
+#~ "vacacional."
+
+#~ msgid "Find you next holiday house in just a few clicks<br/><br/>"
+#~ msgstr ""
+#~ "Encuentra tu próxima casa de vacaciones en unos cuantos clics<br/><br/>"
+
+#~ msgid "Find your dream home"
+#~ msgstr "Encuentra la casa de tus sueños"
+
+#~ msgid "Image slider"
+#~ msgstr "Carrusel de imágenes"
+
+#~ msgid "Next"
+#~ msgstr "Siguiente"
+
+#~ msgid ""
+#~ "On a daily basis, house keeping tasks are created depending\n"
+#~ "                    the current stays."
+#~ msgstr ""
+#~ "El sistema crea tareas de limpieza a diario\n"
+#~ "                    según las estancias actuales."
+
+#~ msgid ""
+#~ "Open one, assign it to an employee to plan the house keeping of the day."
+#~ msgstr ""
+#~ "Abre una y asígnasela a un empleado para planificar la limpieza del día."
+
+#~ msgid "Previous"
+#~ msgstr "Anterior"
+
+#~ msgid ""
+#~ "Quiet and relaxing atmosphere, warm and cosy house, what a wonderful stay "
+#~ "in the hobbit house! I highly recommend!"
+#~ msgstr ""
+#~ "Una atmósfera silenciosa y relajante, una casa cálida y reconfortante, "
+#~ "¡el tiempo que estuvimos en la casa del hobbit fue genial! ¡La recomiendo "
+#~ "mucho!"
+
+#~ msgid "See All"
+#~ msgstr "Ver todo"
+
+#~ msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "Ver todo<span class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid ""
+#~ "This blocks simulataneously all resources related to this working "
+#~ "schedule during the prescribed period."
+#~ msgstr ""
+#~ "Esto bloqueará, de forma simultánea, todos los recursos relacionados a "
+#~ "este horario laboral durante el periodo indicado."
+
+#~ msgid ""
+#~ "Your Dynamic Snippet will be displayed here... This message is displayed "
+#~ "because you did not provide both a filter and a template to use.<br/>"
+#~ msgstr ""
+#~ "Tu snippet dinámico aparecerá aquí... Este mensaje aparece porque no "
+#~ "proporcionaste ni el filtro ni la plantilla que se debe usar.<br/>"

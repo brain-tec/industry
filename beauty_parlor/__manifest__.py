@@ -1,6 +1,6 @@
 {
     'name': 'Beauty Parlor',
-    'version': '1.2',
+    'version': '1.4',
     'category': 'Retail',
     'author': 'Odoo S.A.',
     'depends': [
@@ -23,6 +23,7 @@
         'data/pos_category.xml',
         'data/pos_config.xml',
         'data/product_product.xml',
+        'data/product_pricelist.xml',
         'data/res_config_settings.xml',
         'data/mail_message.xml',
         'data/knowledge_article_favorite.xml',

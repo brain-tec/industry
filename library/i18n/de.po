@@ -8,17 +8,33 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 18:15+0000\n"
-"PO-Revision-Date: 2026-04-30 15:29+0000\n"
+"POT-Creation-Date: 2026-12-18 18:34+0000\n"
+"PO-Revision-Date: 2026-12-17 11:54+0000\n"
 "Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
-"Language-Team: German <https://translate.odoo.com/projects/odoo-s19-3/"
+"Language-Team: German <https://translate.odoo.com/projects/odoo-s20-1/"
 "library/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: library
+#: model:website.page,url:library.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: library
+#: model:website,contact_us_link_url:library.website_industry
+#: model:website.page,url:library.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: library
+#: model:website.page,url:library.page_faq
+msgid "/faq"
+msgstr "/faq"
 
 #. module: library
 #: model:product.category,name:library.product_category_1
@@ -71,13 +87,9 @@ msgid "090 Manuscripts & rare books"
 msgstr "090 Manuskripte & seltene Bücher"
 
 #. module: library
-#: model_terms:event.event,description:library.event_event_2
-msgid ""
-"1 morning, 1 theme, 2 books, plenty of discussion. Share your reading "
-"impressions with others around two books selected for the occasion."
-msgstr ""
-"1 Morgen, 1 Thema, 2 Bücher, viel Diskussionsspielraum. Teilen Sie Ihre "
-"Leseeindrücke über zwei für diesen Anlass ausgesuchte Büchern mit anderen."
+#: model_terms:event.event,description:library.event_event_1
+msgid "1 morning, 1 theme, 2 books, plenty of discussion."
+msgstr "1 Vormittag, 1 Thema, 2 Bücher, reichlich Dialog."
 
 #. module: library
 #: model:product.category,name:library.product_category_10
@@ -530,13 +542,174 @@ msgid "990 History of other areas"
 msgstr "990 Geschichte anderer Regionen"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
 msgid ""
-"<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/"
-"contactus\">Join Us Today</a>"
+"<a class=\"btn btn-secondary o_translate_inline\" href=\"/shop\">Shop all</a>"
 msgstr ""
-"<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/"
-"contactus\">Kontaktieren Sie uns</a>"
+"<a class=\"btn btn-secondary o_translate_inline\" href=\"/shop\">Alle "
+"kaufen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-primary mb-2\" href=\"/"
+"shop\">Our Collection</a>\n"
+"                                            <a class=\"o_translate_inline "
+"mb-2 btn btn-lg btn-custom\" href=\"/event\" style=\"border-width: 1px; "
+"border-style: solid; border-image: none; border-left-color: var(--o-"
+"color-5); border-bottom-color: var(--o-color-5); border-right-color: var(--o-"
+"color-5); border-top-color: var(--o-color-5);\">Our Events</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-primary mb-2\" href=\"/"
+"shop\">Unsere Sammlung</a>\n"
+"                                            <a class=\"o_translate_inline "
+"mb-2 btn btn-lg btn-custom\" href=\"/event\" style=\"border-width: 1px; "
+"border-style: solid; border-image: none; border-left-color: var(--o-"
+"color-5); border-bottom-color: var(--o-color-5); border-right-color: var(--o-"
+"color-5); border-top-color: var(--o-color-5);\">Unsere Veranstaltungen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg btn-primary\" href=\"/shop/"
+"231\">Buy Your Copy</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-primary\" href=\"/shop/"
+"231\">Exemplar kaufen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline active\" "
+"id=\"nav_tabs_link_1785854678970_626\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_626\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_626\" aria-selected=\"true\">Just "
+"Arrived</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline active\" "
+"id=\"nav_tabs_link_1785854678970_626\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_626\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_626\" aria-selected=\"true\">Neu "
+"eingetroffen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline active\" "
+"id=\"nav_tabs_link_1786102491028_2460\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2460\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2460\" aria-selected=\"true\">Just "
+"Arrived</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline active\" "
+"id=\"nav_tabs_link_1786102491028_2460\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2460\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2460\" aria-selected=\"true\">Neu "
+"eingetroffen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1785854678970_627\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_627\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_627\" aria-selected=\"false\" "
+"tabindex=\"-1\">Bestsellers</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1785854678970_627\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_627\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_627\" aria-selected=\"false\" "
+"tabindex=\"-1\">Bestseller</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1785854678970_628\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_628\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_628\" aria-selected=\"false\" "
+"tabindex=\"-1\">Staff Picks</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1785854678970_628\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1785854678970_628\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1785854678970_628\" aria-selected=\"false\" "
+"tabindex=\"-1\">Unsere Empfehlungen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1786102491028_2461\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2461\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2461\" aria-selected=\"false\" "
+"tabindex=\"-1\">Bestsellers</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1786102491028_2461\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2461\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2461\" aria-selected=\"false\" "
+"tabindex=\"-1\">Bestseller</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1786102491028_2462\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2462\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2462\" aria-selected=\"false\" "
+"tabindex=\"-1\">Staff Picks</a>"
+msgstr ""
+"<a class=\"oe_unremovable nav-link text-break o_translate_inline\" "
+"id=\"nav_tabs_link_1786102491028_2462\" data-bs-toggle=\"tab\" "
+"href=\"#nav_tabs_content_1786102491028_2462\" role=\"tab\" aria-"
+"controls=\"nav_tabs_content_1786102491028_2462\" aria-selected=\"false\" "
+"tabindex=\"-1\">Unsere Empfehlungen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-lg btn-"
+"secondary\">Read More</a>"
+msgstr ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-lg btn-"
+"secondary\">Mehr erfahren</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a href=\"/event\" class=\"o_translate_inline\">See All <i class=\"oi ms-2\" "
+"data-icon=\"arrow_right\" role=\"img\"/></a>"
+msgstr ""
+"<a href=\"/event\" class=\"o_translate_inline\">Alle anzeigen <i class=\"oi "
+"ms-2\" data-icon=\"arrow_right\" role=\"img\"/></a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a href=\"/shop\" class=\"o_translate_inline\">See All <i class=\"oi ms-2\" "
+"data-icon=\"arrow_right\" role=\"img\"/></a>"
+msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline\">Alle anzeigen <i class=\"oi "
+"ms-2\" data-icon=\"arrow_right\" role=\"img\"/></a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<a href=\"/shop/231\" class=\"o_translate_inline btn btn-lg btn-"
+"primary\">Buy Your Copy</a>"
+msgstr ""
+"<a href=\"/shop/231\" class=\"o_translate_inline btn btn-lg btn-"
+"primary\">Exemplar kaufen</a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid ""
+"<a href=\"tel:+16505550104\" class=\"o_translate_inline\">+1 650-555-0104</a>"
+msgstr ""
+"<a href=\"tel:+16505550104\" class=\"o_translate_inline\">+1 650-555-0104</a>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -556,6 +729,9 @@ msgstr ""
 #: model_terms:product.template,description:library.product_product_16_product_template
 #: model_terms:product.template,description:library.product_product_18_product_template
 #: model_terms:product.template,description:library.product_product_20_product_template
+#: model_terms:product.template,description:library.product_template_17
+#: model_terms:product.template,description:library.product_template_25
+#: model_terms:product.template,description:library.product_template_26
 msgid "<b>Attributes</b>"
 msgstr "<b>Attribute</b>"
 
@@ -605,11 +781,6 @@ msgstr "<b>Bestätigen Sie</b> das Abonnement."
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "<b>Create the invoice</b>."
 msgstr "<b>Erstellen Sie die Rechnung</b>."
-
-#. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-msgid "<b>Designed</b><br/>for Companies"
-msgstr "<b>Entworfen</b> <br/>für Unternehmen"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -688,35 +859,6 @@ msgid "<em>​</em><br/>"
 msgstr "<em>​</em><br/>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
-msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                        <span>info@example.com</span>"
-msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                                            <span>info@beispiel.com</span>"
-
-#. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-
-#. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-
-#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
@@ -742,6 +884,19 @@ msgid ""
 msgstr ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
 "label=\"Banner für Warnung\">⚠️</i>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.header_text_element
+msgid ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-1\" data-icon=\"phone\"/>\n"
+"                            <span class=\"o_force_ltr\">\n"
+"                                <small>+1 650-555-0104</small>\n"
+"                            </span>"
+msgstr ""
+"<i class=\"oi oi-filled oi-1x oi-fw me-1\" data-icon=\"phone\"/>\n"
+"                            <span class=\"o_force_ltr\">\n"
+"                                <small>+1 650-555-0104</small>\n"
+"                            </span>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -774,13 +929,14 @@ msgstr ""
 #: model:mail.template,body_html:library.mail_template_1
 msgid ""
 "<p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Dear <t t-out=\"object.partner_id.name or '''Customer'''\"/>,\n"
+"            Dear <t t-out=\"object.partner_id.name or '''Customer'''\"></"
+"t>,\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
 "            This email is a friendly reminder regarding the\n"
-"            <t t-out=\"object.product_id.name or '''Product'''\"/> that was "
-"due for return.\n"
+"            <t t-out=\"object.product_id.name or '''Product'''\"></t> that "
+"was due for return.\n"
 "            Our records indicate that the product has not yet been "
 "returned.\n"
 "        </p>\n"
@@ -814,65 +970,148 @@ msgid ""
 "    "
 msgstr ""
 "<p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Guten Tag <t t-out=\"object.partner_id.name or '''Customer'''\"/"
-">,\n"
+"            Guten Tag <t t-out=\"object.partner_id.name or '''liebe Kundin/"
+"lieber Kunde'''\"></t>,\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Diese E-Mail dient als freundliche Erinnerung, dass\n"
-"            <t t-out=\"object.product_id.name or '''das Produkt'''\"/> "
-"zurückgegeben werden sollte.\n"
-"            Unseren Unterlagen zufolge wurde das Produkt noch nicht "
-"zurückgegeben.\n"
+"            hiermit möchten wir Sie daran erinnern, dass Sie das Produkt\n"
+"            <t t-out=\"object.product_id.name or '''Produkt'''\"></t> "
+"zurückgeben mussten.\n"
+"            Unsere Unterlagen zeigen, dass Sie das Produkt noch nicht "
+"zurückgegeben haben.\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Gemäß unseren Miet-/Rückgabebedingungen wird für jeden Tag, an "
-"dem das Produkt überfällig ist, eine tägliche Verzugsgebühr erhoben.\n"
+"            Gemäß unseren Miet-/Rückgaberichtlinien wird für jeden Tag, an "
+"dem das Produkt verspätet zurückgegeben wird, eine tägliche "
+"Verspätungsgebühr erhoben.\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Um zusätzliche Kosten zu vermeiden, bitten wir Sie, das Produkt "
-"so schnell wie möglich zurückzugeben.\n"
+"            Um zusätzliche Kosten zu vermeiden, senden Sie das Produkt bitte "
+"so bald wie möglich zurück.\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Sollten Sie das Produkt bereits zurückgegeben haben, ignorieren "
-"Sie diese E-Mail.\n"
-"            Sollten Sie jedoch der Meinung sein, dass ein Fehler vorliegt, "
-"oder sollten Sie eine Verlängerung benötigen,\n"
-"            kontaktieren Sie uns umgehend, damit wir Ihnen weiterhelfen "
+"            Wenn Sie das Produkt bereits zurückgegeben haben, ignorieren Sie "
+"diese E-Mail bitte.\n"
+"            Wenn Sie jedoch glauben, dass ein Fehler vorliegt oder mehr Zeit "
+"benötigen,\n"
+"            kontaktieren Sie uns bitte umgehend, damit wir Ihnen helfen "
 "können.\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Wir schätzen Ihre schnelle Aufmerksamkeit für diese "
+"            Wir danken Ihnen für Ihre umgehende Aufmerksamkeit in dieser "
 "Angelegenheit.\n"
 "        </p>\n"
 "\n"
 "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
-"            Mit freundlichen Grüßen,\n"
+"            Mit freundlichen Grüßen\n"
 "        </p>\n"
 "    \n"
 "    "
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.header_text_element
+msgid ""
+"<small>\n"
+"                                <i class=\"oi oi-filled oi-1x oi-fw me-1\" "
+"data-icon=\"mail\"/>\n"
+"                                info@arbook.example.com\n"
+"                            </small>"
+msgstr ""
+"<small>\n"
+"                                <i class=\"oi oi-filled oi-1x oi-fw me-1\" "
+"data-icon=\"mail\"/>\n"
+"                                info@arbook.beispiel.com\n"
+"                            </small>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Can I sell or trade my art books?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Kann ich meine Kunstbücher verkaufen oder "
+"tauschen?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Do you order books you don't have in stock?</"
+"span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Bestellen Sie Bücher, die Sie nicht auf Lager "
+"haben?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Do you ship?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Versenden Sie auch?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid "<span class=\"flex-grow-1\">How can I contact library support?</span>"
 msgstr ""
 "<span class=\"flex-grow-1\">Wie kann ich den Bibliothekssupport kontaktieren?"
 "</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">How does the Literary Exchange Club work?</"
+"span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Wie funktioniert der Literatur-Austausch-Club?</"
+"span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Is the shop accessible?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">Ist der Laden barrierefrei?</span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid "<span class=\"flex-grow-1\">What are your borrowing policies?</span>"
 msgstr "<span class=\"flex-grow-1\">Wie lauten Ihre Leihbedingungen?</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid ""
 "<span class=\"flex-grow-1\">What services does your library offer?</span>"
 msgstr ""
@@ -979,6 +1218,23 @@ msgid "<span class=\"h4-fs\"><strong>Return management</strong></span><br/>"
 msgstr "<span class=\"h4-fs\"><strong>Rückgabenverwaltung</strong></span>"
 
 #. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<span class=\"h5-fs\">We are a bookshop on the Chaussée de Namur in "
+"Ramillies, open since 2016. Art, film, design, comics, fashion, "
+"music,&amp;nbsp;and a table where you can sit with a book before you buy it."
+"</span>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"h5-fs\">Wir sind eine Buchhandlung an der Chaussée de Namur in "
+"Ramillies, die seit 2016 besteht. Kunst, Film, Design, Comics, Mode, "
+"Musik&amp;nbsp;und ein Tisch, an dem man sich mit einem Buch hinsetzen kann, "
+"bevor man es kauft.</span>\n"
+"                                            <br/>\n"
+"                                           <br/>"
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid ""
 "<span class=\"h6-fs\">\n"
@@ -1029,56 +1285,140 @@ msgid "<span class=\"h6-fs\">​</span><br/>"
 msgstr "<span class=\"h6-fs\">​</span><br/>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.header_text_element
+msgid "<span class=\"o_force_ltr\">+1 650-555-0104</span>"
+msgstr "<span class=\"o_force_ltr\">+1 650-555-0104</span>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<span class=\"o_small-fs\"/>\n"
+"                                    <a class=\"o_translate_inline\" href=\"/"
+"shop\">\n"
+"                                        <span class=\"o_small-fs\">Just "
+"Arrived: new books waiting for you at the library</span>\n"
+"                                    </a>"
+msgstr ""
+"<span class=\"o_small-fs\"/>\n"
+"                                    <a class=\"o_translate_inline\" href=\"/"
+"shop\">\n"
+"                                       <span class=\"o_small-fs\">Neu "
+"eingetroffen: Neue Bücher warten im Buchladen darauf, gelesen zu werden</"
+"span>\n"
+"                                    </a>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Company</span>"
 msgstr "<span class=\"s_website_form_label_content\">Unternehmen</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Email To</span>"
 msgstr "<span class=\"s_website_form_label_content\">E-Mail an</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Email</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">E-Mail</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                    <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Name</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Name</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Telefonnummer</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Question</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Frage</span>\n"
-"                                    <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Betreff</span>\n"
-"                                <span class=\"s_website_form_mark\"> *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "<span class=\"text-o-color-1\">Art &amp;amp; Photography</span>"
+msgstr "<span class=\"text-o-color-1\">Kunst &amp;amp; Fotografie</span>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "<span class=\"text-o-color-1\">Events</span>"
+msgstr "<span class=\"text-o-color-1\">Veranstaltungen</span>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "<span class=\"text-o-color-1\">Founder</span>"
+msgstr "<span class=\"text-o-color-1\">Gründer</span>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-1\">About Us</span>\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-1\">Über uns</span>\n"
+"                                            </strong>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-1\">Discover your next great read</span>\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                <span class=\"text-o-"
+"color-1\">Entdecken Sie Ihr nächstes großartiges Leseerlebnis</span>\n"
+"                                            </strong>"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<strong>\n"
+"                                        <span class=\"text-o-color-1\">A "
+"Short History</span>\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                        <span class=\"text-o-color-1\">Eine "
+"kurze Geschichte</span>\n"
+"                                    </strong>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1089,6 +1429,15 @@ msgstr "<strong><span class=\"display-4-fs\">Bibliothek</span></strong><br/>"
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "<strong>Connected Printer</strong> for ticket printing"
 msgstr "<strong>Verbundene Drucker</strong> zum Bondruck"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"<strong>Discover your next great read</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>Entdecken Sie Ihr nächstes großartiges Leseerlebnis</strong>\n"
+"                                            <br/>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1108,6 +1457,100 @@ msgstr ""
 msgid "<strong>POS Product Category </strong>for Better Display"
 msgstr ""
 "<strong>Produktkategorien im Kassensystem </strong>zur besseren Anzeige"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"<strong>Six thousand art books, </strong>and someone to talk to about them"
+msgstr ""
+"<strong>Sechstausend Kunstbücher, </strong>und jemand, mit dem man darüber "
+"sprechen kann"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "A Library Built on <strong>Creativity</strong>"
+msgstr ""
+"Eine Buchhandlung, in der <strong>Kreativität</strong> großgeschrieben wird"
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_17
+msgid ""
+"A collection of Hockney's iPad drawings capturing the changing view from his "
+"window, celebrated for their vibrant, digital-medium immediacy."
+msgstr ""
+"Eine Sammlung von Hockneys iPad-Zeichnungen, die den wechselnden Ausblick "
+"aus seinem Fenster einfangen und für ihre lebendige, dem digitalen Medium "
+"eigene Unmittelbarkeit gefeiert werden."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_34
+msgid ""
+"A comprehensive chronicle of Donald Duck's evolution across animation and "
+"comics since his debut."
+msgstr ""
+"Eine umfassende Chronik der Entwicklung von Donald Duck in Animationsfilmen "
+"und Comics seit seinem Debüt."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_28
+msgid ""
+"A monograph on the German painter known for bold, cartoonish figures in "
+"vivid primary colors, blending abstraction with pop sensibility."
+msgstr ""
+"Eine Monografie über den deutschen Maler, der für seine kühnen, "
+"karikaturhaften Figuren in leuchtenden Grundfarben bekannt ist und "
+"Abstraktion mit Pop-Sensibilität verbindet."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_32
+msgid ""
+"A retrospective on the husband-and-wife artist duo famous for large-scale "
+"fabric-wrapped installations and environmental art."
+msgstr ""
+"Ein Rückblick auf das Künstler-Ehepaar, das für großformatige, mit Stoff "
+"umhüllte Installationen und Umweltkunst bekannt ist."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_37
+msgid ""
+"A showcase of award-winning package design from 2008–2026, curated by the "
+"Pentawards global design competition."
+msgstr ""
+"Eine Auswahl preisgekrönter Verpackungsdesigns aus den Jahren 2008–2026, "
+"kuratiert vom globalen Designwettbewerb Pentawards."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_30
+msgid ""
+"A survey of Atkins' pioneering botanical cyanotype prints, considered among "
+"the first photographically illustrated books ever made."
+msgstr ""
+"Ein Überblick über Atkins’ bahnbrechende botanische Cyanotypie-Drucke, die "
+"zu den ersten fotografisch illustrierten Büchern überhaupt zählen."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_27
+msgid ""
+"A visual history of Adidas sneakers, showcasing iconic and rare designs from "
+"the brand's footwear archive."
+msgstr ""
+"Eine visuelle Geschichte der Adidas-Sneaker, die ikonische und seltene "
+"Designs aus dem Schuharchiv der Marke präsentiert."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_26
+#: model_terms:product.template,description:library.product_template_26
+msgid ""
+"A visually iconic tribute to the legendary rock band, featuring their famous "
+"tongue-and-lips logo on the cover."
+msgstr ""
+"Eine visuell ikonische Hommage an die legendäre Rockband, mit ihrem "
+"berühmten Zungen-und-Lippen-Logo auf dem Cover."
+
+#. module: library
+#: model:website.page,name:library.page_about_us
+msgid "About Us"
+msgstr "Über uns"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1151,6 +1594,11 @@ msgstr ""
 "Preisliste</strong> hinzu."
 
 #. module: library
+#: model:product.template,name:library.product_template_27
+msgid "Adidas Archive"
+msgstr "Adidas-Archiv"
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid ""
 "After creating a product, remember to<strong> publish</strong> it to your "
@@ -1159,6 +1607,97 @@ msgstr ""
 "Nachdem Sie ein Produkt erstellt haben, denken Sie daran, es in Ihrem "
 "<strong>E-Commerce-Katalog</strong> zu <strong>veröffentlichen</strong>, "
 "damit es online sichtbar ist."
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_37
+msgid "Alison Castle"
+msgstr "Alison Castle"
+
+#. module: library
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "All Books"
+msgstr "Alle Bücher"
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_29
+msgid ""
+"An intimate collection of Warhol's early, rarely-seen erotic and romantic "
+"line drawings from before his Pop Art fame."
+msgstr ""
+"Eine intime Sammlung von Warhols frühen, selten gezeigten erotischen und "
+"romantischen Strichzeichnungen aus der Zeit vor seinem Durchbruch als Pop-"
+"Art-Künstler."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_38
+msgid ""
+"An introduction to Mark Rothko's life and iconic color-field paintings, "
+"exploring his emotional and spiritual approach to abstraction."
+msgstr ""
+"Eine Einführung in das Leben von Mark Rothko und seine ikonischen "
+"Farbfeldbilder, die seinen emotionalen und spirituellen Zugang zur "
+"Abstraktion beleuchtet."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_36
+msgid ""
+"An overview of the French-American artist's colorful, playful sculptures and "
+"\"Nana\" figures that challenged traditional gender imagery."
+msgstr ""
+"Ein Überblick über die farbenfrohen, verspielten Skulpturen und „Nana“-"
+"Figuren der französisch-amerikanischen Künstlerin, die traditionelle "
+"Geschlechterbilder in Frage stellten."
+
+#. module: library
+#: model:product.template,name:library.product_template_28
+msgid "André Butzer"
+msgstr "André Butzer"
+
+#. module: library
+#: model:product.template,name:library.product_template_29
+msgid "Andy Warhol"
+msgstr "Andy Warhol"
+
+#. module: library
+#: model:product.template,name:library.product_template_30
+msgid "Anna Atkins"
+msgstr "Anna Atkins"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_30
+msgid ""
+"Anna Atkins was a 19th-century botanist and photographer whose cyanotype "
+"prints of algae, ferns, and plants are widely regarded as among the earliest "
+"photographically illustrated books in history. This collection presents her "
+"striking blue-and-white botanical images, celebrating her role as a pioneer "
+"at the intersection of science, art, and early photographic technique."
+msgstr ""
+"Anna Atkins war eine Botanikerin und Fotografin des 19. Jahrhunderts, deren "
+"Cyanotypie-Abzüge von Algen, Farnen und Pflanzen weithin als einige der "
+"frühesten fotografisch illustrierten Bücher der Geschichte gelten. Diese "
+"Sammlung präsentiert ihre eindrucksvollen blau-weißen botanischen Bilder und "
+"würdigt ihre Rolle als Pionierin an der Schnittstelle von Wissenschaft, "
+"Kunst und früher Fototechnik."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"Anything else: <a href=\"https://info@arbook.example.com\" "
+"class=\"o_translate_inline\">info@arbook.example.com</a>"
+msgstr ""
+"Sonstiges: <a href=\"https://info@arbook.example.com\" "
+"class=\"o_translate_inline\">info@arbook.beispiel.com</a>"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_6
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Art"
+msgstr "Kunst"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid "Art Book logo"
+msgstr "Logo eines Kunstbuchs"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.stock_route_form_view
@@ -1173,9 +1712,27 @@ msgid "Audio & Video"
 msgstr "Audio & Video"
 
 #. module: library
+#: model:product.attribute,name:library.product_attribute_11
+msgid "Author"
+msgstr "Autor"
+
+#. module: library
 #: model:ir.model.fields,field_description:library.field_stock_route_automatic_activation_on_product
 msgid "Automatic activation on product"
 msgstr "Automatisch Aktivierung auf Produkt"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_12
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Beautiful Books"
+msgstr "Schöne Bücher"
+
+#. module: library
+#: model:product.ribbon,name:library.ribbon_bestseller
+#: model:product.tag,name:library.product_tag_3
+msgid "Bestseller"
+msgstr "Bestseller"
 
 #. module: library
 #: model:product.category,name:library.product_category_222
@@ -1186,8 +1743,35 @@ msgstr "Brettspiele"
 #: model:pos.category,name:library.pos_category_4
 #: model:product.category,name:library.product_category_17
 #: model:product.public.category,name:library.product_public_category_1
+#: model:website.menu,name:library.menu_books
 msgid "Books"
 msgstr "Bücher"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_26
+msgid ""
+"Bound in a striking cover featuring the band's iconic tongue-and-lips logo, "
+"this book is a visual celebration of The Rolling Stones' history, style, and "
+"stage presence. It likely combines photography and archival material "
+"charting the band's evolution from their scrappy beginnings to their status "
+"as rock legends."
+msgstr ""
+"Eingebunden in einen auffälligen Einband mit dem ikonischen Zungen-und-"
+"Lippen-Logo der Band ist dieses Buch eine visuelle Hommage an die "
+"Geschichte, den Stil und die Bühnenpräsenz der Rolling Stones. Es vereint "
+"wahrscheinlich Fotografien und Archivmaterial, das die Entwicklung der Band "
+"von ihren bescheidenen Anfängen bis zu ihrem Status als Rocklegenden "
+"nachzeichnet."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"Browse by artist, style, or subject to find books that speak to your taste, "
+"whether you collect or simply love beautiful pages."
+msgstr ""
+"Stöbern Sie nach Künstler, Stil oder Thema, um Bücher zu finden, die Ihrem "
+"Geschmack entsprechen – ganz gleich, ob Sie sammeln oder einfach nur schöne "
+"Seiten lieben."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1199,14 +1783,28 @@ msgstr ""
 "einigen Kontakten gefüllt."
 
 #. module: library
+#: model:product.template,name:library.product_template_31
+msgid "CCCP"
+msgstr "CCCP"
+
+#. module: library
 #: model:product.category,name:library.product_category_219
 msgid "CD"
 msgstr "CD"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid "Check our new arrivals !"
-msgstr "Unsere neuen Bücher sind da!"
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Camille Dubois"
+msgstr "Camille Dubois"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid ""
+"Chau. de Namur 40,&amp;nbsp;<br/>\n"
+"1367 Ramillies"
+msgstr ""
+"Chau. de Namur 40,&amp;nbsp;<br/>\n"
+"1367 Ramillies"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1214,9 +1812,31 @@ msgid "Choose the <b>recurring plan.</b>"
 msgstr "Wählen Sie den <b>wiederkehrenden Plan</b> aus."
 
 #. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_28
+msgid "Christian Habermeier & Sebastian Jäger"
+msgstr "Christian Habermeier & Sebastian Jäger"
+
+#. module: library
+#: model:product.template,name:library.product_template_32
+msgid "Christo and Jeanne Claude"
+msgstr "Christo und Jeanne-Claude"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_13
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Classics"
+msgstr "Klassiker"
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Click on \"<b>Pricelists</b>.\""
 msgstr "Klicken Sie auf „<b>Preislisten</b>“."
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_14
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Comics"
+msgstr "Comics"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.stock_picking_search_view
@@ -1224,13 +1844,13 @@ msgid "Contact"
 msgstr "Kontakt"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
-msgid "Contact us"
+#: model:website.page,name:library.page_contactus
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
+msgid "Contact Us"
 msgstr "Kontakt"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid ""
 "Contact us about anything related to our company or services.<br/>\n"
 "                      We'll do our best to get back to you as soon as "
@@ -1242,14 +1862,52 @@ msgstr ""
 "möglich mit Ihnen in Verbindung zu setzen."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3953
-msgid "Cover"
-msgstr "Titelbild"
+#: model:product.template,description_sale:library.product_template_31
+msgid ""
+"Cosmic Communist Constructions Photographed (Frédéric Chaubin) – A striking "
+"photo survey of unusual, futuristic Soviet-era architecture built in the "
+"final decades of the USSR."
+msgstr ""
+"Cosmic Communist Constructions Photographed (Frédéric Chaubin) – Eine "
+"beeindruckende Fotosammlung ungewöhnlicher, futuristischer Architektur aus "
+"der Sowjetära, die in den letzten Jahrzehnten der UdSSR entstand."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.website_sale_products_oe_structure_website_sale_products_1
+msgid "Curated for creatives"
+msgstr "Für kreative Köpfe"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_37
+msgid ""
+"Curated from the winners of the prestigious Pentawards competition spanning "
+"2008 to 2026, this book showcases the most innovative and eye-catching "
+"packaging design from around the world. Covering food, beverage, beauty, and "
+"luxury goods packaging, it highlights how creative design can transform "
+"ordinary products into memorable branded experiences."
+msgstr ""
+"Dieses Buch präsentiert die innovativsten und auffälligsten "
+"Verpackungsdesigns aus aller Welt, kuratiert aus den Gewinnern des "
+"renommierten Pentawards-Wettbewerbs zwischen 2008 und 2026. Es deckt "
+"Verpackungen aus den Bereichen Lebensmittel, Getränke, Beauty und Luxusgüter "
+"ab und beleuchtet, wie kreatives Design gewöhnliche Produkte in "
+"unvergessliche Markenerlebnisse verwandeln kann."
 
 #. module: library
 #: model:product.category,name:library.product_category_220
 msgid "DVD"
 msgstr "DVD"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_36
+msgid "David Gerstein & J.B. Kaufman, ed. Daniel Kothenschulte"
+msgstr "David Gerstein & J.B. Kaufman, Hrsg. Daniel Kothenschulte"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_35
+#: model:product.template,name:library.product_template_17
+msgid "David Hockney"
+msgstr "David Hockney"
 
 #. module: library
 #: model:product.pricelist,name:library.product_pricelist_1
@@ -1281,6 +1939,16 @@ msgstr ""
 "Beatles im Film gespielt wurden, als auch Begleitmusik aus dem Film."
 
 #. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Discover Our Books"
+msgstr "Unsere Bücher entdecken"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.website_sale_products_oe_structure_website_sale_products_1
+msgid "Discover our collection"
+msgstr "Unser Sortiment entdecken"
+
+#. module: library
 #: model_terms:product.public.category,website_description:library.product_public_category_1
 msgid "Discover your next great read from our extensive collection."
 msgstr ""
@@ -1297,6 +1965,11 @@ msgstr ""
 "Vergessen Sie nicht, <b>laufende Abonnements zu verwalten</b>, indem Sie "
 "diese entweder verlängern oder kündigen, und erwägen Sie, <b>eine "
 "automatische E-Mail-Erinnerung zu versenden</b>, bevor diese ablaufen."
+
+#. module: library
+#: model:product.template,name:library.product_template_34
+msgid "Donald Duck"
+msgstr "Donald Duck"
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_9_product_template
@@ -1336,6 +2009,31 @@ msgstr ""
 "<em>Buchhaltungsapp.</em>"
 
 #. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_42
+msgid "Ed. Alison Castle"
+msgstr "Hrsg. Alison Castle"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_29
+msgid "Ed. Hans Werner Holzwarth"
+msgstr "Hrsg. Hans Werner Holzwarth"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_30
+msgid "Ed. Michael Dayton Hermann"
+msgstr "Hrsg. Michael Dayton Hermann"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_31
+msgid "Ed. Peter Walther"
+msgstr "Hrsg. Peter Walther"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_40
+msgid "Ed. Reuel Golden"
+msgstr "Hrsg. Reuel Golden"
+
+#. module: library
 #: model_terms:product.template,description:library.product_product_9_product_template
 msgid "Electronics &gt; Video &gt; Satellite &amp; Cable TV"
 msgstr "Elektronik &gt; Video &gt; Satelliten- &amp; Kabelfernsehen"
@@ -1346,20 +2044,19 @@ msgid "Employee <strong>Login </strong>system"
 msgstr "<strong>Anmeldesystem</strong> für Mitarbeiter"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid ""
-"Empower young minds with access to a diverse collection of books and "
-"engaging programs that inspire creativity, exploration, and lifelong "
-"learning."
-msgstr ""
-"Fördern Sie junge Menschen durch den Zugang zu einer vielfältigen Sammlung "
-"von Büchern und ansprechenden Programmen, die Kreativität, Entdeckungsfreude "
-"und lebenslanges Lernen fördern."
-
-#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Enter customer details"
 msgstr "Kundendaten eingeben"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"Every book in our shop is chosen for its artistic value,&amp;nbsp;from "
+"iconic monographs to hard-to-find design classics."
+msgstr ""
+"Jedes Buch in unserem Laden wird aufgrund seines künstlerischen Wertes "
+"ausgewählt,&amp;nbsp;von ikonischen Monografien bis hin zu schwer zu "
+"findenden Klassikern."
 
 #. module: library
 #: model:ir.actions.server,name:library.action_update_automatic_activation_on_product
@@ -1370,9 +2067,57 @@ msgid "Execute Code"
 msgstr "Code ausführen"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Explore by Category"
+msgstr "Nach Kategorien erkunden"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"Explore our curated selection and find the products that perfectly match "
+"your needs."
+msgstr ""
+"Entdecken Sie unsere kuratierte Auswahl und finden Sie die Produkte, die "
+"perfekt zu Ihren Bedürfnissen passen."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Explore what’s happening next and join the moments that matter."
+msgstr "Bleiben Sie auf dem neusten Stand und verpassen Sie nichts."
+
+#. module: library
+#: model:website.page,name:library.page_faq
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
+msgid "FAQ"
+msgstr "FAQ"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
 msgid "Facebook"
 msgstr "Facebook"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_15
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Fashion"
+msgstr "Mode"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_7
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Film"
+msgstr "Film"
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_35
+msgid ""
+"Filmographie Illustrée / Exploring Tati – A visually driven exploration of "
+"French filmmaker Jacques Tati's works, style, and comedic vision."
+msgstr ""
+"Filmographie Illustrée / Exploring Tati – Eine visuell geprägte Erkundung "
+"der Werke, des Stils und der komödiantischen Vision des französischen "
+"Filmemachers Jacques Tati."
 
 #. module: library
 #: model_terms:product.public.category,website_description:library.product_public_category_5
@@ -1382,13 +2127,17 @@ msgstr ""
 "Schwierigkeitsgrade."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-msgid "Follow Us"
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid "Follow us"
 msgstr "Folgen Sie uns"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Four hundred books and three tables in a former printing workshop."
+msgstr "Vierhundert Bücher und drei Tische in einer ehemaligen Druckwerkstatt."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid "Frequently asked questions"
 msgstr "Häufig gestellte Fragen"
 
@@ -1401,6 +2150,15 @@ msgstr "Friends – Das Serienfinale (Limitierte DVD-Edition)."
 #: model:product.template,name:library.product_product_10_product_template
 msgid "Friends - the Series Finale (Limited Edi DVD)"
 msgstr "Friends – Das Serienfinale (Limitierte DVD-Edition)"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"From cinema to comics, fashion to fine art, ... Discover curated collections "
+"across every creative discipline."
+msgstr ""
+"Vom Kino bis zu Comics, von Mode bis zur bildenden Kunst … Entdecken Sie "
+"ausgewählte Sammlungen aus jedem Genre."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1417,10 +2175,26 @@ msgstr ""
 "der Produkte an die Bibliothek aufzufordern."
 
 #. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_33
+msgid "Frédéric Chaubin"
+msgstr "Frédéric Chaubin"
+
+#. module: library
 #: model:pos.category,name:library.pos_category_5
 #: model:product.public.category,name:library.product_public_category_5
 msgid "Games"
 msgstr "Spiele"
+
+#. module: library
+#: model:product.public.category,name:library.product_public_category_8
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Graphic Design"
+msgstr "Grafikdesign"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_32
+msgid "Harry Benson"
+msgstr "Harry Benson"
 
 #. module: library
 #: model:product.template,name:library.product_product_14_product_template
@@ -1428,13 +2202,13 @@ msgid "Harry Potter and the Chamber of Secrets (Horn)"
 msgstr "Harry Potter und die Kammer des Schreckens (Horn)"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid "Here are some common questions about our library."
 msgstr "Hier finden Sie einige häufig gestellte Fragen zu unserer Bibliothek."
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_15_product_template
+#: model_terms:product.template,description:library.product_template_17
 msgid ""
 "History Of The British Empire For The Use Of Schools In British North "
 "America / by William Francis Collier Paperback | Indigo Chapters."
@@ -1452,8 +2226,7 @@ msgstr ""
 "Nordamerika / von William Francis Collier Taschenbuch | Indigo Chapters"
 
 #. module: library
-#: model:website.page,name:library.website_page_4
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
+#: model:website.page,name:library.page_home
 msgid "Home"
 msgstr "Home"
 
@@ -1513,11 +2286,6 @@ msgstr ""
 "Rückgabe zu finden:"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-msgid "Instagram"
-msgstr "Instagram"
-
-#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid ""
 "Integrate <strong>WhatsApp</strong> to send automatic reminders to members "
@@ -1527,7 +2295,7 @@ msgstr ""
 "Erinnerungen an Rückgaben zu senden."
 
 #. module: library
-#: model:event.event,name:library.event_event_1
+#: model:event.event,name:library.event_event_2
 msgid "Introduction to Poetry"
 msgstr "Einführung in die Poesie"
 
@@ -1538,30 +2306,43 @@ msgstr ""
 "Es werden stets die ersten verfügbaren Einstellungen in der Sequenz verwendet"
 
 #. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_34
+msgid "Jacob Baal-Teshuva"
+msgstr "Jacob Baal-Teshuva"
+
+#. module: library
+#: model:product.template,name:library.product_template_35
+msgid "Jacques Tati"
+msgstr "Jacques Tati"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_38
+msgid "Janis Mink"
+msgstr "Janis Mink"
+
+#. module: library
 #: model:product.template,name:library.product_product_16_product_template
 msgid "Jenga Quake"
 msgstr "Jenga Quake"
 
 #. module: library
-#: model_terms:event.event,description:library.event_event_1
+#: model_terms:ir.ui.view,arch_db:library.header_call_to_action
+msgid "Join Us"
+msgstr "Beitreten"
+
+#. module: library
+#: model_terms:event.event,description:library.event_event_2
 msgid ""
 "Join us for a two-hour <b>Introduction to Poetry</b> event designed for "
-"anyone curious about the art form. Whether you're a seasoned reader or "
-"completely new to verse, this session offers a friendly and engaging "
-"exploration of what makes poetry tick. We'll cover the basics of poetic "
-"structure, imagery, and sound, and discover how to approach different types "
-"of poems. Get ready to unlock new ways of seeing and expressing the world "
-"around you!"
+"anyone curious about the art form."
 msgstr ""
-"Nehmen Sie an unserer zweistündigen Veranstaltung <b>Einführung in die "
-"Poesie</b> teil, die für alle gedacht ist, die sich für diese Kunstform "
-"interessieren. Unabhängig davon, ob Sie ein erfahrener Leser oder ein "
-"Neuling auf dem Gebiet der Lyrik sind, bietet diese Veranstaltung eine "
-"freundliche und ansprechende Einführung in die Welt der Poesie. Wir "
-"behandeln die Grundlagen der poetischen Struktur, Bildsprache und Klangwelt "
-"und entdecken, wie man sich verschiedenen Arten von Gedichten nähert. Freuen "
-"Sie sich darauf, neue Sichtweisen und Ausdrucksmöglichkeiten für die Welt um "
-"Sie herum zu entdecken."
+"Kommen Sie zu unserer zweistündigen <b>Einführung in die Dichtkunst</b>, für "
+"alle, die mehr über diese Kunstform wissen möchten."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Jonas Peeters"
+msgstr "Jonas Peeters"
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_16_product_template
@@ -1587,9 +2368,38 @@ msgstr ""
 "und Neuheiten zu werben."
 
 #. module: library
-#: model:event.event,name:library.event_event_2
+#: model:ir.module.module,shortdesc:base.module_library
+#: model:pos.config,name:library.pos_config
+msgid "Library"
+msgstr "Bibliothek"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: library
+#: model:event.event,name:library.event_event_1
 msgid "Literary Exchange Club"
 msgstr "Literatur-Tauschbörse"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_29
+msgid ""
+"Long before Campbell's soup cans and silkscreened celebrities, Andy Warhol "
+"was a working commercial illustrator with a prolific private practice of "
+"intimate line drawings. This collection gathers rarely seen sketches from "
+"the 1950s depicting male nudes, romantic encounters, and tender same-sex "
+"desire — work that reveals a more vulnerable, personal side of Warhol before "
+"his rise as the face of American Pop Art."
+msgstr ""
+"Lange vor Campbell's Suppendosen und siebgedruckten Berühmtheiten war Andy "
+"Warhol ein arbeitender kommerzieller Illustrator mit einer produktiven "
+"privaten Praxis intimer Strichzeichnungen. Diese Sammlung versammelt selten "
+"gesehene Skizzen aus den 1950er Jahren, die männliche Akte, romantische "
+"Begegnungen und zartes gleichgeschlechtliches Begehren darstellen — "
+"Arbeiten, die eine verletzlichere, persönlichere Seite Warhols vor seinem "
+"Aufstieg zum Gesicht der amerikanischen Pop-Art enthüllen."
 
 #. module: library
 #: model:product.template,name:library.product_product_17_product_template
@@ -1599,6 +2409,24 @@ msgid ""
 msgstr ""
 "Der Herr der Ringe: Die Gefährten: Der erste Teil des Herrn der Ringe (Reihe "
 "Nr. 01) (Hardcover)"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_39
+msgid ""
+"Made in cooperation with Kubrick's estate, this extensive volume draws on "
+"personal archives, production documents, photographs, and correspondence to "
+"offer an unprecedented look into the filmmaker's meticulous creative "
+"process. Covering his major works from Dr. Strangelove to Eyes Wide Shut, it "
+"provides insight into Kubrick's exacting methods and singular vision as one "
+"of cinema's most influential directors."
+msgstr ""
+"In Zusammenarbeit mit Kubricks Nachlass entstanden, stützt sich dieser "
+"umfangreiche Band auf persönliche Archive, Produktionsdokumente, Fotografien "
+"und Korrespondenz, um einen beispiellosen Einblick in den akribischen "
+"kreativen Prozess des Filmemachers zu gewähren. Er deckt seine Hauptwerke "
+"von Dr. Seltsam bis Eyes Wide Shut ab und bietet Einblicke in Kubricks "
+"präzise Methoden und seine einzigartige Vision als einer der "
+"einflussreichsten Regisseure des Kinos."
 
 #. module: library
 #: model:product.public.category,name:library.product_public_category_2
@@ -1642,8 +2470,21 @@ msgstr "Medien &gt; Bücher &gt; Gedruckte Bücher"
 
 #. module: library
 #: model:product.pricelist,name:library.product_pricelist_2
+#: model:res.partner.grade,name:library.res_partner_grade_data_members
 msgid "Members"
 msgstr "Mitglieder"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"Members meet in the shop on the second Saturday of the month, each bringing "
+"one book to pass on to someone else. Membership is free, there is no reading "
+"list, and you can join on the events page or simply turn up."
+msgstr ""
+"Mitglieder treffen sich am zweiten Samstag des Monats im Laden und bringen "
+"jeweils ein Buch mit, das sie jemand anderem mitgeben. Die Mitgliedschaft "
+"ist kostenlos, es gibt keine Leseliste, und Sie können über die "
+"Veranstaltungsseite beitreten oder einfach so vorbeikommen."
 
 #. module: library
 #: model:product.template,name:library.product_product_13_product_template
@@ -1668,6 +2509,7 @@ msgstr ""
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_21_product_template
+#: model_terms:product.template,description:library.product_template_26
 msgid "Model: CUN1"
 msgstr "Modell: CUN1"
 
@@ -1701,11 +2543,13 @@ msgstr "MPN: 5e6-285503000192053"
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_15_product_template
+#: model_terms:product.template,description:library.product_template_17
 msgid "Mpn: 9781179710884"
 msgstr "MPN: 9781179710884"
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_20_product_template
+#: model_terms:product.template,description:library.product_template_25
 msgid "Mpn: B001970002"
 msgstr "MPN: B001970002"
 
@@ -1720,9 +2564,20 @@ msgid "Mpn: Ntoysb00ifwsmog"
 msgstr "MPN: Ntoysb00ifwsmog"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
-msgid "My Company"
-msgstr "Mein Unternehmen"
+#: model:product.public.category,name:library.product_public_category_11
+#: model_terms:website.menu,mega_menu_content:library.menu_books
+msgid "Music"
+msgstr "Musik"
+
+#. module: library
+#: model:product.tag,name:library.product_tag_2
+msgid "New"
+msgstr "Neu"
+
+#. module: library
+#: model:product.template,name:library.product_template_36
+msgid "Niki De Saint Phalle"
+msgstr "Niki De Saint Phalle"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -1803,13 +2658,13 @@ msgstr ""
 "Organisieren Sie Ihren Bestand anhand von drei verschiedenen Kategorien:"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid "Our latest content"
-msgstr "Unser neuester Inhalt"
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Our latest products"
+msgstr "Unsere neuesten Bücher"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid ""
 "Our library specializes in providing access to a vast collection of books, "
 "digital resources, and community programs. We cater to the diverse needs of "
@@ -1829,6 +2684,76 @@ msgstr "Verzugszinsen"
 #: model:ir.model.fields,field_description:library.field_stock_picking_type_overrule_customer_location
 msgid "Overrule customer location"
 msgstr "Kundenstandort ignorieren"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_39
+msgid "Pentawards / ed. Julius Wiedemann"
+msgstr "Pentawards / Hrsg. Julius Wiedemann"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Photo Art Book sign"
+msgstr "Zeichen eines Fotokunstbuchs"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Photo book : the package design book"
+msgstr "Fotobuch: das Buch über Verpackungsdesign"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Photo employee"
+msgstr "Foto eines Mitarbeiters"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Photo inside library"
+msgstr "Foto in einer Bibliothek"
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_31
+msgid ""
+"Photographer Frédéric Chaubin spent over a decade traveling through the "
+"former Soviet republics documenting extraordinary, often surreal "
+"architecture built in the final years of the USSR. The buildings — "
+"sanatoriums, research institutes, monuments — showcase a startlingly "
+"futuristic and experimental late-Soviet design sensibility rarely associated "
+"with Communist-era construction, offering a fascinating counter-narrative to "
+"typical Brutalist stereotypes."
+msgstr ""
+"Der Fotograf Frédéric Chaubin reiste über ein Jahrzehnt durch die ehemaligen "
+"Sowjetrepubliken, um die außergewöhnliche, oft surreale Architektur zu "
+"dokumentieren, die in den letzten Jahren der UdSSR entstand. Die Gebäude – "
+"Sanatorien, Forschungsinstitute, Denkmäler – zeigen eine verblüffend "
+"futuristische und experimentelle Gestaltung im späten Sowjetstil, die man "
+"selten mit Bauten aus der kommunistischen Ära verbindet, und bieten eine "
+"faszinierende Gegenerzählung zu typischen brutalistischen Stereotypen."
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_25
+#: model_terms:product.template,description:library.product_template_25
+msgid ""
+"Photographer Harry Benson's behind-the-scenes shots of The Beatles during "
+"their whirlwind touring years."
+msgstr ""
+"Die Backstage-Aufnahmen der Beatles während ihrer stürmischen Tourneejahre "
+"vom Fotografen Harry Benson."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_25
+msgid ""
+"Photojournalist Harry Benson had unprecedented access to The Beatles during "
+"the height of Beatlemania, capturing the band on tour, backstage, and in "
+"candid off-guard moments across the US and beyond. This collection offers an "
+"intimate, fly-on-the-wall look at the exhaustion, excitement, and "
+"camaraderie of the band during their most explosive touring years."
+msgstr ""
+"Der Fotojournalist Harry Benson hatte während der Hochphase der Beatlemania "
+"beispiellosen Zugang zu den Beatles und hielt die Band auf Tournee, hinter "
+"der Bühne und in spontanen, unbewachten Momenten in den USA und darüber "
+"hinaus fest. Diese Sammlung bietet einen intimen, ungeschönten Blick auf die "
+"Erschöpfung, die Aufregung und die Kameradschaft der Band während ihrer "
+"explosivsten Tourneejahre."
 
 #. module: library
 #: model:product.template,name:library.product_product_19_product_template
@@ -1851,13 +2776,6 @@ msgid "Printing Fee"
 msgstr "Druckgebühr"
 
 #. module: library
-#: model:website.page,name:library.website_page_7
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
-msgid "Privacy Policy"
-msgstr "Datenschutzerklärung"
-
-#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Proceed to <b>payment</b> using the client's chosen method."
 msgstr ""
@@ -1873,6 +2791,21 @@ msgstr "Produktkategorien für Ihre interne Klassifizierung"
 #: model:mail.template,name:library.mail_template_1
 msgid "Product to return"
 msgstr "Zurückzugebendes Produkt"
+
+#. module: library
+#: model:product.attribute,name:library.product_attribute_9
+msgid "Publisher"
+msgstr "Herausgeber"
+
+#. module: library
+#: model:product.attribute,name:library.product_attribute_10
+msgid "Publishing Date"
+msgstr "Erscheinungsdatum"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Questions we get asked"
+msgstr "Häufig gestellte Fragen"
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_21_product_template
@@ -1964,6 +2897,11 @@ msgid "Return from POS rental"
 msgstr "Rückgabe aus Kassenvermietung"
 
 #. module: library
+#: model:product.template,name:library.product_template_38
+msgid "Rothko"
+msgstr "Rothko"
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Scan the customer's barcode."
 msgstr "Den Barcode des Kunden scannen."
@@ -1977,16 +2915,6 @@ msgstr "Scannen Sie den Produktbarcode."
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Schedule a demo"
 msgstr "Eine Demo planen"
-
-#. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid "See All"
-msgstr "Alle ansehen"
-
-#. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "Alle ansehen<span class=\"fa fa-long-arrow-right ms-2\"/>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2023,9 +2951,34 @@ msgid "Settings"
 msgstr "Einstellungen"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-msgid "Shaping Tomorrow's Knowledge Seekers"
-msgstr "Die Wissenssuchenden von morgen formen"
+#: model_terms:event.event,description:library.event_event_1
+msgid ""
+"Share your reading impressions with others around two books selected for the "
+"occasion."
+msgstr ""
+"Tauschen Sie sich mit anderen über zwei für diesen Anlass ausgewählte Bücher "
+"aus."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Six thousand titles, eighty publishers, five booksellers."
+msgstr "Sechstausend Titel, achtzig Verlage, fünf Buchhändler."
+
+#. module: library
+#: model:ir.actions.server,name:library.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Optionale Abhängigkeit"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.website_sale_products_oe_structure_website_sale_products_1
+msgid "Something for every eye"
+msgstr "Etwas für jeden Geschmack"
+
+#. module: library
+#: model:product.ribbon,name:library.ribbon_staff_pick
+#: model:product.tag,name:library.product_tag_1
+msgid "Staff Pick"
+msgstr "Empfehlung des Teams"
 
 #. module: library
 #: model:ir.model.fields,field_description:library.standard_rule_field
@@ -2038,15 +2991,35 @@ msgid "Standard if no category set"
 msgstr "Standard, wenn keine Kategorie festgelegt"
 
 #. module: library
+#: model:product.template,name:library.product_template_39
+msgid "Stanley Kubrick"
+msgstr "Stanley Kubrick"
+
+#. module: library
 #: model_terms:product.public.category,website_description:library.product_public_category_2
 msgid "Stay updated with the latest trends and stories."
 msgstr ""
 "Bleiben Sie über die neuesten Trends und Geschichten auf dem Laufenden."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3951
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Steven Ferrand"
+msgstr "Steven Ferrand"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_contactus
 msgid "Submit"
 msgstr "Absenden"
+
+#. module: library
+#: model:product.attribute.value,name:library.product_attribute_value_1
+msgid "Taschen"
+msgstr "Taschen"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Ten years of shelves"
+msgstr "Zehn Jahre mit vollen Regalen"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2087,9 +3060,29 @@ msgstr ""
 "                            Kategoriefelder für die anderen Zeilen leer."
 
 #. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "The Art of the Wrapper: <strong>Package Design That Wins</strong>"
+msgstr ""
+"Die Kunst der Verpackung: <strong>Preisgekröntes Verpackungsdesign</strong>"
+
+#. module: library
+#: model:product.template,name:library.product_template_25
+msgid "The Beatles"
+msgstr "The Beatles"
+
+#. module: library
 #: model:product.template,name:library.product_product_20_product_template
 msgid "The Beatles - Hard Day S Night - O.S.T. - CD"
 msgstr "The Beatles - Hard Day S Night - O.S.T. - CD"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"The Literary Exchange Club starts with eleven members. It now has two "
+"hundred."
+msgstr ""
+"Der Literary Exchange Club startete mit elf Mitgliedern. Mittlerweile sind "
+"es zweihundert."
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_17_product_template
@@ -2104,34 +3097,73 @@ msgid ""
 "children and all other people of good will. Donald Barr has described it as "
 "a scrubbed morning world and a ringing nightmare world..especially sunlit "
 "and shadowed by perils very fundamental of a peculiarly uncompounded "
-"darkness. The story of ths world is one of high and heroic adventure. Barr "
+"darkness. The story of this world is one of high and heroic adventure. Barr "
 "compared it to Beowulf C.S. Lewis to Orlando Furioso W.H. Auden to The "
 "Thirty-nine Steps. In fact the saga is sui generis - a triumph of "
 "imagination which springs to life within its own framework and on its own "
 "terms."
 msgstr ""
-"Der Herr der Ringe, J.R.R. Tolkiens dreibändiges Epos, spielt in der "
-"imaginären Welt Mittelerde – Heimat vieler seltsamer Wesen und vor allem der "
-"Hobbits, eines friedliebenden kleinen Volkes, das fröhlich und schüchtern "
-"ist. Seit ihrer ursprünglichen Veröffentlichung in Großbritannien in den "
-"Jahren 1954-55 hat die Saga Leser aller Altersgruppen in ihren Bann gezogen. "
-"Sie ist zugleich ein klassischer Mythos und ein modernes Märchen. Der "
-"Kritiker Michael Straight hat sie als eines der wenigen genialen Werke der "
-"jüngeren Literatur gepriesen. Mittelerde ist eine Welt, die offen ist für "
-"Dichter, Gelehrte, Kinder und alle anderen Menschen guten Willens. Donald "
-"Barr hat sie als eine gereinigte Morgenwelt und eine klingende Albtraumwelt "
-"beschrieben, besonders sonnenbeschienen und überschattet von Gefahren, die "
-"sehr grundlegend für eine eigentümlich unverfälschte Dunkelheit sind. Die "
-"Geschichte dieser Welt ist eine Geschichte voller hoher und heldenhafter "
-"Abenteuer. Barr verglich sie mit Beowulf, C.S. Lewis mit Orlando Furioso und "
-"W.H. Auden mit The Thirty-nine Steps. Tatsächlich ist die Saga einzigartig – "
-"ein Triumph der Fantasie, der innerhalb seines eigenen Rahmens und nach "
-"seinen eigenen Regeln zum Leben erwacht."
+"Der Herr der Ringe, J. R. R. Tolkiens dreibändiges Epos, spielt in der "
+"imaginären Welt Mittelerde, der Heimat vieler seltsamer Wesen und vor allem "
+"der Hobbits, eines friedliebenden, fröhlichen und scheuen kleinen Volkes. "
+"Seit ihrer britischen Erstveröffentlichung in den Jahren 1954/55 hat die "
+"Saga Leser jeden Alters in ihren Bann gezogen. Sie ist zugleich ein "
+"klassischer Mythos und ein modernes Märchen. Der Kritiker Michael Straight "
+"hat sie als eines der ganz wenigen genialen Werke der neueren Literatur "
+"gewürdigt. Mittelerde ist eine Welt, die Dichtern, Gelehrten, Kindern und "
+"allen anderen Menschen guten Willens offensteht. Donald Barr hat sie als "
+"eine blankgescheuerte Morgenwelt und eine hallende Albtraumwelt beschrieben "
+"… besonders sonnenbeschienen und überschattet von zutiefst grundlegenden "
+"Gefahren einer eigentümlich unvermischten Dunkelheit. Die Geschichte dieser "
+"Welt handelt von erhabenen und heldenhaften Abenteuern. Barr verglich sie "
+"mit dem „Beowulf“, C. S. Lewis mit dem „Orlando Furioso“ und W. H. Auden mit "
+"„Die neununddreißig Stufen“. Tatsächlich ist die Saga sui generis – ein "
+"Triumph der Vorstellungskraft, der innerhalb seines eigenen Rahmens und zu "
+"seinen eigenen Bedingungen zum Leben erwacht."
+
+#. module: library
+#: model:product.template,name:library.product_template_37
+msgid "The Package Design Book"
+msgstr "Das Buch über Verpackungsdesign"
+
+#. module: library
+#: model:product.template,name:library.product_template_26
+msgid "The Rolling Stones Rewind"
+msgstr "The Rolling Stones Rewind"
 
 #. module: library
 #: model:product.template,name:library.product_product_21_product_template
 msgid "The Rolling Stones Rewind - 1971-1984 1984 UK Vinyl LP CUN1"
 msgstr "The Rolling Stones Rewind - 1971-1984 1984 UK Vinyl LP CUN1"
+
+#. module: library
+#: model:product.template,description_sale:library.product_template_39
+msgid ""
+"The Stanley Kubrick Archives (Alison Castle, ed.) – An in-depth, estate-"
+"authorized look into Kubrick's filmmaking process, drawing on his personal "
+"archives and production materials."
+msgstr ""
+"The Stanley Kubrick Archives (Alison Castle, Hrsg.) – Ein tiefgründiger, vom "
+"Nachlass autorisierter Einblick in Kubricks Filmemacherprozess, der auf "
+"seinen persönlichen Archiven und Produktionsmaterialien basiert."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "The back room opens, and with it the first publisher evenings."
+msgstr "Der hintere Raum öffnet sich und mit ihm die ersten Verlegerabende."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"The ground floor is step-free from the street and the aisles are wide enough "
+"for a wheelchair. The back room used for events is up three steps, so tell "
+"us when you register and we move the event downstairs."
+msgstr ""
+"Das Erdgeschoss ist von der Straße aus stufenlos zugänglich, und die Gänge "
+"sind breit genug für einen Rollstuhl. Der hintere Raum, der für "
+"Veranstaltungen genutzt wird, ist über drei Stufen erreichbar. Informieren "
+"Sie uns daher bei Ihrer Anmeldung, damit wir die Veranstaltung nach unten "
+"verlegen können."
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_19_product_template
@@ -2214,11 +3246,151 @@ msgstr ""
 "Sie sind alle in Ihrem aktuellen Abonnement enthalten. Entdecken Sie sie! 🙃"
 
 #. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_32
+msgid ""
+"This book chronicles the decades-long collaboration between artists Christo "
+"and Jeanne-Claude, famed for their ambitious, temporary large-scale "
+"installations — wrapping buildings, bridges, and coastlines in fabric, or "
+"installing vast environmental works like floating piers and monumental "
+"gates. The book traces their creative process, the logistical challenges of "
+"their projects, and their lasting impact on land and public art."
+msgstr ""
+"Dieses Buch dokumentiert die jahrzehntelange Zusammenarbeit zwischen den "
+"Künstlern Christo und Jeanne-Claude, die für ihre ehrgeizigen, temporären "
+"Großinstallationen berühmt sind – das Einhüllen von Gebäuden, Brücken und "
+"Küsten in Stoff oder die Installation riesiger ökologischer Kunstwerke wie "
+"schwimmende Kais und monumentale Tore. Das Buch zeichnet ihren kreativen "
+"Prozess, die logistischen Herausforderungen ihrer Projekte und ihren "
+"nachhaltigen Einfluss auf die Natur und öffentliche Kunst nach."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_17
+msgid ""
+"This book compiles a series of vibrant drawings David Hockney created on his "
+"iPad, each depicting the view from his window at different times of day and "
+"across changing seasons. The collection captures Hockney's ongoing "
+"fascination with light, color, and perception, while also highlighting his "
+"enthusiastic embrace of digital tools as a serious artistic medium late in "
+"his career."
+msgstr ""
+"Dieses Buch stellt eine Reihe lebendiger Zeichnungen zusammen, die David "
+"Hockney auf seinem iPad erstellt hat, wobei jede den Blick aus seinem "
+"Fenster zu verschiedenen Tageszeiten und über wechselnde Jahreszeiten hinweg "
+"darstellt. Die Sammlung fängt Hockneys anhaltende Faszination für Licht, "
+"Farbe und Wahrnehmung ein und unterstreicht gleichzeitig seine "
+"enthusiastische Annahme digitaler Werkzeuge als ernsthaftes künstlerisches "
+"Medium in seiner späten Karriere."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_34
+msgid ""
+"This comprehensive volume traces the complete history of Donald Duck, from "
+"his 1934 debut through decades of animated shorts, comic books, and "
+"merchandising. It explores how the hot-tempered, lovable duck became one of "
+"the most enduring characters in Disney's stable, with rich visual material "
+"spanning classic cartoons, comic panels, and evolving character designs."
+msgstr ""
+"Dieser umfassende Band zeichnet die vollständige Geschichte von Donald Duck "
+"nach, von seinem Debüt im Jahr 1934 bis hin zu Jahrzehnten voller animierter "
+"Kurzfilme, Comics und Merchandising. Er untersucht, wie die aufbrausende, "
+"liebenswerte Ente zu einer der beständigsten Figuren im Disney-Repertoire "
+"wurde, mit reichhaltigem visuellem Material, das klassische Cartoons, Comic-"
+"Panels und die sich entwickelnden Charakterdesigns umfasst."
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "This ensures that member-exclusive pricing is always applied correctly."
 msgstr ""
 "Dadurch wird sichergestellt, dass die exklusiven Preise für Mitglieder stets "
 "korrekt angewendet werden."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_38
+msgid ""
+"This introductory monograph explores the life and artistic development of "
+"Mark Rothko, a leading figure of Abstract Expressionism known for his "
+"luminous, layered color-field paintings. The book examines how Rothko sought "
+"to evoke profound emotional and spiritual responses through simple "
+"compositions of soft-edged rectangular color blocks, and traces his personal "
+"struggles alongside his artistic legacy."
+msgstr ""
+"Diese einführende Monografie erforscht das Leben und die künstlerische "
+"Entwicklung von Mark Rothko, einer führenden Figur des Abstrakten "
+"Expressionismus, die für ihre leuchtenden, geschichteten Farbfeldmalereien "
+"bekannt ist. Das Buch untersucht, wie Rothko durch einfache Kompositionen "
+"aus weichkantigen, rechteckigen Farbblöcken tiefgreifende emotionale und "
+"spirituelle Reaktionen hervorzurufen versuchte, und zeichnet seine "
+"persönlichen Kämpfe sowie sein künstlerisches Vermächtnis nach."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_36
+msgid ""
+"This monograph surveys the life and work of French-American artist Niki de "
+"Saint Phalle, best known for her exuberant, brightly colored \"Nana\" "
+"sculptures celebrating the female form, as well as her participation in the "
+"Nouveau Réalisme movement and her monumental public art installations. The "
+"book traces her transformation from a troubled personal history into one of "
+"the boldest voices in 20th-century sculpture."
+msgstr ""
+"Diese Monografie untersucht das Leben und Werk der französisch-"
+"amerikanischen Künstlerin Niki de Saint Phalle, die vor allem für ihre "
+"ausgelassenen, leuchtend bunten „Nana“-Skulpturen, die den weiblichen Körper "
+"feiern, sowie für ihre Teilnahme an der Nouveau-Réalisme-Bewegung und ihre "
+"monumentalen öffentlichen Kunstinstallationen bekannt ist. Das Buch zeichnet "
+"ihre Wandlung von einer schwierigen persönlichen Geschichte zu einer der "
+"mutigsten Stimmen der Bildhauerei des 20. Jahrhunderts nach."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_28
+msgid ""
+"This monograph surveys the work of contemporary German painter André Butzer, "
+"whose large-scale canvases combine cartoonish, almost childlike figures with "
+"a raw painterly intensity. Working primarily in bold primary colors, "
+"Butzer's work sits at the crossroads of German Expressionist tradition and "
+"pop-inflected abstraction, creating a distinctive, unsettling visual "
+"language that has made him one of the notable painters of his generation."
+msgstr ""
+"Diese Monografie untersucht das Werk des zeitgenössischen deutschen Malers "
+"André Butzer, dessen großformatige Leinwände cartoonartige, fast kindliche "
+"Figuren mit roher malerischer Intensität verbinden. Butzers Arbeit, die "
+"hauptsächlich mit kräftigen Primärfarben arbeitet, bewegt sich an der "
+"Schnittstelle zwischen der deutschen expressionistischen Tradition und der "
+"Pop-infizierten Abstraktion und schafft eine unverwechselbare, beunruhigende "
+"visuelle Sprache, die ihn zu einem der bemerkenswerten Maler seiner "
+"Generation gemacht hat."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_27
+msgid ""
+"This visual archive traces the evolution of Adidas footwear from its origins "
+"to its most celebrated modern releases. Packed with detailed photography, "
+"the book explores the design innovations, cultural moments, and "
+"collaborations that turned Adidas sneakers into enduring style icons, "
+"appealing to sneakerheads, designers, and streetwear enthusiasts alike."
+msgstr ""
+"Dieses visuelle Archiv zeichnet die Entwicklung der Adidas-Fußbekleidung von "
+"ihren Ursprüngen bis hin zu ihren modernsten, gefeiertsten Neuerscheinungen "
+"nach. Vollgepackt mit detaillierten Fotos erkundet das Buch die "
+"Designinnovationen, kulturellen Momente und Kooperationen, die Adidas-"
+"Sneaker zu bleibenden Stilikonen machten und gleichermaßen Sneakerheads, "
+"Designer und Streetwear-Enthusiasten ansprechen."
+
+#. module: library
+#: model_terms:product.template,description_ecommerce:library.product_template_35
+msgid ""
+"This visually rich book explores the films, style, and comedic sensibility "
+"of French filmmaker Jacques Tati, celebrated for his meticulously "
+"choreographed physical comedy and satirical takes on modernity (as seen in "
+"Playtime and Mon Oncle). Through illustrated design elements and archival "
+"material, it captures Tati's unique blend of visual wit and architectural "
+"precision."
+msgstr ""
+"Dieses visuell reiche Buch erforscht die Filme, den Stil und das "
+"komödiantische Gespür des französischen Filmemachers Jacques Tati, der für "
+"seine akribisch choreografierte physische Komik und seine satirischen Blicke "
+"auf die Moderne (wie in Playtime und Mon Oncle zu sehen) gefeiert wird. "
+"Durch illustrierte Designelemente und Archivmaterial fängt es Tatis "
+"einzigartige Mischung aus visuellem Witz und architektonischer Präzision ein."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2284,11 +3456,21 @@ msgstr ""
 "<strong>Kundenkontaktformularen</strong> hinzu."
 
 #. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Trending Books"
+msgstr "Angesagte Bücher"
+
+#. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "Turn on the setting \"<b>Prevent Sale of Zero Priced Product</b>.\""
 msgstr ""
 "Aktivieren Sie die Einstellung „<b>Verkauf von Produkten zum Nullpreis "
 "verhindern</b>“."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid "Upcoming Events"
+msgstr "Anstehende Veranstaltungen"
 
 #. module: library
 #: model:base.automation,name:library.update_automatic_activation_on_product
@@ -2336,18 +3518,35 @@ msgid "Vynil"
 msgstr "Vynil"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
 msgid ""
-"We are a team of passionate people whose goal is to improve everyone's life."
-"<br/>Our services are designed for small to medium size companies."
+"We buy second-hand art and design books in good condition. Bring them in on "
+"a Tuesday or Wednesday and we will go through them with you at the counter; "
+"you get an offer the same day, in cash or as shop credit worth twenty "
+"percent more."
 msgstr ""
-"Wir sind ein Team von leidenschaftlichen Menschen, deren Ziel es ist, das "
-"Leben aller zu verbessern.<br/>Unsere Dienstleistungen sind für kleine bis "
-"mittlere Unternehmen konzipiert."
+"Wir kaufen gebrauchte Kunst- und Designbücher in gutem Zustand an. Bringen "
+"Sie diese am Dienstag oder Mittwoch vorbei, und wir sehen sie gemeinsam mit "
+"Ihnen am Tresen durch. Sie erhalten noch am selben Tag ein Angebot, entweder "
+"in bar oder als Guthaben für unseren Laden, das 20 % mehr wert ist."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
+msgid ""
+"We curate a growing collection of art and design books for anyone who finds "
+"inspiration between the pages. From rare monographs to bold new releases, "
+"our library is a space to explore, discover, and be "
+"surprised:&amp;nbsp;whether you're a working creative, a student, or simply "
+"someone who loves beautiful books."
+msgstr ""
+"Wir kuratieren eine wachsende Sammlung von Kunst- und Designbüchern für "
+"alle, die zwischen den Seiten Inspiration finden. Von seltenen Monografien "
+"bis hin zu mutigen Neuerscheinungen ist unsere Bibliothek ein Ort zum "
+"Erkunden, Entdecken und Staunen:&amp;nbsp;ganz gleich, ob Sie kreativ "
+"arbeiten, studieren oder einfach schöne Bücher lieben."
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid ""
 "We offer a borrowing policy that allows you to check out items for up to "
 "three weeks. Items must be returned in good condition, and late fees may "
@@ -2359,12 +3558,12 @@ msgstr ""
 
 #. module: library
 #: model_terms:product.template,description:library.product_product_20_product_template
+#: model_terms:product.template,description:library.product_template_25
 msgid "Weight: 0.2"
 msgstr "Gewicht: 0,2"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid ""
 "We’re committed to providing prompt and effective solutions to ensure your "
 "library experience is enjoyable and fulfilling."
@@ -2385,6 +3584,39 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "When the customer comes to Pick Up a Reservation"
 msgstr "Wenn der Kunde zur Abholung einer Reservierung kommt"
+
+#. module: library
+#: model_terms:event.event,description:library.event_event_2
+msgid ""
+"Whether you're a seasoned reader or completely new to verse, this session "
+"offers a friendly and engaging exploration of what makes poetry tick. We'll "
+"cover the basics of poetic structure, imagery, and sound, and discover how "
+"to approach different types of poems. Get ready to unlock new ways of seeing "
+"and expressing the world around you!"
+msgstr ""
+"Egal, ob Sie ein erfahrener Leser sind oder völlig neu in der Welt der "
+"Dichtkunst, diese Veranstaltung bietet eine ansprechende Erkundung dessen, "
+"was Poesie ausmacht. Wir behandeln die Grundlagen der poetischen Struktur, "
+"Bildsprache und Klanglichkeit und entdecken, wie man sich verschiedenen "
+"Gedichtarten nähern kann. Machen Sie sich bereit, neue Wege zu erschließen, "
+"die Welt um sich herum zu sehen und auszudrücken!"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid "Who You Will Meet"
+msgstr "Wen Sie treffen werden"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"Within Belgium and to neighbouring countries. Orders placed before 15:00 "
+"leave the same day, wrapped in board so the corners survive the trip. "
+"Shipping is free in Belgium above 75 €."
+msgstr ""
+"Innerhalb Belgiens und in die Nachbarländer. Bestellungen, die vor 15:00 Uhr "
+"eingehen, werden noch am selben Tag versandt, in Pappe verpackt, damit die "
+"Ecken den Versand unbeschadet überstehen. Der Versand innerhalb Belgiens ist "
+"ab 75 € kostenlos."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2408,9 +3640,19 @@ msgstr ""
 "Möchten Sie Ihre Odoo-Einrichtung mit uns besprechen oder noch weiter gehen?"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
 msgid "X"
 msgstr "X"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+msgid ""
+"Yes. If a title is in print anywhere in Europe we can usually have it within "
+"a week, and we will tell you honestly when we can't."
+msgstr ""
+"Ja. Wenn ein Titel irgendwo in Europa im Druck ist, können wir ihn "
+"normalerweise innerhalb einer Woche besorgen, und wir sagen Ihnen ehrlich "
+"Bescheid, wenn das nicht möglich ist."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2448,18 +3690,17 @@ msgstr ""
 "Zusatzkosten – alles innerhalb desselben optimierten Systems."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3890
+#: model_terms:ir.ui.view,arch_db:library.view_page_faq
 msgid ""
-"You can reach our library support team by emailing "
-"info@ourlibrary.example.com, calling +1 555-555-5556, or using the live chat "
-"on our website. Our dedicated team is available during library hours to "
-"assist with any inquiries or issues."
+"You can reach our library support team by emailing info@arbook.example.com, "
+"calling +1 650-555-0104, or using the live chat on our website. Our "
+"dedicated team is available during library hours to assist with any "
+"inquiries or issues."
 msgstr ""
-"Sie können unser Kundenserviceteam per E-Mail an "
-"info@ihrunternehmen.beispiel.com, telefonisch unter +1 555-555-5556 oder "
-"über den Livechat auf unserer Website erreichen. Unser engagiertes Team ist "
-"rund um die Uhr für Sie da und hilft Ihnen bei allen Fragen und Problemen."
+"Sie erreichen unser Supportteam per E-Mail an info@arbook.beispiel.com, "
+"telefonisch unter +1 650-555-0104 oder über den Livechat auf unserer "
+"Website. Unser engagiertes Team steht Ihnen während der Öffnungszeiten der "
+"Bibliothek bei Fragen oder Problemen gerne zur Verfügung."
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2481,14 +3722,14 @@ msgstr ""
 "Bestellung aufgibt."
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_1678
+#: model_terms:ir.ui.view,arch_db:library.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:library.view_page_home
 msgid ""
 "Your Dynamic Snippet will be displayed here... This message is displayed "
-"because you did not provide both a filter and a template to use.<br/>"
+"because you did not provide enough options to retrieve its content.<br/>"
 msgstr ""
-"Ihr dynamisches Snippet wird hier angezeigt ... Diese Meldung wird "
-"angezeigt, weil Sie weder einen Filter noch eine Vorlage zur Verwendung "
-"bereitgestellt haben.<br/>"
+"Ihr dynamisches Snippet wird hier angezeigt … Diese Meldung erscheint, weil "
+"Sie nicht genügend Optionen angegeben haben, um den Inhalt abzurufen.<br/>"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
@@ -2519,9 +3760,9 @@ msgid "barcodelookup"
 msgstr "Barcode Lookup"
 
 #. module: library
-#: model_terms:ir.ui.view,arch_db:library.ir_ui_view_3888
-msgid "info@example.com"
-msgstr "info@beispiel.com"
+#: model_terms:ir.ui.view,arch_db:library.template_footer_centered
+msgid "info@arbook.example.com"
+msgstr "info@arbook.beispiel.com"
 
 #. module: library
 #: model_terms:ir.ui.view,arch_db:library.stock_picking_type_form_view
@@ -2576,3 +3817,292 @@ msgstr "🎓 Abonnements"
 #: model_terms:ir.ui.view,arch_db:library.welcome_article_body
 msgid "🎓 Website"
 msgstr "🎓 Website"
+
+#~ msgid ""
+#~ "1 morning, 1 theme, 2 books, plenty of discussion. Share your reading "
+#~ "impressions with others around two books selected for the occasion."
+#~ msgstr ""
+#~ "1 Morgen, 1 Thema, 2 Bücher, viel Diskussionsspielraum. Teilen Sie Ihre "
+#~ "Leseeindrücke über zwei für diesen Anlass ausgesuchte Büchern mit anderen."
+
+#~ msgid ""
+#~ "<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/"
+#~ "contactus\">Join Us Today</a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-primary btn-lg o_translate_inline\" href=\"/"
+#~ "contactus\">Kontaktieren Sie uns</a>"
+
+#~ msgid "<b>Designed</b><br/>for Companies"
+#~ msgstr "<b>Entworfen</b> <br/>für Unternehmen"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                        <span>info@example.com</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                                            <span>info@beispiel.com</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#~ msgid ""
+#~ "<p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Dear <t t-out=\"object.partner_id.name or '''Customer'''\"/"
+#~ ">,\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            This email is a friendly reminder regarding the\n"
+#~ "            <t t-out=\"object.product_id.name or '''Product'''\"/> that "
+#~ "was due for return.\n"
+#~ "            Our records indicate that the product has not yet been "
+#~ "returned.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            As per our rental/return policy, a daily late fee will be "
+#~ "applied for each day the product is overdue.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            To avoid any additional charges, please return the product as "
+#~ "soon as possible.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            If you have already returned the product, please disregard "
+#~ "this email.\n"
+#~ "            However, if you believe there has been an error, or if you "
+#~ "require an extension,\n"
+#~ "            please contact us immediately so we can assist you.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            We appreciate your prompt attention to this matter.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Sincerely,\n"
+#~ "        </p>\n"
+#~ "    \n"
+#~ "    "
+#~ msgstr ""
+#~ "<p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Guten Tag <t t-out=\"object.partner_id.name or "
+#~ "'''Customer'''\"/>,\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Diese E-Mail dient als freundliche Erinnerung, dass\n"
+#~ "            <t t-out=\"object.product_id.name or '''das Produkt'''\"/> "
+#~ "zurückgegeben werden sollte.\n"
+#~ "            Unseren Unterlagen zufolge wurde das Produkt noch nicht "
+#~ "zurückgegeben.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Gemäß unseren Miet-/Rückgabebedingungen wird für jeden Tag, "
+#~ "an dem das Produkt überfällig ist, eine tägliche Verzugsgebühr erhoben.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Um zusätzliche Kosten zu vermeiden, bitten wir Sie, das "
+#~ "Produkt so schnell wie möglich zurückzugeben.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Sollten Sie das Produkt bereits zurückgegeben haben, "
+#~ "ignorieren Sie diese E-Mail.\n"
+#~ "            Sollten Sie jedoch der Meinung sein, dass ein Fehler "
+#~ "vorliegt, oder sollten Sie eine Verlängerung benötigen,\n"
+#~ "            kontaktieren Sie uns umgehend, damit wir Ihnen weiterhelfen "
+#~ "können.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Wir schätzen Ihre schnelle Aufmerksamkeit für diese "
+#~ "Angelegenheit.\n"
+#~ "        </p>\n"
+#~ "\n"
+#~ "        <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+#~ "            Mit freundlichen Grüßen,\n"
+#~ "        </p>\n"
+#~ "    \n"
+#~ "    "
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Email</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">E-Mail</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Name</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Name</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Question</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Frage</span>\n"
+#~ "                                    <span class=\"s_website_form_mark\"> "
+#~ "*</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Betreff</span>\n"
+#~ "                                <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid "Check our new arrivals !"
+#~ msgstr "Unsere neuen Bücher sind da!"
+
+#~ msgid "Contact us"
+#~ msgstr "Kontakt"
+
+#~ msgid "Cover"
+#~ msgstr "Titelbild"
+
+#~ msgid ""
+#~ "Empower young minds with access to a diverse collection of books and "
+#~ "engaging programs that inspire creativity, exploration, and lifelong "
+#~ "learning."
+#~ msgstr ""
+#~ "Fördern Sie junge Menschen durch den Zugang zu einer vielfältigen "
+#~ "Sammlung von Büchern und ansprechenden Programmen, die Kreativität, "
+#~ "Entdeckungsfreude und lebenslanges Lernen fördern."
+
+#~ msgid "Follow Us"
+#~ msgstr "Folgen Sie uns"
+
+#~ msgid "Instagram"
+#~ msgstr "Instagram"
+
+#~ msgid ""
+#~ "Join us for a two-hour <b>Introduction to Poetry</b> event designed for "
+#~ "anyone curious about the art form. Whether you're a seasoned reader or "
+#~ "completely new to verse, this session offers a friendly and engaging "
+#~ "exploration of what makes poetry tick. We'll cover the basics of poetic "
+#~ "structure, imagery, and sound, and discover how to approach different "
+#~ "types of poems. Get ready to unlock new ways of seeing and expressing the "
+#~ "world around you!"
+#~ msgstr ""
+#~ "Nehmen Sie an unserer zweistündigen Veranstaltung <b>Einführung in die "
+#~ "Poesie</b> teil, die für alle gedacht ist, die sich für diese Kunstform "
+#~ "interessieren. Unabhängig davon, ob Sie ein erfahrener Leser oder ein "
+#~ "Neuling auf dem Gebiet der Lyrik sind, bietet diese Veranstaltung eine "
+#~ "freundliche und ansprechende Einführung in die Welt der Poesie. Wir "
+#~ "behandeln die Grundlagen der poetischen Struktur, Bildsprache und "
+#~ "Klangwelt und entdecken, wie man sich verschiedenen Arten von Gedichten "
+#~ "nähert. Freuen Sie sich darauf, neue Sichtweisen und "
+#~ "Ausdrucksmöglichkeiten für die Welt um Sie herum zu entdecken."
+
+#~ msgid "My Company"
+#~ msgstr "Mein Unternehmen"
+
+#~ msgid "Our latest content"
+#~ msgstr "Unser neuester Inhalt"
+
+#~ msgid "Privacy Policy"
+#~ msgstr "Datenschutzerklärung"
+
+#~ msgid "See All"
+#~ msgstr "Alle ansehen"
+
+#~ msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "Alle ansehen<span class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid "Shaping Tomorrow's Knowledge Seekers"
+#~ msgstr "Die Wissenssuchenden von morgen formen"
+
+#~ msgid ""
+#~ "The Lord of the Rings J.R.R. Tolkien s three-volume epic is set in the "
+#~ "imaginary world of Middle-earth - home to many strange beings and most "
+#~ "notably hobbits a peace-loving little people cheerful and shy. Since its "
+#~ "original British publication in 1954-55 the saga has entranced readers of "
+#~ "all ages. It is at once a classic myth and a modern fairy tale. Critic "
+#~ "Michael Straight has hailed it as one of the very few works of genius in "
+#~ "recent literature. Middle-earth is a world receptive to poets scholars "
+#~ "children and all other people of good will. Donald Barr has described it "
+#~ "as a scrubbed morning world and a ringing nightmare world..especially "
+#~ "sunlit and shadowed by perils very fundamental of a peculiarly "
+#~ "uncompounded darkness. The story of ths world is one of high and heroic "
+#~ "adventure. Barr compared it to Beowulf C.S. Lewis to Orlando Furioso W.H. "
+#~ "Auden to The Thirty-nine Steps. In fact the saga is sui generis - a "
+#~ "triumph of imagination which springs to life within its own framework and "
+#~ "on its own terms."
+#~ msgstr ""
+#~ "Der Herr der Ringe, J.R.R. Tolkiens dreibändiges Epos, spielt in der "
+#~ "imaginären Welt Mittelerde – Heimat vieler seltsamer Wesen und vor allem "
+#~ "der Hobbits, eines friedliebenden kleinen Volkes, das fröhlich und "
+#~ "schüchtern ist. Seit ihrer ursprünglichen Veröffentlichung in "
+#~ "Großbritannien in den Jahren 1954-55 hat die Saga Leser aller "
+#~ "Altersgruppen in ihren Bann gezogen. Sie ist zugleich ein klassischer "
+#~ "Mythos und ein modernes Märchen. Der Kritiker Michael Straight hat sie "
+#~ "als eines der wenigen genialen Werke der jüngeren Literatur gepriesen. "
+#~ "Mittelerde ist eine Welt, die offen ist für Dichter, Gelehrte, Kinder und "
+#~ "alle anderen Menschen guten Willens. Donald Barr hat sie als eine "
+#~ "gereinigte Morgenwelt und eine klingende Albtraumwelt beschrieben, "
+#~ "besonders sonnenbeschienen und überschattet von Gefahren, die sehr "
+#~ "grundlegend für eine eigentümlich unverfälschte Dunkelheit sind. Die "
+#~ "Geschichte dieser Welt ist eine Geschichte voller hoher und heldenhafter "
+#~ "Abenteuer. Barr verglich sie mit Beowulf, C.S. Lewis mit Orlando Furioso "
+#~ "und W.H. Auden mit The Thirty-nine Steps. Tatsächlich ist die Saga "
+#~ "einzigartig – ein Triumph der Fantasie, der innerhalb seines eigenen "
+#~ "Rahmens und nach seinen eigenen Regeln zum Leben erwacht."
+
+#~ msgid ""
+#~ "We are a team of passionate people whose goal is to improve everyone's "
+#~ "life.<br/>Our services are designed for small to medium size companies."
+#~ msgstr ""
+#~ "Wir sind ein Team von leidenschaftlichen Menschen, deren Ziel es ist, das "
+#~ "Leben aller zu verbessern.<br/>Unsere Dienstleistungen sind für kleine "
+#~ "bis mittlere Unternehmen konzipiert."
+
+#~ msgid ""
+#~ "You can reach our library support team by emailing "
+#~ "info@ourlibrary.example.com, calling +1 555-555-5556, or using the live "
+#~ "chat on our website. Our dedicated team is available during library hours "
+#~ "to assist with any inquiries or issues."
+#~ msgstr ""
+#~ "Sie können unser Kundenserviceteam per E-Mail an "
+#~ "info@ihrunternehmen.beispiel.com, telefonisch unter +1 555-555-5556 oder "
+#~ "über den Livechat auf unserer Website erreichen. Unser engagiertes Team "
+#~ "ist rund um die Uhr für Sie da und hilft Ihnen bei allen Fragen und "
+#~ "Problemen."
+
+#~ msgid ""
+#~ "Your Dynamic Snippet will be displayed here... This message is displayed "
+#~ "because you did not provide both a filter and a template to use.<br/>"
+#~ msgstr ""
+#~ "Ihr dynamisches Snippet wird hier angezeigt ... Diese Meldung wird "
+#~ "angezeigt, weil Sie weder einen Filter noch eine Vorlage zur Verwendung "
+#~ "bereitgestellt haben.<br/>"
+
+#~ msgid "info@example.com"
+#~ msgstr "info@beispiel.com"

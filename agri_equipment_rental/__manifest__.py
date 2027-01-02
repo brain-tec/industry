@@ -1,6 +1,6 @@
 {
     'name': 'Agri-Equipment Rental',
-    'version': '1.3',
+    'version': '1.5',
     'category': 'Supply Chain',
     'author': 'Odoo S.A.',
     'depends': [

@@ -1,6 +1,6 @@
 {
     'name': 'Pet Groomers',
-    'version': '1.3',
+    'version': '1.5',
     'category': 'Health and Fitness',
     'author': 'Odoo S.A.',
     'depends': [
@@ -16,7 +16,6 @@
     ],
     'data': [
         'data/ir_module_module_dependency.xml',
-        'data/res_config_settings.xml',
         'data/ir_attachment_pre.xml',
         'data/ir_model.xml',
         'data/product_category.xml',

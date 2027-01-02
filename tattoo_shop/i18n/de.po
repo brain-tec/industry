@@ -8,22 +8,193 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:45+0000\n"
-"PO-Revision-Date: 2026-03-24 13:49+0000\n"
+"POT-Creation-Date: 2026-12-10 18:48+0000\n"
+"PO-Revision-Date: 2026-12-17 11:54+0000\n"
 "Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
-"Language-Team: German <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: German <https://translate.odoo.com/projects/odoo-s20-1/"
 "tattoo_shop/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "&amp;nbsp;"
-msgstr "&amp;nbsp;"
+#: model:website.page,url:tattoo_shop.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: tattoo_shop
+#: model:website,contact_us_link_url:tattoo_shop.website_industry
+#: model:website.page,url:tattoo_shop.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: tattoo_shop
+#: model:website.page,url:tattoo_shop.page_residents
+msgid "/residents"
+msgstr "/residents"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"<a class=\"mb-2 o_translate_inline btn btn-primary\" href=\"/"
+"appointment\">Book a session <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"btn btn-outline-secondary mb-2 o_translate_inline\">Contact us <img "
+"src=\"/web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/></a>"
+msgstr ""
+"<a class=\"mb-2 o_translate_inline btn btn-primary\" href=\"/appointment\">"
+"Termin buchen <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>\n"
+"                                            <a href=\"/contactus\" "
+"class=\"btn btn-outline-secondary mb-2 o_translate_inline\">Kontakt "
+"aufnehmen <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/about-us\">About our "
+"studio <img src=\"/web/image/tattoo_shop.img_custom_black_needle_image_01\" "
+"alt=\"\" class=\"img img-fluid o_we_custom_image "
+"o_attachment_pending_record_id\" loading=\"lazy\"/></a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/about-us\">Über "
+"unser Studio <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/appointment\">Book "
+"your session <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>&amp;nbsp;"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-primary\" href=\"/appointment\">Termin "
+"buchen <img src=\"/web/image/tattoo_shop.img_custom_black_needle_image_01\" "
+"alt=\"\" class=\"img img-fluid o_we_custom_image "
+"o_attachment_pending_record_id\" loading=\"lazy\"/></a>&amp;nbsp;"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<a href=\"/appointment/199?\" class=\"o_translate_inline btn btn-primary\">\n"
+"                                                Book a tattoo <img src=\"/"
+"web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline "
+"btn btn-primary\" href=\"/appointment/200?\">\n"
+"                                                Book a piercing <img src=\"/"
+"web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a href=\"/appointment/199?\" class=\"o_translate_inline btn btn-primary\">\n"
+"                                                Tattoo buchen <img src=\"/"
+"web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline "
+"btn btn-primary\" href=\"/appointment/200?\">\n"
+"                                                Piercing buchen <img src=\"/"
+"web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/>\n"
+"                                            </a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<a href=\"/residents\" class=\"o_translate_inline btn btn-primary\">Our "
+"resident artists <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>"
+msgstr ""
+"<a href=\"/residents\" class=\"o_translate_inline btn btn-primary\">Unsere "
+"Künstler <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<a href=\"https://www.google.com/maps/search/?"
+"api=1&amp;query=Avenue+des+D%C3%A9port%C3%A9s+48,+1367+Ramillies,+Belgium\" "
+"class=\"o_translate_inline\">\n"
+"                                            Avenue des déportés 48,<br/>\n"
+"                                            1367 Ramillies\n"
+"                                        </a>"
+msgstr ""
+"<a href=\"https://www.google.com/maps/search/"
+"?api=1&amp;query=Avenue+des+D%C3%A9port%C3%A9s+48,+1367+Ramillies,+Belgium\" "
+"class=\"o_translate_inline\">\n"
+"                                            Avenue des déportés 48,<br/>\n"
+"                                            1367 Ramillies\n"
+"                                        </a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<a href=\"https://www.google.com/maps/search/?"
+"api=1&amp;query=Avenue+des+D%C3%A9port%C3%A9s+48,+1367+Ramillies,+Belgium\" "
+"class=\"o_translate_inline\"><span class=\"text-o-color-3\">Avenue des "
+"déportés 48</span><br/><span class=\"text-o-color-3\">1367 Ramillies</span></"
+"a>"
+msgstr ""
+"<a href=\"https://www.google.com/maps/search/"
+"?api=1&amp;query=Avenue+des+D%C3%A9port%C3%A9s+48,+1367+Ramillies,+Belgium\" "
+"class=\"o_translate_inline\"><span class=\"text-o-color-3\">Avenue des "
+"déportés 48</span><br/><span class=\"text-o-color-3\">1367 Ramillies</span></"
+"a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<a href=\"mailto:info@blackneedle.example.com\" "
+"class=\"o_translate_inline\"><span class=\"text-o-"
+"color-3\">info@blackneedle.example.com</span></a>"
+msgstr ""
+"<a href=\"mailto:info@blackneedle.example.com\" class=\"o_translate_inline\">"
+"<span class=\"text-o-color-3\">info@blackneedle.beispiel.com</span></a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<a href=\"mailto:info@blackneedle.example.com\" "
+"class=\"o_translate_inline\">info@blackneedle.example.com</a>"
+msgstr ""
+"<a href=\"mailto:info@blackneedle.example.com\" class=\"o_translate_inline\">"
+"info@blackneedle.beispiel.com</a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<a href=\"tel:+16505550102\" class=\"o_translate_inline\"><span class=\"text-"
+"o-color-3\">+1 650-555-0102</span></a>"
+msgstr ""
+"<a href=\"tel:+16505550102\" class=\"o_translate_inline\"><span class=\"text-"
+"o-color-3\">+1 650-555-0102</span></a>"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -78,106 +249,112 @@ msgstr ""
 "Kunden zu gewinnen."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "<br/> Get tattoos that reflect your dedication to self-expression."
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<br/>\n"
+"                                            <a href=\"/appointment\" "
+"class=\"o_translate_inline\">See All <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_03\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/>\n"
+"                                            </a>"
 msgstr ""
-"<br/> Lassen Sie sich Tattoos stechen, die Ihre Hingabe zur "
-"Selbstdarstellung widerspiegeln."
+"<br/>\n"
+"                                            <a href=\"/appointment\" "
+"class=\"o_translate_inline\">Alle anzeigen <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_03\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/>\n"
+"                                            </a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<br/>\n"
+"                                            <a href=\"tel:+16505550102\" "
+"class=\"o_translate_inline\">+1 650-555-0102</a>"
+msgstr ""
+"<br/>\n"
+"                                            <a href=\"tel:+16505550102\" "
+"class=\"o_translate_inline\">+1 650-555-0102</a>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<br/>At <strong>Black Needle</strong>, we see tattooing as a collaboration "
+"between artist and client. Every piece starts with an idea, but it becomes "
+"something special through conversation, creativity, and careful "
+"craftsmanship."
+msgstr ""
+"<br/>Bei <strong>Black Needle</strong> betrachten wir das Tätowieren als "
+"eine Zusammenarbeit zwischen Künstler und Kunde. Jedes Werk beginnt mit "
+"einer Idee, wird aber erst durch Unterhaltung, Kreativität und sorgfältige "
+"Handwerkskunst zu etwas Besonderem."
 
 #. module: tattoo_shop
 #: model:mail.template,body_html:tattoo_shop.mail_template_booking_mail
 msgid ""
 "<div data-oe-version=\"1.0\">\n"
-"            Hi <t t-out=\"object.contact_name or ''\"/>,\n"
-"            <br/><br/>\n"
+"            Hi <t t-out=\"object.contact_name or ''\"></t>,\n"
+"            <br><br>\n"
 "            Don't hesitate to book an appointment with us if you're "
 "interested in booking our services.\n"
-"            <br/><br/>\n"
+"            <br><br>\n"
 "            Here's the link:\n"
-"            <br/>\n"
+"            <br>\n"
 "            <a t-att-href=\"'/appointment/' + "
 "str(env.ref('tattoo_shop.appointment_type_1').id)\">Book Now</a>\n"
-"            <br/><br/>\n"
+"            <br><br>\n"
 "            Have a nice day!\n"
-"            <br/><br/>\n"
-"            <t t-out=\"object.user_id.signature\"/></div>\n"
+"            <br><br>\n"
+"            <t t-out=\"object.user_id.signature\"></t></div>\n"
 "        "
 msgstr ""
 "<div data-oe-version=\"1.0\">\n"
-"            Guten Tag <t t-out=\"object.contact_name or ''\"/>,\n"
-"            <br/><br/>\n"
+"            Guten Tag <t t-out=\"object.contact_name or ''\"></t>,\n"
+"            <br><br>\n"
 "            Zögern Sie nicht, einen Termin mit uns zu vereinbaren, wenn Sie "
 "an unserem Angebot interessiert sind.\n"
-"            <br/><br/>\n"
+"            <br><br>\n"
 "            Hier ist der Link:\n"
-"            <br/>\n"
-"            <a t-att-href=\"'/appointment/' + "
-"str(env.ref('tattoo_shop.appointment_type_1').id)\">Jetzt buchen</a>\n"
-"            <br/><br/>\n"
+"            <br>\n"
+"            <a t-att-href=\"'/appointment/' + str(env.ref"
+"('tattoo_shop.appointment_type_1').id)\">Jetzt buchen</a>\n"
+"            <br><br>\n"
 "            Wir wünschen Ihnen einen schönen Tag!\n"
-"            <br/><br/>\n"
-"            <t t-out=\"object.user_id.signature\"/></div>\n"
+"            <br><br>\n"
+"            <t t-out=\"object.user_id.signature\"></t></div>\n"
 "        "
 
 #. module: tattoo_shop
 #: model:mail.template,body_html:tattoo_shop.mail_template_after_care
 msgid ""
 "<div data-oe-version=\"1.0\">\n"
-"            Hi <t t-out=\"object.contact_name or ''\"/>,\n"
-"            <br/><br/>\n"
+"            Hi <t t-out=\"object.contact_name or ''\"></t>,\n"
+"            <br><br>\n"
 "            We hope you had a nice experience at our Tattoo shop.\n"
-"            <br/>\n"
+"            <br>\n"
 "            In attachment, you'll find a tattoo aftercare sheet for some "
 "tips and tricks.\n"
-"            <br/><br/>\n"
+"            <br><br>\n"
 "            Have a nice day,\n"
-"            <br/><br/>\n"
-"            <t t-out=\"object.activity_user_id.signature\"/>\n"
+"            <br><br>\n"
+"            <t t-out=\"object.activity_user_id.signature\"></t>\n"
 "            </div>\n"
 "        "
 msgstr ""
 "<div data-oe-version=\"1.0\">\n"
-"            Guten Tag <t t-out=\"object.contact_name or ''\"/>,\n"
-"            <br/><br/>\n"
+"            Guten Tag <t t-out=\"object.contact_name or ''\"></t>,\n"
+"            <br><br>\n"
 "            Wir hoffen, Sie hatten einen angenehmen Besuch in unserem Tattoo-"
 "Studio.\n"
-"            <br/>\n"
+"            <br>\n"
 "            Im Anhang finden Sie ein Merkblatt zur Nachbehandlung von "
 "Tätowierungen mit einigen Tipps und Tricks.\n"
-"            <br/><br/>\n"
+"            <br><br>\n"
 "            Wir wünschen Ihnen einen schönen Tag!\n"
-"            <br/><br/>\n"
-"            <t t-out=\"object.activity_user_id.signature\"/>\n"
+"            <br><br>\n"
+"            <t t-out=\"object.activity_user_id.signature\"></t>\n"
 "            </div>\n"
 "        "
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@yourcompany.example.com"
-msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
-">info@ihrunternehmen.beispiel.com"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -200,6 +377,39 @@ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
 msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O1</span>"
+msgstr ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O1</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O2</span>"
+msgstr ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O2</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O3</span>"
+msgstr ""
+"<span class=\"display-3-fs text-o-color-1 o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">O3</span>"
+
+#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid ""
 "<span class=\"display-4-fs\">\n"
@@ -218,25 +428,189 @@ msgid "<span class=\"h1-fs\">Basics</span>"
 msgstr "<span class=\"h1-fs\">Grundlagen</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid ""
+"<span class=\"h1-fs\">Meet our residents </span><span "
+"class=\"o_text_highlight o_text_highlight_strikethrough h1-fs\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;"
+"\">artists</span>"
+msgstr ""
+"<span class=\"h1-fs\">Unsere</span><span class=\"o_text_highlight "
+"o_text_highlight_strikethrough h1-fs\" style=\"--text-highlight-color: var(--"
+"o-color-2); --text-highlight-width: 2px;\">Künstler kennenlernen</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"h1-fs\">Our </span><span style=\"--text-highlight-color: var(--"
+"o-color-2); --text-highlight-width: 2px;\" class=\"o_text_highlight "
+"o_text_highlight_strikethrough h1-fs\">story</span>"
+msgstr ""
+"<span class=\"h1-fs\">Unsere </span><span style=\"--text-highlight-color: var"
+"(--o-color-2); --text-highlight-width: 2px;\" class=\"o_text_highlight "
+"o_text_highlight_strikethrough h1-fs\">Geschichte</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"h1-fs\">Our current&amp;nbsp;</span><span class=\"h1-fs "
+"o_text_highlight o_text_highlight_strikethrough\" style=\"--text-highlight-"
+"color: var(--o-color-2); --text-highlight-width: 2px;\">guests</span>"
+msgstr ""
+"<span class=\"h1-fs\">Unsere aktuellen&amp;nbsp;</span><span class=\"h1-fs "
+"o_text_highlight o_text_highlight_strikethrough\" style=\"--text-highlight-"
+"color: var(--o-color-2); --text-highlight-width: 2px;\">Gäste</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid "<span class=\"h1-fs\">Our process</span>"
+msgstr "<span class=\"h1-fs\">Unser Prozess</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"h1-fs\">Schedule an </span><span style=\"--text-highlight-"
+"color: var(--o-color-2); --text-highlight-width: 2px;\" "
+"class=\"o_text_highlight o_text_highlight_strikethrough h1-fs\">appointment</"
+"span>"
+msgstr ""
+"<span class=\"h1-fs\">Termin </span><span style=\"--text-highlight-color: var"
+"(--o-color-2); --text-highlight-width: 2px;\" class=\"o_text_highlight "
+"o_text_highlight_strikethrough h1-fs\">vereinbaren</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>Your skin. Your "
+"story. Our craft</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>Ihre Haut. Ihre "
+"Geschichte. Unser Handwerk</strong>\n"
+"                                            </span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid "<span class=\"h6-fs\">&amp;nbsp;</span>"
+msgstr "<span class=\"h6-fs\">&amp;nbsp;</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid "<span class=\"h6-fs\"><strong>INK WITH PASSION</strong></span>"
+msgstr "<span class=\"h6-fs\"><strong>LEIDENSCHAFT FÜR TINTE</strong></span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 6.3025vw, 400px);"
+"\">CONTACT US</span>"
+msgstr ""
+"<span class=\"o_rfs\" style=\"font-size: clamp(8px, 1em + 6.3025vw, 400px)"
+";\">KONTAKT</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough h1-fs\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">About</span><span class=\"h1-fs\"> us</span>"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough h1-fs\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">Über</span><span class=\"h1-fs\"> uns</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>&amp;nbsp;01&amp;nbsp;"
+"</em>\n"
+"                                                                </span>\n"
+"                                                                Discuss your "
+"project"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>"
+"&amp;nbsp;01&amp;nbsp;</em>\n"
+"                                                                </span>\n"
+"                                                                Projekt "
+"besprechen"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>&amp;nbsp;02&amp;nbsp;"
+"</em>\n"
+"                                                                </span> Book "
+"your session"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>"
+"&amp;nbsp;02&amp;nbsp;</em>\n"
+"                                                                </span> "
+"Termin buchen"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>&amp;nbsp;03&amp;nbsp;"
+"</em>\n"
+"                                                                </span> Get "
+"inked"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>"
+"&amp;nbsp;03&amp;nbsp;</em>\n"
+"                                                                </span> "
+"Tattoo stechen lassen"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>&amp;nbsp;04&amp;nbsp;"
+"</em>\n"
+"                                                                </span> "
+"Aftercare"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">\n"
+"                                                                    <em>"
+"&amp;nbsp;04&amp;nbsp;</em>\n"
+"                                                                </span> "
+"Nachsorge"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">About yourself / More details "
 "about your request</span>\n"
-"                                  <span "
-"class=\"s_website_form_mark\">           *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">             *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Informationen zu Ihnen oder "
+"<span class=\"s_website_form_label_content\">Über Sie / Weitere Details zu "
 "Ihrer Anfrage</span>\n"
-"                                  <span "
-"class=\"s_website_form_mark\">           *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">             *</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Telefon</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Reference design - If "
 "applicable</span>"
@@ -245,49 +619,157 @@ msgstr ""
 "zutreffend</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">This is regarding...</span>"
 msgstr "<span class=\"s_website_form_label_content\">Betreff</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">What are you looking for?</"
 "span>\n"
-"                                  <span "
-"class=\"s_website_form_mark\">           *</span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">             *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Wonach suchen Sie?</span>\n"
-"                                  <span "
-"class=\"s_website_form_mark\">           *</span>"
+"                                  <span class=\"s_website_form_mark\">"
+"           *</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Ihre E-Mail-Adresse</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"s_website_form_label_content\">Ihre E-Mail</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Ihr Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Your availabilities</span>"
 msgstr "<span class=\"s_website_form_label_content\">Ihre Verfügbarkeit</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "<span class=\"text-o-color-4\">About us</span>"
+msgstr "<span class=\"text-o-color-4\">Über uns</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "<span class=\"text-o-color-4\">Home</span>"
+msgstr "<span class=\"text-o-color-4\">Startseite</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "<span class=\"text-o-color-4\">Residents</span>"
+msgstr "<span class=\"text-o-color-4\">Künstler</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span style=\"font-size: 18px;\"><strong>Black Needle was born from a simple "
+"idea: tattoos should mean something.</strong></span>"
+msgstr ""
+"<span style=\"font-size: 18px;\"><strong>Black Needle entstand aus einer "
+"einfachen Idee: Tattoos sollten eine Bedeutung haben.</strong></span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span style=\"font-size: 18px;\">At <strong>Black Needle</strong>, we turn "
+"ideas into ink. From bold statements to subtle details, every tattoo is "
+"designed with intention and crafted to become part of your story.<br/><br/></"
+"span>"
+msgstr ""
+"<span style=\"font-size: 18px;\">Bei <strong>Black Needle</strong> "
+"verwandeln wir Ideen in Tinte. Von ausdrucksstarken Statements bis hin zu "
+"feinen Details – jedes Tattoo wird mit Bedacht entworfen und so gestaltet, "
+"dass es zu einem Teil Ihrer Geschichte wird.<br/><br/></span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span style=\"font-size: 18px;\">Our artists combine creativity, precision, "
+"and years of craft to create tattoos that feel uniquely yours. From the "
+"first sketch to the final needle, we take the time to understand @your "
+"vision and bring it to life.<br/><br/></span>"
+msgstr ""
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<span style=\"font-size: 18px;\">We believe every piece carries a story — a "
+"memory, a feeling, a statement, or simply a moment you want to make "
+"permanent.</span>"
+msgstr ""
+"<span style=\"font-size: 18px;\">Wir glauben, dass jedes Stück eine "
+"Geschichte erzählt — eine Erinnerung, ein Gefühl, ein Statement oder einfach "
+"einen Moment, den Sie für immer festhalten möchten.</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"<span style=\"font-size: 40px;\">A </span>\n"
+"                                            <span style=\"font-size: 40px; --"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: NaNpx;\" "
+"class=\"o_text_highlight o_text_highlight_strikethrough\">studio</span>\n"
+"                                            <span style=\"font-size: 40px;"
+"\"> built around originality, craft, and respect.</span>"
+msgstr ""
+"<span style=\"font-size: 40px;\">Ein </span>\n"
+"                                            <span style=\"font-size: 40px; --"
+"text-highlight-color: var(--o-color-2); --text-highlight-width: NaNpx;\" "
+"class=\"o_text_highlight o_text_highlight_strikethrough\">Studio</span>\n"
+"                                            <span style=\"font-size: "
+"40px;\"> mit Originalität, Handwerk und Respekt.</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.website_calendar_index_topbar
+msgid "<span style=\"font-size: 40px;\">Choose your appointment</span>"
+msgstr "<span style=\"font-size: 40px;\">Termin auswählen</span>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"<strong>\n"
+"                                                <a href=\"/about-us\" "
+"class=\"o_translate_inline btn btn-primary\">About us <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>\n"
+"                                                <a href=\"/residents\" "
+"class=\"o_translate_inline btn btn-secondary\">Our artists <img src=\"/web/"
+"image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" class=\"img "
+"img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/></a>\n"
+"                                            </strong>"
+msgstr ""
+"<strong>\n"
+"                                                <a href=\"/about-us\" "
+"class=\"o_translate_inline btn btn-primary\">Über uns <img src=\"/web/image/"
+"tattoo_shop.img_custom_black_needle_image_01\" alt=\"\" class=\"img img-"
+"fluid o_we_custom_image o_attachment_pending_record_id\" loading=\"lazy\"/></"
+"a>\n"
+"                                                <a href=\"/residents\" "
+"class=\"o_translate_inline btn btn-secondary\">Unsere Künstler <img src=\"/"
+"web/image/tattoo_shop.img_custom_black_needle_image_02\" alt=\"\" "
+"class=\"img img-fluid o_we_custom_image o_attachment_pending_record_id\" "
+"loading=\"lazy\"/></a>\n"
+"                                            </strong>"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -400,13 +882,48 @@ msgstr ""
 "<strong>Vorlagen können von mehreren Personen unterzeichnet werden.</strong>"
 
 #. module: tattoo_shop
-#: model:website.page,name:tattoo_shop.website_page_6
-msgid "About Us"
-msgstr "Über uns"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Friday</u><br/>8.00am-6.00pm"
+msgstr "<u>Freitag</u><br/>8:00 - 18:00 Uhr"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "About us"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Monday</u><br/>8.00am-6.00pm"
+msgstr "<u>Montag</u><br/>8:00 - 18:00 Uhr"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Saturday</u><br/>8.00am-6.00pm"
+msgstr "<u>Samstag</u><br/>8:00 - 18:00 Uhr"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Sunday</u><br/>Closed"
+msgstr "<u>Sonntag</u><br/>Geschlossen"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Thursday</u><br/>8.00am-6.00pm"
+msgstr "<u>Donnerstag</u><br/>8:00 - 18:00 Uhr"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Tuesday</u><br/>8.00am-6.00pm"
+msgstr "<u>Dienstag</u><br/>8:00 - 18:00 Uhr"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "<u>Wednesday</u><br/>8.00am-12.00pm"
+msgstr "<u>Mittwoch</u><br/> 8:00 - 12:00 Uhr"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid "A Safe Space"
+msgstr "Ein sicherer Raum"
+
+#. module: tattoo_shop
+#: model:website.page,name:tattoo_shop.page_about_us
+msgid "About Us"
 msgstr "Über uns"
 
 #. module: tattoo_shop
@@ -424,31 +941,10 @@ msgstr ""
 "Phasen hinzu"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Aftercare"
-msgstr "Nachsorge"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Alex Morgan"
-msgstr "Alex Morgan"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid ""
-"Aline is one of the iconic people in life who can say they love what they "
-"do. She mentors 100+ in-house tattoo artists and piercers and looks after "
-"the community of thousands of artists."
-msgstr ""
-"Aline gehört zu den wenigen Menschen im Leben, die sagen können, dass sie "
-"lieben, was sie tun. Sie ist Mentorin von über 100 internen Tattoo-Künstlern "
-"und betreut eine Community von Tausenden von Künstlern."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Aline is the artist behind our unique tattoo and piercing creations."
-msgstr ""
-"Aline ist die Künstlerin hinter unseren einzigartigen Tattoos und Piercings."
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Aline Turner"
+msgstr "Aline Turner"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -461,9 +957,16 @@ msgid "Appointments create new opportunities"
 msgstr "Termine erstellen neue Verkaufschancen"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid "Art the way you want it"
-msgstr "Kunst, wie Sie sie sich vorstellen"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"At Black Needle, every tattoo begins with a story. We combine creativity, "
+"craftsmanship, and a personal approach to create pieces that feel uniquely "
+"yours — made to last, made to mean something."
+msgstr ""
+"Bei Black Needle beginnt jedes Tattoo mit einer Geschichte. Wir kombinieren "
+"Kreativität, handwerkliches Können und eine persönliche Herangehensweise, um "
+"Kunstwerke zu schaffen, die sich einzigartig anfühlen — für die Ewigkeit "
+"gemacht, mit Bedeutung."
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -473,6 +976,21 @@ msgid ""
 msgstr ""
 "Versenden Sie automatisch digitale Einverständniserklärungen an Kunden, wenn "
 "es nötig ist."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Behind the work, we care just as much about the experience. Black Needle is "
+"a welcoming, judgement-free, and respectful space where everyone should feel "
+"comfortable being themselves. Whether it’s your first tattoo or your "
+"fiftieth, you can expect honest advice, clear communication, and a "
+"professional approach from start to finish."
+msgstr ""
+"Bei unserer Arbeit liegt uns das Erlebnis genauso sehr am Herzen. Black "
+"Needle ist ein einladender, vorurteilsfreier und respektvoller Ort, an dem "
+"sich jeder wohlfühlen und ganz er selbst sein kann. Egal, ob es Ihr erstes "
+"oder Ihr fünfzigstes Tattoo ist, Sie können von Anfang bis Ende ehrliche "
+"Beratung, klare Kommunikation und ein professionelles Vorgehen erwarten."
 
 #. module: tattoo_shop
 #: model:product.template,name:tattoo_shop.product_product_4_product_template
@@ -485,20 +1003,41 @@ msgid "Black Ink"
 msgstr "Schwarze Tinte"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "Black Needle Tattoo Studio"
+msgstr "Tattoo-Studio Black Needle"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Black Needle is a space for people who want something personal — not "
+"something pulled from a catalogue. We believe tattooing is an art form, and "
+"every piece we create should have its own identity."
+msgstr ""
+"Black Needle ist ein Ort für Menschen, die sich etwas Persönliches wünschen "
+"— nichts von der Stange. Wir glauben, dass Tätowieren eine Kunstform ist und "
+"dass jedes Werk, das wir schaffen, eine eigene Identität haben sollte."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Blackwork &amp;amp; Geometric"
+msgstr ""
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "Book a session"
+msgstr "Termin buchen"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
 msgid "Book a tattoo session"
 msgstr "Tattoo-Sitzung buchen"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.flash_tattoos
-msgid "Book your Flash Tattoo session"
-msgstr "Flash-Tattoo-Sitzung buchen"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2930
-msgid "Book your session"
-msgstr "Sitzung buchen"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.header_call_to_action
+msgid "Book your tattoo"
+msgstr "Tattoo-Termin buchen"
 
 #. module: tattoo_shop
 #: model:mail.template,name:tattoo_shop.mail_template_booking_mail
@@ -506,45 +1045,16 @@ msgid "Booking Email"
 msgstr "Buchungsmail"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid ""
-"Brainstorm your art with us before booking your appointment.&amp;nbsp;<br/>"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid "Browse open slots and reserve your appointment easily.<br/><br/>"
 msgstr ""
-"Besprechen Sie Ihre künstlerischen Vorstellungen mit uns, bevor Sie einen "
-"Termin vereinbaren.<br/>"
+"Durchsuchen Sie freie Zeitfenster und reservieren Sie ganz einfach Ihren "
+"Termin.<br/><br/>"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Bringing the Art of Body Modification to You"
-msgstr "Wir bringen die Kunst der Körpertransformation zu Ihnen"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid ""
-"Celebrate with Our Best-Selling Tattoo Designs, perfect for every occasion."
-msgstr ""
-"Genießen Sie unsere meistgestochenen Tattoo-Motive, die sich für jeden "
-"Anlass eignen."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Chief Executive Officer"
-msgstr "Geschäftsführer"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Chief Marketing Officer"
-msgstr "Leiter der Marketingabteilung"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Chief Operations Officer"
-msgstr "Leiter der Betriebsabteilung"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Chief Tattoo Artist"
-msgstr "Chef-Tätowierer"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid "Built to Last"
+msgstr "Langlebigkeit steht an 1. Stelle"
 
 #. module: tattoo_shop
 #: model:sign.template,redirect_url_text:tattoo_shop.sign_template_2
@@ -571,7 +1081,9 @@ msgid "Consent Form"
 msgstr "Einverständniserklärung"
 
 #. module: tattoo_shop
-#: model:website.page,name:tattoo_shop.website_page_7
+#: model:website.page,name:tattoo_shop.page_contactus
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.header_call_to_action
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
 msgid "Contact Us"
 msgstr "Kontakt"
 
@@ -600,11 +1112,6 @@ msgid "Creating quotations and confirming them"
 msgstr "Erstellung und Bestätigung von Angeboten"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2945
-msgid "Custom Tattoo?&amp;nbsp;"
-msgstr "Individuelles Tattoo?&amp;nbsp;"
-
-#. module: tattoo_shop
 #: model:sign.item.role,name:tattoo_shop.sign_item_role_customer
 msgid "Customer"
 msgstr "Kunde"
@@ -622,32 +1129,6 @@ msgid ""
 msgstr ""
 "Der Kunde möchte einen Kostenvoranschlag? Erstellen Sie ein Angebot aus "
 "jeder Verkaufschance in wenigen Klicks."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Dedicated artists driving our success"
-msgstr "Engagierte Tätowierer, die unseren Erfolg vorantreiben"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid ""
-"Delicate floral tattoos with intricate details, bringing a touch of nature "
-"to your body art."
-msgstr ""
-"Zarte Blumen-Tattoos mit filigranen Details verleihen Ihrer Körperkunst "
-"einen Hauch von Natur."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Discover Our Most Loved Tattoos and Piercings"
-msgstr "Entdecken Sie unsere besten Tattoos und Piercings"
-
-#. module: tattoo_shop
-#: model:website.menu,name:tattoo_shop.website_menu_6
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2945
-msgid "Discuss your project"
-msgstr "Projekt besprechen"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -669,33 +1150,47 @@ msgid "Ear Piercing"
 msgstr "Ohr-Piercing"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Emily Johnson"
-msgstr "Emily Johnson"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Emily Smith, Tattoo Artist"
-msgstr "Emily Smith, Tätowiererin"
-
-#. module: tattoo_shop
 #: model:hr.department,name:tattoo_shop.hr_department_2
 msgid "Employees"
 msgstr "Mitarbeiter"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
 msgid ""
-"Enhance your style with our exquisite tattoo and piercing designs. We offer "
-"a variety of options that bring your personal expression to life."
+"Every tattoo is custom-made. We create original designs rather than copying "
+"existing tattoos or another artist’s work."
 msgstr ""
-"Veredeln Sie Ihren Stil mit unseren exquisiten Tattoo- und Piercing-Designs. "
-"Wir bieten Ihnen eine Vielzahl von Optionen, mit denen Sie Ihre "
-"Persönlichkeit zum Ausdruck bringen können."
+"Jedes Tattoo ist individuell. Wir entwerfen originelle Designs, statt "
+"bestehende Tattoos oder die Arbeit anderer Künstler zu kopieren."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Every tattoo starts with a conversation. At <strong>Black Needle</strong>, "
+"we take the time to understand your idea, refine the details, and create a "
+"design that feels truly yours. From the first sketch to the final line, our "
+"process is built around creativity, precision, and making sure you feel "
+"confident every step of the way."
+msgstr ""
+"Jedes Tattoo beginnt mit einem Gespräch. Bei <strong>Black Needle</strong> "
+"nehmen wir uns die Zeit, Ihre Idee zu verstehen, die Details zu verfeinern "
+"und ein Design zu entwerfen, das sich wirklich wie Ihr eigenes anfühlt. Von "
+"der ersten Skizze bis zur letzten Linie basiert unser Prozess auf "
+"Kreativität, Präzision und der Gewissheit, dass Sie sich bei jedem Schritt "
+"sicher fühlen."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Everyone is welcome at Black Needle. We’re committed to creating a "
+"respectful, inclusive, and judgement-free environment."
+msgstr ""
+"Bei Black Needle ist jeder willkommen. Wir setzen uns für ein respektvolles, "
+"integratives und vorurteilsfreies Umfeld ein."
 
 #. module: tattoo_shop
 #: model:crm.tag,name:tattoo_shop.crm_tag_5
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "Explorative work"
 msgstr "Ausbildung"
 
@@ -706,15 +1201,10 @@ msgstr ""
 "Entdecken Sie weitere Marketingkanäle, die von Odoo genutzt werden können."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid ""
-"Explore our handcrafted tattoo designs, each meticulously created to convey "
-"beauty, meaning, and a touch of artistry."
-msgstr ""
-"Entdecken Sie unsere handgefertigten Tattoo-Designs, die alle mit größter "
-"Sorgfalt erstellt wurden, um Schönheit, Bedeutung und einen Hauch von "
-"Kunstfertigkeit zu vermitteln."
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Facebook"
+msgstr "Facebook"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -724,16 +1214,20 @@ msgstr ""
 "sie unterzeichnen soll."
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Fine Line &amp;amp; Botanical"
+msgstr "Fine Line &amp;amp; Blumen"
+
+#. module: tattoo_shop
 #: model:appointment.type,name:tattoo_shop.appointment_type_1
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
 msgid "Flash Tattoo"
 msgstr "Flash-Tattoo"
 
 #. module: tattoo_shop
-#: model:website.menu,name:tattoo_shop.website_menu_10
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.flash_tattoos
-msgid "Flash Tattoos"
-msgstr "Flash-Tattoos"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "Follow us"
+msgstr "Folgen Sie uns"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -741,29 +1235,8 @@ msgid "Following-up internally or externally through CRM activities"
 msgstr "Interne und externe Verfolgung für CRM-Aktivitäten"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid ""
-"Founder and chief visionary, Tony is the driving force behind the company. "
-"He loves to keep his hands full by participating in the development of "
-"tattoo and piercing designs, marketing, and customer experience strategies."
-msgstr ""
-"Als Gründer und Chefvisionär ist Tony die treibende Kraft hinter dem "
-"Unternehmen. Er liebt es, alle Hände voll zu tun zu haben, indem er sich an "
-"der Gestaltung von Tattoo- und Piercing-Designs, der Marketing- und "
-"Kundenerfahrungsstrategien beteiligt."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid ""
-"From our skilled artists to your skin, discover how we create stunning "
-"tattoos and piercings that bring you joy."
-msgstr ""
-"Entdecken Sie, wie wir mit unseren erfahrenen Künstlern atemberaubende "
-"Tattoos und Piercings kreieren, die Ihnen Freude bereiten."
-
-#. module: tattoo_shop
 #: model:crm.tag,name:tattoo_shop.crm_tag_4
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "General question"
 msgstr "Allgemeine Frage"
 
@@ -776,26 +1249,34 @@ msgstr ""
 "Ihre Kundentermine."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2945
-msgid "Get in touch with us to discuss your project.&amp;nbsp;"
-msgstr ""
-"Setzen Sie sich mit uns in Verbindung, um Ihr Projekt zu besprechen!"
-"&amp;nbsp;"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Get inked"
-msgstr "Tätowieren lassen"
-
-#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid "Goods and services can be created and sold on the fly"
 msgstr ""
 "Waren und Dienstleistungen können spontan erstellt und verkauft werden."
 
 #. module: tattoo_shop
-#: model:website.menu,name:tattoo_shop.website_menu_5
-#: model:website.page,name:tattoo_shop.website_page_4
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Great tattoos deserve great aftercare. We’ll guide you through everything "
+"you need to know to keep your tattoo clean, healthy, and looking its best "
+"while it heals."
+msgstr ""
+"Großartige Tattoos verdienen eine großartige Pflege. Wir führen Sie durch "
+"alles, was Sie wissen müssen, damit Ihr Tattoo während der Heilung sauber "
+"bleibt und bestmöglich heilt."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Have an idea in mind or simply want to talk it through?&amp;nbsp;<br/>Get in "
+"touch with Black Needle and let’s turn it into something worth keeping."
+msgstr ""
+"Haben Sie eine Idee im Kopf oder möchten Sie einfach darüber "
+"sprechen?&amp;nbsp;<br/>Nehmen Sie Kontakt mit Black Needle auf und lassen "
+"Sie uns daraus etwas machen, was bleibt."
+
+#. module: tattoo_shop
+#: model:website.page,name:tattoo_shop.page_home
 msgid "Home"
 msgstr "Home"
 
@@ -809,9 +1290,10 @@ msgstr ""
 "die Demodaten herunter."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Ink with Passion"
-msgstr "Tinte mit Leidenschaft"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Instagram"
+msgstr "Instagram"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -823,36 +1305,27 @@ msgstr ""
 "Sitzungen erfordern."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
 msgid "Iris Joe"
 msgstr "Iris Joe"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Iris Joe, Client Relations"
-msgstr "Iris Joe, Kundenbeziehungen"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Iris ensures that each client has a fantastic experience."
-msgstr "Iris sorgt dafür, dass jeder Kunde ein fantastisches Erlebnis hat."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Jake oversees the artistic direction of the studio."
-msgstr "Jake ist für die künstlerische Leitung des Studios verantwortlich."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
 msgid ""
-"John, with his years of experience in the industry, ensures that our "
-"services are of the highest quality. He is dedicated to providing "
-"exceptional customer service and taking our business to new heights."
+"It all starts with your idea. Tell us what you have in mind, share your "
+"references, and let’s talk about the style, placement, size, and details. "
+"We’ll work together to shape your vision into a tattoo that feels uniquely "
+"yours."
 msgstr ""
-"John verfügt über langjährige Erfahrung in der Branche und stellt sicher, "
-"dass unsere Dienstleistungen von höchster Qualität sind. Er ist bestrebt, "
-"einen außergewöhnlichen Kundenservice zu bieten und unser Unternehmen zu "
-"neuen Höhen zu führen."
+"Alles beginnt mit Ihrer Idee. Erzählen Sie uns, was Sie im Sinn haben, "
+"teilen Sie Ihre Vorlagen mit uns und lassen Sie uns über Stil, Platzierung, "
+"Größe und Details sprechen. Wir arbeiten gemeinsam daran, Ihre Vision in ein "
+"Tattoo zu verwandeln, das ganz persönlich zu Ihnen passt."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Japanese"
+msgstr "Japanisch"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -884,9 +1357,9 @@ msgid "Large Body Tattoo"
 msgstr "Großes Körper-Tattoo"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Learn more about our services"
-msgstr "Mehr Informationen zu unseren Dienstleistungen"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "Let's get in touch"
+msgstr "Kontakt aufnehmen"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -905,46 +1378,26 @@ msgid "Managing new walk-ins, appointments, and customers"
 msgstr "Verwaltung neuer Laufkundschaft, Terminen und Kunden"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Meet our talented artists"
-msgstr "Lernen Sie unsere talentierten Künstler kennen"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Meet the Artists"
-msgstr "Lernen Sie unsere Künstler kennen"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Mich Stark, Studio Manager"
-msgstr "Mich Stark, Studio-Leiter"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Mich ensures that every session is a memorable experience."
-msgstr ""
-"Mich sorgt dafür, dass jede Sitzung zu einem unvergesslichen Erlebnis wird."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid ""
-"Mich loves taking on challenges. With his multi-year experience as a tattoo "
-"artist and piercer, Mich has helped the company to get where it is today. "
-"Mich is among the best in the industry."
-msgstr ""
-"Mich liebt Herausforderungen. Mit seiner langjährigen Erfahrung als "
-"Tätowierer und Piercer hat Mich dazu beigetragen, das Unternehmen dahin zu "
-"bringen, wo es heute steht. Mich gehört zu den Besten der Branche."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid "My Company"
-msgstr "Mein Unternehmen"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Mich Stark"
+msgstr "Mich Stark"
 
 #. module: tattoo_shop
 #: model:product.template,name:tattoo_shop.product_product_9_product_template
 msgid "Needles"
 msgstr "Nadeln"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Neo-Traditional"
+msgstr "Neo-Traditional"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid "Nothing ordinary belongs on your skin."
+msgstr "Nichts Gewöhnliches gehört auf Ihre Haut."
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -976,6 +1429,17 @@ msgstr ""
 "besprechen."
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Once your design and details are settled, we’ll find a date that works for "
+"you. Your session is booked, your artist is ready, and your idea is one step "
+"closer to becoming reality."
+msgstr ""
+"Sobald Ihr Design und die Details feststehen, finden wir einen Termin, der "
+"Ihnen passt. Ihre Sitzung ist gebucht, Ihr Künstler ist bereit und Ihre Idee "
+"ist der Realität einen Schritt näher gekommen."
+
+#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid "One place to manage all your legal documents"
 msgstr "Ein Ort, an dem Sie alle Ihre rechtlichen Dokumente verwalten können"
@@ -986,31 +1450,50 @@ msgid "Ongoing"
 msgstr "Laufend"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid "Original Work"
+msgstr "Originielle Arbeit"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "Other"
 msgstr "Andere"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Our Artistry"
-msgstr "Unsere Kunstfertigkeit"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Our artists latest <span class=\"o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">work</span>"
+msgstr ""
+"Die neuesten <span class=\"o_text_highlight o_text_highlight_strikethrough\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">Arbeiten</span> unserer Künstler"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "Our Commitment"
-msgstr "Unsere Hingabe"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Our artists work closely with each client to develop original, custom "
+"designs inspired by your ideas, your references, and your vision. We don’t "
+"copy another artist’s work or reproduce someone else’s tattoo. Instead, we "
+"take inspiration and transform it into something uniquely yours."
+msgstr ""
+"Unsere Künstler arbeiten eng mit jedem Kunden zusammen, um originelle, "
+"individuelle Designs zu entwickeln, die von Ihren Ideen, Referenzen und "
+"Ihrer Vision inspiriert sind. Wir kopieren keine Arbeiten anderer Künstler "
+"und reproduzieren keine Tätowierungen anderer Personen. Stattdessen lassen "
+"wir uns inspirieren und verwandeln sie in etwas, das Ihnen einzigartig "
+"gehört."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Partners and references"
-msgstr "Partner und Referenzen"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Pete Bluestork"
+msgstr "Pete Bluestork"
 
 #. module: tattoo_shop
 #: model:appointment.type,name:tattoo_shop.appointment_type_2
 #: model:crm.tag,name:tattoo_shop.crm_tag_3
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "Piercing"
 msgstr "Piercing"
 
@@ -1021,7 +1504,6 @@ msgstr "Piercing-Dienst"
 
 #. module: tattoo_shop
 #: model:product.template,name:tattoo_shop.product_product_12_product_template
-#: model:website.menu,name:tattoo_shop.website_menu_11
 msgid "Piercings"
 msgstr "Piercings"
 
@@ -1031,21 +1513,9 @@ msgid "Plan Next Session"
 msgstr "Nächste Sitzung planen"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Plan a session to make your art a reality when timelines are aligned."
-msgstr ""
-"Planen Sie eine Sitzung, um Ihre Kunst zu verwirklichen, wenn die Zeitpläne "
-"aufeinander abgestimmt sind."
-
-#. module: tattoo_shop
 #: model:crm.stage,name:tattoo_shop.crm_stage_5
 msgid "Planned"
 msgstr "Geplant"
-
-#. module: tattoo_shop
-#: model:website.page,name:tattoo_shop.website_page_8
-msgid "Portfolio"
-msgstr ""
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1080,6 +1550,17 @@ msgstr ""
 "den gesamten Prozess."
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"Ready to get <span class=\"o_text_highlight o_text_highlight_strikethrough\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">inked</span> ?"
+msgstr ""
+"Bereit, sich <span class=\"o_text_highlight o_text_highlight_strikethrough\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">tätowieren</span> zu lassen?"
+
+#. module: tattoo_shop
 #: model_terms:appointment.type,message_intro:tattoo_shop.appointment_type_2
 msgid ""
 "Ready to get pierced? Secure your spot with a quick and easy booking! "
@@ -1090,6 +1571,16 @@ msgstr ""
 "schnellen und einfachen Buchung! Ganz gleich, ob es Ihr erstes Piercing ist "
 "oder Sie Ihre Sammlung erweitern möchten, unsere erfahrenen Piercer sorgen "
 "für ein sicheres, sauberes und angenehmes Erlebnis."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Realism"
+msgstr "Realismus"
+
+#. module: tattoo_shop
+#: model:website.page,name:tattoo_shop.page_residents
+msgid "Residents"
+msgstr "Künstler"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1109,16 +1600,6 @@ msgid "Schedule and Post your content to multiple channel in a single click"
 msgstr ""
 "Planen und veröffentlichen Sie Ihre Inhalte mit einem einzigen Klick auf "
 "mehreren Kanälen."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2944
-msgid "Search..."
-msgstr "Suchen ..."
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.flash_tattoos
-msgid "See something you like?"
-msgstr "Haben Sie etwas Passendes gefunden?"
 
 #. module: tattoo_shop
 #: model:ir.actions.server,name:tattoo_shop.send_booking_email_server_action
@@ -1164,6 +1645,12 @@ msgid "Small Tattoo"
 msgstr "Kleines Tattoo"
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Social Media"
+msgstr "Social Media"
+
+#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid "Social marketing 💕"
 msgstr "Social Marketing 💕"
@@ -1179,13 +1666,14 @@ msgstr ""
 "direkt über die Social-Marketing-App."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid ""
-"Some tattoos&amp;nbsp;require more attention to help your skin heal. We "
-"provide aftercare services as well.&amp;nbsp;"
-msgstr ""
-"Einige Tattoos erfordern mehr Aufmerksamkeit, damit Ihre Haut besser heilen "
-"kann. Wir bieten auch Nachsorge-Services an.&amp;nbsp;"
+#: model:ir.actions.server,name:tattoo_shop.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Optionale Abhängigkeit"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Sophia Langston"
+msgstr "Sophia Langston"
 
 #. module: tattoo_shop
 #: model:base.automation,name:tattoo_shop.base_automation_1
@@ -1198,13 +1686,13 @@ msgid "Stage is set to \"Send Tattoo Aftercare Sheet\""
 msgstr "Phase ist auf „Infoblatt zur Tattoo-Nachsorge versenden“ eingestellt"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "Submit"
 msgstr "Einreichen"
 
 #. module: tattoo_shop
 #: model:crm.tag,name:tattoo_shop.crm_tag_1
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid "Tattoo"
 msgstr "Tattoo"
 
@@ -1219,16 +1707,16 @@ msgid "Tattoo Aftercare Instructions"
 msgstr "Anweisungen zur Tattoo-Nachsorge"
 
 #. module: tattoo_shop
-#: model:crm.tag,name:tattoo_shop.crm_tag_2
-#: model:product.template,name:tattoo_shop.product_product_7_product_template
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
-msgid "Tattoo removal"
-msgstr "Tattoo-Entfernung"
+#: model:ir.module.module,shortdesc:base.module_tattoo_shop
+msgid "Tattoo Shop"
+msgstr "Tattoostudio"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Tattoos and Piercings"
-msgstr "Tattoos und Piercings"
+#: model:crm.tag,name:tattoo_shop.crm_tag_2
+#: model:product.template,name:tattoo_shop.product_product_7_product_template
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
+msgid "Tattoo removal"
+msgstr "Tattoo-Entfernung"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1242,18 +1730,21 @@ msgid "The CRM app is your central hub for:"
 msgstr "Die CRM-App ist Ihre Zentrale für:"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid "The Inked Concept"
-msgstr "Das Konzept der Tinte"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"The day has arrived. Our artists combine precision, creativity, and "
+"attention to detail to bring your design to life. Take your time, get "
+"comfortable, and enjoy the process."
+msgstr ""
+"Der Tag ist gekommen. Unsere Künstler verbinden Präzision, Kreativität und "
+"Liebe zum Detail, um Ihr Design zum Leben zu erwecken. Nehmen Sie sich Zeit, "
+"machen Sie es sich bequem und genießen Sie den Prozess."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
-msgid ""
-"To do so, we collaborate with skilled artists who are passionate about their "
-"craft and create with precision."
-msgstr ""
-"Zu diesem Zweck arbeiten wir mit erfahrenen Künstlern zusammen, die ihr "
-"Handwerk mit Leidenschaft ausüben und mit höchster Präzision arbeiten."
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "TikTok"
+msgstr "TikTok"
 
 #. module: tattoo_shop
 #: model:product.template,name:tattoo_shop.product_product_5_product_template
@@ -1261,26 +1752,10 @@ msgid "Tongue piercing"
 msgstr "Zungenpiercing"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.about_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
 msgid "Tony Fred"
 msgstr "Tony Fred"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Tony Fred, Lead Tattoo Artist"
-msgstr "Tony Fred, Haupttätowierer"
-
-#. module: tattoo_shop
-#: model:website.menu,name:tattoo_shop.website_menu_4
-msgid "Top Menu for Website 1"
-msgstr "Oberes Menü für Website 1"
-
-#. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.homepage
-msgid "Use this section to boost your tattoo shop's credibility."
-msgstr ""
-"Verwenden Sie diesen Abschnitt, um die Glaubwürdigkeit Ihres Tattoo-Studios "
-"zu erhöhen."
 
 #. module: tattoo_shop
 #: model:sign.item.role,name:tattoo_shop.sign_item_role_user
@@ -1288,13 +1763,27 @@ msgid "User"
 msgstr "Benutzer"
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.contact_us
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_contactus
 msgid ""
-"Want to discuss a Tattoo project that's closer to you?&amp;nbsp;<br/>Send us "
-"a message and we'll get back to you.&amp;nbsp;"
+"Want to discuss a Tattoo project that's closer to you? Send us a message and "
+"we'll get back to you.<br/><br/>"
 msgstr ""
-"Möchten Sie ein individuelles Tattoo-Projekt besprechen?<br/>Senden Sie uns "
-"eine Nachricht und wir melden uns bei Ihnen.&amp;nbsp;"
+"Möchten Sie ein Tattoo-Projekt in der Nähe Ihres Wohnortes besprechen? "
+"Senden Sie uns eine Nachricht und wir werden uns bei Ihnen melden.<br/><br/>"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_residents
+msgid "Watercolor"
+msgstr "Aquarell"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"We design with longevity in mind, creating tattoos that are made to age well "
+"and remain something you’re proud to wear."
+msgstr ""
+"Wir entwerfen mit Blick auf Langlebigkeit und kreieren Tattoos, die gut "
+"altern und etwas bleiben, das Sie mit Stolz tragen."
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1314,9 +1803,28 @@ msgstr ""
 "und Ihre Buchungen."
 
 #. module: tattoo_shop
-#: model_terms:ir.ui.view,arch_db:tattoo_shop.ir_ui_view_2944
-msgid "What are you looking for?&amp;nbsp;"
-msgstr "Wonach suchen Sie?&amp;nbsp;"
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"We’re passionate about creating tattoos that feel personal, timeless, and "
+"made to belong to you. Whether it’s your first tattoo or the latest addition "
+"to your collection, we put the same care into every line, every detail, and "
+"every session."
+msgstr ""
+"Wir lieben es, Tattoos zu kreieren, die sich persönlich, zeitlos und wie für "
+"Sie gemacht anfühlen. Egal, ob es Ihr erstes Tattoo ist oder die neueste "
+"Ergänzung Ihrer Sammlung: Wir stecken dieselbe Sorgfalt in jede Linie, jedes "
+"Detail und jede Sitzung."
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_about_us
+msgid ""
+"What We <span class=\"o_text_highlight o_text_highlight_strikethrough\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">Stand For</span>"
+msgstr ""
+"Wofür wir <span class=\"o_text_highlight o_text_highlight_strikethrough\" "
+"style=\"--text-highlight-color: var(--o-color-2); --text-highlight-width: "
+"2px;\">stehen</span>"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1342,6 +1850,16 @@ msgstr ""
 "Sie können dies weiterhin tun, indem Sie Ihr Paket in Apps aktualisieren."
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Your Dynamic Snippet will be displayed here... This message is displayed "
+"because you did not provide enough options to retrieve its content.<br/>"
+msgstr ""
+"Ihr dynamisches Snippet wird hier angezeigt … Diese Meldung wird angezeigt, "
+"weil Sie nicht genügend Optionen zum Abrufen des Inhalts angegeben "
+"haben.<br/>"
+
+#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid ""
 "Your Odoo Tattoo Shop package includes essential apps to streamline your "
@@ -1351,9 +1869,31 @@ msgstr ""
 "Rationalisierung Ihrer Vorgänge:"
 
 #. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.view_page_home
+msgid ""
+"Your story is <span class=\"o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">unique</span>.<br/>Your <span "
+"class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--text-"
+"highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">tattoo</"
+"span> should be too."
+msgstr ""
+"Ihre Geschichte ist <span class=\"o_text_highlight "
+"o_text_highlight_strikethrough\" style=\"--text-highlight-color: var(--o-"
+"color-2); --text-highlight-width: 2px;\">einzigartig</span>.<br/>Ihr <span "
+"class=\"o_text_highlight o_text_highlight_strikethrough\" style=\"--text-"
+"highlight-color: var(--o-color-2); --text-highlight-width: 2px;\">Tattoo</"
+"span> sollte es ebenfalls sein."
+
+#. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
 msgid "Your website is great for:"
 msgstr "Ihr Website ist perfekt für:"
+
+#. module: tattoo_shop
+#: model_terms:ir.ui.view,arch_db:tattoo_shop.template_footer_minimalist
+msgid "example"
+msgstr "Beispiel"
 
 #. module: tattoo_shop
 #: model_terms:ir.ui.view,arch_db:tattoo_shop.welcome_article_body
@@ -1410,3 +1950,379 @@ msgstr ""
 "machen alles.<br>🔹 <strong>Reibungslos &amp; einfach</strong> – Wählen Sie "
 "Ihr Piercing, vereinbaren Sie einen Termin und kommen Sie vorbei – wir "
 "kümmern uns um den Rest."
+
+#~ msgid "&amp;nbsp;"
+#~ msgstr "&amp;nbsp;"
+
+#~ msgid "<br/> Get tattoos that reflect your dedication to self-expression."
+#~ msgstr ""
+#~ "<br/> Lassen Sie sich Tattoos stechen, die Ihre Hingabe zur "
+#~ "Selbstdarstellung widerspiegeln."
+
+#~ msgid ""
+#~ "<div data-oe-version=\"1.0\">\n"
+#~ "            Hi <t t-out=\"object.contact_name or ''\"/>,\n"
+#~ "            <br/><br/>\n"
+#~ "            Don't hesitate to book an appointment with us if you're "
+#~ "interested in booking our services.\n"
+#~ "            <br/><br/>\n"
+#~ "            Here's the link:\n"
+#~ "            <br/>\n"
+#~ "            <a t-att-href=\"'/appointment/' + "
+#~ "str(env.ref('tattoo_shop.appointment_type_1').id)\">Book Now</a>\n"
+#~ "            <br/><br/>\n"
+#~ "            Have a nice day!\n"
+#~ "            <br/><br/>\n"
+#~ "            <t t-out=\"object.user_id.signature\"/></div>\n"
+#~ "        "
+#~ msgstr ""
+#~ "<div data-oe-version=\"1.0\">\n"
+#~ "            Guten Tag <t t-out=\"object.contact_name or ''\"/>,\n"
+#~ "            <br/><br/>\n"
+#~ "            Zögern Sie nicht, einen Termin mit uns zu vereinbaren, wenn "
+#~ "Sie an unserem Angebot interessiert sind.\n"
+#~ "            <br/><br/>\n"
+#~ "            Hier ist der Link:\n"
+#~ "            <br/>\n"
+#~ "            <a t-att-href=\"'/appointment/' + "
+#~ "str(env.ref('tattoo_shop.appointment_type_1').id)\">Jetzt buchen</a>\n"
+#~ "            <br/><br/>\n"
+#~ "            Wir wünschen Ihnen einen schönen Tag!\n"
+#~ "            <br/><br/>\n"
+#~ "            <t t-out=\"object.user_id.signature\"/></div>\n"
+#~ "        "
+
+#~ msgid ""
+#~ "<div data-oe-version=\"1.0\">\n"
+#~ "            Hi <t t-out=\"object.contact_name or ''\"/>,\n"
+#~ "            <br/><br/>\n"
+#~ "            We hope you had a nice experience at our Tattoo shop.\n"
+#~ "            <br/>\n"
+#~ "            In attachment, you'll find a tattoo aftercare sheet for some "
+#~ "tips and tricks.\n"
+#~ "            <br/><br/>\n"
+#~ "            Have a nice day,\n"
+#~ "            <br/><br/>\n"
+#~ "            <t t-out=\"object.activity_user_id.signature\"/>\n"
+#~ "            </div>\n"
+#~ "        "
+#~ msgstr ""
+#~ "<div data-oe-version=\"1.0\">\n"
+#~ "            Guten Tag <t t-out=\"object.contact_name or ''\"/>,\n"
+#~ "            <br/><br/>\n"
+#~ "            Wir hoffen, Sie hatten einen angenehmen Besuch in unserem "
+#~ "Tattoo-Studio.\n"
+#~ "            <br/>\n"
+#~ "            Im Anhang finden Sie ein Merkblatt zur Nachbehandlung von "
+#~ "Tätowierungen mit einigen Tipps und Tricks.\n"
+#~ "            <br/><br/>\n"
+#~ "            Wir wünschen Ihnen einen schönen Tag!\n"
+#~ "            <br/><br/>\n"
+#~ "            <t t-out=\"object.activity_user_id.signature\"/>\n"
+#~ "            </div>\n"
+#~ "        "
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>info@yourcompany.example.com"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/"
+#~ ">info@ihrunternehmen.beispiel.com"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">About yourself / More "
+#~ "details about your request</span>\n"
+#~ "                                  <span "
+#~ "class=\"s_website_form_mark\">           *</span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Informationen zu Ihnen oder "
+#~ "Ihrer Anfrage</span>\n"
+#~ "                                  <span "
+#~ "class=\"s_website_form_mark\">           *</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">What are you looking for?</"
+#~ "span>\n"
+#~ "                                  <span "
+#~ "class=\"s_website_form_mark\">           *</span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Wonach suchen Sie?</span>\n"
+#~ "                                  <span "
+#~ "class=\"s_website_form_mark\">           *</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Ihre E-Mail-Adresse</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Ihr Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid "About us"
+#~ msgstr "Über uns"
+
+#~ msgid "Aftercare"
+#~ msgstr "Nachsorge"
+
+#~ msgid "Alex Morgan"
+#~ msgstr "Alex Morgan"
+
+#~ msgid ""
+#~ "Aline is one of the iconic people in life who can say they love what they "
+#~ "do. She mentors 100+ in-house tattoo artists and piercers and looks after "
+#~ "the community of thousands of artists."
+#~ msgstr ""
+#~ "Aline gehört zu den wenigen Menschen im Leben, die sagen können, dass sie "
+#~ "lieben, was sie tun. Sie ist Mentorin von über 100 internen Tattoo-"
+#~ "Künstlern und betreut eine Community von Tausenden von Künstlern."
+
+#~ msgid "Aline is the artist behind our unique tattoo and piercing creations."
+#~ msgstr ""
+#~ "Aline ist die Künstlerin hinter unseren einzigartigen Tattoos und "
+#~ "Piercings."
+
+#~ msgid "Art the way you want it"
+#~ msgstr "Kunst, wie Sie sie sich vorstellen"
+
+#~ msgid "Book your Flash Tattoo session"
+#~ msgstr "Flash-Tattoo-Sitzung buchen"
+
+#~ msgid "Book your session"
+#~ msgstr "Sitzung buchen"
+
+#~ msgid ""
+#~ "Brainstorm your art with us before booking your appointment.&amp;nbsp;<br/"
+#~ ">"
+#~ msgstr ""
+#~ "Besprechen Sie Ihre künstlerischen Vorstellungen mit uns, bevor Sie einen "
+#~ "Termin vereinbaren.<br/>"
+
+#~ msgid "Bringing the Art of Body Modification to You"
+#~ msgstr "Wir bringen die Kunst der Körpertransformation zu Ihnen"
+
+#~ msgid ""
+#~ "Celebrate with Our Best-Selling Tattoo Designs, perfect for every "
+#~ "occasion."
+#~ msgstr ""
+#~ "Genießen Sie unsere meistgestochenen Tattoo-Motive, die sich für jeden "
+#~ "Anlass eignen."
+
+#~ msgid "Chief Executive Officer"
+#~ msgstr "Geschäftsführer"
+
+#~ msgid "Chief Marketing Officer"
+#~ msgstr "Leiter der Marketingabteilung"
+
+#~ msgid "Chief Operations Officer"
+#~ msgstr "Leiter der Betriebsabteilung"
+
+#~ msgid "Chief Tattoo Artist"
+#~ msgstr "Chef-Tätowierer"
+
+#~ msgid "Custom Tattoo?&amp;nbsp;"
+#~ msgstr "Individuelles Tattoo?&amp;nbsp;"
+
+#~ msgid "Dedicated artists driving our success"
+#~ msgstr "Engagierte Tätowierer, die unseren Erfolg vorantreiben"
+
+#~ msgid ""
+#~ "Delicate floral tattoos with intricate details, bringing a touch of "
+#~ "nature to your body art."
+#~ msgstr ""
+#~ "Zarte Blumen-Tattoos mit filigranen Details verleihen Ihrer Körperkunst "
+#~ "einen Hauch von Natur."
+
+#~ msgid "Discover Our Most Loved Tattoos and Piercings"
+#~ msgstr "Entdecken Sie unsere besten Tattoos und Piercings"
+
+#~ msgid "Discuss your project"
+#~ msgstr "Projekt besprechen"
+
+#~ msgid "Emily Johnson"
+#~ msgstr "Emily Johnson"
+
+#~ msgid "Emily Smith, Tattoo Artist"
+#~ msgstr "Emily Smith, Tätowiererin"
+
+#~ msgid ""
+#~ "Enhance your style with our exquisite tattoo and piercing designs. We "
+#~ "offer a variety of options that bring your personal expression to life."
+#~ msgstr ""
+#~ "Veredeln Sie Ihren Stil mit unseren exquisiten Tattoo- und Piercing-"
+#~ "Designs. Wir bieten Ihnen eine Vielzahl von Optionen, mit denen Sie Ihre "
+#~ "Persönlichkeit zum Ausdruck bringen können."
+
+#~ msgid ""
+#~ "Explore our handcrafted tattoo designs, each meticulously created to "
+#~ "convey beauty, meaning, and a touch of artistry."
+#~ msgstr ""
+#~ "Entdecken Sie unsere handgefertigten Tattoo-Designs, die alle mit größter "
+#~ "Sorgfalt erstellt wurden, um Schönheit, Bedeutung und einen Hauch von "
+#~ "Kunstfertigkeit zu vermitteln."
+
+#~ msgid "Flash Tattoos"
+#~ msgstr "Flash-Tattoos"
+
+#~ msgid ""
+#~ "Founder and chief visionary, Tony is the driving force behind the "
+#~ "company. He loves to keep his hands full by participating in the "
+#~ "development of tattoo and piercing designs, marketing, and customer "
+#~ "experience strategies."
+#~ msgstr ""
+#~ "Als Gründer und Chefvisionär ist Tony die treibende Kraft hinter dem "
+#~ "Unternehmen. Er liebt es, alle Hände voll zu tun zu haben, indem er sich "
+#~ "an der Gestaltung von Tattoo- und Piercing-Designs, der Marketing- und "
+#~ "Kundenerfahrungsstrategien beteiligt."
+
+#~ msgid ""
+#~ "From our skilled artists to your skin, discover how we create stunning "
+#~ "tattoos and piercings that bring you joy."
+#~ msgstr ""
+#~ "Entdecken Sie, wie wir mit unseren erfahrenen Künstlern atemberaubende "
+#~ "Tattoos und Piercings kreieren, die Ihnen Freude bereiten."
+
+#~ msgid "Get in touch with us to discuss your project.&amp;nbsp;"
+#~ msgstr ""
+#~ "Setzen Sie sich mit uns in Verbindung, um Ihr Projekt zu besprechen!"
+#~ "&amp;nbsp;"
+
+#~ msgid "Get inked"
+#~ msgstr "Tätowieren lassen"
+
+#~ msgid "Ink with Passion"
+#~ msgstr "Tinte mit Leidenschaft"
+
+#~ msgid "Iris Joe, Client Relations"
+#~ msgstr "Iris Joe, Kundenbeziehungen"
+
+#~ msgid "Iris ensures that each client has a fantastic experience."
+#~ msgstr "Iris sorgt dafür, dass jeder Kunde ein fantastisches Erlebnis hat."
+
+#~ msgid "Jake oversees the artistic direction of the studio."
+#~ msgstr "Jake ist für die künstlerische Leitung des Studios verantwortlich."
+
+#~ msgid ""
+#~ "John, with his years of experience in the industry, ensures that our "
+#~ "services are of the highest quality. He is dedicated to providing "
+#~ "exceptional customer service and taking our business to new heights."
+#~ msgstr ""
+#~ "John verfügt über langjährige Erfahrung in der Branche und stellt sicher, "
+#~ "dass unsere Dienstleistungen von höchster Qualität sind. Er ist bestrebt, "
+#~ "einen außergewöhnlichen Kundenservice zu bieten und unser Unternehmen zu "
+#~ "neuen Höhen zu führen."
+
+#~ msgid "Learn more about our services"
+#~ msgstr "Mehr Informationen zu unseren Dienstleistungen"
+
+#~ msgid "Meet our talented artists"
+#~ msgstr "Lernen Sie unsere talentierten Künstler kennen"
+
+#~ msgid "Meet the Artists"
+#~ msgstr "Lernen Sie unsere Künstler kennen"
+
+#~ msgid "Mich Stark, Studio Manager"
+#~ msgstr "Mich Stark, Studio-Leiter"
+
+#~ msgid "Mich ensures that every session is a memorable experience."
+#~ msgstr ""
+#~ "Mich sorgt dafür, dass jede Sitzung zu einem unvergesslichen Erlebnis "
+#~ "wird."
+
+#~ msgid ""
+#~ "Mich loves taking on challenges. With his multi-year experience as a "
+#~ "tattoo artist and piercer, Mich has helped the company to get where it is "
+#~ "today. Mich is among the best in the industry."
+#~ msgstr ""
+#~ "Mich liebt Herausforderungen. Mit seiner langjährigen Erfahrung als "
+#~ "Tätowierer und Piercer hat Mich dazu beigetragen, das Unternehmen dahin "
+#~ "zu bringen, wo es heute steht. Mich gehört zu den Besten der Branche."
+
+#~ msgid "My Company"
+#~ msgstr "Mein Unternehmen"
+
+#~ msgid "Our Artistry"
+#~ msgstr "Unsere Kunstfertigkeit"
+
+#~ msgid "Our Commitment"
+#~ msgstr "Unsere Hingabe"
+
+#~ msgid "Partners and references"
+#~ msgstr "Partner und Referenzen"
+
+#~ msgid ""
+#~ "Plan a session to make your art a reality when timelines are aligned."
+#~ msgstr ""
+#~ "Planen Sie eine Sitzung, um Ihre Kunst zu verwirklichen, wenn die "
+#~ "Zeitpläne aufeinander abgestimmt sind."
+
+#~ msgid "Search..."
+#~ msgstr "Suchen ..."
+
+#~ msgid "See something you like?"
+#~ msgstr "Haben Sie etwas Passendes gefunden?"
+
+#~ msgid ""
+#~ "Some tattoos&amp;nbsp;require more attention to help your skin heal. We "
+#~ "provide aftercare services as well.&amp;nbsp;"
+#~ msgstr ""
+#~ "Einige Tattoos erfordern mehr Aufmerksamkeit, damit Ihre Haut besser "
+#~ "heilen kann. Wir bieten auch Nachsorge-Services an.&amp;nbsp;"
+
+#~ msgid "Tattoos and Piercings"
+#~ msgstr "Tattoos und Piercings"
+
+#~ msgid "The Inked Concept"
+#~ msgstr "Das Konzept der Tinte"
+
+#~ msgid ""
+#~ "To do so, we collaborate with skilled artists who are passionate about "
+#~ "their craft and create with precision."
+#~ msgstr ""
+#~ "Zu diesem Zweck arbeiten wir mit erfahrenen Künstlern zusammen, die ihr "
+#~ "Handwerk mit Leidenschaft ausüben und mit höchster Präzision arbeiten."
+
+#~ msgid "Tony Fred, Lead Tattoo Artist"
+#~ msgstr "Tony Fred, Haupttätowierer"
+
+#~ msgid "Top Menu for Website 1"
+#~ msgstr "Oberes Menü für Website 1"
+
+#~ msgid "Use this section to boost your tattoo shop's credibility."
+#~ msgstr ""
+#~ "Verwenden Sie diesen Abschnitt, um die Glaubwürdigkeit Ihres Tattoo-"
+#~ "Studios zu erhöhen."
+
+#~ msgid ""
+#~ "Want to discuss a Tattoo project that's closer to you?&amp;nbsp;<br/>Send "
+#~ "us a message and we'll get back to you.&amp;nbsp;"
+#~ msgstr ""
+#~ "Möchten Sie ein individuelles Tattoo-Projekt besprechen?<br/>Senden Sie "
+#~ "uns eine Nachricht und wir melden uns bei Ihnen.&amp;nbsp;"
+
+#~ msgid "What are you looking for?&amp;nbsp;"
+#~ msgstr "Wonach suchen Sie?&amp;nbsp;"

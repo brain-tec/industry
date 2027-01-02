@@ -1,6 +1,6 @@
 {
     'name': 'Accounting Firm',
-    'version': '1.11',
+    'version': '1.13',
     'category': 'Services',
     'author': 'Odoo S.A.',
     'depends': [

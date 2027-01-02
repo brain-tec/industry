@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Usage function
 usage() {
-  echo "Usage: ./industry/run_industry.sh -n <industry-name> [-i | -d] [-t] [-p] [-r | -h] [-P <port>] [-D <name>]"
+  echo "Usage: ./industry/run_industry.sh -n <industry-name> [-i | -d] [-t] [-p] [-r | -h] [-P <port>] [-D <name>] [-- <odoo-bin arguments>]"
   echo "  -n <industry-name>   Name of the industry to run (comma-separated for multiple)"
   echo "  -i                   Import this industry without demo"
   echo "  -d                   Import this industry with demo"
@@ -16,7 +16,12 @@ usage() {
   echo "                       from whatever's free between 8000-8999 -- nothing addresses it by"
   echo "                       hand, so it doesn't need to be predictable the way -P itself does."
   echo "  -D <name>            Use this exact database name instead of the default"
-  echo "                       '<odoo-version>-<modules>-<port>'"
+  echo "                       '<odoo-version>-<modules>-<port>'. An existing database is only"
+  echo "                       overwritten with -r or -h."
+  echo "  -- <odoo-bin args>   Extra odoo-bin arguments (e.g. --log-level=warn --dev=xml), passed to"
+  echo "                       the import shell and to the server/test run. Don't override what"
+  echo "                       the script already sets: -d, --addons-path, --http-port,"
+  echo "                       --gevent-port, and -i / --test-tags with -t."
   exit 1
 }
 
@@ -46,6 +51,20 @@ while getopts ":n:idtprhP:D:" opt; do
     *)  usage ;;
   esac
 done
+
+shift $((OPTIND - 1))
+
+# Verification of cli arguments
+for arg in "$@"; do
+  case "$arg" in
+    -d|--addons|--addons=*|--addons-path|--addons-path=*)
+      echo "Error: unauthorised argument '$arg'. The script uses this for its setup, you cannot overwrite it" >&2
+      exit 1
+      ;;
+  esac
+done
+
+EXTRA_ARGS=("$@")
 
 # debugpy's port is derived from the same offset as HTTP_PORT, so -P is the
 # one number to change to run a second instance concurrently (e.g. from
@@ -90,7 +109,7 @@ ADDONS_PATH="$INDUSTRY_PATH/tests,enterprise,$COMMUNITY_PATH/addons,$COMMUNITY_P
 # Runs a Python snippet inside `odoo-bin shell` against the given database,
 # $1 is the database, every arg after that
 # is one line of the snippet's own payload (whatever sits between the
-# imports and the final commit).
+# imports and the final commit). The -- arguments are passed to the shell too.
 run_odoo_shell_script() {
   local db="$1"; shift
   local tmp_py
@@ -104,7 +123,7 @@ run_odoo_shell_script() {
     echo "env.cr.commit()"
     echo "exit()"
   } > "$tmp_py"
-  $PYTHON_BIN $ODOO_BIN shell --addons-path="$ADDONS_PATH" -d "$db" < "$tmp_py"
+  $PYTHON_BIN $ODOO_BIN shell --addons-path="$ADDONS_PATH" -d "$db" "${EXTRA_ARGS[@]}" < "$tmp_py"
   rm -f "$tmp_py"
 }
 
@@ -174,9 +193,17 @@ for module in "${MODULES[@]}"; do
   TEST_MODULES+=",test_$module"
 done
 
-#try to init the db to check if it exists
-if $PYTHON_BIN $ODOO_BIN db init $DEP_DB >/dev/null 2>&1; then
-  HARD_RESET=true
+# `db init` fails on an existing database, so it doubles as an existence
+# check. It creates the database when missing, which callers then overwrite.
+# Runs without the debugpy wrapper added below, so it's never attached to.
+PROBE_PYTHON_BIN="$PYTHON_BIN"
+db_missing() {
+  $PROBE_PYTHON_BIN $ODOO_BIN db init "$1" >/dev/null 2>&1
+}
+
+DEP_MISSING=false
+if db_missing "$DEP_DB"; then
+  DEP_MISSING=true
 fi
 
 if $DEBUG; then
@@ -184,7 +211,7 @@ if $DEBUG; then
 fi
 
 # reset the dependency db
-if $HARD_RESET; then
+if $HARD_RESET || $DEP_MISSING; then
   echo "Resetting database '$DEP_DB'..."
   $PYTHON_BIN $ODOO_BIN db init $DEP_DB --force
   echo "Initializing dependencies..."
@@ -193,10 +220,14 @@ if $HARD_RESET; then
     "IndustryUtils().install_internal_dependencies('$INDUSTRY_NAME', env)"
 fi
 
-# reload db when reset
-if $RESET || $HARD_RESET; then
+# reload db when reset, or when it doesn't exist yet. A missing dependency db
+# alone doesn't count: overwriting an existing database (e.g. one given with
+# -D) just because its dependency db had to be built would lose its data.
+if $RESET || $HARD_RESET || db_missing "$DB_NAME"; then
   echo "Copying database '$DEP_DB' into '$DB_NAME'..."
   $PYTHON_BIN $ODOO_BIN db duplicate $DEP_DB $DB_NAME --force
+else
+  echo "Using existing database '$DB_NAME' (use -r to reset it from '$DEP_DB')."
 fi
 
 # install industry module 
@@ -209,8 +240,8 @@ fi
 
 if $TEST; then
   echo "Running tests..."
-  $PYTHON_BIN $ODOO_BIN --addons-path="$ADDONS_PATH" -i $TEST_MODULES -d $DB_NAME --test-tags $TEST_TAGS --http-port=$HTTP_PORT --gevent-port=$GEVENT_PORT
+  $PYTHON_BIN $ODOO_BIN --addons-path="$ADDONS_PATH" -i $TEST_MODULES -d $DB_NAME --test-tags $TEST_TAGS --http-port=$HTTP_PORT --gevent-port=$GEVENT_PORT "${EXTRA_ARGS[@]}"
 else
   echo "Starting Odoo server..."
-  $PYTHON_BIN $ODOO_BIN --addons-path="$ADDONS_PATH" -d $DB_NAME --http-port=$HTTP_PORT --gevent-port=$GEVENT_PORT
+  $PYTHON_BIN $ODOO_BIN --addons-path="$ADDONS_PATH" -d $DB_NAME --http-port=$HTTP_PORT --gevent-port=$GEVENT_PORT "${EXTRA_ARGS[@]}"
 fi

@@ -9,17 +9,58 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
-"PO-Revision-Date: 2026-04-18 12:36+0000\n"
+"POT-Creation-Date: 2026-12-18 17:51+0000\n"
+"PO-Revision-Date: 2026-12-17 09:35+0000\n"
 "Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
-"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-s19-2/"
+"Language-Team: Japanese <https://translate.odoo.com/projects/odoo-s20-1/"
 "bakery/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"1. <strong>Create a purchase order:</strong>\n"
+"                    Select the materials you need for your breads and "
+"pastries."
+msgstr ""
+"1.<strong>購買オーダを作成する：</strong>\n"
+"                    パンやペストリーに必要な材料を選択してください。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "1. Configure Products and Their Display"
+msgstr "1. プロダクトとその表示を設定"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"2. <strong>Choose the best vendor:</strong>\n"
+"                    Pick the vendor offering the best deal for the requested "
+"materials."
+msgstr ""
+"2.<strong>最適な仕入先を選定:</strong>\n"
+"                    要求された材料に対して最も有利な条件を提示している仕入先"
+"を選びます。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "2. Review General E-commerce Policies"
+msgstr "2. 一般的なEコマースポリシーの確認"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "3. Set Up Payment and Delivery"
+msgstr "3. 支払いと配送を設定"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "<b>Use the</b>"
+msgstr "<b>以下を使用：</b>"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
@@ -34,13 +75,40 @@ msgstr ""
 "けし、一口ごとに温かさと幸せをあなたの食卓へ運びます<br/><br/>"
 
 #. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3576
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
-"                                        Return to shipping"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\" aria-label=\"Banner Info\">🚀</i>"
 msgstr ""
-"<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
-"                                        配送に戻る"
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\" aria-label=\"Banner Info\">🚀</i>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">🚀</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Info\">🚀</i>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\" aria-label=\"Banner Success\">✅</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\" aria-label=\"Banner Success\">✅</i>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\" aria-label=\"Banner Success\">🚀</i>"
+msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
+"label=\"Banner Success\" aria-label=\"Banner Success\">🚀</i>"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -53,9 +121,13 @@ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
 msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">💡</i>"
 
 #. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
-msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+#: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3576
+msgid ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"chevron_left\"/>\n"
+"                                        Return to shipping"
+msgstr ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"chevron_left\"/>\n"
+"                                        配送に戻る"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3576
@@ -123,81 +195,301 @@ msgstr "<span style=\"font-size: 36px;\"><strong>ベーカリー</strong></span>
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"<strong>Accept flexible payments</strong>: Provide multiple payment options "
-"(cash, card, mobile)."
-msgstr ""
-"<strong>様々な支払方法に対応</strong>:複数の支払方法(現金、カード、モバイル)"
-"を提供できます。"
+msgid "<span style=\"font-weight: normal;\">🎓 Sales</span>"
+msgstr "<span style=\"font-weight: normal;\">🎓 販売</span>"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Bulk orders for events</strong>: Allow customers to place large "
-"orders for events like company breakfasts, ensuring they can select from a "
-"variety of breads, pastries, and baked goods with flexible delivery or "
-"pickup options."
+"<strong>Accounting:</strong>\n"
+"                    Automatically log payments, close sessions, and generate "
+"tax reports."
 msgstr ""
-"<strong>イベント向けの大量注文</strong>: 顧客が会社の朝食会などのイベント用"
-"に、大量注文を簡単に行えるようにします。パン、ペストリー、焼き菓子など豊富な"
-"種類から選択でき、柔軟な配達や店頭受け取りオプションを利用できます。"
+"<strong>会計:</strong>\n"
+"                    支払いを自動で記録し、セッションを終了し、税レポートを作"
+"成します。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Choose the best vendor</strong>: Pick the vendor offering the best "
-"deal for the requested materials."
+"<strong>Automatic Delivery:</strong>\n"
+"                    Once the quote is accepted, it's possible to deliver the "
+"products just as it does for a regular e-commerce order."
 msgstr ""
-"<strong> 最も良い仕入先を選ぶ</strong>: 見積依頼をした材料について、最も良い"
-"条件を提示している仕入先を選びましょう。"
+"<strong>自動配送:</strong>\n"
+"                    見積が承認されると、通常のEC注文と同様に、プロダクトの配"
+"送を行えます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Create a purchase order</strong>: Select the materials you need for "
-"your breads and pastries."
+"<strong>Crucial Review:</strong>\n"
+"                    You must review all e-commerce settings to ensure they "
+"align with your\n"
+"                    internal business policies (e.g., when invoices are "
+"generated, whether a\n"
+"                    mandatory customer check-in is required for ordering, "
+"etc.)."
 msgstr ""
-"<strong>購買オーダを作成</strong>: パンやペストリーを作るのに必要な材料をお選"
-"び下さい。"
+"<strong>重要な確認事項：</strong>\n"
+"                    すべてのEC設定を見直し、社内の運用方針\n"
+"                    に合っていることを確認してください(例：請求書を作成するタ"
+"イミング、\n"
+"                    注文時に顧客登録が必須かどうかなど)。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Employee scheduling:</strong> Use the <strong>Planning App</strong> "
-"to create and manage employee schedules, ensuring you have the right staff "
-"at the right times for busy days and specific orders."
+"<strong>Define B2B Pricing:</strong>\n"
+"                    Create and assign a dedicated pricelist to each B2B "
+"contact. Ensure this pricelist\n"
+"                    is active on your website so the customer sees their "
+"agreed-upon prices upon login."
 msgstr ""
-"<strong>従業員のスケジュール管理:</strong><strong>計画アプリ</strong> を使用"
-"して従業員のスケジュールを作成・管理し、忙しい日や特定のオーダに対応できるよ"
-"う、適切なスタッフを適切なタイミングで配置します。"
+"<strong>B2B価格を定義:</strong>\n"
+"                    各B2B連絡先ごとに専用の価格表を作成して割り当てます。ま"
+"た、その価格表がウェブサイト上で有効になっていることを確認し、\n"
+"                    顧客がログインした際に合意済みの価格が表示されるようにし"
+"ます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Pre-order system</strong>: Enable customers to place orders in "
-"advance, ensuring product availability and timely preparation, especially "
-"during busy times like Sunday mornings or holidays."
+"<strong>Delivery Methods:</strong>\n"
+"                    Go to <strong>Website &gt; Configuration &gt; Delivery "
+"Methods</strong>\n"
+"                    to define all available options and their costs."
 msgstr ""
-"<strong>予約注文システム</strong>: 顧客が事前に注文できるようにし、特に日曜の"
-"朝や祝日などの混雑時でも商品の確保とスムーズな準備を行うことができます。"
+"<strong>配送方法：</strong>\n"
+"                   <strong> ウェブサイトへ移動し、&gt; 設定&gt; 配送方法</"
+"strong>\n"
+"                    で、利用可能なすべてのオプションとその費用を確認します。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Restaurant mode</strong>: Manage tables, orders, and payments with "
-"the Point of Sale system if you offer an \"eat-in\" option."
+"<strong>E-commerce Category:</strong> For easier product retrieval by "
+"customers on your online store."
 msgstr ""
-"<strong>レストランモード</strong>: \"イートイン\" オプションを提供している場"
-"合は、POSシステムでテーブル、オーダ、支払を管理できます。"
+"<strong>Eコマースカテゴリ：</strong> オンラインストアで顧客がプロダクトをより"
+"簡単に検索できます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"<strong>Take orders in Point of Sale</strong>: Process in-store bread, loaf "
-"and pastries orders quickly using the Point of Sale system."
+"<strong>Employee Scheduling:</strong>\n"
+"                    Use the <strong>Planning App</strong> to create and "
+"manage employee schedules,\n"
+"                    ensuring you have the right staff at the right times for "
+"busy days and specific orders."
 msgstr ""
-"<strong>POSシステムでオーダを処理</strong>: POSシステムを使用して、店頭での"
-"ケーキ、食パンやペストリーの注文を迅速に処理できます。"
+"<strong>従業員のシフト管理：</strong>\n"
+"                   <strong>計画アプリ</strong> を使用して、従業員のシフトを作"
+"成・管理し、\n"
+"                    繁忙日や特定のオーダに対して、適切な時間に適切なスタッフ"
+"を確保できるようにします。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>External Providers:</strong>\n"
+"                            Check if a predefined Odoo connection exists if "
+"you work with\n"
+"                            specific shipping carriers."
+msgstr ""
+"<strong>外部プロバイダー：</strong>\n"
+"                            特定の配送業者と提携している場合は、\n"
+"                            あらかじめ用意されたOdooの連携機能があるか確認し"
+"てください。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>In-Store Pickup (Click &amp; Collect):</strong>\n"
+"                            If you wish to offer this, you must\n"
+"                            <strong>activate the setting</strong> within "
+"the\n"
+"                            <strong>Website Settings</strong> first."
+msgstr ""
+"<strong>I店頭受取 (クリック &amp; コレクト):</strong>\n"
+"                            このサービスを提供する場合は、あらかじめ\n"
+"                            <strong>設定を有効化</strong>\n"
+"                            <strong>(ウェブサイト管理設定から)</strong>しま"
+"す。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Layout Settings:</strong>\n"
+"                    Adjust the visual presentation and layout of products "
+"using the\n"
+"                    <strong>website editor</strong>."
+msgstr ""
+"<strong>レイアウト設定：</strong>\n"
+"                   <strong> ウェブサイトエディタ</strong> を使用して、\n"
+"                    プロダクトのビジュアル表示やレイアウトを調整してくださ"
+"い。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Loyalty Programs:</strong>\n"
+"                            Implement <strong>loyalty cards</strong> as a "
+"core strategy to <strong>activate customer retention\n"
+"                            </strong> and increase customer lifetime value."
+msgstr ""
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Note:</strong> Increased capability leads to higher complexity and "
+"more maintenance."
+msgstr ""
+"<strong>注:</strong>高機能化するほど複雑になり、維持・管理の手間も増えます。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Our Advice:</strong> Stick with your current streamlined "
+"configuration until\n"
+"                        you're fully comfortable. When you're ready to "
+"upgrade, try the inventory module on a duplicated database first to ensure "
+"it fits\n"
+"                        your workflow. 😉"
+msgstr ""
+"<strong>アドバイス:</strong> 操作に十分慣れるまでは、現在のシンプルで効率的な"
+"設定のまま運用することを\n"
+"                        おすすめします。アップグレードの準備ができたら、まず"
+"は複製したデータベースで在庫モジュールを試してみて、\n"
+"                        業務フローに合うか確認しましょう。 😉"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Payment Providers &amp; Methods:</strong>\n"
+"                    Go to <strong>Website &gt; Configuration &gt; Payment "
+"Providers</strong>\n"
+"                    and install all the payment methods and providers you "
+"plan to offer\n"
+"                    (e.g., credit card processors, PayPal, etc.)."
+msgstr ""
+"<strong>決済プロバイダー&amp; 決済方法:</strong>\n"
+"                   <strong> ウェブサイト&gt; 設定&gt; 決済プロバイダー</"
+"strong>へ移動し\n"
+"                    提供を予定しているすべての決済方法およびプロバイダーをイ"
+"ンストールしてください\n"
+"                    (例：クレジットカード決済業者、PayPalなど)。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Payroll:</strong>\n"
+"                    Use this feature to handle <strong>employee salaries and "
+"manage holiday\n"
+"                    requests.</strong>"
+msgstr ""
+"<strong>給与計算：</strong>\n"
+"                    この機能を使用して、<strong>従業員の給与処理や休暇\n"
+"                    申請の管理を行います。</strong>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Point of Sale Category:</strong> For organizing transactions within "
+"your shop system."
+msgstr ""
+"<strong>POSカテゴリ:</strong> 店舗システム内での取引を整理・分類します。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Pricelist Segmentation:</strong>\n"
+"                            Define multiple pricing structures for the same "
+"product, supporting different\n"
+"                            business models (e.g., B2B vs. B2C) and enabling "
+"<strong>client-specific pricing\n"
+"                            contracts.</strong>"
+msgstr ""
+"<strong>価格表のセグメント化:</strong>\n"
+"                            同一プロダクトに対して複数の価格体系を定義するこ"
+"とで、\n"
+"                            異なるビジネスモデル (例： B2BとB2C) に対応、"
+"<strong>顧客別の価格契約\n"
+"                            を設定できます。</strong>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "<strong>Product Category:</strong> For internal tracking and reporting."
+msgstr ""
+"<strong>プロダクトカテゴリ：</strong>内部追跡およびレポーティングに活用しま"
+"す。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Product-Level Settings:</strong>\n"
+"                    Define core product settings directly on the "
+"<strong>product form</strong>."
+msgstr ""
+"<strong>プロダクトレベル設定：</strong>\n"
+"                   <strong>プロダクトフォーム</strong> で、主要なプロダクト設"
+"定を直接定義します。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Promotional Agility:</strong>\n"
+"                            Use <strong>discounts and promotions</strong> to "
+"quickly adjust pricing for sales events or to give\n"
+"                            targeted, <strong>manual reductions</strong> at "
+"the point of sale."
+msgstr ""
+"<strong>柔軟な販促対応:</strong>\n"
+"                            <strong>割引やプロモーション機能</strong>により、"
+"セール時の迅速な価格変更や、\n"
+"                            会計時の<strong>手動による個別値引き</strong>が可"
+"能になります。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Publishing:</strong>\n"
+"                    Each product can be <strong>published independently</"
+"strong> on your online store."
+msgstr ""
+"<strong>公開：</strong>\n"
+"                    ウェブサイトで各プロダクトを<strong>個別に公開</strong>し"
+"て販売できます。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Quote and Confirm:</strong>\n"
+"                    If a specific demand requires pricing, generate a "
+"quotation directly from the\n"
+"                    <strong>Sales</strong> app. The client can then confirm "
+"and sign it online."
+msgstr ""
+"<strong>見積書の作成と確定：</strong>\n"
+"                    特定の依頼で価格設定が必要な場合は、\n"
+"                   <strong> 販売</strong> アプリから直接見積もりを作成しま"
+"す。顧客はオンラインでその見積もりを確定し、署名することができます。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"<strong>Restaurant Mode:</strong>\n"
+"                    Manage tables, orders, and payments with the Point of "
+"Sale system if you offer an \"eat-in\" option."
+msgstr ""
+"<strong>レストランモード:</strong>\n"
+"                    \"イートイン\" オプションを提供している場合は、POSシステ"
+"ムでテーブル、オーダ、支払を管理できます。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "<strong>Want to do more?</strong>"
+msgstr "<strong>もっと活用してみませんか?</strong>"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -216,24 +508,21 @@ msgid "About us"
 msgstr "会社概要"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_product_36_product_template
-msgid "Almond Croissant"
-msgstr "アーモンドクロワッサン"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Accept multiple payment options: cash, card, and mobile payments."
+msgstr ""
+"多様なお支払い方法に対応：現金、クレジットカード、モバイル決済がご利用いただ"
+"けます。"
 
 #. module: bakery
-#: model:product.template,description_sale:bakery.product_sourdough_loaf_product_template
-msgid "Artisan sourdough bread with a crisp crust and soft interior."
-msgstr "表面カリっと、中はふわふわ職人技のサワードウブレッド。"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Accurately <strong>update the inventoried quantity. </strong>"
+msgstr "正確に<strong>棚卸数量を更新します。</strong>"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_product_38_product_template
-msgid "Bagel"
-msgstr "ベーグル"
-
-#. module: bakery
-#: model:product.template,name:bakery.product_product_33_product_template
-msgid "Baguette"
-msgstr "バゲット"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Activities"
+msgstr "活動"
 
 #. module: bakery
 #: model:hr.department,name:bakery.hr_department_3
@@ -241,9 +530,15 @@ msgid "Baker"
 msgstr "パン職人"
 
 #. module: bakery
+#: model:ir.module.module,shortdesc:base.module_bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
 msgid "Bakery"
 msgstr "ベーカリー"
+
+#. module: bakery
+#: model:pos.config,name:bakery.pos_config
+msgid "Bakery Shop"
+msgstr ""
 
 #. module: bakery
 #: model:product.template,name:bakery.product_product_56_product_template
@@ -256,11 +551,6 @@ msgid "Basics"
 msgstr "基本"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_product_39_product_template
-msgid "Bretzel"
-msgstr "プレッツエル"
-
-#. module: bakery
 #: model:product.template,name:bakery.product_product_41_product_template
 msgid "Butter"
 msgstr "バター"
@@ -269,20 +559,21 @@ msgstr "バター"
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
 "By uploading this module's demo data, your database has been filled with a "
-"few contacts."
+"few contacts.<br/>\n"
+"                You should be able to execute the following flows to have an "
+"overview of various processes you can quickly execute with this package "
+"using Odoo.<br/>\n"
+"                Of course, this is just an overview of the features included "
+"in this package. Feel free to add new apps, delete or modify demo data, and "
+"test everything around!<br/>"
 msgstr ""
 "このモジュールのデモデータをアップロードすることで、データベースにいくつかの"
-"連絡先が追加されました。"
-
-#. module: bakery
-#: model:product.template,name:bakery.product_product_40_product_template
-msgid "Canelé "
-msgstr "カヌレ "
-
-#. module: bakery
-#: model:product.template,name:bakery.product_cinnamon_roll_product_template
-msgid "Cinnamon Roll"
-msgstr "シナモンロール"
+"連絡先が登録されました。<br/>\n"
+"                以下のフローを実行することで、Odooを使用してこのパッケージで"
+"迅速に実行できるさまざまなプロセスの概要を把握できます。<br/>\n"
+"                もちろん、これはこのパッケージに含まれる機能の概要に過ぎませ"
+"ん。新しいアプリを追加したり、デモデータを削除・変更したり、あらゆる機能をご"
+"自由にお試しください!<br/>"
 
 #. module: bakery
 #: model:crm.tag,name:bakery.crm_tag_1
@@ -309,33 +600,55 @@ msgstr "お問い合わせ"
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3576
 msgid ""
 "Continue checkout\n"
-"                                        <i class=\"fa fa-angle-right ms-2 fw-"
-"light\"/>"
+"                                        <i class=\"oi ms-2 fw-light\" data-"
+"icon=\"chevron_right\"/>"
 msgstr ""
-"チェックアウトを続ける\n"
-"                                        <i class=\"fa fa-angle-right ms-2 fw-"
-"light\"/>"
-
-#. module: bakery
-#: model:product.template,name:bakery.product_product_37_product_template
-msgid "Cookie"
-msgstr "クッキー"
+"お支払い手続きへ進む\n"
+"                                        <i class=\"oi ms-2 fw-light\" data-"
+"icon=\"chevron_right\"/>"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
 "Craft your perfect breads, loaves, and pastries with ease, on our "
-"<strong>Manufacturing app</strong>, by creating manufacturing orders based "
-"on customer demand and linking the necessary ingredients to each product."
+"<strong>Manufacturing app</strong>\n"
+"                    , by creating manufacturing orders based on customer "
+"demand and linking the necessary\n"
+"                    ingredients to each product."
 msgstr ""
-"<strong>製造アプリ</strong>で理想のパン、食パン、ペストリーを簡単に作成！ お"
-"客様の需要に基づいた製造オーダを作成し、各プロダクトに必要な原材料を紐付ける"
-"ことで、スムーズな生産管理を実現します。"
+"<strong>製造管理アプリ</strong>を使えば、パン、食パン、ペストリーなどの製造管"
+"理を簡単に行えます。\n"
+"                    顧客の需要に基づいて製造オーダを作成し、各プロダクトに必"
+"要な原材料を\n"
+"                    紐付けることができます。"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_product_34_product_template
-msgid "Croissant"
-msgstr "クロワッサン"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Create and Categorize Products"
+msgstr "プロダクトの作成とカテゴリ"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"Decide whether to allow sales of <strong>out-of-stock products. </strong>"
+msgstr ""
+"<strong>在庫切れプロダクト</strong>の販売を許可するかどうかを決定してくださ"
+"い。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"Define <strong>product variants</strong> for an improved e-commerce customer "
+"journey.\n"
+"                    <strong>Important:</strong> Only assign a single value "
+"per attribute to prevent the\n"
+"                    system from creating separate stock entities."
+msgstr ""
+"ECサイトでのカスタマーエクスペリエンス向上のために、<strong>プロダクトバリア"
+"ント</strong>(商品のバリエーション)を定義します。\n"
+"                    <strong>重要:</strong> システムが別の在庫データを作成する"
+"のを防ぐため、属性ごとに割り当てる値は\n"
+"                    必ず1つだけにしてください。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
@@ -344,30 +657,8 @@ msgstr "焼きたてのおいしさをどうぞ!"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Do you want to go further?"
-msgstr "進みますか？"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"Easily handle your <strong>accounting</strong> with the integrated "
-"<em>Accounting App</em>."
-msgstr "<strong>会計処理</strong>を簡単に。統合型 <em>会計アプリ</em>"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"Ensure your customers can enjoy freshly baked croissants—even on busy sunny "
-"Sunday mornings when stock is quickly running low!🌞"
-msgstr ""
-"在庫が少なくなってもスムーズに対応できるよう、万全の準備を。忙しい日曜の朝で"
-"も、焼きたてのクロワッサンをお客様に届けましょう!🌞"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Expand sales online and offer convenience for customers."
-msgstr ""
-"オンライン販売を拡大し、より便利なお買い物体験をお客様に提供しましょう。"
+msgid "Do You Want to Go Further?"
+msgstr "さらに進みますか?"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3576
@@ -385,25 +676,20 @@ msgid "Facebook"
 msgstr "Facebook"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_product_53_product_template
-msgid "Flour"
-msgstr "小麦粉"
-
-#. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
 msgid "Follow us"
 msgstr "フォローする"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Generate printed or digital receipts for customers."
+msgstr "顧客用に、印刷またはデジタルのレシートを発行できます。"
 
 #. module: bakery
 #. odoo-javascript
 #: code:addons/bakery/static/src/js/my_tour.js:0
 msgid "Get on track and explore our recommendations for your Odoo usage here!"
 msgstr "Odoo活用のヒントやおすすめ設定を、ここからチェックしてみましょう!"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Grow your business with e-commerce"
-msgstr "eコマースでビジネスを成長させましょう。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3528
@@ -416,12 +702,6 @@ msgid "Head Baker"
 msgstr "製パン責任者"
 
 #. module: bakery
-#: model:product.template,description_sale:bakery.product_multigrain_bread_product_template
-msgid "Hearty multigrain loaf with seeds and grains for extra nutrition."
-msgstr ""
-"栄養価の高い種と穀物を使った、ボリュームたっぷりのマルチグレイン・ローフ。"
-
-#. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
 msgid "Home"
 msgstr "ホーム"
@@ -430,6 +710,11 @@ msgstr "ホーム"
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
 msgid "Industry"
 msgstr "インダストリー"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Key Product Settings"
+msgstr "主要なプロダクト設定"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
@@ -443,27 +728,43 @@ msgstr "LinkedIn"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Maintain stock of fresh ingredients."
-msgstr "新鮮な食材の在庫を維持します。"
+msgid ""
+"Maintain stock of fresh ingredients.<br/>\n"
+"                From the Purchase app:"
+msgstr ""
+"食材の期限切れを防ぐ在庫管理。<br/>\n"
+"                購買アプリから:"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Manage orders and payments"
-msgstr "オーダや支払いを管理"
+msgid "Manage your products 📦"
+msgstr "プロダクト管理 📦"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Manage your website 🌐"
+msgstr "ウェブサイト管理🌐"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"Manage your <strong>team</strong> efficiently and integrate them into all "
-"processes with the <em>Employees App</em>."
+"Navigate to <strong>Website Settings</strong> to configure global e-commerce "
+"policies."
 msgstr ""
-"<strong>チーム</strong>を効率的に管理し、すべてのプロセスに統合しましょう。 "
-"<em>従業員アプリ</em>を活用すれば簡単です。"
+"<strong>ウェブサイト管理設定</strong> に移動して、ECサイト全体のポリシーを設"
+"定します。"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_multigrain_bread_product_template
-msgid "Multigrain Bread"
-msgstr "マルチグレインブレッド"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"Odoo enables complete control over your <strong>product catalog <strong>and</"
+"strong> basic stock management,</strong>\n"
+"                ensuring your inventory data is always accurate."
+msgstr ""
+"Odooを使用することで、<strong>プロダクトカタログ<strong>と</strong>基本の在庫"
+"管理</strong>\n"
+"                を完全かつ的確にコントロールでき、在庫データの正確性を常に維"
+"持できます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -476,33 +777,25 @@ msgstr ""
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Odoo offers endless customization possibilities for your bakery:"
-msgstr "Odooは、ベーカリー業務に無限のカスタマイズの可能性を提供します。"
+msgid ""
+"Odoo’s <strong>Point of Sale (POS)</strong> system ensures fast and smooth "
+"transactions in your bakery."
+msgstr ""
+"Odooの<strong>POS</strong> により、ベーカリーでの会計処理をスピーディーかつス"
+"ムーズに行えます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"Of course, this is just an overview of the features included in this "
-"package. Feel free to add new apps, delete/modify demo data, and test "
-"everything around!"
+"Once your core operations are running smoothly, consider expanding your "
+"toolset:"
 msgstr ""
-"これはパッケージに含まれる機能の概要にすぎません。新しいアプリを追加したり、"
-"デモデータを削除/変更したり、自由にテストしてみましょう!"
+"基幹業務が順調に稼働するようになったら、ツールの拡充を検討してみましょう:"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
 msgid "Our Story"
 msgstr "当社の歴史"
-
-#. module: bakery
-#: model:product.template,name:bakery.product_product_35_product_template
-msgid "Pain au Chocolat"
-msgstr "パン・オ・ショコラ"
-
-#. module: bakery
-#: model:product.template,name:bakery.product_product_32_product_template
-msgid "Pasteis de Nata"
-msgstr "パステル・デ・ナタ"
 
 #. module: bakery
 #: model:hr.department,name:bakery.hr_department_2
@@ -516,8 +809,8 @@ msgstr "プロダクト"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Purchase raw materials"
-msgstr "生鮮材料の購買"
+msgid "Purchase raw materials 🛒"
+msgstr "生鮮材料の購買 🛒"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3528
@@ -526,6 +819,11 @@ msgid ""
 "can!&amp;nbsp;<br/>"
 msgstr ""
 "お気軽にお問い合わせ下さい。できるだけ早くご連絡いたします。&amp;nbsp;<br/>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "SEO documentation"
+msgstr "SEOドキュメンテーション"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -539,8 +837,18 @@ msgstr "全て表示"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
-msgid "See all <i class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "全て見る <i class=\"fa fa-long-arrow-right ms-2\"/>"
+msgid "See all <i class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+msgstr "すべて表示<i class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Selling Online 💻"
+msgstr "オンライン販売 💻"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Selling in the Store 🛍️"
+msgstr "店頭販売 🛍️"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
@@ -561,23 +869,34 @@ msgstr ""
 "るコミュニティの拠点へと成長しました。"
 
 #. module: bakery
-#: model:product.template,description_sale:bakery.product_cinnamon_roll_product_template
-msgid ""
-"Soft dough with a buttery cinnamon filling, topped with cream cheese icing."
-msgstr ""
-"柔らかな生地にバター風味のシナモンフィリング、クリームチーズアイシングをトッ"
-"ピング。"
+#: model:ir.actions.server,name:bakery.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "ソフト依存関係"
 
 #. module: bakery
-#: model:product.template,name:bakery.product_sourdough_loaf_product_template
-msgid "Sourdough Bread"
-msgstr "サワードウ・ブレッド"
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Special Sales Workflow 🤝"
+msgstr "特別販売ワークフロー 🤝"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Standard Price"
+msgstr "標準原価"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"Streamline in-store order processing and offer flexible payment options."
-msgstr "店舗でのオーダ処理を合理化し、柔軟な支払オプションを提供します。"
+"Start by creating your <strong>products</strong> within the "
+"<strong>Products</strong> tab, filling in all\n"
+"                necessary details. The system uses three distinct categories "
+"to provide maximum\n"
+"                flexibility across your business:"
+msgstr ""
+"まずは<strong>プロダクト</strong>を<strong>プロダクト</strong>タブより作成"
+"し、\n"
+"                必要な詳細情報を入力して登録します。本システムでは、ビジネス"
+"に合わせてフレキシブルに運用できるよう、3つのカテゴリ\n"
+"                を提供しています:"
 
 #. module: bakery
 #: model:hr.job,name:bakery.hr_job_2
@@ -596,56 +915,25 @@ msgstr "砂糖"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"The <strong><font class=\"text-o-color-1\">Point of Sale App</font></strong> "
-"manages in-store orders and payments."
-msgstr ""
-"<strong><font class=\"text-o-color-1\">POSアプリ</font></strong> は店内での"
-"オーダと支払を管理します。"
+msgid "Table of Contents"
+msgstr "目次"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"The <strong><font class=\"text-o-color-1\">Purchase App</font></strong> "
-"manages raw material orders and vendors."
+"The current setup keeps things simple by using basic product counts to track "
+"stock.\n"
+"                        If you need more power, the <strong>Inventory app</"
+"strong> introduces advanced features\n"
+"                        like barcode scanning, location tracking, and serial "
+"number management."
 msgstr ""
-"<strong><font class=\"text-o-color-1\">購買アプリ</font></strong>は生鮮材料"
-"オーダと仕入先を管理します。"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"The <strong><font class=\"text-o-color-1\">Website &amp; E-commerce App</"
-"font></strong> enables online sales and offer Pick up at Store options."
-msgstr ""
-"<strong><font class=\"text-o-color-1\">ウェブサイト &amp; eコマースアプリ</"
-"font></strong>で顧客はオンラインで購入し、店頭で受取ることができます。"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"The package features the <strong>Point of Sale (POS)</strong> app for "
-"seamless in-store sales and the <strong>Sales</strong> app for managing "
-"orders. For bakeries looking to expand online, the <strong>Website</strong> "
-"and <strong>E-commerce</strong> apps allow you to showcase products and "
-"offer <strong>Pick up at Store</strong> options."
-msgstr ""
-"このパッケージには、シームレスな店舗販売を実現する<strong>POS</strong>アプリ"
-"と、オーダ管理用の<strong>販売</strong>アプリが含まれています。オンラインでの"
-"事業拡大を目指す製パン店は、<strong>ウェブサイト</strong>と<strong>eコマース"
-"</strong>アプリにより、プロダクトの展示や<strong>店頭受取り</strong>オプショ"
-"ンを活用しましょう。"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"The<strong> <font class=\"text-o-color-1\">Sales App</font></strong> "
-"streamlines customer orders and quotations, such as managing company events "
-"or coffee shop orders."
-msgstr ""
-"<strong><font class=\"text-o-color-1\">販売アプリ</font></strong>は、顧客から"
-"のオーダや見積を効率化します。例えば、会社イベントやコーヒーショップでのオー"
-"ダ管理を行うことができます。"
+"現在の設定では、基本的な製品数で在庫を追跡するシンプルな構成となっていま"
+"す。\n"
+"                        さらに高度な管理を行いたい場合は、<strong>在庫アプリ"
+"</strong>を導入することで、\n"
+"                        バーコードスキャン、ロケーション追跡、シリアル番号管"
+"理などの機能をご利用いただけます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -657,50 +945,47 @@ msgstr ""
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"This set up is ideal for bakeries specializing in bread, pastries, cakes, "
-"and custom orders, such as corporate breakfasts. It suits businesses serving "
-"walk-in customers, managing larger orders for cafes and restaurants, or "
-"delivering to multiple points of sale."
+"These tools allow you to manage your sales strategy and customer "
+"interactions effectively:"
 msgstr ""
-"このセットアップは、パン、ペストリー、ケーキ、企業向け朝食などの特別オーダを"
-"専門とする製パン店に最適です。 また、来店顧客へのサービス、カフェやレストラン"
-"向けの大量オーダの管理、または複数の販売拠点への配送を行う企業にも適していま"
-"す。"
+"これらのツールにより、販売戦略および顧客とのやり取りを効率的に管理できます:"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "Three Quick Things to Note:"
+msgstr "すぐにメモすべき3つのポイント："
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
 "Track stock in real-time, manage multiple storage locations, automate "
-"restocking, and monitor expiration dates to ensure ingredient freshness and "
-"avoid shortages, with our<strong> Inventory app</strong>."
+"restocking,\n"
+"                    and monitor expiration dates to ensure ingredient "
+"freshness and avoid shortages,\n"
+"                    with our <strong>Inventory app.</strong>"
 msgstr ""
-"<strong>在庫アプリ</strong>を使用すれば、在庫をリアルタイムで追跡できます。複"
-"数の保管ロケーションを管理し、再入荷を自動化し、使用期限を監視して、食材の新"
-"鮮さを管理し、品切れを防ぐことができます。"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Use Case"
-msgstr "ユースケース"
-
-#. module: bakery
-#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid ""
-"Use the <strong>Quality App</strong> to perform product checks upon receipt "
-"to ensure they meet your standards."
-msgstr ""
-"<strong>品質アプリ</strong>を使用して、入荷時にプロダクトチェックを行い、品質"
-"基準を満たしていることを確認しましょう。"
+"<strong>在庫アプリ</strong>を使えば、在庫のリアルタイム追跡、複数ロケーション"
+"の管理、\n"
+"                    自動補充、賞味・消費期限のモニタリングが行え、\n"
+"                    食材の期限切れを防ぎながら在庫不足を回避できます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"Use the Reporting in the Sales app to analyze trends such as higher order "
-"volumes on sunny days, weekends, or holidays, helping you plan better for "
-"peak times."
+"Use the <strong>Website &gt; Configuration</strong> menu to enable all your\n"
+"                transaction options."
 msgstr ""
-"販売アプリのレポート機能を使用して、晴れた日、週末、祝日にオーダ件数が増加す"
-"るなどの傾向を分析し、ピーク時のより良い計画立案に役立てることができます。"
+"<strong>ウェブサイト &gt; 設定</strong>メニューからすべての\n"
+"                取引・決済オプションを有効にしてください。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"Use these settings to tailor the experience for your B2B clients or specific "
+"orders:"
+msgstr ""
+"B2B顧客や特定のオーダに合わせて体験をカスタマイズするには、以下の管理設定を使"
+"用してください："
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
@@ -724,13 +1009,38 @@ msgstr ""
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
-msgid "Welcome to the <strong>Odoo Bakery Package!</strong>"
-msgstr "<strong>Odooベーカリーパッケージ</strong>へようこそ!"
+msgid ""
+"Welcome to the <strong>Odoo Bakery Package!</strong><br/>\n"
+"                The package features the <strong>Point of Sale (POS)</"
+"strong> app for seamless in-store sales and the\n"
+"                <strong>Sales</strong> app for managing orders. For bakeries "
+"looking to expand online, the\n"
+"                <strong>Website</strong> and <strong>E-commerce</strong> "
+"apps allow you to showcase products and offer\n"
+"                <strong>Pick up at Store</strong> options.<br/>\n"
+"                Ensure your customers can enjoy freshly baked croissants—"
+"even on busy sunny Sunday mornings when stock is quickly running low! 🌞"
+msgstr ""
+"<strong>Odooベーカリーパッケージへようこそ!</strong><br/>\n"
+"                本パッケージには、店舗でのスムーズな会計を実現する"
+"<strong>POS</strong> アプリとオーダ管理を行う\n"
+"                <strong>販売</strong>アプリが含まれています。さらにオンライン"
+"への事業拡大を目指すベーカリー向けに、\n"
+"                商品を魅力的に掲載できる<strong>ウェブサイト</strong> と "
+"<strong>eコマース</strong>アプリも備えています。\n"
+"                <strong>店頭受取</strong>オプションも利用可能です。<br/>\n"
+"                混雑する晴れた日曜日の朝など、在庫がすぐに減ってしまうような"
+"時間帯でも、お客様に焼きたてのクロワッサンをお届けできます! 🌞"
 
 #. module: bakery
 #: model_terms:web_tour.tour,rainbow_man_message:bakery.knowledge_tour
 msgid "Welcome! Happy exploring."
 msgstr "ようこそ！"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "What's Included?"
+msgstr "含まれるもの"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
@@ -745,20 +1055,34 @@ msgstr "X"
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"You can access every installed App in your Odoo database on your main "
-"dashboard."
+"You also have the option to require a <strong>down payment</strong> "
+"initially, with the remainder invoiced later."
 msgstr ""
-"メインダッシュボードからOdooデータベースにインストールされている全てのアプリ"
-"にアクセスできます。"
+"最初に<strong>前受金</strong>の支払いを必須にし、残額は後日請求するように設定"
+"することもできます。"
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
 msgid ""
-"You should be able to execute the following flows to have an overview of "
-"various processes you can quickly execute with this package using Odoo."
+"You can choose in the settings to <strong>invoice either before or after "
+"delivery.</strong>"
 msgstr ""
-"このパッケージをOdooで活用すると、さまざまなプロセスを簡単に実行できます。全"
-"体の流れを把握するために、以下の操作を試してみて下さい。"
+"管理設定で、<strong>納品前に請求するか納品後に請求するか</strong>を選択できま"
+"す。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"You can easily tailor your website to provide the information you want for "
+"potential leads."
+msgstr ""
+"見込み客に提供したい情報に合わせて、ウェブサイトを簡単にカスタマイズできま"
+"す。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "You have flexibility regarding when to generate invoices:"
+msgstr "請求書発行のタイミングは柔軟に設定できます："
 
 #. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.homepage
@@ -770,6 +1094,341 @@ msgstr ""
 "両方が提供されなかったため、このメッセージが表示されました。<br/>"
 
 #. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid ""
+"Your e-commerce setup involves three main areas:\n"
+"                <strong>Product Settings</strong>,\n"
+"                <strong>Website-Wide Settings</strong>, and\n"
+"                <strong>Payment &amp; Delivery Methods</strong>."
+msgstr ""
+"eコマースの設定には、主に3つの領域があります：\n"
+"               <strong> プロダクト管理設定</strong> 、\n"
+"               <strong> ウェブサイト全体の管理設定</strong> 、および\n"
+"               <strong> 支払い&amp; 配送方法</strong> です。"
+
+#. module: bakery
 #: model_terms:ir.ui.view,arch_db:bakery.ir_ui_view_3529
 msgid "info@yourcompany.example.com"
 msgstr "info@yourcompany.example.com"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "to improve your website's online visibility and search rankings."
+msgstr "オンラインでのウェブサイトの訴求と検索順位を向上させましょう。"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "🎓 Website"
+msgstr "🎓 ウェブサイト"
+
+#. module: bakery
+#: model_terms:ir.ui.view,arch_db:bakery.welcome_article_body
+msgid "📦 Delivery Methods"
+msgstr "📦 配送方法"
+
+#~ msgid "Almond Croissant"
+#~ msgstr "アーモンドクロワッサン"
+
+#~ msgid "Artisan sourdough bread with a crisp crust and soft interior."
+#~ msgstr "表面カリっと、中はふわふわ職人技のサワードウブレッド。"
+
+#~ msgid "Bagel"
+#~ msgstr "ベーグル"
+
+#~ msgid "Baguette"
+#~ msgstr "バゲット"
+
+#~ msgid "Bretzel"
+#~ msgstr "プレッツエル"
+
+#~ msgid "Canelé "
+#~ msgstr "カヌレ "
+
+#~ msgid "Cinnamon Roll"
+#~ msgstr "シナモンロール"
+
+#~ msgid "Cookie"
+#~ msgstr "クッキー"
+
+#~ msgid "Croissant"
+#~ msgstr "クロワッサン"
+
+#~ msgid "Flour"
+#~ msgstr "小麦粉"
+
+#~ msgid "Hearty multigrain loaf with seeds and grains for extra nutrition."
+#~ msgstr ""
+#~ "栄養価の高い種と穀物を使った、ボリュームたっぷりのマルチグレイン・ローフ。"
+
+#~ msgid "Multigrain Bread"
+#~ msgstr "マルチグレインブレッド"
+
+#~ msgid "Pain au Chocolat"
+#~ msgstr "パン・オ・ショコラ"
+
+#~ msgid "Pasteis de Nata"
+#~ msgstr "パステル・デ・ナタ"
+
+#~ msgid ""
+#~ "Soft dough with a buttery cinnamon filling, topped with cream cheese "
+#~ "icing."
+#~ msgstr ""
+#~ "柔らかな生地にバター風味のシナモンフィリング、クリームチーズアイシングを"
+#~ "トッピング。"
+
+#~ msgid "Sourdough Bread"
+#~ msgstr "サワードウ・ブレッド"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
+#~ "                                        Return to shipping"
+#~ msgstr ""
+#~ "<i class=\"fa fa-angle-left me-2 fw-light\"/>\n"
+#~ "                                        配送に戻る"
+
+#~ msgid "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+#~ msgstr "<i class=\"o_editor_banner_icon mb-3 fst-normal\">🚀</i>"
+
+#~ msgid ""
+#~ "<strong>Accept flexible payments</strong>: Provide multiple payment "
+#~ "options (cash, card, mobile)."
+#~ msgstr ""
+#~ "<strong>様々な支払方法に対応</strong>:複数の支払方法(現金、カード、モバイ"
+#~ "ル)を提供できます。"
+
+#~ msgid ""
+#~ "<strong>Bulk orders for events</strong>: Allow customers to place large "
+#~ "orders for events like company breakfasts, ensuring they can select from "
+#~ "a variety of breads, pastries, and baked goods with flexible delivery or "
+#~ "pickup options."
+#~ msgstr ""
+#~ "<strong>イベント向けの大量注文</strong>: 顧客が会社の朝食会などのイベント"
+#~ "用に、大量注文を簡単に行えるようにします。パン、ペストリー、焼き菓子など豊"
+#~ "富な種類から選択でき、柔軟な配達や店頭受け取りオプションを利用できます。"
+
+#~ msgid ""
+#~ "<strong>Choose the best vendor</strong>: Pick the vendor offering the "
+#~ "best deal for the requested materials."
+#~ msgstr ""
+#~ "<strong> 最も良い仕入先を選ぶ</strong>: 見積依頼をした材料について、最も良"
+#~ "い条件を提示している仕入先を選びましょう。"
+
+#~ msgid ""
+#~ "<strong>Create a purchase order</strong>: Select the materials you need "
+#~ "for your breads and pastries."
+#~ msgstr ""
+#~ "<strong>購買オーダを作成</strong>: パンやペストリーを作るのに必要な材料を"
+#~ "お選び下さい。"
+
+#~ msgid ""
+#~ "<strong>Employee scheduling:</strong> Use the <strong>Planning App</"
+#~ "strong> to create and manage employee schedules, ensuring you have the "
+#~ "right staff at the right times for busy days and specific orders."
+#~ msgstr ""
+#~ "<strong>従業員のスケジュール管理:</strong><strong>計画アプリ</strong> を使"
+#~ "用して従業員のスケジュールを作成・管理し、忙しい日や特定のオーダに対応でき"
+#~ "るよう、適切なスタッフを適切なタイミングで配置します。"
+
+#~ msgid ""
+#~ "<strong>Pre-order system</strong>: Enable customers to place orders in "
+#~ "advance, ensuring product availability and timely preparation, especially "
+#~ "during busy times like Sunday mornings or holidays."
+#~ msgstr ""
+#~ "<strong>予約注文システム</strong>: 顧客が事前に注文できるようにし、特に日"
+#~ "曜の朝や祝日などの混雑時でも商品の確保とスムーズな準備を行うことができま"
+#~ "す。"
+
+#~ msgid ""
+#~ "<strong>Restaurant mode</strong>: Manage tables, orders, and payments "
+#~ "with the Point of Sale system if you offer an \"eat-in\" option."
+#~ msgstr ""
+#~ "<strong>レストランモード</strong>: \"イートイン\" オプションを提供している"
+#~ "場合は、POSシステムでテーブル、オーダ、支払を管理できます。"
+
+#~ msgid ""
+#~ "<strong>Take orders in Point of Sale</strong>: Process in-store bread, "
+#~ "loaf and pastries orders quickly using the Point of Sale system."
+#~ msgstr ""
+#~ "<strong>POSシステムでオーダを処理</strong>: POSシステムを使用して、店頭で"
+#~ "のケーキ、食パンやペストリーの注文を迅速に処理できます。"
+
+#~ msgid ""
+#~ "By uploading this module's demo data, your database has been filled with "
+#~ "a few contacts."
+#~ msgstr ""
+#~ "このモジュールのデモデータをアップロードすることで、データベースにいくつか"
+#~ "の連絡先が追加されました。"
+
+#~ msgid ""
+#~ "Continue checkout\n"
+#~ "                                        <i class=\"fa fa-angle-right ms-2 "
+#~ "fw-light\"/>"
+#~ msgstr ""
+#~ "チェックアウトを続ける\n"
+#~ "                                        <i class=\"fa fa-angle-right ms-2 "
+#~ "fw-light\"/>"
+
+#~ msgid ""
+#~ "Craft your perfect breads, loaves, and pastries with ease, on our "
+#~ "<strong>Manufacturing app</strong>, by creating manufacturing orders "
+#~ "based on customer demand and linking the necessary ingredients to each "
+#~ "product."
+#~ msgstr ""
+#~ "<strong>製造アプリ</strong>で理想のパン、食パン、ペストリーを簡単に作成！ "
+#~ "お客様の需要に基づいた製造オーダを作成し、各プロダクトに必要な原材料を紐付"
+#~ "けることで、スムーズな生産管理を実現します。"
+
+#~ msgid "Do you want to go further?"
+#~ msgstr "進みますか？"
+
+#~ msgid ""
+#~ "Easily handle your <strong>accounting</strong> with the integrated "
+#~ "<em>Accounting App</em>."
+#~ msgstr "<strong>会計処理</strong>を簡単に。統合型 <em>会計アプリ</em>"
+
+#~ msgid ""
+#~ "Ensure your customers can enjoy freshly baked croissants—even on busy "
+#~ "sunny Sunday mornings when stock is quickly running low!🌞"
+#~ msgstr ""
+#~ "在庫が少なくなってもスムーズに対応できるよう、万全の準備を。忙しい日曜の朝"
+#~ "でも、焼きたてのクロワッサンをお客様に届けましょう!🌞"
+
+#~ msgid "Expand sales online and offer convenience for customers."
+#~ msgstr ""
+#~ "オンライン販売を拡大し、より便利なお買い物体験をお客様に提供しましょう。"
+
+#~ msgid "Grow your business with e-commerce"
+#~ msgstr "eコマースでビジネスを成長させましょう。"
+
+#~ msgid "Maintain stock of fresh ingredients."
+#~ msgstr "新鮮な食材の在庫を維持します。"
+
+#~ msgid "Manage orders and payments"
+#~ msgstr "オーダや支払いを管理"
+
+#~ msgid ""
+#~ "Manage your <strong>team</strong> efficiently and integrate them into all "
+#~ "processes with the <em>Employees App</em>."
+#~ msgstr ""
+#~ "<strong>チーム</strong>を効率的に管理し、すべてのプロセスに統合しましょ"
+#~ "う。 <em>従業員アプリ</em>を活用すれば簡単です。"
+
+#~ msgid "Odoo offers endless customization possibilities for your bakery:"
+#~ msgstr "Odooは、ベーカリー業務に無限のカスタマイズの可能性を提供します。"
+
+#~ msgid ""
+#~ "Of course, this is just an overview of the features included in this "
+#~ "package. Feel free to add new apps, delete/modify demo data, and test "
+#~ "everything around!"
+#~ msgstr ""
+#~ "これはパッケージに含まれる機能の概要にすぎません。新しいアプリを追加した"
+#~ "り、デモデータを削除/変更したり、自由にテストしてみましょう!"
+
+#~ msgid "Purchase raw materials"
+#~ msgstr "生鮮材料の購買"
+
+#~ msgid "See all <i class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "全て見る <i class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid ""
+#~ "Streamline in-store order processing and offer flexible payment options."
+#~ msgstr "店舗でのオーダ処理を合理化し、柔軟な支払オプションを提供します。"
+
+#~ msgid ""
+#~ "The <strong><font class=\"text-o-color-1\">Point of Sale App</font></"
+#~ "strong> manages in-store orders and payments."
+#~ msgstr ""
+#~ "<strong><font class=\"text-o-color-1\">POSアプリ</font></strong> は店内で"
+#~ "のオーダと支払を管理します。"
+
+#~ msgid ""
+#~ "The <strong><font class=\"text-o-color-1\">Purchase App</font></strong> "
+#~ "manages raw material orders and vendors."
+#~ msgstr ""
+#~ "<strong><font class=\"text-o-color-1\">購買アプリ</font></strong>は生鮮材"
+#~ "料オーダと仕入先を管理します。"
+
+#~ msgid ""
+#~ "The <strong><font class=\"text-o-color-1\">Website &amp; E-commerce App</"
+#~ "font></strong> enables online sales and offer Pick up at Store options."
+#~ msgstr ""
+#~ "<strong><font class=\"text-o-color-1\">ウェブサイト &amp; eコマースアプリ"
+#~ "</font></strong>で顧客はオンラインで購入し、店頭で受取ることができます。"
+
+#~ msgid ""
+#~ "The package features the <strong>Point of Sale (POS)</strong> app for "
+#~ "seamless in-store sales and the <strong>Sales</strong> app for managing "
+#~ "orders. For bakeries looking to expand online, the <strong>Website</"
+#~ "strong> and <strong>E-commerce</strong> apps allow you to showcase "
+#~ "products and offer <strong>Pick up at Store</strong> options."
+#~ msgstr ""
+#~ "このパッケージには、シームレスな店舗販売を実現する<strong>POS</strong>アプ"
+#~ "リと、オーダ管理用の<strong>販売</strong>アプリが含まれています。オンライ"
+#~ "ンでの事業拡大を目指す製パン店は、<strong>ウェブサイト</strong>と<strong>e"
+#~ "コマース</strong>アプリにより、プロダクトの展示や<strong>店頭受取り</"
+#~ "strong>オプションを活用しましょう。"
+
+#~ msgid ""
+#~ "The<strong> <font class=\"text-o-color-1\">Sales App</font></strong> "
+#~ "streamlines customer orders and quotations, such as managing company "
+#~ "events or coffee shop orders."
+#~ msgstr ""
+#~ "<strong><font class=\"text-o-color-1\">販売アプリ</font></strong>は、顧客"
+#~ "からのオーダや見積を効率化します。例えば、会社イベントやコーヒーショップで"
+#~ "のオーダ管理を行うことができます。"
+
+#~ msgid ""
+#~ "This set up is ideal for bakeries specializing in bread, pastries, cakes, "
+#~ "and custom orders, such as corporate breakfasts. It suits businesses "
+#~ "serving walk-in customers, managing larger orders for cafes and "
+#~ "restaurants, or delivering to multiple points of sale."
+#~ msgstr ""
+#~ "このセットアップは、パン、ペストリー、ケーキ、企業向け朝食などの特別オーダ"
+#~ "を専門とする製パン店に最適です。 また、来店顧客へのサービス、カフェやレス"
+#~ "トラン向けの大量オーダの管理、または複数の販売拠点への配送を行う企業にも適"
+#~ "しています。"
+
+#~ msgid ""
+#~ "Track stock in real-time, manage multiple storage locations, automate "
+#~ "restocking, and monitor expiration dates to ensure ingredient freshness "
+#~ "and avoid shortages, with our<strong> Inventory app</strong>."
+#~ msgstr ""
+#~ "<strong>在庫アプリ</strong>を使用すれば、在庫をリアルタイムで追跡できま"
+#~ "す。複数の保管ロケーションを管理し、再入荷を自動化し、使用期限を監視して、"
+#~ "食材の新鮮さを管理し、品切れを防ぐことができます。"
+
+#~ msgid "Use Case"
+#~ msgstr "ユースケース"
+
+#~ msgid ""
+#~ "Use the <strong>Quality App</strong> to perform product checks upon "
+#~ "receipt to ensure they meet your standards."
+#~ msgstr ""
+#~ "<strong>品質アプリ</strong>を使用して、入荷時にプロダクトチェックを行い、"
+#~ "品質基準を満たしていることを確認しましょう。"
+
+#~ msgid ""
+#~ "Use the Reporting in the Sales app to analyze trends such as higher order "
+#~ "volumes on sunny days, weekends, or holidays, helping you plan better for "
+#~ "peak times."
+#~ msgstr ""
+#~ "販売アプリのレポート機能を使用して、晴れた日、週末、祝日にオーダ件数が増加"
+#~ "するなどの傾向を分析し、ピーク時のより良い計画立案に役立てることができま"
+#~ "す。"
+
+#~ msgid "Welcome to the <strong>Odoo Bakery Package!</strong>"
+#~ msgstr "<strong>Odooベーカリーパッケージ</strong>へようこそ!"
+
+#~ msgid ""
+#~ "You can access every installed App in your Odoo database on your main "
+#~ "dashboard."
+#~ msgstr ""
+#~ "メインダッシュボードからOdooデータベースにインストールされている全てのアプ"
+#~ "リにアクセスできます。"
+
+#~ msgid ""
+#~ "You should be able to execute the following flows to have an overview of "
+#~ "various processes you can quickly execute with this package using Odoo."
+#~ msgstr ""
+#~ "このパッケージをOdooで活用すると、さまざまなプロセスを簡単に実行できます。"
+#~ "全体の流れを把握するために、以下の操作を試してみて下さい。"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 18:12+0000\n"
+"POT-Creation-Date: 2026-12-25 18:06+0000\n"
 "PO-Revision-Date: 2026-04-04 12:53+0000\n"
 "Last-Translator: \"Kira Petersen François (peti)\" <peti@odoo.com>\n"
 "Language-Team: Danish <https://translate.odoo.com/projects/odoo-s19-2/"
@@ -22,8 +22,8 @@ msgstr ""
 "X-Generator: Weblate 5.16.2\n"
 
 #. module: food_distribution
-#: model:ir.actions.report,print_report_name:food_distribution.mrp_bom_product_label_action_report
-msgid "'Products Labels - %s' % (object.name)"
+#: model:ir.actions.report,print_report_name:food_distribution.action_print_lot_label_pdf
+msgid "'Product Labels (PDF) - Food'"
 msgstr ""
 
 #. module: food_distribution
@@ -158,7 +158,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:food_distribution.food_distribution_inherit_report_lot_label
 msgid ""
 "<span>Batch/Lot: </span>\n"
-"                                                                        <br/>"
+"                                                                <br/>"
 msgstr ""
 
 #. module: food_distribution
@@ -228,13 +228,6 @@ msgstr ""
 "          dit salg, så produktionsholdet til enhver tid kan planlægge "
 "produktionen mest effektivt og i overensstemmelse\n"
 "          hermed!"
-
-#. module: food_distribution
-#: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
-msgid ""
-"Activate the Food &amp; Drinks Labels settings in the Food Distribution "
-"section."
-msgstr ""
 
 #. module: food_distribution
 #: model:ir.model.fields,field_description:food_distribution.field_x_nutritional_facts_active
@@ -387,6 +380,11 @@ msgstr ""
 "for dit hårde arbejde!"
 
 #. module: food_distribution
+#: model:product.pricelist,name:food_distribution.product_pricelist_default
+msgid "Default"
+msgstr ""
+
+#. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid ""
 "Define dates to plan those smaller orders along the corresponding period to "
@@ -399,11 +397,6 @@ msgstr ""
 "        belastningen, og fordel dem derefter.<br/>Den oprindelige ordre "
 "opdeles på den måde i\n"
 "        flere mindre ordrer."
-
-#. module: food_distribution
-#: model_terms:ir.ui.view,arch_db:food_distribution.food_distribution_inherit_report_lot_label
-msgid "Demo Lot/SN"
-msgstr ""
 
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.food_distribution_inherit_report_lot_label
@@ -550,14 +543,33 @@ msgid "Food & Drinks Labels"
 msgstr ""
 
 #. module: food_distribution
+#: model:ir.module.module,shortdesc:base.module_food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.res_config_settings_form_view_inherited
 msgid "Food Distribution"
+msgstr ""
+
+#. module: food_distribution
+#: model:base.automation,name:food_distribution.automation_sales_order_set_mto_without_date
+#: model:ir.actions.server,name:food_distribution.action_sales_order_set_mto_without_date
+msgid "Food Distribution: Set MTO without Date"
+msgstr ""
+
+#. module: food_distribution
+#: model:base.automation,name:food_distribution.automation_shop_floor_food_label
+#: model:ir.actions.server,name:food_distribution.action_shop_floor_food_label
+msgid "Food Distribution: Shop Floor Food Label"
 msgstr ""
 
 #. module: food_distribution
 #: model:base.automation,name:food_distribution.automation_toggle_food_drinks_labels
 #: model:ir.actions.server,name:food_distribution.action_toggle_food_drinks_labels
 msgid "Food Distribution: Toggle Food & Drinks Labels"
+msgstr ""
+
+#. module: food_distribution
+#: model:base.automation,name:food_distribution.uninstall_hook_base_automation
+#: model:ir.actions.server,name:food_distribution.uninstall_hook_action_server
+msgid "Food Distribution: Uninstall Hook"
 msgstr ""
 
 #. module: food_distribution
@@ -734,6 +746,13 @@ msgstr ""
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid ""
+"Leverage the customized label printing from the serials and from the shop "
+"floor!"
+msgstr ""
+
+#. module: food_distribution
+#: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
+msgid ""
 "Leverage the<strong>\n"
 "          <font class=\"text-o-color-1\"> Barcode App</font>\n"
 "        </strong> to manipulate products\n"
@@ -743,6 +762,11 @@ msgstr ""
 "          <font class=\"text-o-color-1\"> Stregkodeappen</font>\n"
 "        </strong> til at håndtere produkter\n"
 "        og serienumre uden fejl."
+
+#. module: food_distribution
+#: model:ir.actions.report,name:food_distribution.action_print_lot_label_pdf
+msgid "Lot/Serial Number (PDF) - Food"
+msgstr ""
 
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
@@ -890,7 +914,7 @@ msgstr ""
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid ""
-"On the Vinager Replenishment rule, hit the Order button. This creates a "
+"On the Vinegar Replenishment rule, hit the Order button. This creates a "
 "Purchase Order for\n"
 "        this product according to the min and max input, which you can edit. "
 "Hit the Order button\n"
@@ -898,13 +922,6 @@ msgid ""
 "        Mustard while you're here to add those items to the recent Purchase "
 "Order."
 msgstr ""
-"Klik på knappen \"Bestil\" for genopfyldningsreglen for eddike. Dette "
-"opretter en ordre\n"
-"        på produktet i henhold til de indtastede minimums- og "
-"maksimumsmængder, som du kan redigere. Mens du er her,\n"
-"        kan du\n"
-"        også klikke på »Bestil« for sennep for at tilføje disse varer til "
-"den aktuelle ordre."
 
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
@@ -999,6 +1016,11 @@ msgid "Pallet 50x Box 8x 250g Tub"
 msgstr ""
 
 #. module: food_distribution
+#: model:sale.order.template,name:food_distribution.sale_order_template_1
+msgid "Pallets of Mayo"
+msgstr ""
+
+#. module: food_distribution
 #: model:ir.model.fields,field_description:food_distribution.field_x_nutritional_facts_parent
 msgid "Parent"
 msgstr ""
@@ -1024,6 +1046,11 @@ msgid "Poly saturated fatty acids"
 msgstr ""
 
 #. module: food_distribution
+#: model:product.template,name:food_distribution.product_template_16
+msgid "Potatoes"
+msgstr ""
+
+#. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid ""
 "Producing efficiently is key for your business and doing so without running "
@@ -1043,11 +1070,6 @@ msgid "Product"
 msgstr ""
 
 #. module: food_distribution
-#: model:ir.actions.report,name:food_distribution.mrp_bom_product_label_action_report
-msgid "Product Label"
-msgstr ""
-
-#. module: food_distribution
 #: model:ir.model,name:food_distribution.model_x_product_template_ingredients
 msgid "Product Template Ingredients"
 msgstr ""
@@ -1058,7 +1080,7 @@ msgid "Product Template Nutritional Fact"
 msgstr ""
 
 #. module: food_distribution
-#: model:ir.model.fields,field_description:food_distribution.field_x_product_template_ingredients_share
+#: model:ir.model.fields,field_description:food_distribution.field_x_product_template_ingredients_proportion
 msgid "Proportion (%)"
 msgstr ""
 
@@ -1078,11 +1100,6 @@ msgid "Raw Material"
 msgstr ""
 
 #. module: food_distribution
-#: model:product.template,name:food_distribution.product_template_16
-msgid "Raw Potatoes"
-msgstr ""
-
-#. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid "Reach us"
 msgstr "Kontakt os"
@@ -1091,11 +1108,6 @@ msgstr "Kontakt os"
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid "Replenishment Rules"
 msgstr "Genopfyldningsregler"
-
-#. module: food_distribution
-#: model:account.journal,name:food_distribution.cash
-msgid "Sales"
-msgstr "Salg"
 
 #. module: food_distribution
 #: model:product.template,name:food_distribution.product_template_6
@@ -1171,6 +1183,11 @@ msgid "Shelf-stable production / Make to stock (MTS)"
 msgstr ""
 
 #. module: food_distribution
+#: model:ir.actions.server,name:food_distribution.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr ""
+
+#. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid ""
 "Some plan, others produce... Open the <strong>Shop Floor App</strong> to "
@@ -1222,6 +1239,15 @@ msgid ""
 msgstr ""
 "Brug afsnittet \"Datoangivelser\" til at indstille udløbsdatoer for dine "
 "produkter."
+
+#. module: food_distribution
+#: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
+msgid ""
+"The Food &amp; Drinks Labels settings is set by default in the Food "
+"Distribution section.<br/>\n"
+"          You can remove this behavior to come back to standard label "
+"printing by deactivating it."
+msgstr ""
 
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
@@ -1350,6 +1376,11 @@ msgstr ""
 #: model:ir.model.fields,field_description:food_distribution.field_x_nutritional_facts_unit
 #: model:ir.model.fields,field_description:food_distribution.field_x_product_template_nutritional_fact_unit
 msgid "Unit"
+msgstr ""
+
+#. module: food_distribution
+#: model:sale.order.template,name:food_distribution.sale_order_template_2
+msgid "Units of Mayo"
 msgstr ""
 
 #. module: food_distribution
@@ -1729,3 +1760,23 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body
 msgid "🥘 Manufacturing quality products"
 msgstr "🥘 Fremstilling af kvalitetsprodukter"
+
+#~ msgid ""
+#~ "On the Vinager Replenishment rule, hit the Order button. This creates a "
+#~ "Purchase Order for\n"
+#~ "        this product according to the min and max input, which you can "
+#~ "edit. Hit the Order button\n"
+#~ "        for\n"
+#~ "        Mustard while you're here to add those items to the recent "
+#~ "Purchase Order."
+#~ msgstr ""
+#~ "Klik på knappen \"Bestil\" for genopfyldningsreglen for eddike. Dette "
+#~ "opretter en ordre\n"
+#~ "        på produktet i henhold til de indtastede minimums- og "
+#~ "maksimumsmængder, som du kan redigere. Mens du er her,\n"
+#~ "        kan du\n"
+#~ "        også klikke på »Bestil« for sennep for at tilføje disse varer til "
+#~ "den aktuelle ordre."
+
+#~ msgid "Sales"
+#~ msgstr "Salg"

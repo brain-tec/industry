@@ -1,6 +1,6 @@
 {
     'name': 'Furniture Store',
-    'version': '1.5',
+    'version': '1.7',
     'category': 'Retail',
     'depends': [
         'base_industry_data',
@@ -37,6 +37,7 @@
         'data/pos_prep_display.xml',
         'data/pos_note.xml',
         'data/product_image.xml',
+        'data/product_pricelist.xml',
         'data/res_config_settings.xml',
         'data/product_pricelist_item.xml',
         'data/mail_message.xml',

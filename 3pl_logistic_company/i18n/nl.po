@@ -9,26 +9,53 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 18:34+0000\n"
-"PO-Revision-Date: 2026-05-05 12:15+0000\n"
+"POT-Creation-Date: 2026-12-10 17:42+0000\n"
+"PO-Revision-Date: 2026-12-18 16:05+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
-"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-"
-"s19-3/3pl_logistic_company/nl/>\n"
+"Language-Team: Dutch <https://translate.odoo.com/projects/odoo-s20-1/"
+"3pl_logistic_company/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid ""
-"&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Contact us</a>"
-msgstr ""
-"&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
-"contactus\">Neem contact op</a>"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "&amp;gt; 250"
+msgstr "&amp;gt; 250"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
+
+#. module: 3pl_logistic_company
+#: model:website,contact_us_link_url:3pl_logistic_company.website_industry
+#: model:website.page,url:3pl_logistic_company.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_privacy
+msgid "/privacy"
+msgstr "/privacy"
+
+#. module: 3pl_logistic_company
+#: model:website.page,url:3pl_logistic_company.page_services
+msgid "/services"
+msgstr "/services"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "1000+ shipments / day"
+msgstr "1000+ zendingen / dag"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "20 – 100 shipments / day"
+msgstr "20 – 100 zendingen / dag"
 
 #. module: 3pl_logistic_company
 #: model:spreadsheet.dashboard.group,name:3pl_logistic_company.spreadsheet_dashboard_group_3pl
@@ -41,18 +68,200 @@ msgid "3PL Data"
 msgstr "3PL-data"
 
 #. module: 3pl_logistic_company
+#: model:ir.module.module,shortdesc:base.module_3pl_logistic_company
+msgid "3PL Logistic Company"
+msgstr "3PL-logistiek bedrijf"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.server_action_account_move_create_next
 msgid "3PL Logistic Company: Invoice - create next action"
 msgstr "3PL Logistiek bedrijf: Factuur - volgende actie aanmaken"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "501 – 1000 shipments / day"
+msgstr "501 – 1000 zendingen / dag"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Get Started <span class=\"fa fa-angle-right ms-2\"/></a>"
+"<a class=\"mb-2 o_translate_inline o_animate o_anim_fade_in btn btn-lg btn-"
+"primary\" href=\"/contactus#Form-Aside2\" style=\"animation-delay: 0.3s;\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">REQUEST A QUOTE</span>\n"
+"                                            </a>"
 msgstr ""
-"<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
-"contactus\">Aan de slag <span class=\"fa fa-angle-right ms-2\"/></a>"
+"<a class=\"mb-2 o_translate_inline o_animate o_anim_fade_in btn btn-lg btn-"
+"primary\" href=\"/contactus#Form-Aside2\" style=\"animation-delay: 0.3s;\">\n"
+"                                                <span style=\"font-size: "
+"18px;\">OFFERTE AANVRAGEN</span>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" href=\"#%23meet\">\n"
+"                                                LEARN MORE<span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" href=\"#%23meet\">\n"
+"                                                MEER INFO<span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" "
+"href=\"#Warehousing\">\n"
+"                                                <span class=\"o_small-"
+"fs\">DISCOVER ALL SERVICES</span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-outline-primary\" "
+"href=\"#Warehousing\">\n"
+"                                                <span class=\"o_small-fs\">"
+"ALLE DIENSTEN ONTDEKKEN</span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<a class=\"o_translate_inline mb-2 btn btn-outline-primary\" href=\"#ask-"
+"your-quotation\">\n"
+"                                                <span class=\"o_small-"
+"fs\">GET IN TOUCH </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline "
+"mb-2 btn btn-outline-secondary\" href=\"#Form-Aside\">\n"
+"                                                <span class=\"o_small-"
+"fs\">FAQ </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+msgstr ""
+"<a class=\"o_translate_inline mb-2 btn btn-outline-primary\" href=\"#ask-"
+"your-quotation\">\n"
+"                                                <span class=\"o_small-fs\">"
+"CONTACT </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>\n"
+"                                            <a class=\"o_translate_inline mb-"
+"2 btn btn-outline-secondary\" href=\"#Form-Aside\">\n"
+"                                                <span class=\"o_small-fs\">"
+"FAQ </span>\n"
+"                                                <span class=\"oi\" "
+"style=\"padding: 5px;\" data-icon=\"east\"/>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/\" class=\"o_footer_logo logo o-float-start-parent "
+"o_translate_inline\">\n"
+"                                            <img src=\"/web/image/"
+"3pl_logistic_company.img_custom_stockio_image_40\" alt=\"Stockio\" "
+"class=\"img-fluid float-start me-auto img o_we_custom_image "
+"o_attachment_pending_record_id\" data-format-mimetype=\"image/webp\" data-"
+"resize-width=\"690\" data-mimetype=\"image/webp\" loading=\"lazy\" "
+"style=\"width: 63% !important;\"/>\n"
+"                                        </a>"
+msgstr ""
+"<a href=\"/\" class=\"o_footer_logo logo o-float-start-parent "
+"o_translate_inline\">\n"
+"                                            <img src=\"/web/image/"
+"3pl_logistic_company.img_custom_stockio_image_40\" alt=\"Stockio\" "
+"class=\"img-fluid float-start me-auto img o_we_custom_image "
+"o_attachment_pending_record_id\" data-format-mimetype=\"image/webp\" data-"
+"resize-width=\"690\" data-mimetype=\"image/webp\" loading=\"lazy\" "
+"style=\"width: 63% !important;\"/>\n"
+"                                        </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/about-us\" class=\"o_translate_inline\">About us</a>"
+msgstr "<a href=\"/about-us\" class=\"o_translate_inline\">Over ons</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/contactus\" class=\"o_translate_inline\">Contact us</a>"
+msgstr "<a href=\"/contactus\" class=\"o_translate_inline\">Contact</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<a href=\"/contactus#ask-your-quotation\" class=\"o_translate_inline btn btn-"
+"lg btn-primary\">REQUEST A QUOTE</a>"
+msgstr ""
+"<a href=\"/contactus#ask-your-quotation\" class=\"o_translate_inline btn btn-"
+"lg btn-primary\">OFFERTE AANVRAGEN</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<a href=\"/services\" class=\"o_translate_inline\">Services</a>"
+msgstr "<a href=\"/services\" class=\"o_translate_inline\">Diensten</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#Warehousing\" class=\"o_translate_inline\">Warehousing</"
+"a>"
+msgstr ""
+"<a href=\"/services#Warehousing\" class=\"o_translate_inline\">Opslag</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#orderfulfil\" class=\"o_translate_inline\">Order "
+"fulfilment</a>"
+msgstr ""
+"<a href=\"/services#orderfulfil\" class=\"o_translate_inline\">"
+"Orderverwerking</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#tailored\" class=\"o_translate_inline\">Tailored "
+"Services</a>"
+msgstr ""
+"<a href=\"/services#tailored\" class=\"o_translate_inline\">Diensten op "
+"maat</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"/services#transportation\" class=\"o_translate_inline\">Packaging</"
+"a>"
+msgstr ""
+"<a href=\"/services#transportation\" class=\"o_translate_inline\">"
+"Verpakking</a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid ""
+"<a href=\"https://www.google.com/maps/place/Roderveldlaan+3,+2600+Antwerpen/"
+"@51.1908206,4.4359323,17z/data=!3m1!4b1!4m6!3m5!"
+"1s0x47c3f747e8c72e4d:0x3bc97852f48dedc2!8m2!3d51.1908173!4d4.4385072!"
+"16s%2Fg%2F11hbsv3wc9?"
+"entry=ttu&amp;g_ep=EgoyMDI2MDkxNS4wIKXMDSoASAFQAw%3D%3D\" "
+"class=\"o_translate_inline\" target=\"_blank\">Roderveldlaan 3, 2600 "
+"Antwerpen</a>"
+msgstr ""
+"<a href=\"https://www.google.com/maps/place/Roderveldlaan+3,+2600+Antwerpen/"
+"@51.1908206,4.4359323,17z/"
+"data=!3m1!4b1!4m6!3m5!1s0x47c3f747e8c72e4d:0x3bc97852f48dedc2!8m2!3d51.1908173!4d4.4385072!16s%2Fg%2F11hbsv3wc9?entry=ttu&amp;g_ep=EgoyMDI2MDkxNS4wIKXMDSoASAFQAw%3D%3D\" "
+"class=\"o_translate_inline\" target=\"_blank\">Roderveldlaan 3, 2600 "
+"Antwerpen</a>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -339,14 +548,100 @@ msgid "<b>Validate</b> to finalize the order."
 msgstr "<b>Valideer</b> om de bestelling af te ronden."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<br/>Leverage advanced 3PL automation and real-time transparency for "
-"unparalleled efficiency and competitive advantage.<br/><br/>"
+"<br/>\n"
+"                                            <strong>Stockio takes care of "
+"your inventory operations</strong>, from receiving and storage to order "
+"processing and packaging."
 msgstr ""
-"<br/>Maak gebruik van geavanceerde 3PL-automatisering en realtime "
-"transparantie voor ongeëvenaarde efficiëntie en concurrentievoordeel.<br/"
-"><br/>"
+"<br/>\n"
+"                                            <strong>Stockio verzorgt je "
+"voorraadactiviteiten</strong>, van ontvangst en opslag tot orderverwerking "
+"en verpakking."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<br/>\n"
+"                                            Have a question, need a "
+"<strong>tailored logistics solution</strong>, or <strong>looking for a "
+"quotation</strong>? Our team is here to help you find the right way forward."
+msgstr ""
+"<br/>\n"
+"                                            Heb je een vraag, heb je een "
+"<strong>logistieke oplossing op maat</strong> nodig of <strong>wens je een "
+"offerte</strong>? Ons team staat klaar om je te helpen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>Every business has different logistics requirements. Our tailored 3PL "
+"solutions adapt to your operations, from warehousing and inventory "
+"management to picking, packing, and shipping."
+msgstr ""
+"<br/>Elk bedrijf heeft andere logistieke behoeften. Onze 3PL-oplossingen op "
+"maat passen zich aan je activiteiten aan, van opslag en voorraadbeheer tot "
+"picking, verpakking en verzending."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>From warehousing to fulfillment, Stockio provides the infrastructure, "
+"technology, and expertise to <strong>simplify your supply chain</strong>."
+msgstr ""
+"<br/>Stockio biedt de infrastructuur, technologie en expertise om <strong>je "
+"toeleveringsketen te vereenvoudigen</strong>, van opslag tot orderverwerking."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<br/>Since <strong>1975</strong>, Stockio has been building the expertise, "
+"infrastructure, and partnerships that keep businesses moving.\n"
+"                                            <br/><br/>\n"
+"                                            Today, our <strong>European "
+"network</strong> brings together thousands of people united by a shared "
+"commitment to smarter, more reliable logistics."
+msgstr ""
+"<br/>Sinds <strong>1975</strong> bouwt Stockio aan de expertise, "
+"infrastructuur en partnerschappen die bedrijven in beweging houden.\n"
+"                                            <br/><br/>\n"
+"                                            Vandaag brengt ons <strong>"
+"Europese netwerk</strong> duizenden mensen samen, verenigd door een gedeeld "
+"doel: slimmere, betrouwbaardere logistiek."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>We handle every step of your order fulfillment process,<strong> from "
+"picking and packing to shipping</strong>.<br/><br/>With reliable operations "
+"and a strategic network of warehouses across Europe, we ensure your orders "
+"reach your customers quickly and accurately."
+msgstr ""
+"<br/>We verzorgen elke stap van je orderverwerkingsproces,<strong> van "
+"picking en verpakking tot verzending</strong>.<br/><br/>Met betrouwbare "
+"operations en een strategisch netwerk van magazijnen in heel Europa zorgen "
+"we ervoor dat je bestellingen snel en nauwkeurig bij je klanten aankomen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>We handle every step of your packaging process, <strong>from product "
+"preparation and picking to packing and labeling</strong>."
+msgstr ""
+"<br/>We verzorgen elke stap van je verpakkingsproces, <strong>van "
+"productvoorbereiding en picking tot verpakken en etiketteren</strong>."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<br/>With a wide network of over <strong>70 strategically located warehouses,"
+"</strong> we always have a solution close to your business and your "
+"customers."
+msgstr ""
+"<br/>Met een uitgebreid netwerk van meer dan <strong>70 strategisch gelegen "
+"magazijnen</strong> hebben we altijd een oplossing dicht bij je bedrijf en "
+"je klanten."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -462,35 +757,6 @@ msgstr ""
 "serviceverzoeken en downloadbare documenten."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                        <span>info@yourcompany.example.com</span>"
-msgstr ""
-"<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
-"                        <span>info@jouwbedrijf.voorbeeld.com</span>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-msgstr ""
-"<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
-"Avenue</span>"
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-msgstr ""
-"<i class=\"fa fa-phone fa-fw me-2\"/>\n"
-"                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
-
-#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-"
@@ -534,6 +800,65 @@ msgid ""
 msgstr ""
 "<i data-oe-aria-label=\"Banner Info\" class=\"o_editor_banner_icon mb-3 fst-"
 "normal\">🚀</i>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"display-1-fs\">\n"
+"                                                Your Logistics.<br/>\n"
+"                                                Our Playground.\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                Jouw logistiek.<br/>\n"
+"                                                Ons speelterrein.\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">Are external platform and tracking links "
+"approved?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">Zijn externe platform- en trackinglinks "
+"goedgekeurd?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">Can I track my inventory in real time?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">Kan ik mijn voorraad in realtime volgen?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"flex-grow-1\">How are your goods and data secured?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">Hoe worden je goederen en gegevens beveiligd?</"
+"span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">How does your fulfillment and packaging process "
+"work?</span>"
+msgstr ""
+"<span class=\"flex-grow-1\">Hoe werkt het fulfillment- en "
+"verpakkingsproces?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"flex-grow-1\">What makes our 3PL services unique?</span>"
+msgstr "<span class=\"flex-grow-1\">Wat maakt onze 3PL-diensten uniek?</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">What support do we offer for daily operations?</"
+"span>"
+msgstr ""
+"<span class=\"flex-grow-1\">Welke ondersteuning bieden we voor dagelijkse "
+"activiteiten?</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -612,6 +937,137 @@ msgid "<span class=\"h2-fs\">Manage your Website 🌐</span>"
 msgstr "<span class=\"h2-fs\">Je website beheren 🌐</span>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    1000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    1000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    25<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    25<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    70<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    70<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    8000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h3-fs\">\n"
+"                                                <strong>\n"
+"                                                    8000<span class=\"text-o-"
+"color-1\">+</span>\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Expertise Behind Your Operations</"
+"span><br/>\n"
+"                                            <span class=\"h2-fs text-o-"
+"color-5\">\n"
+"                                                You Grow Your Way,<br/>\n"
+"                                                We Handle the Rest\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">Expertise achter jouw activiteiten</"
+"span><br/>\n"
+"                                            <span class=\"h2-fs text-o-color-"
+"5\">\n"
+"                                                Jij groeit op jouw "
+"manier,<br/>\n"
+"                                                wij regelen de rest\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Our Partners</span><br/>\n"
+"                                            Built on Trusted Partnerships"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">Onze partners</span><br/>\n"
+"                                            Gebouwd op vertrouwde "
+"partnerschappen"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"h4-fs text-o-color-1\">Why Working With Stockio?<br/></span>\n"
+"                                            <span class=\"h2-fs text-o-"
+"color-5\">A 3PL Network Built for Your Business</span>"
+msgstr ""
+"<span class=\"h4-fs text-o-color-1\">Waarom samenwerken met Stockio?<br/></"
+"span>\n"
+"                                            <span class=\"h2-fs text-o-color-"
+"5\">Een 3PL-netwerk gebouwd voor jouw bedrijf</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>\n"
+"                                                        <span class=\"text-o-"
+"color-1\">1000+</span>\n"
+"                                                    </strong>\n"
+"                                                </span><br/>\n"
+"                                                <strong>Happy partners</"
+"strong>"
+msgstr ""
+"<span class=\"h4-fs\">\n"
+"                                                    <strong>\n"
+"                                                        <span class=\"text-o-"
+"color-1\">1000+</span>\n"
+"                                                    </strong>\n"
+"                                                </span><br/>\n"
+"                                                <strong>Tevreden partners</"
+"strong>"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "<span class=\"h4-fs\">\n"
@@ -658,6 +1114,388 @@ msgstr ""
 "                <strong>Klanten realtime inzicht tot de voorraad geven</"
 "strong>\n"
 "            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">1. Who We Are</span>"
+msgstr "<span class=\"h4-fs\">1. Wie we zijn</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">1.Antwerp<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Gateway to Northern Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">1.Antwerpen<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Toegangspoort tot Noord-Europa</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">2. Information We Collect</span>"
+msgstr "<span class=\"h4-fs\">2. Informatie die we verzamelen</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">2.Lyon<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Expanding Across Southern Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">2.Lyon<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Uitbreiding in Zuid-Europa</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">3. How We Use Your Information</span>"
+msgstr "<span class=\"h4-fs\">3. Hoe we je informatie gebruiken</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">3.Duisburg<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Connecting Central Europe</span>"
+msgstr ""
+"<span class=\"h4-fs\">3.Duisburg<br/></span>\n"
+"                                                    <span class=\"h5-fs text-"
+"o-color-1\">Centraal-Europa verbinden</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">4. Legal Bases for Processing</span>"
+msgstr "<span class=\"h4-fs\">4. Rechtsgronden voor verwerking</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">5. Cookies and Similar Technologies</span>"
+msgstr "<span class=\"h4-fs\">5. Cookies en vergelijkbare technologieën</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h4-fs\">6. Third-Party Services</span>"
+msgstr "<span class=\"h4-fs\">6. Diensten van derden</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Aarav Sharma</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CTO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Aarav Sharma</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CTO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Joelle Michiels</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span class=\"h4-fs text-"
+"o-color-1\" style=\"font-weight: normal;\">CFO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Joelle Michiels</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span class=\"h4-fs text-"
+"o-color-1\" style=\"font-weight: normal;\">CFO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"h4-fs\">Let's Talk Logistics</span>"
+msgstr "<span class=\"h4-fs\">Logistiek begint met een goed gesprek</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "<span class=\"h4-fs\">Logistics Built Around Your Business</span>"
+msgstr "<span class=\"h4-fs\">Logistiek afgestemd op jouw bedrijf</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "<span class=\"h4-fs\">Logistics Without the Complexity</span>"
+msgstr "<span class=\"h4-fs\">Logistiek, maar dan eenvoudiger</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Roland Durandal</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CEO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Roland Durandal</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CEO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h4-fs\">Zoe Denamur</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CCO</span>"
+msgstr ""
+"<span class=\"h4-fs\">Zoe Denamur</span>\n"
+"                                                    <span class=\"h4-fs\" "
+"style=\"font-weight: normal;\">-</span>\n"
+"                                                    <span style=\"font-"
+"weight: normal;\" class=\"h4-fs text-o-color-1\">CCO</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>50+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    YEARS<br/>\n"
+"                                                    OF EXPERIENCE\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>50+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    JAAR<br/>\n"
+"                                                    ERVARING\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>70+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    WAREHOUSES<br/>\n"
+"                                                    ACROSS EUROPE\n"
+"                                                </strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>70+</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    MAGAZIJNEN<br/>\n"
+"                                                    IN HEEL EUROPA\n"
+"                                                </strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>AGILITY</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>ALWAYS MOVING<br/"
+">FORWARD</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>WENDBAARHEID</strong>"
+"\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>ALTIJD VOORUIT<br/>"
+"BEWEGEN</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>EMAIL</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@stockio.example.com\" class=\"o_translate_inline\">\n"
+"                                                    <span "
+"class=\"text-900\">info@stockio.example.com</span>\n"
+"                                                </a>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>E-MAIL</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-fs\">\n"
+"                                                <a "
+"href=\"mailto:info@stockio.example.com\" class=\"o_translate_inline\">\n"
+"                                                    <span class=\"text-900\">"
+"info@stockio.voorbeeld.com</span>\n"
+"                                                </a>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>Europe</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>WIDE<br/>NETWORK</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>Europa</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>BREED<br/>NETWERK</"
+"strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>OFFICE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-"
+"fs\"><strong>ANTWERP, BELGIUM</strong></span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>KANTOOR</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">"
+"<strong>ANTWERPEN, BELGIË</strong></span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>PEOPLE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>OUR GREATEST<br/"
+">STRENGTH</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>MENSEN</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>ONZE GROOTSTE<br/>"
+"KRACHT</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>PHONE</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-"
+"fs\"><strong>+16505550105</strong></span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>TELEFOON</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h3-fs\"><br/></"
+"span>\n"
+"                                            <span class=\"h6-fs\"><strong>"
+"+16505550105</strong></span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>TRUST</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-1\"><br/></span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>PARTNERSHIPS "
+"BUILT<br/>TO LAST</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                                <strong>VERTROUWEN</strong>\n"
+"                                            </span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"1\"><br/></span>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>DUURZAME "
+"PARTNERSCHAPPEN<br/></strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Get in Touch</span>"
+msgstr "<span class=\"h5-fs\">Contact</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h5-fs\">Information Collected Automatically</span>"
+msgstr "<span class=\"h5-fs\">Automatisch verzamelde gegevens</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"h5-fs\">Information You Provide to Us</span>"
+msgstr "<span class=\"h5-fs\">Gegevens die je zelf verstrekt</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Logistics Built Around Your Business</span>"
+msgstr "<span class=\"h5-fs\">Logistiek afgestemd op jouw bedrijf</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Navigation</span>"
+msgstr "<span class=\"h5-fs\">Navigatie</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"h5-fs\">Services</span>"
+msgstr "<span class=\"h5-fs\">Diensten</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -855,64 +1693,364 @@ msgstr ""
 "            <br/>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "<span class=\"o_force_ltr\">+1 650-555-0105</span>"
+msgstr "<span class=\"o_force_ltr\">+1 650-555-0105</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Paul Dawson</"
+"strong><br/>\n"
+"                                                        <span class=\"text-"
+"muted\">CEO of Verdanis</span>\n"
+"                                                    </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                        <strong>Paul Dawson</"
+"strong><br/>\n"
+"                                                        <span class=\"text-"
+"muted\">CEO van Verdanis</span>\n"
+"                                                    </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <em>\"Outsourcing "
+"Verdanis’ inventory management to Stockio was one of the best decisions we "
+"made. Their expertise has streamlined our operations, improved efficiency, "
+"and allowed us to focus more on growing our business\".</em>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <em>\"Het voorraadbeheer "
+"van Verdanis uitbesteden aan Stockio was een van de beste beslissingen die "
+"we hebben genomen. Hun expertise heeft onze activiteiten gestroomlijnd, de "
+"efficiëntie verbeterd en ervoor gezorgd dat we ons meer kunnen richten op de "
+"groei van ons bedrijf\".</em>\n"
+"                                                </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    <span style=\"color: "
+"rgba(33, 37, 41, 0.64);\">\n"
+"                                                        Fields marked with * "
+"are required.\n"
+"                                                    </span>\n"
+"                                                </strong>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                <strong>\n"
+"                                                    <span style=\"color: rgba"
+"(33, 37, 41, 0.64);\">\n"
+"                                                        Velden met * zijn "
+"verplicht.\n"
+"                                                    </span>\n"
+"                                                </strong>\n"
+"                                            </span>\n"
+"                                            <br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"oi\" data-icon=\"send\"/> Send"
+msgstr "<span class=\"oi\" data-icon=\"send\"/> Verzenden"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>1M+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>YEARLY TRANSACTIONS</"
+"strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>1M+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>JAARLIJKSE "
+"TRANSACTIES</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>500k</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>INVENTORY MOVES / "
+"YEAR</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>500k</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>"
+"VOORRAADVERPLAATSINGEN / JAAR</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>70+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>WAREHOUSES</strong>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"s_number display-1-fs\">\n"
+"                                                <span class=\"h3-fs\">\n"
+"                                                    <strong>70+</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>\n"
+"                                            <span class=\"o_small-fs\">\n"
+"                                                <strong>MAGAZIJNEN</strong>\n"
+"                                            </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Business Sector</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Sector</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company Name</span>"
+msgstr "<span class=\"s_website_form_label_content\">Bedrijfsnaam</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Company Size</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Grootte van het bedrijf</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Daily Order Volume</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">              *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Aantal orders per dag</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">              *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">E-mail</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Bericht</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">  *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Naam</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
 msgstr "<span class=\"s_website_form_label_content\">Telefoonnummer</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
 "<span class=\"s_website_form_label_content\">Subject</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 msgstr ""
 "<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"                                                                <span "
+"class=\"s_website_form_mark\">   *</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Company</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\" style=\"font-size: 36px;\">Warehousing</"
+"span><br/>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Close to Your Business, Wherever You Grow</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw bedrijf</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\" style=\"font-size: 36px;\">Magazijnopslag</"
+"span><br/>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Dicht bij je bedrijf, waar je ook wil groeien</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Email</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">\n"
+"                                        Our Three Strategic Hubs Connecting "
+"Europe<br/>\n"
+"                                    </span>\n"
+"                                    <span class=\"text-black\">\n"
+"                                        <span style=\"font-weight: normal; "
+"font-size: 32px;\">\n"
+"                                            Through Antwerp and Our Two "
+"Other Strategic Hubs\n"
+"                                        </span>\n"
+"                                    </span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw e-mail</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">\n"
+"                                        Onze drie strategische hubs die "
+"Europa verbinden<br/>\n"
+"                                    </span>\n"
+"                                    <span class=\"text-black\">\n"
+"                                        <span style=\"font-weight: normal; "
+"font-size: 32px;\">\n"
+"                                            Via Antwerpen en onze twee "
+"andere strategische hubs\n"
+"                                        </span>\n"
+"                                    </span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Name</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">50+ Years</span><br/>\n"
+"                                            <span class=\"text-o-"
+"color-5\">of Experience</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw naam</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">50+ jaar</span><br/>\n"
+"                                            <span class=\"text-o-color-5\">"
+"ervaring</span>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "<span class=\"text-o-color-1\">About Us</span>"
+msgstr "<span class=\"text-o-color-1\">Over ons</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
-"<span class=\"s_website_form_label_content\">Your Question</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">Ask Your Quotation<br/></span>\n"
+"                                    <span class=\"h4-fs text-black\">Or Get "
+"in Touch With Our Team for Any Other Questions</span>"
 msgstr ""
-"<span class=\"s_website_form_label_content\">Jouw vraag</span>\n"
-"                                  <span class=\"s_website_form_mark\"> *</"
-"span>"
+"<span class=\"text-o-color-1\">Vraag je offerte aan<br/></span>\n"
+"                                    <span class=\"h4-fs text-black\">Of neem "
+"contact op met ons team voor andere vragen</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "<span class=\"text-o-color-1\">Contact Us</span>"
+msgstr "<span class=\"text-o-color-1\">Contact</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"<span class=\"text-o-color-1\">FAQ<br/></span>\n"
+"                                            <span class=\"h4-fs text-"
+"black\">Frequently Asked Questions</span>"
+msgstr ""
+"<span class=\"text-o-color-1\">FAQ<br/></span>\n"
+"                                            <span class=\"h4-fs text-black\">"
+"Veelgestelde vragen</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<span class=\"text-o-color-1\">Meet the Executive Team<br/></span>\n"
+"                                    <span style=\"font-size: 32px;\" "
+"class=\"text-o-color-5\">\n"
+"                                        Led by Passion. Driven by "
+"Ambition<br/><br/>\n"
+"                                    </span>"
+msgstr ""
+"<span class=\"text-o-color-1\">Maak kennis met het directieteam<br/></span>\n"
+"                                    <span style=\"font-size: 32px;\" "
+"class=\"text-o-color-5\">\n"
+"                                        Geleid door passie. Gedreven door "
+"ambitie<br/><br/>\n"
+"                                    </span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<span class=\"text-o-color-1\">Privacy Policy</span>"
+msgstr "<span class=\"text-o-color-1\">Privacybeleid</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "<span class=\"text-o-color-1\">Services</span>"
+msgstr "<span class=\"text-o-color-1\">Diensten</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Fulfilment</span>"
+msgstr "<span style=\"font-size: 18px;\">Fulfilment</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Packaging</span>"
+msgstr "<span style=\"font-size: 18px;\">Verpakking</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Tailored</span>"
+msgstr "<span style=\"font-size: 18px;\">Maatwerk</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "<span style=\"font-size: 18px;\">Warehousing</span>"
+msgstr "<span style=\"font-size: 18px;\">Opslag</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -920,14 +2058,43 @@ msgid "<span style=\"font-size: 21px;\">Barcode App</span> 🤳"
 msgstr "<span style=\"font-size: 21px;\">Barcode-app</span> 🤳"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
 msgid ""
-"<span style=\"font-weight: normal;\">Your Logistics, Perfected.</span>\n"
-"                  <br/>"
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Order "
+"Fulfilment<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Every Order, Delivered With Precision</span>"
 msgstr ""
-"<span style=\"font-weight: normal;\">Jouw logistiek tot in de perfectie.</"
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">"
+"Orderverwerking<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Elke bestelling, correct geleverd</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Packaging<br/></"
 "span>\n"
-"                  <br/>"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Fast, Efficient, and Reliable Packaging</span>"
+msgstr ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Verpakking<br/></"
+"span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Snelle, efficiënte en betrouwbare verpakking</span>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Tailored "
+"Services<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-"
+"color-5\">Fulfillment Solutions Built Around Your Business</span>"
+msgstr ""
+"<span style=\"font-size: 36px;\" class=\"text-o-color-1\">Diensten op "
+"maat<br/></span>\n"
+"                                            <span class=\"h4-fs text-o-color-"
+"5\">Fulfillmentoplossingen afgestemd op jouw bedrijf</span>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -941,9 +2108,56 @@ msgstr ""
 "            </strong>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<strong><br/>With over 50 years of experience</strong>, Stockio combines "
+"strategic warehouse locations across Europe with a <strong>strong presence "
+"near Antwerp and Rotterdam, two of Europe’s key logistics hubs and gateways "
+"to global trade</strong>."
+msgstr ""
+"<strong><br/>Met meer dan 50 jaar ervaring</strong> combineert Stockio "
+"strategische magazijnlocaties in heel Europa met een <strong>sterke "
+"aanwezigheid nabij Antwerpen en Rotterdam, twee van de belangrijkste "
+"logistieke knooppunten van Europa en toegangspoorten tot de wereldhandel</"
+"strong>."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "<strong>Accounting made easy 🧮</strong>"
 msgstr "<strong>Eenvoudig boekhouden 🧮</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Consent:</strong> where you have given us permission to process your "
+"information for a specific purpose."
+msgstr ""
+"<strong>Toestemming:</strong> wanneer je ons toestemming hebt gegeven om je "
+"gegevens voor een specifiek doel te verwerken."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<strong>Email:</strong>"
+msgstr "<strong>E-mail:</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"<strong>From warehousing to fulfillment, we simplify your logistics so you "
+"can focus on growing your business</strong>"
+msgstr ""
+"<strong>Van opslag tot fulfilment: wij vereenvoudigen je logistiek zodat jij "
+"je kunt focussen op de groei van je bedrijf</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"<strong>From warehousing to packaging, we simplify your logistics so you can "
+"focus on growing your business</strong>"
+msgstr ""
+"<strong>We vereenvoudigen je logistiek van opslag tot verpakking, zodat jij "
+"je kunt richten op de groei van je bedrijf</strong>"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -956,11 +2170,114 @@ msgid "<strong>Inbound</strong>"
 msgstr "<strong>Inkomend</strong>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "<strong>Last updated: October 7, 2026</strong>"
+msgstr "<strong>Laatst bijgewerkt: 7 oktober 2026</strong>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Legal obligations:</strong> when we are required to process or "
+"retain information to comply with applicable laws."
+msgstr ""
+"<strong>Wettelijke verplichting:</strong> wanneer we verplicht zijn om "
+"gegevens te verwerken of te bewaren om aan de toepasselijke wetgeving te "
+"voldoen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Legitimate interests:</strong> when processing is necessary for "
+"purposes such as improving our services, maintaining security, or preventing "
+"fraud, provided that these interests do not override your rights."
+msgstr ""
+"<strong>Gerechtvaardigd belang:</strong> wanneer de verwerking noodzakelijk "
+"is voor doeleinden zoals het verbeteren van onze diensten, het waarborgen "
+"van de veiligheid of het voorkomen van fraude, op voorwaarde dat onze "
+"belangen niet zwaarder doorwegen dan jouw rechten."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"<strong>Our purpose is to simplify the complex</strong>. We empower "
+"businesses with connected supply chain solutions, human expertise, and the "
+"flexibility to grow in an ever-changing world."
+msgstr ""
+"<strong>Ons doel is om het complexe te vereenvoudigen</strong>. We "
+"ondersteunen bedrijven met verbonden supply chain-oplossingen, menselijke "
+"expertise en de flexibiliteit om te groeien in een voortdurend veranderende "
+"wereld."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"<strong>Performance of a contract:</strong> when processing is necessary to "
+"provide the services you requested."
+msgstr ""
+"<strong>Uitvoering van een overeenkomst:</strong> wanneer de verwerking "
+"noodzakelijk is om de diensten te leveren die je hebt aangevraagd."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio employee working in the warehouse, scanning boxes to track "
+"inventory and manage stock efficiently."
+msgstr ""
+"Een werknemer van Stockio die in het magazijn werkt en dozen scant om de "
+"voorraad bij te houden en efficiënt te beheren."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio team member and a colleague discussing inventory management on a "
+"laptop during a meeting in a modern office."
+msgstr ""
+"Een teamlid van Stockio en een collega bespreken voorraadbeheer op een "
+"laptop tijdens een afspraak in een modern kantoor."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A Stockio warehouse employee wearing a high-visibility vest seals a "
+"cardboard box with branded packing tape, surrounded by pallets of inventory "
+"and warehouse shelving."
+msgstr ""
+"Een magazijnwerknemer van Stockio die een veiligheidsvest draagt, plakt een "
+"kartonnen doos dicht met verpakkingstape met merklogo, omringd door pallets "
+"met voorraad en magazijnstellingen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"A dynamic warehouse and logistics scene that reflects Stockio’s reliable "
+"handling, efficient storage, and smooth end-to-end fulfillment."
+msgstr ""
+"Een dynamische magazijn- en logistieke scène die Stockio's betrouwbare "
+"afhandeling, efficiënte opslag en soepele orderafhandeling van begin tot "
+"eind weerspiegelt."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "A group of 3 worker, 2 sitting, one standing and asking for information"
+msgstr ""
+"Een groep van 3 werknemers, waarvan 2 zitten en één staat en om informatie "
+"vraagt"
+
+#. module: 3pl_logistic_company
 #: model_terms:sale.order.template,note:3pl_logistic_company.sale_order_template_1
 msgid "A monthly invoice will be generated using actual, collected data."
 msgstr ""
 "Er wordt maandelijks een factuur gegenereerd op basis van actuele, "
 "verzamelde gegevens."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"A red plastic box containing inventory items being transported through the "
+"warehouse."
+msgstr ""
+"Een rode plastic bak met voorraadartikelen die door het magazijn wordt "
+"vervoerd."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -970,6 +2287,16 @@ msgid ""
 msgstr ""
 "Er is een specifiek rapport beschikbaar om je bezetting op basis van "
 "abonnementen te bekijken."
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_about_us
+msgid "About us"
+msgstr "Over ons"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Account information"
+msgstr "Accountgegevens"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1003,14 +2330,72 @@ msgstr ""
 "            verkoopkans."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Altura"
+msgstr "Altura"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "An animatede gif showing the importance of Antwerp's hub in Europe."
+msgstr ""
+"Een geanimeerde gif die het belang van de Antwerpse hub in Europa toont."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Any other information you voluntarily submit through the website"
+msgstr "Alle andere gegevens die je vrijwillig via de website verstrekt"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"At Stockio, we respect your privacy and are committed to protecting your "
+"personal data. This Privacy Policy explains what information we collect, how "
+"we use it, how we protect it, and what rights you have regarding your "
+"personal data."
+msgstr ""
+"Bij Stockio respecteren we je privacy en zetten we ons in om je "
+"persoonsgegevens te beschermen. In dit privacybeleid leggen we uit welke "
+"gegevens we verzamelen, hoe we die gebruiken en beschermen, en welke rechten "
+"je hebt met betrekking tot je persoonsgegevens."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Aurelia"
+msgstr "Aurelia"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Aurora"
+msgstr "Aurora"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
 msgid "Available quantity"
 msgstr "Beschikbare hoeveelheid"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Billing or transaction information"
+msgstr "Facturatie- of transactiegegevens"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Black forklift truck with a warehouse operator wearing a high-visibility "
+"vest, illustrating over 50 years of experience in materials handling."
+msgstr ""
+"Zwarte heftruck met een magazijnmedewerker in een veiligheidsvest, wat meer "
+"dan 50 jaar ervaring in intern transport illustreert."
+
+#. module: 3pl_logistic_company
 #: model:uom.uom,name:3pl_logistic_company.uom_uom_29
 msgid "Box"
 msgstr "Doos"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Browser type and version"
+msgstr "Browsertype en -versie"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1038,6 +2423,15 @@ msgid ""
 msgstr ""
 "Door de demodata van deze module te uploaden werd je database gevuld\n"
 "            met een aantal contacten."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"By using the Stockio website and services, you acknowledge the practices "
+"described in this Privacy Policy."
+msgstr ""
+"Door de website en diensten van Stockio te gebruiken, erken je de praktijken "
+"die in dit privacybeleid worden beschreven."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1071,26 +2465,25 @@ msgstr ""
 "Klik op het tandwieltje (⚙️) en kies <b>\"Portaaltoegang verlenen\".</b>"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "Contact us"
-msgstr "Contact"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Comply with applicable legal obligations"
+msgstr "Te voldoen aan de toepasselijke wettelijke verplichtingen"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid ""
-"Contact us about anything related to our company or services.<br/>\n"
-"                                    We'll do our best to get back to you as "
-"soon as possible."
-msgstr ""
-"Neem contact met ons op over alles wat met ons bedrijf of onze diensten te "
-"maken heeft.<br/>\n"
-"                                    We doen ons best om zo snel mogelijk bij "
-"je terug te komen."
+#: model:website.page,name:3pl_logistic_company.page_contactus
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.header_call_to_action
+msgid "Contact Us"
+msgstr "Contact"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_point_id_title_field_quality_check
 msgid "Control Point Title"
 msgstr "Titel controlepunt"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Countries"
+msgstr "Landen"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1105,6 +2498,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Create a new internal transfer."
 msgstr "Maak een nieuwe interne verplaatsing."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Create and manage your account"
+msgstr "Je account aan te maken en te beheren"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1176,9 +2574,50 @@ msgid "Current Occupation"
 msgstr "Huidige bezetting"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Customer-focused and relationship-driven, Zoe, our CCO leads Stockio's "
+"commercial strategy. Passionate about building lasting partnerships, she "
+"connects customer needs with tailored logistics solutions that drive "
+"business growth."
+msgstr ""
+"Zoe, onze CCO, is klant- en relatiegericht en geeft leiding aan de "
+"commerciële strategie van Stockio. Met een passie voor het opbouwen van "
+"duurzame partnerschappen koppelt ze klantbehoeften aan logistieke "
+"oplossingen op maat die bedrijfsgroei stimuleren."
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_date_field_x_stock_history
 msgid "Date"
 msgstr "Datum"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Date and time of your visit"
+msgstr "Datum en tijdstip van je bezoek"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Depending on how you use Stockio, we may collect the following types of "
+"information:"
+msgstr ""
+"Afhankelijk van hoe je Stockio gebruikt, kunnen we de volgende soorten "
+"gegevens verzamelen:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Detect, prevent, and address fraud, abuse, security issues, or technical "
+"problems"
+msgstr ""
+"Fraude, misbruik, beveiligingsproblemen en technische problemen op te "
+"sporen, te voorkomen en aan te pakken"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Device type"
+msgstr "Type apparaat"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
@@ -1204,6 +2643,16 @@ msgstr ""
 "                verpakking in een grotere verpakking plaatsen."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Email address"
+msgstr "E-mailadres"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Employees"
+msgstr "Werknemers"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_7
 msgid "Energy Bar"
 msgstr "Energiereep"
@@ -1226,11 +2675,6 @@ msgid ""
 msgstr ""
 "<b>Zorg ervoor dat je de juiste \"Facturatie\" selecteert</b> en geef de "
 "juiste <b>factuurdatum op</b>."
-
-#. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "Entrust your logistics to an expert!&amp;nbsp;"
-msgstr "Vertrouw je logistiek toe aan een expert!&amp;nbsp;"
 
 #. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.action_change_product_storable_lots
@@ -1274,6 +2718,11 @@ msgstr ""
 "Filter op de klant die je wilt factureren en het relevante datumbereik."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Follow us"
+msgstr "Volg ons"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "For each category, select the appropriate <b>removal strategy</b>.\n"
@@ -1287,6 +2736,23 @@ msgstr ""
 "                                     (First-In, First-Out) gebruiken</b>."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Founder and visionary leader, Roland is the driving force behind Stockio. "
+"Passionate about innovation and people, he leads the company in building "
+"smarter, more connected logistics solutions across Europe."
+msgstr ""
+"Als oprichter en visionair leider is Roland de drijvende kracht achter "
+"Stockio. Met een passie voor innovatie en mensen leidt hij het bedrijf bij "
+"het ontwikkelen van slimmere, beter verbonden logistieke oplossingen in heel "
+"Europa."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "General usage and interaction data"
+msgstr "Algemene gegevens over je gebruik en interacties"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Go to <b>Reporting &gt; Stock Occupation</b>."
 msgstr "Ga naar <b>Rapportages &gt; Voorraadbezetting</b>."
@@ -1297,6 +2763,11 @@ msgid "Goods FEFO"
 msgstr "FEFO-goederen"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Group of ten people standing on pavement from above"
+msgstr "Groep van tien mensen die op de stoep staan, van bovenaf gezien"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_15
 msgid "Handling Charges Input"
 msgstr "Verwerkingskosten bij ontvangsten"
@@ -1305,6 +2776,11 @@ msgstr "Verwerkingskosten bij ontvangsten"
 #: model:product.template,name:3pl_logistic_company.product_template_16
 msgid "Handling Charges Output"
 msgstr "Verwerkingskosten bij verzendingen"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Happy Partners"
+msgstr "Tevreden partners"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1322,9 +2798,20 @@ msgid "Here's how:"
 msgstr "Zo doe je dat:"
 
 #. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Home"
+msgstr "Start"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_5
 msgid "Hydrate powder"
 msgstr "Hydrateringspoeder"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "IP address"
+msgstr "IP-adres"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1350,6 +2837,15 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "If it's the first time invoicing:"
 msgstr "Als het de eerste keer is dat je factureert:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"If you have any questions about this Privacy Policy or how your personal "
+"data is handled, you can contact us at:"
+msgstr ""
+"Als je vragen hebt over dit Privacybeleid of over hoe er met je "
+"persoonsgegevens wordt omgegaan, kun je contact met ons opnemen via:"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1390,6 +2886,11 @@ msgid "If you've invoiced this customer before:"
 msgstr "Als je deze klant al eerder hebt gefactureerd:"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Improve our website, products, and services"
+msgstr "Onze website, producten en diensten te verbeteren"
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "In the <b>Inventory App</b>, click on <b>Pick</b> and then <b>Create a new "
@@ -1421,9 +2922,26 @@ msgid "In the pop-up window, click <b>\"Grant Access.\"</b>"
 msgstr "Klik in het pop-upvenster op <b>\"Toegang verlenen\".</b>"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Information you provide when contacting us"
+msgstr "Gegevens die je verstrekt wanneer je contact met ons opneemt"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_invoice_period_id_field_account_move
 msgid "Invoice Period"
 msgstr "Factuurperiode"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Located along Europe’s major inland logistics corridors, our Duisburg hub "
+"supports seamless distribution across Germany and Central Europe, bringing "
+"logistics closer to key industrial and consumer markets."
+msgstr ""
+"Onze hub in Duisburg, gelegen langs de belangrijkste binnenlandse logistieke "
+"corridors van Europa, ondersteunt een naadloze distributie in heel Duitsland "
+"en Centraal-Europa en brengt zo logistiek dichter bij belangrijke "
+"industriële en consumentenmarkten."
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_location_id_field_x_stock_history
@@ -1439,6 +2957,12 @@ msgstr "Partij"
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_stock_lot_id_field_x_stock_history
 msgid "Lot/SN"
 msgstr "Partij/SN"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Man scanning items in the warehouse, holding a tablet on his right hand"
+msgstr ""
+"Man die artikelen scant in het magazijn, met een tablet in zijn rechterhand"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1464,14 +2988,30 @@ msgid "Manutention"
 msgstr "Goederenbehandeling"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "My Company"
-msgstr "Mijn bedrijf"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Montera"
+msgstr "Montera"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_name_field_x_fee_rate
 msgid "Name"
 msgstr "Naam"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Narbo Furnitures"
+msgstr "Narbo Furnitures"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Nexora"
+msgstr "Nexora"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid "Odoo"
+msgstr "Odoo"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1566,6 +3106,11 @@ msgid "Open the <b>Subscription app</b> and create a new subscription."
 msgstr "Open de app <b>Abonnementen</b> en maak een nieuw abonnement aan."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Operating system"
+msgstr "Besturingssysteem"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_stored_picking_type_id_field_stock_move_line
 msgid "Operation Type"
 msgstr "Bewerkingssoort"
@@ -1576,11 +3121,77 @@ msgid "Others"
 msgstr "Andere"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "Our solutions are custom-built to meet your exact needs.<br/><br/>"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our <strong>main hub in Antwerp </strong>is a major strategic advantage, "
+"located near one of Europe's largest ports, enabling efficient access to "
+"international trade and global supply chains."
 msgstr ""
-"Onze oplossingen worden op maat gemaakt om precies aan je behoeften te "
-"voldoen.<br/><br/>"
+"Onze <strong>belangrijkste hub ligt in Antwerpen </strong>, wat een groot "
+"strategisch voordeel biedt, gelegen nabij een van de grootste havens van "
+"Europa, wat zorgt voor efficiënte toegang tot internationale handel en "
+"wereldwijde toeleveringsketens."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Our extensive 3PL network and scalable fulfillment infrastructure provide "
+"the flexibility and capacity to store, process, <strong>package and prepare "
+"goods for dispatch efficiently and reliably across European markets.</"
+"strong><br/><br/>"
+msgstr ""
+"Ons uitgebreide 3PL-netwerk en onze schaalbare fulfillment-infrastructuur "
+"bieden de flexibiliteit en capaciteit voor het opslaan, verwerken en <strong>"
+"efficiënt en betrouwbaar verpakken en verzendklaar maken van goederen op "
+"Europese markten.</strong><br/><br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our fulfillment solutions are designed to scale with your business, giving "
+"you the flexibility and peace of mind to focus."
+msgstr ""
+"Onze oplossingen voor orderafhandeling zijn ontworpen om met je bedrijf mee "
+"te groeien, wat zorgt voor flexibiliteit en gemoedsrust, zodat jij je kunt "
+"focussen op wat echt telt."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"Our infrastructure is designed to scale with your business, allowing us to "
+"<strong>manage high-volume operations seamlessly</strong>, so you can focus "
+"on growing your business.<br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/services\" "
+"class=\"o_translate_inline btn btn-outline-secondary\">\n"
+"                                                <span style=\"font-weight: "
+"normal;\" class=\"h6-fs\">\n"
+"                                                    EXPLORE SERVICES\n"
+"                                                </span>\n"
+"                                            </a>"
+msgstr ""
+"Onze infrastructuur is ontworpen om met je bedrijf mee te groeien, waardoor "
+"we <strong>grootschalige activiteiten naadloos kunnen beheren</strong>, "
+"zodat jij je kunt richten op de groei van je bedrijf.<br/>\n"
+"                                            <br/>\n"
+"                                            <a href=\"/services\" "
+"class=\"o_translate_inline btn btn-outline-secondary\">\n"
+"                                                <span style=\"font-weight: "
+"normal;\" class=\"h6-fs\">\n"
+"                                                    DIENSTEN ONTDEKKEN\n"
+"                                                </span>\n"
+"                                            </a>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Our packaging solutions are designed to scale with your business, giving you "
+"the <strong>flexibility and efficiency</strong> to handle growing volumes "
+"while you focus on what matters most."
+msgstr ""
+"Onze verpakkingsoplossingen groeien mee met je bedrijf en bieden je de "
+"<strong>flexibiliteit en efficiëntie</strong> om groeiende volumes aan te "
+"kunnen, terwijl jij je richt op wat het belangrijkst is."
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_history_owner_id_field_x_stock_history
@@ -1610,6 +3221,11 @@ msgid "Packages"
 msgstr "Pakketten"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Pages or features you access"
+msgstr "Pagina's of functies die je bezoekt of gebruikt"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.act_window,name:3pl_logistic_company.action_window_partner_see_products
 msgid "Partner related products view"
 msgstr "Weergave partnergerelateerde producten"
@@ -1618,6 +3234,46 @@ msgstr "Weergave partnergerelateerde producten"
 #: model:stock.picking.type,name:3pl_logistic_company.picking_type_pick
 msgid "Pick"
 msgstr "Picken"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Aarav Sharma, CTO"
+msgstr "Portret van Aarav Sharma, CTO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Joelle Michiels, CFO"
+msgstr "Portret van Joelle Michiels, CFO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Portrait of Paul Dawson, CEO of Verdanis"
+msgstr "Portret van Paul Dawson, CEO van Verdanis"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Roland Durandal, CEO"
+msgstr "Portret van Roland Durandal, CEO"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Portrait of Zoe Denamur, CCO"
+msgstr "Portret van Zoe Denamur, CCO"
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_privacy
+msgid "Privacy"
+msgstr "Privacy"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Privacy Policy"
+msgstr "Privacybeleid"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Process transactions and subscriptions"
+msgstr "Transacties en abonnementen te verwerken"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_product_id_field_x_stock_history
@@ -1632,6 +3288,16 @@ msgid "Products"
 msgstr "Producten"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Provide customer support"
+msgstr "Klantenondersteuning te bieden"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Provide, operate, and maintain Stockio"
+msgstr "Stockio aan te bieden, te beheren en te onderhouden"
+
+#. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_quantity_field_x_stock_history
 msgid "Quantity"
 msgstr "Hoeveelheid"
@@ -1640,6 +3306,16 @@ msgstr "Hoeveelheid"
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "Quantity data is stored in this report every night."
 msgstr "In dit rapport worden elke nacht kwantiteitsgegevens opgeslagen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Real-Time Order Visibility"
+msgstr "Realtime inzicht in orders"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Referring website or source"
+msgstr "De website of bron van waaruit je naar Stockio bent doorverwezen"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1669,9 +3345,19 @@ msgid "Reserved quantity"
 msgstr "Gereserveerde hoeveelheid"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Respond to your questions and requests"
+msgstr "Je vragen en verzoeken te beantwoorden"
+
+#. module: 3pl_logistic_company
 #: model:ir.actions.server,name:3pl_logistic_company.product_route
 msgid "Route displaying products"
 msgstr "Route voor weergave van producten"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Scalable Fulfillment Capacity"
+msgstr "Schaalbare fulfillmentcapaciteit"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1752,6 +3438,25 @@ msgid "Select their contact in the <b>Contacts</b> app."
 msgstr "Selecteer hun contactrecord in de app <b>Contacten</b>."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Send important service-related communications"
+msgstr "Belangrijke communicatie over onze diensten te versturen"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Send marketing communications where permitted and where you have provided "
+"the necessary consent"
+msgstr ""
+"Marketingberichten te versturen wanneer dat is toegestaan en je daarvoor de "
+"vereiste toestemming hebt gegeven"
+
+#. module: 3pl_logistic_company
+#: model:website.page,name:3pl_logistic_company.page_services
+msgid "Services"
+msgstr "Diensten"
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_2
 msgid "Shampoo"
 msgstr "Shampoo"
@@ -1762,9 +3467,41 @@ msgid "Soap"
 msgstr "Zeep"
 
 #. module: 3pl_logistic_company
+#: model:ir.actions.server,name:3pl_logistic_company.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Lichte afhankelijkheid"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Some cookies may be necessary for the website to function, while others may "
+"be used for analytics, personalization, or other purposes."
+msgstr ""
+"Sommige cookies zijn noodzakelijk voor de werking van de website. Andere "
+"kunnen worden gebruikt voor analyses, personalisatie of andere doeleinden."
+
+#. module: 3pl_logistic_company
 #: model:product.template,name:3pl_logistic_company.product_template_6
 msgid "Sports Gel"
 msgstr "Energy gel"
+
+#. module: 3pl_logistic_company
+#: model:sale.order.template,name:3pl_logistic_company.sale_order_template_1
+msgid "Standard Quotation"
+msgstr "Standaardofferte"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Start Focusing on Your Business<br/>\n"
+"                                            <span style=\"font-size: 36px;\" "
+"class=\"text-o-color-1\">We'll Handle the Rest!</span>"
+msgstr ""
+"Focus op je bedrijf<br/>\n"
+"                                            <span style=\"font-size: 36px;\" "
+"class=\"text-o-color-1\">Wij regelen de rest!</span>"
 
 #. module: 3pl_logistic_company
 #: model:ir.actions.act_window,name:3pl_logistic_company.action_window_stock_history_list_view
@@ -1787,6 +3524,25 @@ msgid "Stock Occupation"
 msgstr "Voorraadbezetting"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Stockio (\"Stockio\", \"we\", \"us\", or \"our\") operates the Stockio "
+"website and related services."
+msgstr ""
+"Stockio (\"Stockio\", \"wij\", \"ons\" of \"onze\") beheert de website van "
+"Stockio en gerelateerde diensten."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Stockio may use cookies and similar technologies to operate the website, "
+"remember preferences, understand website usage, and improve our services."
+msgstr ""
+"Stockio kan cookies en vergelijkbare technologieën gebruiken om de website "
+"te laten werken, je voorkeuren te onthouden, het websitegebruik te "
+"analyseren en onze diensten te verbeteren."
+
+#. module: 3pl_logistic_company
 #: model:stock.picking.type,name:3pl_logistic_company.picking_type_store
 msgid "Storage"
 msgstr "Opslag"
@@ -1807,9 +3563,64 @@ msgid "Storage - High-Bay"
 msgstr "Opslag - Hoogbouw"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_3810
-msgid "Submit"
-msgstr "Indienen"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Strategic European Locations"
+msgstr "Strategische Europese locaties"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategic and growth-focused, our CFO leads Stockio’s financial strategy. "
+"Passionate about sustainable growth, she combines financial expertise with "
+"operational insight to look for optimizations."
+msgstr ""
+"Onze strategische en groeigerichte CFO leidt de financiële strategie van "
+"Stockio. Met een passie voor duurzame groei combineert ze financiële "
+"expertise met operationeel inzicht om naar optimalisaties te zoeken."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategically positioned at the heart of Europe’s logistics network, our "
+"Antwerp hub provides a strong base for warehousing, fulfillment and "
+"packaging across key European markets. Its proximity to the Netherlands is a "
+"real asset, offering flexibility and operational reach across the region."
+msgstr ""
+"Onze Antwerpse hub is strategisch gelegen in het hart van het Europese "
+"logistieke netwerk en biedt een sterke basis voor opslag, fulfillment en "
+"verpakking in belangrijke Europese markten. De nabijheid van Nederland is "
+"een echt voordeel en biedt flexibiliteit en operationeel bereik in de hele "
+"regio."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Strategically positioned between Northern and Southern Europe, our Lyon hub "
+"provides a strong operational base for warehousing and fulfillment across "
+"France and neighboring markets. Its strategic location supports flexible, "
+"scalable solutions for growing businesses."
+msgstr ""
+"Onze hub in Lyon is strategisch gelegen tussen Noord- en Zuid-Europa en "
+"biedt een sterke operationele basis voor opslag en fulfillment in Frankrijk "
+"en omliggende markten. De strategische ligging ondersteunt flexibele, "
+"schaalbare oplossingen voor groeiende bedrijven."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"Technology-driven and innovation-focused, Aarav Sharma leads Stockio's "
+"digital transformation. He is passionate about developing smart solutions "
+"that enhance operational efficiency and connect logistics through technology."
+msgstr ""
+"Aarav Sharma is gedreven door technologie en gericht op innovatie en leidt "
+"de digitale transformatie van Stockio. Hij heeft een passie voor het "
+"ontwikkelen van slimme oplossingen die de operationele efficiëntie "
+"verbeteren en logistiek via technologie verbinden."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+msgid "Terms and Conditions"
+msgstr "Algemene voorwaarden"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -1919,6 +3730,15 @@ msgid "There are currently no products for your account."
 msgstr "Er zijn momenteel geen producten voor je account."
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"This information may be collected through cookies, analytics tools, logs, "
+"and similar technologies."
+msgstr ""
+"Deze gegevens kunnen worden verzameld via cookies, analysetools, "
+"logbestanden en vergelijkbare technologieën."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "Through the portal, customers can view their current stock levels with the "
@@ -1992,6 +3812,16 @@ msgstr "Tandpasta"
 #: model:product.template,name:3pl_logistic_company.product_template_18
 msgid "Transport"
 msgstr "Transport"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "Under 20 shipments / day"
+msgstr "Minder dan 20 zendingen / dag"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Understand how users interact with Stockio"
+msgstr "Inzicht te krijgen in de manier waarop gebruikers met Stockio omgaan"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.portal_products
@@ -2075,14 +3905,75 @@ msgstr ""
 "                                verwijderen, aanmaken of importeren."
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid "Verdanis"
+msgstr "Verdanis"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "Warehouses"
+msgstr "Magazijnen"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
 msgid ""
-"We handle your entire supply chain, from <b>stock management</b> and <b>on-"
-"time delivery</b> to <b>re-packaging</b> and <b>quality checks</b>.&amp;nbsp;"
+"We deliver tailored 3PL solutions that scale with your business. From custom "
+"packaging to flexible storage, we treat your supply chain as if it were our "
+"own."
 msgstr ""
-"Wij verzorgen je hele toeleveringsketen, van <b>voorraadbeheer</b> en "
-"<b>tijdige levering</b> tot <b>herverpakking</b> en <b>kwaliteitscontroles</"
-"b>.&amp;nbsp;"
+"We leveren 3PL-oplossingen op maat die met je bedrijf meegroeien. Van "
+"verpakking op maat tot flexibele opslag: we behandelen je toeleveringsketen "
+"alsof die van ons is."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"We manage the full process from receiving and storing your inventory to "
+"picking, order processing, and packaging. Our team ensures every order is "
+"handled accurately and prepared according to your requirements before "
+"leaving our warehouse."
+msgstr ""
+"We beheren het volledige proces, van het ontvangen en opslaan van je "
+"voorraad tot picking, orderverwerking en verpakking. Ons team zorgt ervoor "
+"dat elke order nauwkeurig wordt afgehandeld en volgens je vereisten wordt "
+"klaargemaakt voor hij ons magazijn verlaat."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "We may use your personal information to:"
+msgstr "We kunnen je persoonsgegevens gebruiken om:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"We may work with third-party providers that help us operate Stockio and "
+"provide our services. These providers may process personal information on "
+"our behalf for purposes such as:"
+msgstr ""
+"We kunnen samenwerken met externe dienstverleners die ons helpen om Stockio "
+"te beheren en onze diensten aan te bieden. Deze dienstverleners kunnen "
+"namens ons persoonsgegevens verwerken voor doeleinden zoals:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "We only use personal information when we have a lawful basis to do so."
+msgstr ""
+"We gebruiken persoonsgegevens uitsluitend wanneer we daarvoor een "
+"rechtsgrond hebben."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"We provide flexible storage solutions, faster fulfillment, and scalable "
+"logistics tailored to your needs."
+msgstr ""
+"We bieden flexibele opslagoplossingen, snellere orderafhandeling en "
+"schaalbare logistiek, afgestemd op jouw behoeften."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "We'd like to collaborate with you."
+msgstr "We zouden graag met jullie samenwerken."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2101,6 +3992,115 @@ msgstr ""
 "genereren en zorgt ervoor\n"
 "                        dat verkooporders en verkoopfacturen op de juiste "
 "manier worden bijgehouden."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"When you create an account, contact us, subscribe to a service, or otherwise "
+"interact with Stockio, you may provide information such as:"
+msgstr ""
+"Wanneer je een account aanmaakt, contact met ons opneemt, je abonneert op "
+"een dienst of op een andere manier met Stockio communiceert, kun je ons de "
+"volgende gegevens verstrekken:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"When you visit or use Stockio, certain information may be collected "
+"automatically, including:"
+msgstr ""
+"Wanneer je Stockio bezoekt of gebruikt, kunnen bepaalde gegevens automatisch "
+"worden verzameld, waaronder:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Where applicable under data protection laws such as the GDPR, we process "
+"personal data on one or more of the following legal bases:"
+msgstr ""
+"Wanneer de wetgeving inzake gegevensbescherming, zoals de AVG (Algemene "
+"Verordening Gegevensbescherming), van toepassing is, verwerken we "
+"persoonsgegevens op basis van een of meer van de volgende rechtsgronden:"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"Where required by applicable law, we will ask for your consent before "
+"placing non-essential cookies on your device."
+msgstr ""
+"Wanneer de toepasselijke wetgeving dat vereist, vragen we je toestemming "
+"voordat we niet-noodzakelijke cookies op je apparaat plaatsen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Where we rely on consent, you may withdraw your consent at any time."
+msgstr ""
+"Wanneer we ons baseren op je toestemming, kun je die op elk moment intrekken."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Whether you're growing your business or optimizing your supply chain, let's "
+"connect and make logistics simpler."
+msgstr ""
+"Wil je je bedrijf laten groeien of je toeleveringsketen optimaliseren? Neem "
+"contact met ons op en ontdek hoe je je logistiek kunt vereenvoudigen."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"Whether you're scaling up, entering new markets, or optimizing your supply "
+"chain, <strong>we provide flexible fulfillment services designed around your "
+"business.</strong> Your needs, our expertise, a seamless logistics "
+"experience."
+msgstr ""
+"Of je nu opschaalt, nieuwe markten betreedt of je toeleveringsketen "
+"optimaliseert, <strong>wij bieden flexibele fulfillmentdiensten die zijn "
+"afgestemd op jouw bedrijf.</strong> Jouw behoeften, onze expertise, een "
+"naadloze logistieke ervaring."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"While our client portal connects with external platform APIs and third-party "
+"tools, we are not responsible for policies on third-party websites outside "
+"our core operating agreement."
+msgstr ""
+"Hoewel ons klantenportaal verbinding maakt met externe platform-API's en "
+"tools van derden, zijn we niet verantwoordelijk voor het beleid op websites "
+"van derden buiten onze kernovereenkomst."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"With a strategic network across Europe, we streamline your storage and order "
+"processing, wherever your business takes you.<br/><br/>"
+msgstr ""
+"Met een strategisch netwerk in heel Europa stroomlijnen we je opslag en "
+"orderverwerking, waar je bedrijf je ook brengt.<br/><br/>"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_home
+msgid ""
+"With our fulfillment expertise, scalable infrastructure and connected "
+"systems, we ensure your goods are <strong>handled efficiently, accurately "
+"and reliably</strong>, even when managing large volumes."
+msgstr ""
+"Met onze fulfillmentexpertise, schaalbare infrastructuur en gekoppelde "
+"systemen zorgen we ervoor dat je goederen <strong>efficiënt, nauwkeurig en "
+"betrouwbaar worden verwerkt</strong>, zelfs bij het beheren van grote "
+"volumes."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_services
+msgid ""
+"With reliable operations and <strong>a strategic network of warehouses "
+"across Europe</strong>, we ensure your products are <strong>packed "
+"accurately, securely and ready for dispatch</strong>."
+msgstr ""
+"Met betrouwbare operations en <strong>een strategisch netwerk van magazijnen "
+"in heel Europa</strong> zorgen we ervoor dat je producten <strong>nauwkeurig "
+"en veilig worden verpakt en verzendklaar zijn</strong>."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2128,6 +4128,17 @@ msgid "Would you like to discuss your Odoo setup with us or go even further?"
 msgstr "Wil je je Odoo-configuratie met ons bespreken of nog verder uitbouwen?"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Yes. Our cloud-based WMS integrates directly <strong>with</strong> <b>Odoo</"
+"b>, giving you live visibility into stock levels, order statuses, and "
+"fulfillment activity from our warehouses."
+msgstr ""
+"Ja. Ons cloudgebaseerde WMS integreert rechtstreeks <strong>met</strong> <b>"
+"Odoo</b>, waardoor je live inzicht krijgt in voorraadniveaus, orderstatussen "
+"en fulfillmentactiviteiten vanuit onze magazijnen."
+
+#. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid ""
 "You can access every installed App in your Odoo database on your main "
@@ -2149,6 +4160,17 @@ msgstr ""
 "                    bezetting voor elke aankomende datum te zien. Onthoud "
 "dat deze filter de situatie\n"
 "                    voor één specifieke datum, niet voor een datumbereik."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid ""
+"You can also manage or disable cookies through your browser settings. "
+"However, disabling certain cookies may affect the functionality of the "
+"website."
+msgstr ""
+"Je kunt cookies ook beheren of uitschakelen via de instellingen van je "
+"browser. Houd er wel rekening mee dat het uitschakelen van bepaalde cookies "
+"de werking van de website kan beïnvloeden."
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2205,19 +4227,74 @@ msgstr ""
 "selectievakje"
 
 #. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"You get a dedicated logistics manager alongside our operational support team "
+"to handle daily warehouse operations, inventory management."
+msgstr ""
+"Naast ons operationele ondersteuningsteam krijg je nog een vaste logistiek "
+"manager om de dagelijkse magazijnactiviteiten en het voorraadbeheer te "
+"verzorgen."
+
+#. module: 3pl_logistic_company
 #: model:portal.entry,name:3pl_logistic_company.portal_my_home_products
 msgid "Your Products"
 msgstr "Jouw producten"
 
 #. module: 3pl_logistic_company
-#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.ir_ui_view_2473
-msgid "brown wooden shelf on white floor tiles"
-msgstr "bruine houten plank op witte vloertegels"
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "Your name"
+msgstr "Naam"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid ""
+"Your physical inventory is stored in 24/7 monitored, secure facilities, "
+"while your digital order data is protected by enterprise-grade encryption "
+"and secure API integrations."
+msgstr ""
+"Je fysieke voorraad wordt opgeslagen in beveiligde faciliteiten die 24/7 "
+"worden bewaakt, terwijl je digitale ordergegevens worden beschermd door "
+"versleuteling op bedrijfsniveau en veilige API-integraties."
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid ""
+"a warehouse corridor filled with plenty of items on the right and left "
+"shelves"
+msgstr ""
+"een magazijngang gevuld met volop artikelen in de schappen links en rechts"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "closeup of mail app icon on phone"
+msgstr "close-up van het icoon van de mail-app op een telefoon"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "container ships docked at a port terminal at night"
+msgstr "containerschepen 's nachts aangemeerd bij een haventerminal"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.template_footer_mega
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_privacy
+msgid "info@stockio.example.com"
+msgstr "info@stockio.voorbeeld.com"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_contactus
+msgid "man in blue polo shirt using laptop computer"
+msgstr "man in blauw poloshirt die een laptop gebruikt"
 
 #. module: 3pl_logistic_company
 #: model:ir.model.fields,field_description:3pl_logistic_company.x_operation_type_field_stock_move_line
 msgid "operation type"
 msgstr "bewerkingssoort"
+
+#. module: 3pl_logistic_company
+#: model_terms:ir.ui.view,arch_db:3pl_logistic_company.view_page_about_us
+msgid "the entrance of the Duisburg Stockio Warehouse"
+msgstr "de ingang van het Stockio-magazijn in Duisburg"
 
 #. module: 3pl_logistic_company
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
@@ -2325,3 +4402,140 @@ msgstr "🎓 Ondertekenen"
 #: model_terms:ir.ui.view,arch_db:3pl_logistic_company.welcome_article_body
 msgid "🎓 Third party carrier"
 msgstr "🎓 Externe vervoerder"
+
+#~ msgid ""
+#~ "&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Contact us</a>"
+#~ msgstr ""
+#~ "&amp;nbsp;<a class=\"btn btn-secondary mb-2 o_translate_inline\" href=\"/"
+#~ "contactus\">Neem contact op</a>"
+
+#~ msgid ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Get Started <span class=\"fa fa-angle-right ms-2\"/></a>"
+#~ msgstr ""
+#~ "<a class=\"btn btn-lg btn-primary o_translate_inline\" href=\"/"
+#~ "contactus\">Aan de slag <span class=\"fa fa-angle-right ms-2\"/></a>"
+
+#~ msgid ""
+#~ "<br/>Leverage advanced 3PL automation and real-time transparency for "
+#~ "unparalleled efficiency and competitive advantage.<br/><br/>"
+#~ msgstr ""
+#~ "<br/>Maak gebruik van geavanceerde 3PL-automatisering en realtime "
+#~ "transparantie voor ongeëvenaarde efficiëntie en concurrentievoordeel.<br/"
+#~ "><br/>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                        <span>info@yourcompany.example.com</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-1x fa-fw fa-envelope me-2\"/>\n"
+#~ "                        <span>info@jouwbedrijf.voorbeeld.com</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-map-marker fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">3575 Fake Buena Vista "
+#~ "Avenue</span>"
+
+#~ msgid ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+#~ msgstr ""
+#~ "<i class=\"fa fa-phone fa-fw me-2\"/>\n"
+#~ "                        <span class=\"o_force_ltr\">+1 555-555-5556</span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Subject</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Onderwerp</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Company</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw bedrijf</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Email</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw e-mail</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Name</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw naam</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span class=\"s_website_form_label_content\">Your Question</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+#~ msgstr ""
+#~ "<span class=\"s_website_form_label_content\">Jouw vraag</span>\n"
+#~ "                                  <span class=\"s_website_form_mark\"> *</"
+#~ "span>"
+
+#~ msgid ""
+#~ "<span style=\"font-weight: normal;\">Your Logistics, Perfected.</span>\n"
+#~ "                  <br/>"
+#~ msgstr ""
+#~ "<span style=\"font-weight: normal;\">Jouw logistiek tot in de perfectie.</"
+#~ "span>\n"
+#~ "                  <br/>"
+
+#~ msgid "Contact us"
+#~ msgstr "Contact"
+
+#~ msgid ""
+#~ "Contact us about anything related to our company or services.<br/>\n"
+#~ "                                    We'll do our best to get back to you "
+#~ "as soon as possible."
+#~ msgstr ""
+#~ "Neem contact met ons op over alles wat met ons bedrijf of onze diensten "
+#~ "te maken heeft.<br/>\n"
+#~ "                                    We doen ons best om zo snel mogelijk "
+#~ "bij je terug te komen."
+
+#~ msgid "Entrust your logistics to an expert!&amp;nbsp;"
+#~ msgstr "Vertrouw je logistiek toe aan een expert!&amp;nbsp;"
+
+#~ msgid "My Company"
+#~ msgstr "Mijn bedrijf"
+
+#~ msgid "Our solutions are custom-built to meet your exact needs.<br/><br/>"
+#~ msgstr ""
+#~ "Onze oplossingen worden op maat gemaakt om precies aan je behoeften te "
+#~ "voldoen.<br/><br/>"
+
+#~ msgid "Submit"
+#~ msgstr "Indienen"
+
+#~ msgid ""
+#~ "We handle your entire supply chain, from <b>stock management</b> and "
+#~ "<b>on-time delivery</b> to <b>re-packaging</b> and <b>quality checks</"
+#~ "b>.&amp;nbsp;"
+#~ msgstr ""
+#~ "Wij verzorgen je hele toeleveringsketen, van <b>voorraadbeheer</b> en "
+#~ "<b>tijdige levering</b> tot <b>herverpakking</b> en "
+#~ "<b>kwaliteitscontroles</b>.&amp;nbsp;"
+
+#~ msgid "brown wooden shelf on white floor tiles"
+#~ msgstr "bruine houten plank op witte vloertegels"

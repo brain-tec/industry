@@ -9,22 +9,72 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.5a1+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-04 09:56+0000\n"
-"PO-Revision-Date: 2026-05-09 11:35+0000\n"
+"POT-Creation-Date: 2026-12-10 18:19+0000\n"
+"PO-Revision-Date: 2026-12-17 16:35+0000\n"
 "Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
-"odoo-s19-3/guest_house/es_419/>\n"
+"odoo-s20-1/guest_house/es_419/>\n"
 "Language: es_419\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid "#Simplicity"
-msgstr "#Simpleza"
+#: model:product.template,name:guest_house.product_template_15
+msgid "\"Bubbles\" room (2 guests)"
+msgstr "Habitación \"Burbujas\" (2 huéspedes)"
+
+#. module: guest_house
+#: model:product.template,name:guest_house.product_template_17
+msgid "\"Canopy\" room (2 guests)"
+msgstr "Habitación \"Pabellón\" (2 huéspedes)"
+
+#. module: guest_house
+#: model:product.template,name:guest_house.product_template_16
+msgid "\"Fireplace\" room (2 guests)"
+msgstr "Habitación \"Chimenea\" (2 huéspedes)"
+
+#. module: guest_house
+#: model:product.template,name:guest_house.product_template_19
+msgid "\"Kids corner\" room (2 guests)"
+msgstr "Habitación \"Infantil\" (2 huéspedes)"
+
+#. module: guest_house
+#: model:product.template,name:guest_house.product_template_14
+msgid "\"Lumos\" room (2 guests)"
+msgstr "Habitación \"Lumos\" (2 huéspedes)"
+
+#. module: guest_house
+#: model:product.template,name:guest_house.product_template_18
+msgid "\"On the top of the world\" room (2 guests)"
+msgstr "Habitación \"La cima del mundo\" (2 huéspedes)"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_2
+msgid ""
+"\"Simply the perfect spot for geologist on vacation. I mixed work and "
+"pleasure. Gabi and her&amp;nbsp;wife were so nice!\""
+msgstr ""
+"\"El lugar perfecto para los geólogos que están de vacaciones porque "
+"combinas el trabajo con el placer. ¡Gabi y su esposa fueron muy amables!\""
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.footer_copyright_company_name
+msgid ""
+"&amp;nbsp;<br/>Copyright © Gabi Guesthouse<span>\n"
+"                        <br/>\n"
+"                    </span><span class=\"o_small-fs\">&amp;nbsp;</span>"
+msgstr ""
+"&amp;nbsp;<br/>Derechos de autor © La Casa de Gabi<span>\n"
+"                        <br/>\n"
+"                    </span><span class=\"o_small-fs\">&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid "+32&amp;nbsp;499 84 70 84"
+msgstr "+32&amp;nbsp;499 84 70 84"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -36,22 +86,114 @@ msgstr ""
 "                    siéntete libre de"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid ""
-"<a class=\"o_translate_inline btn btn-fill-primary btn-lg\" href=\"/"
-"shop\">Check Availability</a>"
-msgstr ""
-"<a class=\"o_translate_inline btn btn-fill-primary btn-lg\" href=\"/"
-"shop\">Revisar la disponibilidad</a>"
+#: model:website.page,url:guest_house.page_about_us
+msgid "/about-us"
+msgstr "/about-us"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model:website,contact_us_link_url:guest_house.website_industry
+#: model:website.page,url:guest_house.page_contactus
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "320+ happy&amp;nbsp;guests&amp;nbsp;"
+msgstr "+320 huéspedes satisfechos"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_products_oe_structure_website_sale_products_1
 msgid ""
-"<a href=\"/shop\" class=\"o_translate_inline btn btn-fill-secondary\">Book "
-"your stay now</a>"
+"6 rooms. 6&amp;nbsp;different vibes.&amp;nbsp;<br/>All connected to nature."
 msgstr ""
-"<a href=\"/shop\" class=\"o_translate_inline btn btn-fill-"
-"secondary\">Reserva tu estadía ahora</a>"
+"6 habitaciones. 6&amp;nbsp;ambientes distintos.&amp;nbsp;<br/>Todos "
+"conectados con la naturaleza."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_products_oe_structure_website_sale_products_1
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/about-us\">Discover More</a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/about-us\">Descubre más</a>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_2
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/contactus\">Contact us&amp;nbsp;<span class=\"oi ms-2\" data-"
+"icon=\"chevron_right\"/></a>"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/contactus\">Contáctanos&amp;nbsp;<span class=\"oi ms-2\" data-"
+"icon=\"chevron_right\"/></a>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/shop\">Book your room</a>&amp;nbsp;"
+msgstr ""
+"<a class=\"o_translate_inline btn btn-lg rounded-circle btn-fill-primary\" "
+"href=\"/shop\">Reserva tu habitación</a>&amp;nbsp;"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<a href=\"#\" role=\"button\" class=\"o_translate_inline btn rounded-circle "
+"btn-fill-secondary\" target=\"_blank\">Book now</a>"
+msgstr ""
+"<a href=\"#\" role=\"button\" class=\"o_translate_inline btn rounded-circle "
+"btn-fill-secondary\" target=\"_blank\">Reserva ahora</a>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-lg rounded-circle "
+"btn-outline-primary\">Discover more</a>\n"
+"                                            <br/>\n"
+"                                            <br/>"
+msgstr ""
+"<a href=\"/about-us\" class=\"o_translate_inline btn btn-lg rounded-circle "
+"btn-outline-primary\">Descubre más</a>\n"
+"                                             <br/>\n"
+"                                             <br/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<br/>I’m Gabi, the founder and host of Gabi Guesthouse. Opening these doors "
+"to travelers from all over the world is my absolute passion. When I created "
+"this space, I wanted it to be more than just a place to sleep; I wanted it "
+"to feel like a peaceful haven from the busyness of everyday life.<br/><br/"
+">Your comfort, peace of mind, and happiness are my top priorities. I take "
+"pride in giving every guest personalized attention; whether that means "
+"tailoring local recommendations to your interests or ensuring your room is "
+"stocked with every small touch you need.<br/><br/>I can’t wait to welcome "
+"you in person and help you create wonderful memories!<br/><br/>Warmly,"
+msgstr ""
+"<br/>Soy Gabi, la fundadora y anfitriona de La Casa de Gabi. Abrirle las "
+"puertas a viajeros de todo el mundo es lo que más me hace feliz. Cuando creé "
+"este espacio, quería que fuera más que un lugar para dormir; quería que se "
+"sintiera como un refugio tranquilo lejos del ajetreo de la vida "
+"cotidiana.<br/><br/>Tu comodidad, tranquilidad y felicidad son mis "
+"principales prioridades. Me enorgullece brindar a cada huésped una atención "
+"personalizada, ya sea que eso implique adaptar las recomendaciones locales a "
+"tus intereses o asegurarme de que tu habitación cuente con los detalles que "
+"necesitas.<br/><br/>¡Espero recibirte en persona y ayudarte a crear "
+"recuerdos maravillosos!<br/><br/>Un abrazo,"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"<em>Don't forget to check the results from time to time to make your guests "
+"happier!</em>"
+msgstr ""
+"<em>¡No olvides revisar los resultados de vez en cuando para que tus "
+"huéspedes estén más satisfechos!</em>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -142,6 +284,37 @@ msgstr ""
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+msgstr ""
+"<i data-oe-aria-label=\"Banner Warning\" class=\"o_editor_banner_icon mb-3 "
+"fst-normal\">⚠️</i>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-"
+"hidden\">Next slide</span>"
+msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                            <span class=\"visually-hidden\">Siguiente "
+"diapositiva</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-"
+"hidden\">Previous slide</span>"
+msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                            <span class=\"visually-hidden\">Diapositiva "
+"anterior</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
 "<span class=\"display-4-fs\">\n"
 "                <strong>Guest House</strong>\n"
 "            </span>"
@@ -151,26 +324,703 @@ msgstr ""
 "            </span>"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
 msgid ""
-"<span class=\"o_text_highlight o_translate_inline "
-"o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
-"highlight-color: var(--o-color-1);\">About Us</span>"
+"<span class=\"flex-grow-1\">\n"
+"                                                            <span "
+"class=\"base-fs\">BY BIKE</span>\n"
+"                                                        </span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
 msgstr ""
-"<span class=\"o_text_highlight o_translate_inline "
-"o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
-"highlight-color: var(--o-color-1);\">Sobre nosotros</span>"
+"<span class=\"flex-grow-1\">\n"
+"                                                             <span "
+"class=\"base-fs\">EN BICICLETA</span>\n"
+"                                                         </span>\n"
+"                                                         <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
 msgid ""
-"<span class=\"o_text_highlight o_translate_inline "
-"o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
-"highlight-color: var(--o-color-1);\">Redefining hospitality</span>"
+"<span class=\"flex-grow-1\">\n"
+"                                                            <span "
+"class=\"base-fs\">BY CAR</span>\n"
+"                                                        </span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
 msgstr ""
-"<span class=\"o_text_highlight o_translate_inline "
-"o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
-"highlight-color: var(--o-color-1);\">Reinventamos la hospitalidad</span>"
+"<span class=\"flex-grow-1\">\n"
+"                                                             <span "
+"class=\"base-fs\">EN AUTOMÓVIL</span>\n"
+"                                                         </span>\n"
+"                                                         <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"flex-grow-1\">\n"
+"                                                            <span "
+"class=\"base-fs\">BY TRAIN&amp;nbsp;</span>\n"
+"                                                            <br/>\n"
+"                                                        </span>\n"
+"                                                        <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+msgstr ""
+"<span class=\"flex-grow-1\">\n"
+"                                                             <span "
+"class=\"base-fs\">EN TREN&amp;nbsp;</span>\n"
+"                                                             <br/>\n"
+"                                                         </span>\n"
+"                                                         <span "
+"class=\"o_custom_icons_wrap position-relative d-block flex-shrink-0 overflow-"
+"hidden\"/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">A unique handmade copper bathtub</span>\n"
+"                                                <strong>\n"
+"                                                    <br/>\n"
+"                                                </strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Una bañera de cobre artesanal única</span>\n"
+"                                                         <strong>\n"
+"                                                             <br/>\n"
+"                                                         </strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">A view on the forest, protected side</span>\n"
+"                                                <strong>\n"
+"                                                    <br/>\n"
+"                                                </strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Vistas al bosque desde el lado protegido</span>\n"
+"                                                         <strong>\n"
+"                                                             <br/>\n"
+"                                                         </strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Bath perfumes from local artisans</span>\n"
+"                                                <strong>\n"
+"                                                    <br/>\n"
+"                                                </strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Perfumes de baño de artesanos locales</span>\n"
+"                                                         <strong>\n"
+"                                                             <br/>\n"
+"                                                         </strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Bathroom sinks</span>\n"
+"                                                <strong>x2</strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Lavabos</span>\n"
+"                                                         <strong>x2</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Champagne</span>\n"
+"                                                <strong>x1</strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Champán</span>\n"
+"                                                         <strong>x1</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span class=\"flex-grow-1\">EQUIPMENTS</span>"
+msgstr "<span class=\"flex-grow-1\">EQUIPAMIENTO</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Hairdryer</span>\n"
+"                                                <strong>x1</strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Secadora de cabello</span>\n"
+"                                                         <strong>x1</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span class=\"flex-grow-1\">KEY FEATURES</span>"
+msgstr "<span class=\"flex-grow-1\">CARACTERÍSTICAS PRINCIPALES</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">King size bed</span>\n"
+"                                                <strong>\n"
+"                                                    <br/>\n"
+"                                                </strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Cama tamaño king</span>\n"
+"                                                         <strong>\n"
+"                                                             <br/>\n"
+"                                                         </strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Linen bedsheets and silk pillow</span>\n"
+"                                                <strong>\n"
+"                                                    <br/>\n"
+"                                                </strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Sábanas de lino y funda de almohada de seda</"
+"span>\n"
+"                                                         <strong>\n"
+"                                                             <br/>\n"
+"                                                         </strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Shower gel and shampoo</span>\n"
+"                                                <strong>x4</strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Gel de ducha y champú</span>\n"
+"                                                         <strong>x4</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"flex-grow-1\">Towels</span>\n"
+"                                                <strong>x8</strong>"
+msgstr ""
+"<span class=\"flex-grow-1\">Toallas</span>\n"
+"                                                         <strong>x8</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"h5-fs\">Relax or Get Active, Gabi Guesthouse is the right "
+"place.&amp;nbsp;</span>"
+msgstr ""
+"<span class=\"h5-fs\">Relájate o disfruta de actividades al aire libre: La "
+"Casa de Gabi es el lugar ideal.&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"h5-fs\">Tried, Tested &amp;amp; Loved: Our </span>\n"
+"                                            <span class=\"h5-fs "
+"o_text_highlight o_text_highlight_bold_1\" style=\"--text-highlight-color: "
+"var(--o-color-2); --text-highlight-width: 2px;\">Top 5</span>\n"
+"                                            <span class=\"h5-fs\">.&amp;nbsp;"
+"</span>"
+msgstr ""
+"<span class=\"h5-fs\">Probados, comprobados y favoritos: nuestros </span>\n"
+"                                             <span class=\"h5-fs "
+"o_text_highlight o_text_highlight_bold_1\" style=\"--text-highlight-color: "
+"var(--o-color-2); --text-highlight-width: 2px;\">5 favoritos</span>\n"
+"                                             <span class=\"h5-fs\">"
+".&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_2
+msgid ""
+"<span class=\"o_small-fs\">\n"
+"                                                    <strong>Paul&amp;nbsp;</"
+"strong><br/> Geologist</span>"
+msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                                             <strong>"
+"Paul&amp;nbsp;</strong><br/>Geólogo</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                        <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">\"Lumos\"</span>\n"
+"                                    </span> room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                        <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">Habitación \"Lumos\"</span>\n"
+"                                    </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\"<span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">On the top of the "
+"world\"</span></span> room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\"<span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">Habitación \"En la "
+"cima del mundo\"</span></span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\"Bubbles\"</span> "
+"room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">Habitación "
+"\"Burbujas\"</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\"Canopy\"</span> "
+"room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">Habitación "
+"\"Pabellón\"</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\"><span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                            <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">\n"
+"                                                <span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\"Fireplace</span>\n"
+"                                            </span>\n"
+"                                        </span>\"</span> room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\"><span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                            <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">\n"
+"                                                <span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">Habitación "
+"\"Chimenea</span>\n"
+"                                            </span>\n"
+"                                        </span>\"</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\"><span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                            <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">\"Kids corner</span>\n"
+"                                        </span>\"</span> room"
+msgstr ""
+"<span class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\"><span "
+"class=\"o_text_highlight o_text_highlight_freehand_3\" style=\"--text-"
+"highlight-color: #7493e7; --text-highlight-width: 2px;\">\n"
+"                                            <span class=\"o_text_highlight "
+"o_text_highlight_freehand_3\" style=\"--text-highlight-color: #7493e7; --"
+"text-highlight-width: 2px;\">Habitación \"Infantil</span>\n"
+"                                        </span>\"</span> room"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_translate_inline\">\n"
+"                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold_2 text-o-color-4\" style=\"--"
+"text-highlight-color: var(--o-color-1); --text-highlight-width: 2px;\">\n"
+"                                                    <strong>+ 45 ACTIVITIES "
+"AROUND THE HOUSE&amp;nbsp;&amp;nbsp;</strong>\n"
+"                                                </span>\n"
+"                                            </span>\n"
+"                                            <br/>"
+msgstr ""
+"<span class=\"o_translate_inline\">\n"
+"                                                 <span "
+"class=\"o_text_highlight o_text_highlight_bold_2 text-o-color-4\" style=\"--"
+"text-highlight-color: var(--o-color-1); --text-highlight-width: 2px;\">\n"
+"                                                     <strong>+45 ACTIVIDADES "
+"EN LOS ALREDEDORES&amp;nbsp;&amp;nbsp;</strong>\n"
+"                                                 </span>\n"
+"                                             </span>\n"
+"                                             <br/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_translate_inline\">\n"
+"                                                <span "
+"class=\"o_text_highlight o_text_highlight_bold_2\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 2px;\">\n"
+"                                                    <strong>\n"
+"                                                        <span class=\"text-o-"
+"color-4\">&amp;nbsp; 6&amp;nbsp;DIFFERENT VIBES&amp;nbsp;&amp;nbsp;</span>\n"
+"                                                    </strong>\n"
+"                                                </span>\n"
+"                                            </span>"
+msgstr ""
+"<span class=\"o_translate_inline\">\n"
+"                                                 <span "
+"class=\"o_text_highlight o_text_highlight_bold_2\" style=\"--text-highlight-"
+"color: var(--o-color-1); --text-highlight-width: 2px;\">\n"
+"                                                     <strong>\n"
+"                                                         <span class=\"text-"
+"o-color-4\">&amp;nbsp; 6&amp;nbsp;AMBIENTES DISTINTOS&amp;nbsp;&amp;nbsp;</"
+"span>\n"
+"                                                     </strong>\n"
+"                                                 </span>\n"
+"                                             </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_translate_inline\">Our <span class=\"o_text_highlight "
+"o_text_highlight_bold_1\" style=\"--text-highlight-color: var(--o-color-2); "
+"--text-highlight-width: 2px;\">rooms</span></span>"
+msgstr ""
+"<span class=\"o_translate_inline\">Nuestras <span class=\"o_text_highlight "
+"o_text_highlight_bold_1\" style=\"--text-highlight-color: var(--o-color-2)"
+"; --text-highlight-width: 2px;\">habitaciones</span></span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"o_translate_inline\">Plan your <span class=\"o_text_highlight "
+"o_text_highlight_bold_1\" style=\"--text-highlight-color: var(--o-color-2); "
+"--text-highlight-width: 2px;\">activities</span></span>"
+msgstr ""
+"<span class=\"o_translate_inline\">Planifica tus <span "
+"class=\"o_text_highlight o_text_highlight_bold_1\" style=\"--text-highlight-"
+"color: var(--o-color-2); --text-highlight-width: 2px;\">actividades</span></"
+"span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;A view like no other "
+"on the surrounding<br/><span class=\"oi\" data-icon=\"group\"/>&amp;nbsp;+10 "
+"yo"
+msgstr ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;Una vista sin igual de "
+"los alrededores<br/><span class=\"oi\" data-icon=\"group\"/>&amp;nbsp;+10 "
+"años"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;For the bravest "
+"ones<br/><span class=\"oi\" data-icon=\"group\"/>&amp;nbsp;+18 yo"
+msgstr ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;Para los más "
+"valientes<br/><span class=\"oi\" data-icon=\"group\"/>&amp;nbsp;+18 años"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;The best way to relax "
+"with natural thermal spring<br/><span class=\"oi\" data-icon=\"group\"/"
+">&amp;nbsp;Open to all"
+msgstr ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;La mejor forma de "
+"relajarte en aguas termales naturales<br/><span class=\"oi\" data-"
+"icon=\"group\"/>&amp;nbsp;Para todos"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;The genuine path that "
+"King Alexander took on its way to battle<br/><span class=\"oi\" data-"
+"icon=\"group\"/>&amp;nbsp;+4 yo"
+msgstr ""
+"<span class=\"oi\" data-icon=\"emergency\"/>&amp;nbsp;La ruta original que "
+"siguió el rey Alejandro camino a la batalla<br/><span class=\"oi\" data-"
+"icon=\"group\"/>&amp;nbsp;+4 años"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_field_description small form-text text-"
+"muted\"><br/>We typically respond within 1-2 business days.</span>"
+msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">"
+"<br/>Solemos responder en un plazo de 1 a 2 días hábiles.</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">Empresa</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Email To</span>"
+msgstr "<span class=\"s_website_form_label_content\">Enviar a</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Correo</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Message</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Mensaje</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Name</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Nombre</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
+msgstr "<span class=\"s_website_form_label_content\">Teléfono</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<span class=\"s_website_form_label_content\">Subject</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">Asunto</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span class=\"visually-hidden\">Slide 1 of 3</span>"
+msgstr "<span class=\"visually-hidden\">Diapositiva 1 de 3</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span class=\"visually-hidden\">Slide 2 of 3</span>"
+msgstr "<span class=\"visually-hidden\">Diapositiva 2 de 3</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span class=\"visually-hidden\">Slide 3 of 3</span>"
+msgstr "<span class=\"visually-hidden\">Diapositiva 3 de 3</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px; --text-highlight-color: var(--o-color-1); --"
+"text-highlight-width: 3px;\" class=\"o_text_highlight "
+"o_text_highlight_freehand_1\">\n"
+"                                                <a href=\"#activities\" "
+"class=\"o_translate_inline\">The activities &amp;gt;</a>\n"
+"                                            </span>"
+msgstr ""
+"<span style=\"font-size: 20px; --text-highlight-color: var(--o-color-1); --"
+"text-highlight-width: 3px;\" class=\"o_text_highlight "
+"o_text_highlight_freehand_1\">\n"
+"    <a href=\"#activities\" class=\"o_translate_inline\">Las actividades "
+"&amp;gt;</a>\n"
+"</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px; --text-highlight-color: var(--o-color-1); --"
+"text-highlight-width: 3px;\" class=\"o_text_highlight "
+"o_text_highlight_freehand_1\">\n"
+"                                                <a href=\"#rooms\" "
+"class=\"o_translate_inline\">The rooms &amp;gt;</a>\n"
+"                                            </span>"
+msgstr ""
+"<span style=\"font-size: 20px; --text-highlight-color: var(--o-color-1); --"
+"text-highlight-width: 3px;\" class=\"o_text_highlight "
+"o_text_highlight_freehand_1\">\n"
+"                                               <a href=\"#rooms\" "
+"class=\"o_translate_inline\">Las habitaciones &amp;gt;</a>\n"
+"                                            </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#bubbles\" class=\"o_translate_inline\">Bubbles</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#bubbles\" class=\"o_translate_inline\">Burbujas</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#canopy\" class=\"o_translate_inline\">Canopy</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#canopy\" class=\"o_translate_inline\">Pabellón</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#fireplace\" class=\"o_translate_inline\">Fireplace</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#fireplace\" class=\"o_translate_inline\">Chimenea</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a href=\"#kids-"
+"corner\" class=\"o_translate_inline\">4Kids</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a href=\"#kids-"
+"corner\" class=\"o_translate_inline\">Infantil</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#lumos\" class=\"o_translate_inline\">Lumos</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a "
+"href=\"#lumos\" class=\"o_translate_inline\">Lumos</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a href=\"#on-"
+"the-top-of-the-world\" class=\"o_translate_inline\">Heaven</a>\n"
+"                                                        </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                            <a href=\"#on-"
+"the-top-of-the-world\" class=\"o_translate_inline\">Paraíso</a>\n"
+"                                                        </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                <a href=\"#bubbles\" "
+"class=\"o_translate_inline\">&amp;nbsp;</a>&amp;nbsp;&amp;nbsp; "
+"&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp; <a href=\"#kids-corner\" "
+"class=\"o_translate_inline\">&amp;nbsp; &amp;nbsp; &amp;nbsp;</a>\n"
+"                                            </span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">\n"
+"                                                <a href=\"#bubbles\" "
+"class=\"o_translate_inline\">&amp;nbsp;</a>&amp;nbsp;&amp;nbsp; "
+"&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp; <a href=\"#kids-corner\" "
+"class=\"o_translate_inline\">&amp;nbsp; &amp;nbsp; &amp;nbsp;</a>\n"
+"                                            </span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">ADVENTURE MEETS COMFORT&amp;nbsp;</span>"
+msgstr "<span style=\"font-size: 20px;\">AVENTURA Y COMODIDAD&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">BATHED IN NATURAL LIGHT &amp;nbsp;</span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">BAÑADAS POR LA LUZ NATURAL &amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">COZY WARMTH &amp;amp; INTIMATE "
+"CHARM&amp;nbsp;</span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">CALIDEZ ACOGEDORA Y ENCANTO "
+"ÍNTIMO&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">ELEVATED PEACE &amp;amp; PANORAMIC VIEWS "
+"&amp;nbsp;&amp;nbsp;</span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">PAZ Y VISTAS PANORÁMICAS "
+"&amp;nbsp;&amp;nbsp;</span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"<span style=\"font-size: 20px;\">INDULGE IN PURE RELAXATION&amp;nbsp;</span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">ENTRÉGATE A LA RELAJACIÓN TOTAL&amp;nbsp;</"
+"span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<span style=\"font-size: 20px;\">INSPIRED BY NATURE &amp;nbsp;</span>"
+msgstr ""
+"<span style=\"font-size: 20px;\">INSPIRADAS EN LA NATURALEZA &amp;nbsp;</"
+"span>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "<strong>- Lost in the woods -&amp;nbsp;</strong>"
+msgstr "<strong>- Perdidos en el bosque -&amp;nbsp;</strong>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -183,6 +1033,15 @@ msgid "<strong>Company specific offers</strong>"
 msgstr "<strong>Ofertas específicas para empresas</strong>"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<strong>Do you offer free parking or Wi-Fi?</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>¿Ofrecen estacionamiento o Wi-Fi gratis?</strong>\n"
+"                                            <br/>"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "<strong>Do you want to go further?</strong>"
 msgstr "<strong>¿Quiere llegar más lejos?</strong>"
@@ -191,6 +1050,34 @@ msgstr "<strong>¿Quiere llegar más lejos?</strong>"
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "<strong>Final word</strong>"
 msgstr "<strong>Nota final</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_products_oe_structure_website_sale_products_1
+msgid "<strong>Find the right room for you.</strong>"
+msgstr "<strong>Encuentra la habitación ideal para ti.</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "<strong>Gabi Guesthouse - Lost in the woods</strong>"
+msgstr "<strong>La Casa de Gabi - Perdidos en el bosque</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid ""
+"<strong>Gabi Guesthouse</strong><br/>Mellery Boulevard 1<br/> 1495 Villers-"
+"la-Ville&amp;nbsp;<br/>Belgium"
+msgstr ""
+"<strong>La Casa de Gabi</strong><br/>Mellery Boulevard 1<br/> 1495 Villers-"
+"la-Ville&amp;nbsp;<br/>Bélgica"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<strong>How far are you from the town center?</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>¿A qué distancia están del centro de la ciudad?</strong>\n"
+"                                            <br/>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -203,9 +1090,33 @@ msgstr ""
 "                        crea una para utilizarla.</strong>"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<strong>Is breakfast included?</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>¿El desayuno está incluido?</strong>\n"
+"                                            <br/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<strong>Is the guesthouse pet-friendly?</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>¿Aceptan mascotas en la casa de huéspedes?</strong>\n"
+"                                            <br/>"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "<strong>Multiple resource blocking / period closure</strong>"
 msgstr "<strong>Bloqueo de varios recursos y cierre del periodo</strong>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_2
+msgid "<strong>Over 45 activities to explore nearby.</strong>"
+msgstr ""
+"<strong>Más de 45 actividades para descubrir en los alrededores.</strong>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -223,13 +1134,81 @@ msgid "<strong>Use case</strong>"
 msgstr "<strong>Caso de uso</strong>"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
 msgid ""
-"A cozy retreat in the heart of the country side, offering a warm atmosphere "
-"and personalized service for every guest."
+"<strong>What are your check-in and check-out times?</strong>\n"
+"                                            <br/>"
 msgstr ""
-"Escápate al corazón del campo en un ambiente cómodo, cálido y con servicio "
-"personalizado para cada invitado."
+"<strong>¿Cuáles son los horarios de entrada y salida?</strong>\n"
+"                                            <br/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"<strong>What makes our guesthouse special?</strong>\n"
+"                                            <br/>"
+msgstr ""
+"<strong>¿Qué hace especial a nuestra casa de huéspedes?</strong>\n"
+"                                            <br/>"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "A guesthouse like no other."
+msgstr "Una casa de huéspedes sin igual."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_1
+msgid "A hidden gem in the middle of Belgium"
+msgstr "Una joya escondida en el corazón de Bélgica"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"A price at 0 combined with the setting \"Hide Add To Cart\" prevents "
+"bookings from your website!"
+msgstr ""
+"Un precio de 0 combinado con la opción \"Ocultar Agregar al carrito\" impide "
+"generar reservaciones desde tu sitio web."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "A true gem in the middle of Belgium.&amp;nbsp;"
+msgstr "Una auténtica joya en el corazón de Bélgica.&amp;nbsp;"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "A true haven of peace."
+msgstr "Un verdadero refugio lleno de paz."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"A whimsical escape crafted with our younger guests in mind. Featuring an "
+"exciting elevated loft bed, the Kids Corner transforms bedtime into a fun, "
+"cozy hideaway they’ll actually look forward to."
+msgstr ""
+"Un rincón mágico pensado para nuestros huéspedes más pequeños. Cuenta con "
+"una emocionante cama alta tipo loft que convierte la hora de dormir en una "
+"experiencia divertida y acogedora que esperarán con ilusión."
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_19
+msgid ""
+"A whimsical escape with an elevated loft bed, crafted with younger guests in "
+"mind."
+msgstr ""
+"Un rincón mágico con una cama alta tipo loft, pensado para los huéspedes más "
+"pequeños."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "A&amp;nbsp; message from your host"
+msgstr "Un mensaje de tu anfitriona"
+
+#. module: guest_house
+#: model:website.page,name:guest_house.page_about_us
+msgid "About"
+msgstr "Acerca de"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -239,6 +1218,11 @@ msgid ""
 msgstr ""
 "Accede a las tarifas desde el mismo menú para ver cómo se aplican las reglas "
 "de precios durante el año."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Access to more details clicking the slot."
+msgstr "Haz clic en el espacio para acceder a más detalles."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -335,6 +1319,16 @@ msgstr ""
 "planificación:"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "An address must be specified for a map to be embedded"
+msgstr "Es necesario especificar una dirección para poder insertar un mapa"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Any question?"
+msgstr "¿Tienes preguntas?"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
 "Anyone can create a portal account on your database.<br/>Open your website "
@@ -387,6 +1381,27 @@ msgstr "Al final de su estadía, podrán pagar por todos los complementos."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Because keeping an eye on your business performance matter, the module comes "
+"with a dedicated dashboard."
+msgstr ""
+"Como es importante dar seguimiento al rendimiento de tu empresa, este módulo "
+"incluye un tablero específico."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Beyond daily operations, the Steering menu serves as the \"Captain’s "
+"Bridge\" of your guest house. It provides a 500-day horizon to anticipate "
+"market trends, manage risks, and optimize your revenue."
+msgstr ""
+"Más allá de las operaciones diarias, el menú de gestión es como el \"puente "
+"de mando\" de tu casa de huéspedes. Te ofrece una vista de 500 días para "
+"anticipar las tendencias del mercado, gestionar riesgos y optimizar tus "
+"ganancias."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Blocking resources"
 msgstr "Bloquear recursos"
 
@@ -399,6 +1414,29 @@ msgstr "Reservar una habitación"
 #: model:product.template,name:guest_house.product_template_12
 msgid "Breakfast (1 guest)"
 msgstr "Desayuno (1 persona)"
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_14
+msgid ""
+"Bright, airy and full of natural light, from sun-drenched mornings to "
+"soothing evenings."
+msgstr ""
+"Un espacio luminoso y amplio, lleno de luz natural, desde mañanas bañadas "
+"por el sol hasta tardes relajantes."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"By default, Odoo brings taxes and fiscal positions into your database "
+"depending on your location. These are pre-configured to ease your selling "
+"abroad, but they may require a small configuration if you need to apply the "
+"local tax rate even to foreign customers."
+msgstr ""
+"De forma predeterminada, Odoo agrega impuestos y posiciones fiscales a tu "
+"base de datos según tu ubicación. Estos están preconfigurados para facilitar "
+"tus ventas en el extranjero, pero es posible que necesites realizar una "
+"pequeña configuración si quieres aplicar la tasa de impuesto local incluso a "
+"clientes extranjeros."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -420,11 +1458,6 @@ msgstr "Cóbrale a tu cliente el monto total ¡y listo!"
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Charge your guests"
 msgstr "Cóbrale a tus huéspedes"
-
-#. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_14
-msgid "Charming double room with a fireplace and scenic views."
-msgstr "Hermoso cuarto doble con fogata y hermosas vistas."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -456,6 +1489,15 @@ msgstr "Revisa la información y después confirma la reservación."
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Check the invoice data and confirm it."
 msgstr "Revisa la información de la factura y confírmala."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Check-in is from 3:00 PM and check-out is until 11:00 AM. Early or late "
+"arrangements can often be made on request."
+msgstr ""
+"La entrada es a partir de las 3:00 p. m. y la salida es hasta las 11:00 a. "
+"m. Si lo pides, podemos acordar horarios de entrada o salida más flexibles."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -515,9 +1557,20 @@ msgstr ""
 "fecha solicitada."
 
 #. module: guest_house
-#: model:product.template,name:guest_house.product_template_17
-msgid "Comfy Room (2 guests)"
-msgstr "Habitación acogedora (2 personas)"
+#: model:website.page,name:guest_house.page_contactus
+#: model_terms:ir.ui.view,arch_db:guest_house.header_call_to_action
+msgid "Contact Us"
+msgstr "Contáctanos"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Contact us"
+msgstr "Contáctanos"
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_16
+msgid "Cozy warmth and intimate charm around a crackling fire."
+msgstr "Un ambiente cálido y acogedor para disfrutar junto a la chimenea."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -549,6 +1602,18 @@ msgstr ""
 "todas las empresas y sucursales, así como para sus respectivos sitios web."
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Cyclists can follow the Bay Trail south from downtown and connect through "
+"Geneva Avenue. Head toward Executive Park Blvd, where bike racks are "
+"available at 250 Executive Park Blvd, Suite 3400."
+msgstr ""
+"Los ciclistas pueden seguir el Bay Trail hacia el sur desde el centro de la "
+"ciudad y conectarse con la avenida Génova. Dirígete hacia Executive Park "
+"Blvd, donde hay estacionamientos para bicicletas disponibles en 250 "
+"Executive Park Blvd, Suite 3400."
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Define start and end date time and save your leave."
 msgstr "Define la fecha y hora de inicio y fin y guarda la pausa."
@@ -559,7 +1624,17 @@ msgid "Deliver extra services"
 msgstr "Ofrecer servicios adicionales"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Describe your request"
+msgstr "Describe tu solicitud"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid "Designed for disconnexion"
+msgstr "Diseñada para que te relajes"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
 msgid "Different atmospheres for you to find the one you need"
 msgstr "Atmósferas diferentes para que encuentres la que es perfecta para ti"
 
@@ -569,9 +1644,19 @@ msgid "Dinner Plate (1 guest)"
 msgstr "Cena (1 persona)"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Disconnection?&amp;nbsp;Yes but no compromise with comfort."
+msgstr "¿Estarás lejos de todo?&amp;nbsp;Sí, pero sin renunciar a la comodidad."
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Discover more about Odoo by diving into our"
 msgstr "Descubra más sobre Odoo con nuestro"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Discover our highlights"
+msgstr "Mira los aspectos destacados"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -583,6 +1668,37 @@ msgstr ""
 "Descubre las funciones básicas de este paquete y explora todas las "
 "posibilidades que te ofrece Odoo\n"
 "            para mejorar tu experiencia."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Don't forget to replicate the Booking Blocker rule on all your pricelists "
+"and to specify the website this applies to.<br/>On a regular basis postpone "
+"this booking blocker start date season after season to unlock your calendar."
+msgstr ""
+"No olvides replicar la regla de bloqueo de reservaciones en todas tus listas "
+"de precios y especificar el sitio web al que aplica.<br/>De forma periódica, "
+"pospón la fecha de inicio de este bloqueo de reservaciones de una temporada "
+"a otra para desbloquear tu calendario."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Don't hesitate to reach out about anything related to our "
+"guesthouse&amp;nbsp;or services."
+msgstr ""
+"No dudes en contactarnos si tienes preguntas sobre nuestra casa de "
+"huéspedes&amp;nbsp;o nuestros servicios."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Duplicate the sales tax that applies to your stay offer and rename the "
+"duplicate to indicate that it applies locally, e.g. 15% (stay)."
+msgstr ""
+"Duplica el impuesto de venta que se aplica a tu oferta de estancia y cambia "
+"el nombre del duplicado para indicar que se aplica de forma local, por "
+"ejemplo, 15% (estancia)."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -599,6 +1715,20 @@ msgid "Each company can have its own website!"
 msgstr "Cada empresa puede tener su propio sitio web."
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Easy ways to reach us, no matter your favorite transport."
+msgstr ""
+"Rutas fáciles para llegar con nosotros, no importa cuál sea tu transporte "
+"favorito."
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_18
+msgid "Elevated peace and panoramic views: sleep among the treetops."
+msgstr ""
+"Tranquilidad en las alturas y vistas panorámicas: duerme entre las copas de "
+"los árboles."
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Employee assignations"
 msgstr "Asignaciones de empleados"
@@ -606,11 +1736,16 @@ msgstr "Asignaciones de empleados"
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
-"Employee would open the tasks from their hand and update the status until "
-"Clean."
+"Employee would open the tasks from their portal access and update the task "
+"stage."
 msgstr ""
-"El empleado abriría las tareas que le correspondieran y actualizaría el "
-"estado hasta que estuvieran completadas."
+"El empleado abrirá las tareas desde su acceso al portal y actualizará la "
+"etapa de la tarea."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Enforce local tax rate"
+msgstr "Aplicar la tasa de impuesto local"
 
 #. module: guest_house
 #: model_terms:product.template,description_ecommerce:guest_house.product_template_20
@@ -633,12 +1768,13 @@ msgstr ""
 "entonces, huéspedes x noche es 2x3+1x1=7."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid "Experience the Comfort of <br/>Our Guest House"
-msgstr "Disfruta la comodidad de<br/>nuestra casa de huéspedes"
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "Experience the Comfort of our Guest House"
+msgstr "Disfruta de la comodidad de nuestra casa de huéspedes"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
 msgid ""
 "Experience the warmth and comfort of our guest house, where every stay feels "
 "like a home away from home. Our dedicated staff ensures that your visit is "
@@ -649,9 +1785,9 @@ msgstr ""
 "especializado se encargará de que tu visita sea relajadora y memorable."
 
 #. module: guest_house
-#: model:product.template,name:guest_house.product_template_14
-msgid "Fireplace Room (2 guests)"
-msgstr "Habitación con chimenea (2 personas)"
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid "Follow us"
+msgstr "Síguenos"
 
 #. module: guest_house
 #: model:product.template,name:guest_house.product_template_11
@@ -665,6 +1801,19 @@ msgid ""
 msgstr ""
 "Cancelación gratuita hasta 48 horas antes de tu estadía.<br>Reembolso del "
 "50% dentro de esas 48 horas."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"From downtown San Francisco, follow US-101 South and exit at Bayshore "
+"Boulevard. Turn left onto Executive Park Blvd, then continue straight until "
+"you reach 250 Executive Park Blvd. Parking is available on-site near Suite "
+"3400."
+msgstr ""
+"Desde el centro de San Francisco, toma la US-101 Sur y sal en Bayshore "
+"Boulevard. Gira a la izquierda en Executive Park Blvd y continúa recto hasta "
+"llegar al número 250 de Executive Park Blvd. Hay estacionamiento disponible "
+"en el lugar, cerca de la Suite 3400."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -707,19 +1856,70 @@ msgid "From there you can add new companies."
 msgstr "Desde ahí puedes agregar nuevas empresas."
 
 #. module: guest_house
-#: model:product.template,name:guest_house.product_template_19
-msgid "Garden Room (2 guests)"
-msgstr "Habitación con vista al jardín (2 personas)"
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_1
+msgid "Gabi Guesthouse"
+msgstr "La Casa de Gabi"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Gabi Guesthouse."
+msgstr "La Casa de Gabi."
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_17
+msgid ""
+"Grounded, tranquil and organic: a nature-inspired shelter with raw driftwood "
+"accents."
+msgstr ""
+"Un refugio sereno, natural y acogedor, inspirado en la naturaleza y decorado "
+"con madera de deriva en su estado más puro."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Grounded, tranquil, and organic. Decorated with gorgeous raw and driftwood "
+"accents, the Canopy room brings the beauty of the outdoors inside, offering "
+"a serene, nature-inspired shelter."
+msgstr ""
+"Natural, serena y acogedora. Decorada con hermosos detalles de madera de "
+"deriva en bruto, la habitación Pabellón lleva la belleza del exterior al "
+"interior y ofrece un refugio tranquilo inspirado en la naturaleza."
+
+#. module: guest_house
+#: model:ir.module.module,shortdesc:base.module_guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.res_config_settings_form_view_inherited
 msgid "Guest House"
 msgstr "Casa de huéspedes"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Hello and a very warm welcome!"
+msgstr "¡Hola! ¡Te damos una cálida bienvenida!"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Hello there!"
 msgstr "Hola"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Here you can monitor past and future performance in the books, with overall "
+"occupancy, average daily rate, revenue per available room and pickups!"
+msgstr ""
+"Aquí puedes consultar el rendimiento pasado y futuro con la ocupación "
+"general, la tarifa diaria promedio, los ingresos por habitación disponible y "
+"las recolecciones."
+
+#. module: guest_house
+#: model:website.page,name:guest_house.page_home
+msgid "Home"
+msgstr "Inicio"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "How to get there ?"
+msgstr "Cómo llegar"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -785,6 +1985,16 @@ msgstr ""
 "                te ayudará a gestionar esos aspectos."
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "In this section, you can address common questions efficiently."
+msgstr "En esta sección puedes responder las preguntas frecuentes con claridad."
+
+#. module: guest_house
+#: model_terms:product.template,description_ecommerce:guest_house.product_template_15
+msgid "Indulge in pure relaxation around a handmade deep copper bathtub."
+msgstr "Disfruta de una relajación absoluta en una bañera de cobre."
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
 "It enables each place manager to adjust the stay offers with greater "
@@ -794,9 +2004,39 @@ msgstr ""
 "estancias con mayor flexibilidad sin afectar al resto de los lugares."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "John Doe"
+msgstr "Juan Pérez"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
 msgid "Join us for a relaxing getaway!"
 msgstr "¡Visítanos y disfruta de un relajante descanso!"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Keep your guests satisfied"
+msgstr "Mantén satisfechos a tus huéspedes"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Lastly, replace the tax applied to your stay offers with this new tax."
+msgstr ""
+"Por último, reemplaza el impuesto aplicado a tus ofertas de estancia por "
+"este nuevo impuesto."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid ""
+"Leave the noise behind and find your pace again. Our guesthouse was built as "
+"a sanctuary to help you unplug from the everyday world, immerse yourself in "
+"nature, and recharge in true peace. Disconnect to truly reconnect."
+msgstr ""
+"Deja atrás el ruido y vuelve a encontrar tu propio ritmo. Nuestra casa de "
+"huéspedes está pensada como un refugio para ayudarte a que te desconectes de "
+"la rutina, te adentres en la naturaleza y recargues energías en plena "
+"tranquilidad. Desconéctate para volver a conectarte de verdad."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -829,15 +2069,55 @@ msgstr "Gestiona a tus clientes desde la aplicación <strong>Contactos</strong>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Managing scarcity with availability"
+msgstr "Gestionamos la escasez con la disponibilidad"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Managing your businesses"
 msgstr "Gestionar tus empresas"
 
 #. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_19
-msgid "Nestled in greenery, this room offers serene garden charm."
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Map"
+msgstr "Mapa"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Monitoring performance"
+msgstr "Supervisión del rendimiento"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Monitoring success with occupancy"
+msgstr "Demostramos el éxito con la ocupación"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "My company"
+msgstr "Mi empresa"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Natural thermal bath"
+msgstr "Baño termal natural"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Nestled at the highest point of the guesthouse, this room gives you a fresh "
+"perspective. Quiet, secluded, and peaceful, it’s your private retreat above "
+"the bustle—where you can sleep among the treetops."
 msgstr ""
-"Repleta de naturaleza, esta habitación ofrece el encanto de jardines "
-"tranquilos."
+"Ubicada en el punto más alto de la casa de huéspedes, esta habitación te "
+"ofrece una nueva perspectiva. Tranquila, apartada y apacible, es tu refugio "
+"privado por encima del bullicio, donde puedes dormir entre las copas de los "
+"árboles."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Next slide"
+msgstr "Siguiente diapositiva"
 
 #. module: guest_house
 #: model_terms:product.template,description_ecommerce:guest_house.product_template_11
@@ -847,13 +2127,13 @@ msgstr "No hay reembolsos en caso de no presentarse."
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
-"Now that they relax, you can offer extra services to make your guests fill "
+"Now that they relax, you can offer extra services to make your guests feel "
 "even more\n"
 "            comfortable!"
 msgstr ""
-"Ahora que se pueden relajar, puedes ofrecer servicios adicionales para que "
-"tus invitados se sientan más\n"
-"            cómodos."
+"Ahora que tus huéspedes se relajan, puedes ofrecer servicios adicionales "
+"para que se sientan aún más\n"
+"        cómodos."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -887,11 +2167,11 @@ msgstr ""
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
-"On a daily basis, house keeping tasks are created depending\n"
-"                    the current stays."
+"On a daily basis, house keeping tasks are created depending on the current "
+"stays and assigned to employees that have house keeping shifts."
 msgstr ""
-"El sistema crea tareas de limpieza a diario\n"
-"                    según las estancias actuales."
+"Todos los días, el sistema crea tareas de limpieza según las estancias "
+"actuales y las asigna al personal que tiene turnos de limpieza."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -973,13 +2253,6 @@ msgstr ""
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
-"Open one, assign it to an employee to plan the house keeping of the day."
-msgstr ""
-"Abre una y asígnasela a un empleado para planificar la limpieza del día."
-
-#. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
-msgid ""
 "Open the <strong>Settings App</strong> and reach the companies from the menu "
 "Users &amp; Companies."
 msgstr ""
@@ -1010,6 +2283,11 @@ msgstr ""
 "Abre el tablero desde el menú Limpieza de la aplicación de alojamiento.<br/"
 ">Aquí podrás consultar una\n"
 "                vista general del estado de limpieza de tus recursos."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Open the Default pricelist from the configuration menu."
+msgstr "Abre la lista de precios predeterminada desde el menú de configuración."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1046,11 +2324,48 @@ msgstr ""
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
+"Open the Planning from the accommodation app, House Keeping menu.<br/>\n"
+"                There you can create shifts for house keeping duties and "
+"assign employees."
+msgstr ""
+"Abre Planificación desde la aplicación Alojamiento, menú Limpieza.<br/>\n"
+"            Ahí puedes crear turnos para las tareas de limpieza y asignar "
+"empleados."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
 "Open the Pricelists from the <strong>Guest House App</strong>, "
 "Configuration / Pricelists menu."
 msgstr ""
 "Abre las listas de precios desde el menú Configuración / Listas de precios "
 "de la <strong>aplicación Casa de huéspedes</strong>."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Open the Steering menu and select Availability."
+msgstr "Abre el menú de gestión y selecciona Disponibilidad."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Open the Steering menu and select Occupancy."
+msgstr "Abre el menú de gestión y selecciona Ocupación."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Open the Survey App to find the customer satisfaction survey."
+msgstr ""
+"Abre la aplicación Encuestas para buscar la encuesta de satisfacción del "
+"cliente."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Open the Taxes from the <strong>Invoicing App</strong>, under the "
+"Configuration / Accounting menu."
+msgstr ""
+"Abre los impuestos desde la <strong>aplicación Facturación</strong>, en el "
+"menú Configuración / Contabilidad."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1079,9 +2394,9 @@ msgid "Open your guest order from the Guest House App."
 msgstr "Abre la orden de los visitantes desde la aplicación Casa de huéspedes."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
 msgid ""
-"Our guest house is not just a place to stay—it's a place to create lasting "
+"Our guest house is not just a place to stay; it's a place to create lasting "
 "memories, filled with comfort and genuine hospitality. Each moment spent "
 "here is crafted to make you feel at home."
 msgstr ""
@@ -1091,30 +2406,14 @@ msgstr ""
 "en casa."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid ""
-"Our journey began with a passion for hospitality, with a lovely ruin few "
-"years ago.<br/>We have since reconstructed the guest house and then "
-"built&amp;nbsp;a reputation for excellence. We invite you to experience our "
-"guest house, where every detail is designed with you in mind."
-msgstr ""
-"Nuestro viaje comenzó hace algunos años con nuestra pasión por la "
-"hospitalidad y una hermosa casa abandonada.<br/>Desde entonces, hemos "
-"reconstruido la casa de huéspedes&amp;nbsp;y nuestra excelencia nos ha hecho "
-"destacar. Te invitamos a disfrutar una gran experiencia en nuestro recinto, "
-"donde diseñamos cada detalle pensando en ti."
-
-#. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
 msgid "Our rooms"
 msgstr "Nuestras habitaciones"
 
 #. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_15
-msgid "Peace and focus, a quiet retreat with a dedicated workspace."
-msgstr ""
-"Paz y concentración, un refugio tranquilo con un espacio específico para "
-"trabajar."
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Paragliding"
+msgstr "Parapentismo"
 
 #. module: guest_house
 #: model_terms:product.template,description_ecommerce:guest_house.product_template_20
@@ -1129,6 +2428,16 @@ msgid ""
 msgstr ""
 "Usa la aplicación <strong>Casa de huéspedes</strong> para organizarte y "
 "registrar las llegadas y salidas de las reservaciones"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Prevent bookings year in advance"
+msgstr "Impedir reservaciones con un año de anticipación"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Previous slide"
+msgstr "Diapositiva anterior"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1152,42 +2461,29 @@ msgstr ""
 "En muchos países es obligatorio registrar la asistencia de los huéspedes."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid ""
-"Relax &amp;amp; Recharge: The <span class=\"o_text_highlight "
-"o_translate_inline o_text_highlight_underline\" style=\"--text-highlight-"
-"width: 6px; --text-highlight-color: var(--o-color-1);\">Ultimate</span> "
-"Guest Experience"
-msgstr ""
-"Relájate y recárgate de energía: La <span class=\"o_text_highlight "
-"o_translate_inline o_text_highlight_underline\" style=\"--text-highlight-"
-"width: 6px; --text-highlight-color: var(--o-color-1);\">mejor</span> "
-"experiencia para huéspedes"
-
-#. module: guest_house
-#: model:product.template,name:guest_house.product_template_16
-msgid "Renaissance Room (2 guests)"
-msgstr "Habitación renacentista (2 personas)"
-
-#. module: guest_house
-#: model:product.template,name:guest_house.product_template_18
-msgid "Roof Room (2 guests)"
-msgstr "Habitación en el roof (2 personas)"
-
-#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Save the order with those extra services"
 msgstr "Guarda la orden con los servicios extra"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.option_footer_scrolltop
+msgid "Scroll To Top"
+msgstr "Desplazar hacia arriba"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "Scroll down to next section"
+msgstr "Desplázate hacia abajo para ver la siguiente sección"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
 msgid "See All"
 msgstr "Ver todo"
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
-msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
-msgstr "Ver todos<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid "See all<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+msgstr "Ver todo<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1197,6 +2493,13 @@ msgid ""
 msgstr ""
 "Para fines de demostración, configuramos reglas típicas de aumento y "
 "descuento para ajustar tus precios durante periodos clave."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "See that it contains a rule booking blocker setting price to 0."
+msgstr ""
+"Comprueba que contiene una regla de bloqueo de reservaciones que define el "
+"precio en 0."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1218,6 +2521,11 @@ msgstr ""
 "para facilitar tus operaciones."
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Send Message"
+msgstr "Enviar mensaje"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Setup company or branch specific offers when relevant."
 msgstr ""
@@ -1233,11 +2541,44 @@ msgstr ""
 "(comportamiento predeterminado)."
 
 #. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_16
-msgid "Sleep like royalty in a Renaissance room with a baldaquin bed."
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "Simply open the Dashboard App to land on the Performance dashboard."
 msgstr ""
-"Duerme como la realeza en la habitación renacentista. Cuenta con una cama "
-"con baldaquino."
+"Solo abre la aplicación Tableros para acceder al tablero de rendimiento."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Sink into pure comfort in our Fireplace room. Radiating soft light and "
+"soothing warmth, this room offers a romantic, serene atmosphere that invites "
+"you to curl up, slow down, and truly unwind."
+msgstr ""
+"Sumérgete en la comodidad absoluta de nuestra habitación Chimenea. Con una "
+"luz tenue y una calidez reconfortante, esta habitación ofrece un ambiente "
+"romántico y sereno que te invita a acurrucarte, bajar el ritmo y relajarte "
+"de verdad."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "Skydiving"
+msgstr "Paracaidismo"
+
+#. module: guest_house
+#: model:ir.actions.server,name:guest_house.soft_dependency_server_action
+msgid "Soft dependency"
+msgstr "Dependencia indirecta"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Step into a haven of self-care. The highlight of the Bubbles room is its "
+"stunning, deep copper bathtub; the ultimate centerpiece for soaking away the "
+"day’s adventures with a glass of wine in hand."
+msgstr ""
+"Entra en un refugio dedicado al cuidado personal. El elemento estrella de la "
+"habitación Burbujas es su impresionante bañera profunda de cobre, ideal para "
+"relajarte después de un día de aventuras mientras disfrutas de una copa de "
+"vino."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1256,16 +2597,61 @@ msgid "Still from their Rental Order, open the Guests tab."
 msgstr "Desde su orden de alquiler, abre la pestaña Huéspedes."
 
 #. module: guest_house
-#: model:product.template,name:guest_house.product_template_15
-msgid "Studious Room (2 guests)"
-msgstr "Habitación de estudio (2 personas)"
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Surrounding Gabi Guesthouse are 45 unique activities waiting to be "
+"discovered. From tranquil forest strolls, local tasting tours, and peaceful "
+"garden retreats to energizing bike paths, mountain trails, and outdoor "
+"sports, you can design every day to match your mood."
+msgstr ""
+"En los alrededores de La Casa de Gabi te esperan 45 actividades únicas por "
+"descubrir. Desde tranquilos paseos por el bosque, recorridos de degustación "
+"local y jardines apacibles hasta rutas en bicicleta, senderos de montaña y "
+"deportes al aire libre, puedes diseñar cada día según tu estado de ánimo."
 
 #. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_17
-msgid "Stylish comfort with a view — your cozy escape awaits."
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Take BART to Balboa Park Station. From there, board the 29 bus toward "
+"Bayview and get off at Executive Park. The building at 250 Executive Park "
+"Blvd, Suite 3400, is just a short walk from the stop."
 msgstr ""
-"Comodidad mientras observas las mejores vistas. Disfruta de un escape "
-"acogedor."
+"Toma el BART hasta la estación Balboa Park. Desde allí, toma el autobús 29 "
+"en dirección a Bayview y bájate en Executive Park. El edificio situado en "
+"250 Executive Park Blvd, Suite 3400, se encuentra a pocos pasos de la parada."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"The Gantt chart is color-coded to reflect on the availability for you to "
+"work on filling in."
+msgstr ""
+"El diagrama de Gantt usa colores para mostrar la disponibilidad para que "
+"puedas trabajar en completarla."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"The Gantt chart is color-coded to reflect on the occupancy, the higher the "
+"better."
+msgstr ""
+"El diagrama de Gantt usa colores para mostrar la ocupación. Cuanto más alta, "
+"mejor."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "The King's path"
+msgstr "El camino del rey"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"The Occupancy view allows you to visualize your \"Sales Success\". It "
+"answers one simple question: <i>How well am I filling my guest house?</i>"
+msgstr ""
+"La vista de ocupación te permite visualizar qué tan bien vendes. Responde "
+"una pregunta simple: <i>¿Qué nivel de ocupación tiene la casa de huéspedes?</"
+"i>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1275,6 +2661,25 @@ msgid ""
 msgstr ""
 "Una de las ventajas de Odoo es separar la contabilidad y muchos otros "
 "aspectos que dependen de cada empresa."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"The tasks are assigned to balance cleaning points from the stay offers "
+"within employees assigned to the associated house keeping role."
+msgstr ""
+"El sistema asigna las tareas para equilibrar los puntos de limpieza de las "
+"ofertas de estancia entre los empleados asignados al rol de limpieza "
+"correspondiente."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"Then empty the fiscal position so that the tax applies regardless of your "
+"customer's fiscal position."
+msgstr ""
+"Después, elimina la posición fiscal para aplicar el impuesto sin importar la "
+"posición fiscal de tu cliente."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1306,11 +2711,32 @@ msgstr "Disfrutaron mucho su estadía, pídeles que dejen una reseña."
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid ""
-"This blocks simulataneously all resources related to this working schedule "
+"This blocks simultaneously all resources related to this working schedule "
 "during the prescribed period."
 msgstr ""
-"Esto bloqueará, de forma simultánea, todos los recursos relacionados a este "
-"horario laboral durante el periodo indicado."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "This capability is enabled by a setting you can set/unset."
+msgstr "Puedes activar o desactivar esta función desde la configuración."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"This configuration step may be required to avoid any tax collection "
+"inconsistency."
+msgstr ""
+"Este paso de configuración puede ser necesario para evitar que haya "
+"inconsistencias en la recaudación de impuestos."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"This setup can be used for all products that must keep local tax rates (e.g. "
+"late check-in)."
+msgstr ""
+"Puedes usar esta configuración para todos los productos que deban mantener "
+"las tasas de impuestos locales (por ejemplo, entrada tardía)."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1344,8 +2770,25 @@ msgstr ""
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "To benefit from this capability, activate the corresponding setting."
+msgstr "Para aprovechar esta función, activa el ajuste correspondiente."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Trace guest attendance"
 msgstr "Monitorear la asistencia de los huéspedes"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"True to its name, Lumos is designed to feel bright, airy, and full of "
+"positive energy. Sun-drenched by day and soothing by night, it’s the perfect "
+"space to awaken feeling fully refreshed and inspired."
+msgstr ""
+"Como su nombre indica, Lumos está diseñada para transmitir luminosidad, "
+"amplitud y energía positiva. Llena de sol durante el día y relajante por la "
+"noche, es el espacio perfecto para despertar con energía renovada e "
+"inspiración."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1363,20 +2806,53 @@ msgstr ""
 "por cliente."
 
 #. module: guest_house
-#: model_terms:product.template,description_ecommerce:guest_house.product_template_18
-msgid "Under-the-roof charm perfect for adventurous little dreamers."
-msgstr "Una habitación perfecta para los pequeños soñadores aventureros."
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "Type your message here..."
+msgstr "Escribe tu mensaje aquí..."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "We are committed to delivering hight experience."
+msgstr "Nos comprometemos a ofrecerte una experiencia de alto nivel."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
 msgid ""
-"We strive to provide a unique experience, blending comfort with local charm. "
-"Our commitment to hospitality ensures that every guest leaves with cherished "
-"memories."
+"We offer a warm, personal touch you won't find in big hotels; comfortable "
+"rooms, homemade breakfasts, and hosts who genuinely care about your stay."
 msgstr ""
-"Nos esforzamos por proporcionar una experiencia única al fusionar la "
-"comodidad con el encanto local. Nuestro compromiso con la hospitalidad "
-"garantiza que cada huésped se vaya con recuerdos hermosos."
+"Ofrecemos un trato cálido y cercano que no encontrarás en los grandes "
+"hoteles. Contamos con habitaciones cómodas, desayunos caseros y anfitriones "
+"que de verdad se preocupan por tu estancia."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"We welcome well-behaved pets in select rooms;&amp;nbsp;just let us know in "
+"advance so we can prepare accordingly."
+msgstr ""
+"Aceptamos mascotas en algunas habitaciones; solo avísanos con anticipación "
+"para que podamos prepararlo todo."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"We're just a short walk from the town center, close to local restaurants, "
+"shops, and public transport."
+msgstr ""
+"Estamos a pocos minutos a pie del centro, cerca de restaurantes, tiendas y "
+"transporte público."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid ""
+"Welcome to <span class=\"o_text_highlight o_text_highlight_jagged\" "
+"style=\"--text-highlight-color: var(--o-color-1); --text-highlight-width: "
+"3px;\">Gabi</span> Guesthouse"
+msgstr ""
+"Te damos la bienvenida a La Casa de <span class=\"o_text_highlight "
+"o_text_highlight_jagged\" style=\"--text-highlight-color: var(--o-color-1)"
+"; --text-highlight-width: 3px;\">Gabi</span>"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1384,6 +2860,36 @@ msgid "Welcome your guests as well from the <strong>Guest House App</strong>."
 msgstr ""
 "Dale la bienvenida a tus huéspedes desde la aplicación <strong>Casa de "
 "huéspedes</strong>."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
+msgid ""
+"We’re thrilled to have you here. Nestled in a peaceful setting, Gabi "
+"Guesthouse offers cozy rooms, friendly service, and a relaxed atmosphere to "
+"help you recharge.<br/><br/>Whether you're visiting for leisure or work, "
+"we’re dedicated to making your stay as comfortable and memorable as "
+"possible. Ready to relax? Explore our rooms and reserve your stay today!<br/"
+"><br/>Which vibe fits your guesthouse best (e.g., cozy/rustic, modern/"
+"boutique, budget-friendly), or is there a specific location/amenity you'd "
+"like to highlight?"
+msgstr ""
+"Nos encanta tenerte aquí. Ubicada en un entorno tranquilo, La Casa de Gabi "
+"ofrece habitaciones acogedoras, un servicio amable y un ambiente relajado "
+"que te ayuda a recargar energías.<br/><br/>Ya sea que nos visites por placer "
+"o por trabajo, nos comprometemos a hacer que tu estancia sea lo más cómoda y "
+"memorable posible. ¿Todo listo para relajarte? ¡Explora nuestras "
+"habitaciones y reserva tu estancia hoy mismo!<br/><br/>¿Qué estilo se adapta "
+"mejor a tu alojamiento (por ejemplo, acogedor, rústico, moderno, boutique, "
+"económico) o hay alguna ubicación o servicio que quieras destacar?"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"Whatever your speed, return each evening to the tranquil comfort of your "
+"guesthouse sanctuary."
+msgstr ""
+"Sea cual sea tu ritmo, regresa cada noche a la tranquilidad y comodidad del "
+"refugio que te ofrece nuestra casa de huéspedes."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1397,9 +2903,44 @@ msgstr ""
 "solo desde ese sitio web."
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.website_sale_product_oe_structure_website_sale_product_2
+msgid ""
+"Whether you're into culture, scenic hikes, relaxing retreats, or local "
+"crafts, you'll find plenty to do around the guesthouse. Please be sure to "
+"book your activities in advance, or feel free to ask our team to help you "
+"plan your itinerary!"
+msgstr ""
+"Tanto si te interesa la cultura, como si prefieres las rutas panorámicas, "
+"los retiros de relajación o la artesanía local, encontrarás muchas "
+"actividades en los alrededores de la casa de huéspedes. Agenda tus "
+"actividades con antelación o pide ayuda a nuestro equipo para planificar tu "
+"itinerario."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"While Occupancy focuses on what is full, the Availability view focuses on "
+"what is left to sell. It is your primary tool for operational safety and "
+"\"Scarcity Pricing.\""
+msgstr ""
+"Mientras la ocupación se enfoca en lo que ya no está disponible, la vista de "
+"disponibilidad se enfoca en lo que queda por vender. Es tu herramienta "
+"principal para la seguridad operativa y el \"precio por escasez\"."
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Willing to upgrade a booking?"
 msgstr "¿Quieres mejorar una reservación?"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid ""
+"With over 45 activities around us, picking the right ones can feel tricky! "
+"Here are the 5 guest-favorite experiences you simply can’t go wrong with."
+msgstr ""
+"Con más de 45 actividades en los alrededores, elegir la correcta puede ser "
+"difícil. Estas son las 5 experiencias favoritas de nuestros huéspedes con "
+"las que no te equivocarás."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1416,6 +2957,24 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "Would you like to discuss your Odoo setup with us or go even further?"
 msgstr "¿Le gustaría que le ayudemos con su configuración de Odoo?"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Yes, a freshly prepared breakfast is included every morning, made with local "
+"and seasonal ingredients whenever possible."
+msgstr ""
+"Sí, cada mañana incluimos un desayuno recién preparado, elaborado con "
+"ingredientes locales y de temporada siempre que sea posible."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid ""
+"Yes, both free parking and high-speed Wi-Fi are available throughout your "
+"stay at no extra cost."
+msgstr ""
+"Sí, cuentas con estacionamiento gratuito y Wi-Fi de alta velocidad durante "
+"toda tu estancia sin costo adicional."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1444,6 +3003,18 @@ msgid ""
 msgstr ""
 "También puedes seleccionar tu empresa y definir sucursales en la pestaña "
 "Sucursales."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid ""
+"You can create an alternative customer satisfaction survey and select it "
+"from the Automated Survey settings, as well as configure the email delay as "
+"you wish the email to be sent after the guest checkout."
+msgstr ""
+"Puedes crear una encuesta alternativa de satisfacción del cliente y "
+"seleccionarla desde los ajustes de Encuestas automatizadas, así como "
+"configurar el retraso del correo para determinar cuándo quieres que se envíe "
+"después de la salida del huésped."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1502,8 +3073,11 @@ msgstr ""
 msgid ""
 "You just installed the Odoo for Guest House package. By doing so, we have "
 "installed a\n"
-"            bunch of necessary apps to run your bar efficiently."
+"            bunch of necessary apps to run your business efficiently."
 msgstr ""
+"Acabas de instalar el paquete de Odoo para casas de huéspedes. Instalamos\n"
+"            algunas aplicaciones que te ayudarán a gestionar tu negocio de "
+"forma eficiente."
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1575,7 +3149,7 @@ msgid "You're now waiting for your guest to arrive."
 msgstr "Ahora estás esperando que llegue tu huésped."
 
 #. module: guest_house
-#: model_terms:ir.ui.view,arch_db:guest_house.homepage
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_home
 msgid ""
 "Your Dynamic Snippet will be displayed here... This message is displayed "
 "because you did not provide both a filter and a template to use.<br/>"
@@ -1599,9 +3173,24 @@ msgid "and"
 msgstr "y"
 
 #. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "carousel"
+msgstr "carrusel"
+
+#. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "documentation"
 msgstr "documentación"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "example@mail.com"
+msgstr "ejemplo@correo.com"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.template_footer_descriptive
+msgid "hello@gabiguesthouse.com"
+msgstr "hola@lacasadegabi.com"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1616,6 +3205,21 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "request a demo"
 msgstr "solicita una demostración"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_about_us
+msgid "slide"
+msgstr "diapositiva"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.view_page_contactus
+msgid "who recommend our guesthouse."
+msgstr "que recomiendan nuestra casa de huéspedes."
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "﻿🎓 Fiscal Positions﻿"
+msgstr "🎓 Posiciones fiscales"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
@@ -1690,6 +3294,11 @@ msgstr "🎓 Alquiler"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "🎓Surveys"
+msgstr "🎓 Encuestas"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "👋 Wave your guests"
 msgstr "👋 Saluda a tus huéspedes"
 
@@ -1710,5 +3319,179 @@ msgstr "😎 Dale la bienvenida a tus huéspedes"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
+msgid "🚀 Strategic Oversight"
+msgstr "🚀 Supervisión estratégica"
+
+#. module: guest_house
+#: model_terms:ir.ui.view,arch_db:guest_house.welcome_article_body
 msgid "🧽 Managing house keeping"
 msgstr "🧽 Gestión de la limpieza"
+
+#~ msgid "#Simplicity"
+#~ msgstr "#Simpleza"
+
+#~ msgid ""
+#~ "<a class=\"o_translate_inline btn btn-fill-primary btn-lg\" href=\"/"
+#~ "shop\">Check Availability</a>"
+#~ msgstr ""
+#~ "<a class=\"o_translate_inline btn btn-fill-primary btn-lg\" href=\"/"
+#~ "shop\">Revisar la disponibilidad</a>"
+
+#~ msgid ""
+#~ "<a href=\"/shop\" class=\"o_translate_inline btn btn-fill-"
+#~ "secondary\">Book your stay now</a>"
+#~ msgstr ""
+#~ "<a href=\"/shop\" class=\"o_translate_inline btn btn-fill-"
+#~ "secondary\">Reserva tu estadía ahora</a>"
+
+#~ msgid ""
+#~ "<span class=\"o_text_highlight o_translate_inline "
+#~ "o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
+#~ "highlight-color: var(--o-color-1);\">About Us</span>"
+#~ msgstr ""
+#~ "<span class=\"o_text_highlight o_translate_inline "
+#~ "o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
+#~ "highlight-color: var(--o-color-1);\">Sobre nosotros</span>"
+
+#~ msgid ""
+#~ "<span class=\"o_text_highlight o_translate_inline "
+#~ "o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
+#~ "highlight-color: var(--o-color-1);\">Redefining hospitality</span>"
+#~ msgstr ""
+#~ "<span class=\"o_text_highlight o_translate_inline "
+#~ "o_text_highlight_underline\" style=\"--text-highlight-width: 3px; --text-"
+#~ "highlight-color: var(--o-color-1);\">Reinventamos la hospitalidad</span>"
+
+#~ msgid ""
+#~ "A cozy retreat in the heart of the country side, offering a warm "
+#~ "atmosphere and personalized service for every guest."
+#~ msgstr ""
+#~ "Escápate al corazón del campo en un ambiente cómodo, cálido y con "
+#~ "servicio personalizado para cada invitado."
+
+#~ msgid "Charming double room with a fireplace and scenic views."
+#~ msgstr "Hermoso cuarto doble con fogata y hermosas vistas."
+
+#~ msgid "Comfy Room (2 guests)"
+#~ msgstr "Habitación acogedora (2 personas)"
+
+#~ msgid ""
+#~ "Employee would open the tasks from their hand and update the status until "
+#~ "Clean."
+#~ msgstr ""
+#~ "El empleado abriría las tareas que le correspondieran y actualizaría el "
+#~ "estado hasta que estuvieran completadas."
+
+#~ msgid "Experience the Comfort of <br/>Our Guest House"
+#~ msgstr "Disfruta la comodidad de<br/>nuestra casa de huéspedes"
+
+#~ msgid "Fireplace Room (2 guests)"
+#~ msgstr "Habitación con chimenea (2 personas)"
+
+#~ msgid "Garden Room (2 guests)"
+#~ msgstr "Habitación con vista al jardín (2 personas)"
+
+#~ msgid "Nestled in greenery, this room offers serene garden charm."
+#~ msgstr ""
+#~ "Repleta de naturaleza, esta habitación ofrece el encanto de jardines "
+#~ "tranquilos."
+
+#~ msgid ""
+#~ "Now that they relax, you can offer extra services to make your guests "
+#~ "fill even more\n"
+#~ "            comfortable!"
+#~ msgstr ""
+#~ "Ahora que se pueden relajar, puedes ofrecer servicios adicionales para "
+#~ "que tus invitados se sientan más\n"
+#~ "            cómodos."
+
+#~ msgid ""
+#~ "On a daily basis, house keeping tasks are created depending\n"
+#~ "                    the current stays."
+#~ msgstr ""
+#~ "El sistema crea tareas de limpieza a diario\n"
+#~ "                    según las estancias actuales."
+
+#~ msgid ""
+#~ "Open one, assign it to an employee to plan the house keeping of the day."
+#~ msgstr ""
+#~ "Abre una y asígnasela a un empleado para planificar la limpieza del día."
+
+#~ msgid ""
+#~ "Our guest house is not just a place to stay—it's a place to create "
+#~ "lasting memories, filled with comfort and genuine hospitality. Each "
+#~ "moment spent here is crafted to make you feel at home."
+#~ msgstr ""
+#~ "Nuestra casa de huéspedes no solo es un lugar para alojarte, es un lugar "
+#~ "para crear recuerdos inolvidables, lleno de comodidad y hospitalidad "
+#~ "genuina. Cada momento que pases aquí está pensado para que te sientas "
+#~ "como en casa."
+
+#~ msgid ""
+#~ "Our journey began with a passion for hospitality, with a lovely ruin few "
+#~ "years ago.<br/>We have since reconstructed the guest house and then "
+#~ "built&amp;nbsp;a reputation for excellence. We invite you to experience "
+#~ "our guest house, where every detail is designed with you in mind."
+#~ msgstr ""
+#~ "Nuestro viaje comenzó hace algunos años con nuestra pasión por la "
+#~ "hospitalidad y una hermosa casa abandonada.<br/>Desde entonces, hemos "
+#~ "reconstruido la casa de huéspedes&amp;nbsp;y nuestra excelencia nos ha "
+#~ "hecho destacar. Te invitamos a disfrutar una gran experiencia en nuestro "
+#~ "recinto, donde diseñamos cada detalle pensando en ti."
+
+#~ msgid "Peace and focus, a quiet retreat with a dedicated workspace."
+#~ msgstr ""
+#~ "Paz y concentración, un refugio tranquilo con un espacio específico para "
+#~ "trabajar."
+
+#~ msgid ""
+#~ "Relax &amp;amp; Recharge: The <span class=\"o_text_highlight "
+#~ "o_translate_inline o_text_highlight_underline\" style=\"--text-highlight-"
+#~ "width: 6px; --text-highlight-color: var(--o-color-1);\">Ultimate</span> "
+#~ "Guest Experience"
+#~ msgstr ""
+#~ "Relájate y recárgate de energía: La <span class=\"o_text_highlight "
+#~ "o_translate_inline o_text_highlight_underline\" style=\"--text-highlight-"
+#~ "width: 6px; --text-highlight-color: var(--o-color-1);\">mejor</span> "
+#~ "experiencia para huéspedes"
+
+#~ msgid "Renaissance Room (2 guests)"
+#~ msgstr "Habitación renacentista (2 personas)"
+
+#~ msgid "Roof Room (2 guests)"
+#~ msgstr "Habitación en el roof (2 personas)"
+
+#~ msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
+#~ msgstr "Ver todos<span class=\"fa fa-long-arrow-right ms-2\"/>"
+
+#~ msgid "Sleep like royalty in a Renaissance room with a baldaquin bed."
+#~ msgstr ""
+#~ "Duerme como la realeza en la habitación renacentista. Cuenta con una cama "
+#~ "con baldaquino."
+
+#~ msgid "Studious Room (2 guests)"
+#~ msgstr "Habitación de estudio (2 personas)"
+
+#~ msgid "Stylish comfort with a view — your cozy escape awaits."
+#~ msgstr ""
+#~ "Comodidad mientras observas las mejores vistas. Disfruta de un escape "
+#~ "acogedor."
+
+#~ msgid ""
+#~ "This blocks simulataneously all resources related to this working "
+#~ "schedule during the prescribed period."
+#~ msgstr ""
+#~ "Esto bloqueará, de forma simultánea, todos los recursos relacionados a "
+#~ "este horario laboral durante el periodo indicado."
+
+#~ msgid "Under-the-roof charm perfect for adventurous little dreamers."
+#~ msgstr "Una habitación perfecta para los pequeños soñadores aventureros."
+
+#~ msgid ""
+#~ "We strive to provide a unique experience, blending comfort with local "
+#~ "charm. Our commitment to hospitality ensures that every guest leaves with "
+#~ "cherished memories."
+#~ msgstr ""
+#~ "Nos esforzamos por proporcionar una experiencia única al fusionar la "
+#~ "comodidad con el encanto local. Nuestro compromiso con la hospitalidad "
+#~ "garantiza que cada huésped se vaya con recuerdos hermosos."

@@ -1,6 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <odoo noupdate="1">
     <function model="pos.config" name="load_onboarding_bakery_scenario">
-        <value name="with_demo_data" eval="False"/>
+        <value name="with_demo_data" eval="True"/>
+    </function>
+    <function model="ir.model.data" name="write">
+        <value model="ir.model.data" search="[
+            ('name', '=', 'pos_config_bakery'),
+            ('module', '=', 'point_of_sale'),
+            ('model', '=', 'pos.config'),
+        ]"/>
+        <value eval="{'module': 'bakery', 'name': 'pos_config'}"/>
     </function>
 </odoo>

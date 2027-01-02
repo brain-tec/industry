@@ -1,6 +1,6 @@
 {
     'name': 'Food Distribution',
-    'version': '1.9',
+    'version': '1.10',
     'category': 'Supply Chain',
     'author': 'Odoo S.A.',
     'depends': [
@@ -31,6 +31,7 @@
         'data/ir_ui_menu.xml',
         'data/qweb_view.xml',
         'data/report_paperformat.xml',
+        'data/product_pricelist.xml',
         'data/res_config_settings.xml',
         'data/res_company.xml',
         'data/knowledge_article.xml',
